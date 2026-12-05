@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-05T12:03:57Z",
+ "generated": "2026-12-05T13:30:43Z",
  "novel": {
   "title": "我以狐仙镇百鬼",
   "chapters": [
@@ -905,7 +905,8 @@
    "scope": "book",
    "code": "",
    "dependsOn": [
-    "distillation"
+    "distillation",
+    "roster"
    ],
    "feedbackTo": [],
    "lanes": null,
@@ -1477,12 +1478,80 @@
        "unbound": null
       }
      ]
+    },
+    {
+     "id": "visual-7",
+     "kind": "tool",
+     "name": "Build the production element registry",
+     "description": "Mint the book-level registry of production elements from the census (existence/span authority), the cast verdicts (tier), the reference board (research binding, by group name) and the story ledger (aliases and terminal states); harvest the L3 prop_state key surfaces as the binder's alias table. Recurring unmatched keys land in the PENDING tier; ephemera (smells, crowds, weather) are exempt. This is the R13c P-flow's book-level pass — parallel to the shot flow, feeding the read-time binder.",
+     "tool": "python3 scripts/build-production-elements.py (R13c P1, added s97)",
+     "scope": "book",
+     "lane": null,
+     "note": "The registry is the ID authority for production elements (eid per prop/costume/set/animal); the P-flow's later passes (spec sheets, dressing packages) build on it. Board bindings are name-keyed (the board has no group ids); census first/last are discovery-order artifacts, spans derive from chapters[] min/max.",
+     "noFile": null,
+     "inputs": [
+      {
+       "label": "Census",
+       "fromStep": "roster",
+       "art": "experiments/e23-l05-huxian/l06/census-ch1-10.json",
+       "targets": [
+        "a032"
+       ],
+       "perChapter": {},
+       "absent": {},
+       "why": null
+      },
+      {
+       "label": "Cast verdicts",
+       "fromStep": "roster",
+       "art": "experiments/e23-l05-huxian/l06/cast-verdicts-ch1-10.json",
+       "targets": [
+        "a034"
+       ],
+       "perChapter": {},
+       "absent": {},
+       "why": null
+      },
+      {
+       "label": "Reference board",
+       "fromStep": "visual",
+       "art": "experiments/e23-l05-huxian/research/reference-board.json",
+       "targets": [
+        "a114"
+       ],
+       "perChapter": {},
+       "absent": {},
+       "why": null
+      },
+      {
+       "label": "Story ledger",
+       "fromStep": "distillation",
+       "art": "experiments/e23-l05-huxian/run2/story-distillate.json",
+       "targets": [
+        "a031"
+       ],
+       "perChapter": {},
+       "absent": {},
+       "why": null
+      }
+     ],
+     "bindings": [
+      {
+       "chapter": null,
+       "artifacts": [
+        "a148"
+       ],
+       "unbound": null
+      }
+     ]
     }
    ],
    "checks": [],
    "open": "a114",
    "openByChapter": null,
-   "dependsNotes": {}
+   "dependsNotes": {
+    "roster": "visual-7 (the element registry build, R13c P1) reads the census and cast-verdicts. The earlier research ops consumed only the ledger; the registry needs the roster's book-scope artifacts."
+   }
   },
   {
    "id": "breakdown",
@@ -1566,70 +1635,70 @@
       {
        "chapter": 1,
        "artifacts": [
-        "a148"
+        "a149"
        ],
        "unbound": null
       },
       {
        "chapter": 2,
        "artifacts": [
-        "a149"
+        "a150"
        ],
        "unbound": null
       },
       {
        "chapter": 3,
        "artifacts": [
-        "a150"
+        "a151"
        ],
        "unbound": null
       },
       {
        "chapter": 4,
        "artifacts": [
-        "a151"
+        "a152"
        ],
        "unbound": null
       },
       {
        "chapter": 5,
        "artifacts": [
-        "a152"
+        "a153"
        ],
        "unbound": null
       },
       {
        "chapter": 6,
        "artifacts": [
-        "a153"
+        "a154"
        ],
        "unbound": null
       },
       {
        "chapter": 7,
        "artifacts": [
-        "a154"
+        "a155"
        ],
        "unbound": null
       },
       {
        "chapter": 8,
        "artifacts": [
-        "a155"
+        "a156"
        ],
        "unbound": null
       },
       {
        "chapter": 9,
        "artifacts": [
-        "a156"
+        "a157"
        ],
        "unbound": null
       },
       {
        "chapter": 10,
        "artifacts": [
-        "a157"
+        "a158"
        ],
        "unbound": null
       }
@@ -1651,7 +1720,6 @@
        "fromStep": "breakdown",
        "art": "research/s75-density/data/chunks-ch{N}.txt",
        "targets": [
-        "a148",
         "a149",
         "a150",
         "a151",
@@ -1660,19 +1728,20 @@
         "a154",
         "a155",
         "a156",
-        "a157"
+        "a157",
+        "a158"
        ],
        "perChapter": {
-        "1": "a148",
-        "2": "a149",
-        "3": "a150",
-        "4": "a151",
-        "5": "a152",
-        "6": "a153",
-        "7": "a154",
-        "8": "a155",
-        "9": "a156",
-        "10": "a157"
+        "1": "a149",
+        "2": "a150",
+        "3": "a151",
+        "4": "a152",
+        "5": "a153",
+        "6": "a154",
+        "7": "a155",
+        "8": "a156",
+        "9": "a157",
+        "10": "a158"
        },
        "absent": {},
        "why": null
@@ -1765,70 +1834,70 @@
       {
        "chapter": 1,
        "artifacts": [
-        "a158"
+        "a159"
        ],
        "unbound": null
       },
       {
        "chapter": 2,
        "artifacts": [
-        "a159"
+        "a160"
        ],
        "unbound": null
       },
       {
        "chapter": 3,
        "artifacts": [
-        "a160"
+        "a161"
        ],
        "unbound": null
       },
       {
        "chapter": 4,
        "artifacts": [
-        "a161"
+        "a162"
        ],
        "unbound": null
       },
       {
        "chapter": 5,
        "artifacts": [
-        "a162"
+        "a163"
        ],
        "unbound": null
       },
       {
        "chapter": 6,
        "artifacts": [
-        "a163"
+        "a164"
        ],
        "unbound": null
       },
       {
        "chapter": 7,
        "artifacts": [
-        "a164"
+        "a165"
        ],
        "unbound": null
       },
       {
        "chapter": 8,
        "artifacts": [
-        "a165"
+        "a166"
        ],
        "unbound": null
       },
       {
        "chapter": 9,
        "artifacts": [
-        "a166"
+        "a167"
        ],
        "unbound": null
       },
       {
        "chapter": 10,
        "artifacts": [
-        "a167"
+        "a168"
        ],
        "unbound": null
       }
@@ -1882,7 +1951,6 @@
        "fromStep": "breakdown",
        "art": "research/r1-pilot/r1/scene-map-ch{N}.json",
        "targets": [
-        "a158",
         "a159",
         "a160",
         "a161",
@@ -1891,19 +1959,20 @@
         "a164",
         "a165",
         "a166",
-        "a167"
+        "a167",
+        "a168"
        ],
        "perChapter": {
-        "1": "a158",
-        "2": "a159",
-        "3": "a160",
-        "4": "a161",
-        "5": "a162",
-        "6": "a163",
-        "7": "a164",
-        "8": "a165",
-        "9": "a166",
-        "10": "a167"
+        "1": "a159",
+        "2": "a160",
+        "3": "a161",
+        "4": "a162",
+        "5": "a163",
+        "6": "a164",
+        "7": "a165",
+        "8": "a166",
+        "9": "a167",
+        "10": "a168"
        },
        "absent": {},
        "why": null
@@ -1913,70 +1982,70 @@
       {
        "chapter": 1,
        "artifacts": [
-        "a168"
+        "a169"
        ],
        "unbound": null
       },
       {
        "chapter": 2,
        "artifacts": [
-        "a169"
+        "a170"
        ],
        "unbound": null
       },
       {
        "chapter": 3,
        "artifacts": [
-        "a170"
+        "a171"
        ],
        "unbound": null
       },
       {
        "chapter": 4,
        "artifacts": [
-        "a171"
+        "a172"
        ],
        "unbound": null
       },
       {
        "chapter": 5,
        "artifacts": [
-        "a172"
+        "a173"
        ],
        "unbound": null
       },
       {
        "chapter": 6,
        "artifacts": [
-        "a173"
+        "a174"
        ],
        "unbound": null
       },
       {
        "chapter": 7,
        "artifacts": [
-        "a174"
+        "a175"
        ],
        "unbound": null
       },
       {
        "chapter": 8,
        "artifacts": [
-        "a175"
+        "a176"
        ],
        "unbound": null
       },
       {
        "chapter": 9,
        "artifacts": [
-        "a176"
+        "a177"
        ],
        "unbound": null
       },
       {
        "chapter": 10,
        "artifacts": [
-        "a177"
+        "a178"
        ],
        "unbound": null
       }
@@ -2016,7 +2085,6 @@
        "fromStep": "breakdown",
        "art": "research/r1-pilot/r1/scene-map-ch{N}.json",
        "targets": [
-        "a158",
         "a159",
         "a160",
         "a161",
@@ -2025,19 +2093,20 @@
         "a164",
         "a165",
         "a166",
-        "a167"
+        "a167",
+        "a168"
        ],
        "perChapter": {
-        "1": "a158",
-        "2": "a159",
-        "3": "a160",
-        "4": "a161",
-        "5": "a162",
-        "6": "a163",
-        "7": "a164",
-        "8": "a165",
-        "9": "a166",
-        "10": "a167"
+        "1": "a159",
+        "2": "a160",
+        "3": "a161",
+        "4": "a162",
+        "5": "a163",
+        "6": "a164",
+        "7": "a165",
+        "8": "a166",
+        "9": "a167",
+        "10": "a168"
        },
        "absent": {},
        "why": null
@@ -2047,7 +2116,6 @@
        "fromStep": "breakdown",
        "art": "research/r1-pilot/r1/ledger-ch{N}.jsonl",
        "targets": [
-        "a168",
         "a169",
         "a170",
         "a171",
@@ -2056,19 +2124,20 @@
         "a174",
         "a175",
         "a176",
-        "a177"
+        "a177",
+        "a178"
        ],
        "perChapter": {
-        "1": "a168",
-        "2": "a169",
-        "3": "a170",
-        "4": "a171",
-        "5": "a172",
-        "6": "a173",
-        "7": "a174",
-        "8": "a175",
-        "9": "a176",
-        "10": "a177"
+        "1": "a169",
+        "2": "a170",
+        "3": "a171",
+        "4": "a172",
+        "5": "a173",
+        "6": "a174",
+        "7": "a175",
+        "8": "a176",
+        "9": "a177",
+        "10": "a178"
        },
        "absent": {},
        "why": null
@@ -2078,70 +2147,70 @@
       {
        "chapter": 1,
        "artifacts": [
-        "a178"
+        "a179"
        ],
        "unbound": null
       },
       {
        "chapter": 2,
        "artifacts": [
-        "a179"
+        "a180"
        ],
        "unbound": null
       },
       {
        "chapter": 3,
        "artifacts": [
-        "a180"
+        "a181"
        ],
        "unbound": null
       },
       {
        "chapter": 4,
        "artifacts": [
-        "a181"
+        "a182"
        ],
        "unbound": null
       },
       {
        "chapter": 5,
        "artifacts": [
-        "a182"
+        "a183"
        ],
        "unbound": null
       },
       {
        "chapter": 6,
        "artifacts": [
-        "a183"
+        "a184"
        ],
        "unbound": null
       },
       {
        "chapter": 7,
        "artifacts": [
-        "a184"
+        "a185"
        ],
        "unbound": null
       },
       {
        "chapter": 8,
        "artifacts": [
-        "a185"
+        "a186"
        ],
        "unbound": null
       },
       {
        "chapter": 9,
        "artifacts": [
-        "a186"
+        "a187"
        ],
        "unbound": null
       },
       {
        "chapter": 10,
        "artifacts": [
-        "a187"
+        "a188"
        ],
        "unbound": null
       }
@@ -2181,7 +2250,6 @@
        "fromStep": "breakdown",
        "art": "research/r1-pilot/r1/ledger-ch{N}.jsonl",
        "targets": [
-        "a168",
         "a169",
         "a170",
         "a171",
@@ -2190,19 +2258,20 @@
         "a174",
         "a175",
         "a176",
-        "a177"
+        "a177",
+        "a178"
        ],
        "perChapter": {
-        "1": "a168",
-        "2": "a169",
-        "3": "a170",
-        "4": "a171",
-        "5": "a172",
-        "6": "a173",
-        "7": "a174",
-        "8": "a175",
-        "9": "a176",
-        "10": "a177"
+        "1": "a169",
+        "2": "a170",
+        "3": "a171",
+        "4": "a172",
+        "5": "a173",
+        "6": "a174",
+        "7": "a175",
+        "8": "a176",
+        "9": "a177",
+        "10": "a178"
        },
        "absent": {},
        "why": null
@@ -2212,7 +2281,6 @@
        "fromStep": "breakdown",
        "art": "research/r1-pilot/r1/fragments-ch{N}.json",
        "targets": [
-        "a178",
         "a179",
         "a180",
         "a181",
@@ -2221,19 +2289,20 @@
         "a184",
         "a185",
         "a186",
-        "a187"
+        "a187",
+        "a188"
        ],
        "perChapter": {
-        "1": "a178",
-        "2": "a179",
-        "3": "a180",
-        "4": "a181",
-        "5": "a182",
-        "6": "a183",
-        "7": "a184",
-        "8": "a185",
-        "9": "a186",
-        "10": "a187"
+        "1": "a179",
+        "2": "a180",
+        "3": "a181",
+        "4": "a182",
+        "5": "a183",
+        "6": "a184",
+        "7": "a185",
+        "8": "a186",
+        "9": "a187",
+        "10": "a188"
        },
        "absent": {},
        "why": null
@@ -2243,70 +2312,70 @@
       {
        "chapter": 1,
        "artifacts": [
-        "a168"
+        "a169"
        ],
        "unbound": null
       },
       {
        "chapter": 2,
        "artifacts": [
-        "a169"
+        "a170"
        ],
        "unbound": null
       },
       {
        "chapter": 3,
        "artifacts": [
-        "a170"
+        "a171"
        ],
        "unbound": null
       },
       {
        "chapter": 4,
        "artifacts": [
-        "a171"
+        "a172"
        ],
        "unbound": null
       },
       {
        "chapter": 5,
        "artifacts": [
-        "a172"
+        "a173"
        ],
        "unbound": null
       },
       {
        "chapter": 6,
        "artifacts": [
-        "a173"
+        "a174"
        ],
        "unbound": null
       },
       {
        "chapter": 7,
        "artifacts": [
-        "a174"
+        "a175"
        ],
        "unbound": null
       },
       {
        "chapter": 8,
        "artifacts": [
-        "a175"
+        "a176"
        ],
        "unbound": null
       },
       {
        "chapter": 9,
        "artifacts": [
-        "a176"
+        "a177"
        ],
        "unbound": null
       },
       {
        "chapter": 10,
        "artifacts": [
-        "a177"
+        "a178"
        ],
        "unbound": null
       }
@@ -2346,7 +2415,6 @@
        "fromStep": "breakdown",
        "art": "research/r1-pilot/r1/scene-map-ch{N}.json",
        "targets": [
-        "a158",
         "a159",
         "a160",
         "a161",
@@ -2355,19 +2423,20 @@
         "a164",
         "a165",
         "a166",
-        "a167"
+        "a167",
+        "a168"
        ],
        "perChapter": {
-        "1": "a158",
-        "2": "a159",
-        "3": "a160",
-        "4": "a161",
-        "5": "a162",
-        "6": "a163",
-        "7": "a164",
-        "8": "a165",
-        "9": "a166",
-        "10": "a167"
+        "1": "a159",
+        "2": "a160",
+        "3": "a161",
+        "4": "a162",
+        "5": "a163",
+        "6": "a164",
+        "7": "a165",
+        "8": "a166",
+        "9": "a167",
+        "10": "a168"
        },
        "absent": {},
        "why": null
@@ -2377,7 +2446,6 @@
        "fromStep": "breakdown",
        "art": "research/r1-pilot/r1/ledger-ch{N}.jsonl",
        "targets": [
-        "a168",
         "a169",
         "a170",
         "a171",
@@ -2386,19 +2454,20 @@
         "a174",
         "a175",
         "a176",
-        "a177"
+        "a177",
+        "a178"
        ],
        "perChapter": {
-        "1": "a168",
-        "2": "a169",
-        "3": "a170",
-        "4": "a171",
-        "5": "a172",
-        "6": "a173",
-        "7": "a174",
-        "8": "a175",
-        "9": "a176",
-        "10": "a177"
+        "1": "a169",
+        "2": "a170",
+        "3": "a171",
+        "4": "a172",
+        "5": "a173",
+        "6": "a174",
+        "7": "a175",
+        "8": "a176",
+        "9": "a177",
+        "10": "a178"
        },
        "absent": {},
        "why": null
@@ -2408,7 +2477,6 @@
        "fromStep": "breakdown",
        "art": "research/r1-pilot/r1/fragments-ch{N}.json",
        "targets": [
-        "a178",
         "a179",
         "a180",
         "a181",
@@ -2417,19 +2485,20 @@
         "a184",
         "a185",
         "a186",
-        "a187"
+        "a187",
+        "a188"
        ],
        "perChapter": {
-        "1": "a178",
-        "2": "a179",
-        "3": "a180",
-        "4": "a181",
-        "5": "a182",
-        "6": "a183",
-        "7": "a184",
-        "8": "a185",
-        "9": "a186",
-        "10": "a187"
+        "1": "a179",
+        "2": "a180",
+        "3": "a181",
+        "4": "a182",
+        "5": "a183",
+        "6": "a184",
+        "7": "a185",
+        "8": "a186",
+        "9": "a187",
+        "10": "a188"
        },
        "absent": {},
        "why": null
@@ -2439,70 +2508,70 @@
       {
        "chapter": 1,
        "artifacts": [
-        "a188"
+        "a189"
        ],
        "unbound": null
       },
       {
        "chapter": 2,
        "artifacts": [
-        "a189"
+        "a190"
        ],
        "unbound": null
       },
       {
        "chapter": 3,
        "artifacts": [
-        "a190"
+        "a191"
        ],
        "unbound": null
       },
       {
        "chapter": 4,
        "artifacts": [
-        "a191"
+        "a192"
        ],
        "unbound": null
       },
       {
        "chapter": 5,
        "artifacts": [
-        "a192"
+        "a193"
        ],
        "unbound": null
       },
       {
        "chapter": 6,
        "artifacts": [
-        "a193"
+        "a194"
        ],
        "unbound": null
       },
       {
        "chapter": 7,
        "artifacts": [
-        "a194"
+        "a195"
        ],
        "unbound": null
       },
       {
        "chapter": 8,
        "artifacts": [
-        "a195"
+        "a196"
        ],
        "unbound": null
       },
       {
        "chapter": 9,
        "artifacts": [
-        "a196"
+        "a197"
        ],
        "unbound": null
       },
       {
        "chapter": 10,
        "artifacts": [
-        "a197"
+        "a198"
        ],
        "unbound": null
       }
@@ -2524,7 +2593,6 @@
        "fromStep": "breakdown",
        "art": "research/r1-pilot/r1/lint-first-pass-ch{N}.json",
        "targets": [
-        "a188",
         "a189",
         "a190",
         "a191",
@@ -2533,19 +2601,20 @@
         "a194",
         "a195",
         "a196",
-        "a197"
+        "a197",
+        "a198"
        ],
        "perChapter": {
-        "1": "a188",
-        "2": "a189",
-        "3": "a190",
-        "4": "a191",
-        "5": "a192",
-        "6": "a193",
-        "7": "a194",
-        "8": "a195",
-        "9": "a196",
-        "10": "a197"
+        "1": "a189",
+        "2": "a190",
+        "3": "a191",
+        "4": "a192",
+        "5": "a193",
+        "6": "a194",
+        "7": "a195",
+        "8": "a196",
+        "9": "a197",
+        "10": "a198"
        },
        "absent": {},
        "why": null
@@ -2555,15 +2624,6 @@
       {
        "chapter": 1,
        "artifacts": [
-        "a178",
-        "a168",
-        "a158"
-       ],
-       "unbound": null
-      },
-      {
-       "chapter": 2,
-       "artifacts": [
         "a179",
         "a169",
         "a159"
@@ -2571,7 +2631,7 @@
        "unbound": null
       },
       {
-       "chapter": 3,
+       "chapter": 2,
        "artifacts": [
         "a180",
         "a170",
@@ -2580,7 +2640,7 @@
        "unbound": null
       },
       {
-       "chapter": 4,
+       "chapter": 3,
        "artifacts": [
         "a181",
         "a171",
@@ -2589,7 +2649,7 @@
        "unbound": null
       },
       {
-       "chapter": 5,
+       "chapter": 4,
        "artifacts": [
         "a182",
         "a172",
@@ -2598,7 +2658,7 @@
        "unbound": null
       },
       {
-       "chapter": 6,
+       "chapter": 5,
        "artifacts": [
         "a183",
         "a173",
@@ -2607,7 +2667,7 @@
        "unbound": null
       },
       {
-       "chapter": 7,
+       "chapter": 6,
        "artifacts": [
         "a184",
         "a174",
@@ -2616,7 +2676,7 @@
        "unbound": null
       },
       {
-       "chapter": 8,
+       "chapter": 7,
        "artifacts": [
         "a185",
         "a175",
@@ -2625,7 +2685,7 @@
        "unbound": null
       },
       {
-       "chapter": 9,
+       "chapter": 8,
        "artifacts": [
         "a186",
         "a176",
@@ -2634,11 +2694,20 @@
        "unbound": null
       },
       {
-       "chapter": 10,
+       "chapter": 9,
        "artifacts": [
         "a187",
         "a177",
         "a167"
+       ],
+       "unbound": null
+      },
+      {
+       "chapter": 10,
+       "artifacts": [
+        "a188",
+        "a178",
+        "a168"
        ],
        "unbound": null
       }
@@ -2678,7 +2747,6 @@
        "fromStep": "breakdown",
        "art": "research/r1-pilot/r1/fragments-ch{N}.json",
        "targets": [
-        "a178",
         "a179",
         "a180",
         "a181",
@@ -2687,19 +2755,20 @@
         "a184",
         "a185",
         "a186",
-        "a187"
+        "a187",
+        "a188"
        ],
        "perChapter": {
-        "1": "a178",
-        "2": "a179",
-        "3": "a180",
-        "4": "a181",
-        "5": "a182",
-        "6": "a183",
-        "7": "a184",
-        "8": "a185",
-        "9": "a186",
-        "10": "a187"
+        "1": "a179",
+        "2": "a180",
+        "3": "a181",
+        "4": "a182",
+        "5": "a183",
+        "6": "a184",
+        "7": "a185",
+        "8": "a186",
+        "9": "a187",
+        "10": "a188"
        },
        "absent": {},
        "why": null
@@ -2709,70 +2778,70 @@
       {
        "chapter": 1,
        "artifacts": [
-        "a178"
+        "a179"
        ],
        "unbound": null
       },
       {
        "chapter": 2,
        "artifacts": [
-        "a179"
+        "a180"
        ],
        "unbound": null
       },
       {
        "chapter": 3,
        "artifacts": [
-        "a180"
+        "a181"
        ],
        "unbound": null
       },
       {
        "chapter": 4,
        "artifacts": [
-        "a181"
+        "a182"
        ],
        "unbound": null
       },
       {
        "chapter": 5,
        "artifacts": [
-        "a182"
+        "a183"
        ],
        "unbound": null
       },
       {
        "chapter": 6,
        "artifacts": [
-        "a183"
+        "a184"
        ],
        "unbound": null
       },
       {
        "chapter": 7,
        "artifacts": [
-        "a184"
+        "a185"
        ],
        "unbound": null
       },
       {
        "chapter": 8,
        "artifacts": [
-        "a185"
+        "a186"
        ],
        "unbound": null
       },
       {
        "chapter": 9,
        "artifacts": [
-        "a186"
+        "a187"
        ],
        "unbound": null
       },
       {
        "chapter": 10,
        "artifacts": [
-        "a187"
+        "a188"
        ],
        "unbound": null
       }
@@ -2825,70 +2894,70 @@
       {
        "chapter": 1,
        "artifacts": [
-        "a198"
+        "a199"
        ],
        "unbound": null
       },
       {
        "chapter": 2,
        "artifacts": [
-        "a198"
+        "a199"
        ],
        "unbound": null
       },
       {
        "chapter": 3,
        "artifacts": [
-        "a198"
+        "a199"
        ],
        "unbound": null
       },
       {
        "chapter": 4,
        "artifacts": [
-        "a199"
+        "a200"
        ],
        "unbound": null
       },
       {
        "chapter": 5,
        "artifacts": [
-        "a199"
+        "a200"
        ],
        "unbound": null
       },
       {
        "chapter": 6,
        "artifacts": [
-        "a199"
+        "a200"
        ],
        "unbound": null
       },
       {
        "chapter": 7,
        "artifacts": [
-        "a200"
+        "a201"
        ],
        "unbound": null
       },
       {
        "chapter": 8,
        "artifacts": [
-        "a201"
+        "a202"
        ],
        "unbound": null
       },
       {
        "chapter": 9,
        "artifacts": [
-        "a200"
+        "a201"
        ],
        "unbound": null
       },
       {
        "chapter": 10,
        "artifacts": [
-        "a202"
+        "a203"
        ],
        "unbound": null
       }
@@ -2950,70 +3019,70 @@
       {
        "chapter": 1,
        "artifacts": [
-        "a203"
+        "a204"
        ],
        "unbound": null
       },
       {
        "chapter": 2,
        "artifacts": [
-        "a204"
+        "a205"
        ],
        "unbound": null
       },
       {
        "chapter": 3,
        "artifacts": [
-        "a205"
+        "a206"
        ],
        "unbound": null
       },
       {
        "chapter": 4,
        "artifacts": [
-        "a206"
+        "a207"
        ],
        "unbound": null
       },
       {
        "chapter": 5,
        "artifacts": [
-        "a207"
+        "a208"
        ],
        "unbound": null
       },
       {
        "chapter": 6,
        "artifacts": [
-        "a208"
+        "a209"
        ],
        "unbound": null
       },
       {
        "chapter": 7,
        "artifacts": [
-        "a209"
+        "a210"
        ],
        "unbound": null
       },
       {
        "chapter": 8,
        "artifacts": [
-        "a210"
+        "a211"
        ],
        "unbound": null
       },
       {
        "chapter": 9,
        "artifacts": [
-        "a211"
+        "a212"
        ],
        "unbound": null
       },
       {
        "chapter": 10,
        "artifacts": [
-        "a212"
+        "a213"
        ],
        "unbound": null
       }
@@ -3035,7 +3104,6 @@
        "fromStep": "breakdown",
        "art": "experiments/e23-l05-huxian/l1wired/stage1-prompt-ch{N}.txt",
        "targets": [
-        "a203",
         "a204",
         "a205",
         "a206",
@@ -3044,19 +3112,20 @@
         "a209",
         "a210",
         "a211",
-        "a212"
+        "a212",
+        "a213"
        ],
        "perChapter": {
-        "1": "a203",
-        "2": "a204",
-        "3": "a205",
-        "4": "a206",
-        "5": "a207",
-        "6": "a208",
-        "7": "a209",
-        "8": "a210",
-        "9": "a211",
-        "10": "a212"
+        "1": "a204",
+        "2": "a205",
+        "3": "a206",
+        "4": "a207",
+        "5": "a208",
+        "6": "a209",
+        "7": "a210",
+        "8": "a211",
+        "9": "a212",
+        "10": "a213"
        },
        "absent": {},
        "why": null
@@ -3066,70 +3135,70 @@
       {
        "chapter": 1,
        "artifacts": [
-        "a213"
+        "a214"
        ],
        "unbound": null
       },
       {
        "chapter": 2,
        "artifacts": [
-        "a214"
+        "a215"
        ],
        "unbound": null
       },
       {
        "chapter": 3,
        "artifacts": [
-        "a215"
+        "a216"
        ],
        "unbound": null
       },
       {
        "chapter": 4,
        "artifacts": [
-        "a216"
+        "a217"
        ],
        "unbound": null
       },
       {
        "chapter": 5,
        "artifacts": [
-        "a217"
+        "a218"
        ],
        "unbound": null
       },
       {
        "chapter": 6,
        "artifacts": [
-        "a218"
+        "a219"
        ],
        "unbound": null
       },
       {
        "chapter": 7,
        "artifacts": [
-        "a219"
+        "a220"
        ],
        "unbound": null
       },
       {
        "chapter": 8,
        "artifacts": [
-        "a220"
+        "a221"
        ],
        "unbound": null
       },
       {
        "chapter": 9,
        "artifacts": [
-        "a221"
+        "a222"
        ],
        "unbound": null
       },
       {
        "chapter": 10,
        "artifacts": [
-        "a222"
+        "a223"
        ],
        "unbound": null
       }
@@ -3169,7 +3238,6 @@
        "fromStep": "breakdown",
        "art": "experiments/e23-l05-huxian/l1wired/stage1-output-ch{N}.txt",
        "targets": [
-        "a213",
         "a214",
         "a215",
         "a216",
@@ -3178,19 +3246,20 @@
         "a219",
         "a220",
         "a221",
-        "a222"
+        "a222",
+        "a223"
        ],
        "perChapter": {
-        "1": "a213",
-        "2": "a214",
-        "3": "a215",
-        "4": "a216",
-        "5": "a217",
-        "6": "a218",
-        "7": "a219",
-        "8": "a220",
-        "9": "a221",
-        "10": "a222"
+        "1": "a214",
+        "2": "a215",
+        "3": "a216",
+        "4": "a217",
+        "5": "a218",
+        "6": "a219",
+        "7": "a220",
+        "8": "a221",
+        "9": "a222",
+        "10": "a223"
        },
        "absent": {},
        "why": null
@@ -3200,77 +3269,77 @@
       {
        "chapter": 1,
        "artifacts": [
-        "a223"
+        "a224"
        ],
        "unbound": null
       },
       {
        "chapter": 2,
        "artifacts": [
-        "a225"
+        "a226"
        ],
        "unbound": null
       },
       {
        "chapter": 3,
        "artifacts": [
-        "a226"
+        "a227"
        ],
        "unbound": null
       },
       {
        "chapter": 4,
        "artifacts": [
-        "a227"
+        "a228"
        ],
        "unbound": null
       },
       {
        "chapter": 5,
        "artifacts": [
-        "a228"
+        "a229"
        ],
        "unbound": null
       },
       {
        "chapter": 6,
        "artifacts": [
-        "a229"
+        "a230"
        ],
        "unbound": null
       },
       {
        "chapter": 7,
        "artifacts": [
-        "a230"
+        "a231"
        ],
        "unbound": null
       },
       {
        "chapter": 8,
        "artifacts": [
-        "a231"
+        "a232"
        ],
        "unbound": null
       },
       {
        "chapter": 9,
        "artifacts": [
-        "a232"
+        "a233"
        ],
        "unbound": null
       },
       {
        "chapter": 10,
        "artifacts": [
-        "a233"
+        "a234"
        ],
        "unbound": null
       },
       {
        "chapter": null,
        "artifacts": [
-        "a224"
+        "a225"
        ],
        "unbound": null
       }
@@ -3310,8 +3379,7 @@
        "fromStep": "breakdown",
        "art": "experiments/e23-l05-huxian/l1wired/stage2-output-ch{N}.txt",
        "targets": [
-        "a223",
-        "a225",
+        "a224",
         "a226",
         "a227",
         "a228",
@@ -3319,19 +3387,20 @@
         "a230",
         "a231",
         "a232",
-        "a233"
+        "a233",
+        "a234"
        ],
        "perChapter": {
-        "1": "a223",
-        "2": "a225",
-        "3": "a226",
-        "4": "a227",
-        "5": "a228",
-        "6": "a229",
-        "7": "a230",
-        "8": "a231",
-        "9": "a232",
-        "10": "a233"
+        "1": "a224",
+        "2": "a226",
+        "3": "a227",
+        "4": "a228",
+        "5": "a229",
+        "6": "a230",
+        "7": "a231",
+        "8": "a232",
+        "9": "a233",
+        "10": "a234"
        },
        "absent": {},
        "why": null
@@ -3341,79 +3410,79 @@
       {
        "chapter": 1,
        "artifacts": [
-        "a235",
-        "a234"
+        "a236",
+        "a235"
        ],
        "unbound": null
       },
       {
        "chapter": 2,
        "artifacts": [
-        "a235",
-        "a234"
+        "a236",
+        "a235"
        ],
        "unbound": null
       },
       {
        "chapter": 3,
        "artifacts": [
-        "a235",
-        "a234"
+        "a236",
+        "a235"
        ],
        "unbound": null
       },
       {
        "chapter": 4,
        "artifacts": [
-        "a237",
-        "a236"
+        "a238",
+        "a237"
        ],
        "unbound": null
       },
       {
        "chapter": 5,
        "artifacts": [
-        "a237",
-        "a236"
+        "a238",
+        "a237"
        ],
        "unbound": null
       },
       {
        "chapter": 6,
        "artifacts": [
-        "a237",
-        "a236"
+        "a238",
+        "a237"
        ],
        "unbound": null
       },
       {
        "chapter": 7,
        "artifacts": [
-        "a239",
-        "a238"
+        "a240",
+        "a239"
        ],
        "unbound": null
       },
       {
        "chapter": 8,
        "artifacts": [
-        "a240"
+        "a241"
        ],
        "unbound": null
       },
       {
        "chapter": 9,
        "artifacts": [
-        "a239",
-        "a238"
+        "a240",
+        "a239"
        ],
        "unbound": null
       },
       {
        "chapter": 10,
        "artifacts": [
-        "a242",
-        "a241"
+        "a243",
+        "a242"
        ],
        "unbound": null
       }
@@ -3427,43 +3496,43 @@
      "bindings": [
       {
        "chapter": 1,
-       "artifact": "a243"
-      },
-      {
-       "chapter": 2,
        "artifact": "a244"
       },
       {
-       "chapter": 3,
+       "chapter": 2,
        "artifact": "a245"
       },
       {
-       "chapter": 4,
+       "chapter": 3,
        "artifact": "a246"
       },
       {
-       "chapter": 5,
+       "chapter": 4,
        "artifact": "a247"
       },
       {
-       "chapter": 6,
+       "chapter": 5,
        "artifact": "a248"
       },
       {
-       "chapter": 7,
+       "chapter": 6,
        "artifact": "a249"
       },
       {
-       "chapter": 8,
+       "chapter": 7,
        "artifact": "a250"
       },
       {
-       "chapter": 9,
+       "chapter": 8,
        "artifact": "a251"
       },
       {
-       "chapter": 10,
+       "chapter": 9,
        "artifact": "a252"
+      },
+      {
+       "chapter": 10,
+       "artifact": "a253"
       }
      ]
     }
@@ -3514,21 +3583,21 @@
        "fromStep": "breakdown",
        "art": "experiments/e23-l05-huxian/l1wired/stage2-{B}.txt",
        "targets": [
-        "a234",
-        "a236",
-        "a241",
-        "a238"
+        "a235",
+        "a237",
+        "a242",
+        "a239"
        ],
        "perChapter": {
-        "1": "a234",
-        "2": "a234",
-        "3": "a234",
-        "4": "a236",
-        "5": "a236",
-        "6": "a236",
-        "7": "a238",
-        "9": "a238",
-        "10": "a241"
+        "1": "a235",
+        "2": "a235",
+        "3": "a235",
+        "4": "a237",
+        "5": "a237",
+        "6": "a237",
+        "7": "a239",
+        "9": "a239",
+        "10": "a242"
        },
        "absent": {},
        "why": null
@@ -3538,7 +3607,6 @@
        "fromStep": "breakdown",
        "art": "experiments/e23-l05-huxian/l1wired/stage1-output-ch{N}.txt",
        "targets": [
-        "a213",
         "a214",
         "a215",
         "a216",
@@ -3547,19 +3615,20 @@
         "a219",
         "a220",
         "a221",
-        "a222"
+        "a222",
+        "a223"
        ],
        "perChapter": {
-        "1": "a213",
-        "2": "a214",
-        "3": "a215",
-        "4": "a216",
-        "5": "a217",
-        "6": "a218",
-        "7": "a219",
-        "8": "a220",
-        "9": "a221",
-        "10": "a222"
+        "1": "a214",
+        "2": "a215",
+        "3": "a216",
+        "4": "a217",
+        "5": "a218",
+        "6": "a219",
+        "7": "a220",
+        "8": "a221",
+        "9": "a222",
+        "10": "a223"
        },
        "absent": {},
        "why": null
@@ -3569,23 +3638,23 @@
        "fromStep": "breakdown",
        "art": "experiments/e23-l05-huxian/l1wired/batch-text-{B}.txt",
        "targets": [
-        "a198",
         "a199",
+        "a200",
+        "a203",
         "a202",
-        "a201",
-        "a200"
+        "a201"
        ],
        "perChapter": {
-        "1": "a198",
-        "2": "a198",
-        "3": "a198",
-        "4": "a199",
-        "5": "a199",
-        "6": "a199",
-        "7": "a200",
-        "8": "a201",
-        "9": "a200",
-        "10": "a202"
+        "1": "a199",
+        "2": "a199",
+        "3": "a199",
+        "4": "a200",
+        "5": "a200",
+        "6": "a200",
+        "7": "a201",
+        "8": "a202",
+        "9": "a201",
+        "10": "a203"
        },
        "absent": {},
        "why": null
@@ -3628,7 +3697,7 @@
        "fromStep": "handoff",
        "art": "experiments/e23-l05-huxian/l1wired/slug-table.json",
        "targets": [
-        "a350"
+        "a351"
        ],
        "perChapter": {},
        "absent": {
@@ -3641,70 +3710,70 @@
       {
        "chapter": 1,
        "artifacts": [
-        "a253"
+        "a254"
        ],
        "unbound": null
       },
       {
        "chapter": 2,
        "artifacts": [
-        "a254"
+        "a255"
        ],
        "unbound": null
       },
       {
        "chapter": 3,
        "artifacts": [
-        "a255"
+        "a256"
        ],
        "unbound": null
       },
       {
        "chapter": 4,
        "artifacts": [
-        "a256"
+        "a257"
        ],
        "unbound": null
       },
       {
        "chapter": 5,
        "artifacts": [
-        "a257"
+        "a258"
        ],
        "unbound": null
       },
       {
        "chapter": 6,
        "artifacts": [
-        "a258"
+        "a259"
        ],
        "unbound": null
       },
       {
        "chapter": 7,
        "artifacts": [
-        "a259"
+        "a260"
        ],
        "unbound": null
       },
       {
        "chapter": 8,
        "artifacts": [
-        "a260"
+        "a261"
        ],
        "unbound": null
       },
       {
        "chapter": 9,
        "artifacts": [
-        "a261"
+        "a262"
        ],
        "unbound": null
       },
       {
        "chapter": 10,
        "artifacts": [
-        "a262"
+        "a263"
        ],
        "unbound": null
       }
@@ -3726,7 +3795,6 @@
        "fromStep": "screenplay",
        "art": "experiments/e23-l05-huxian/l1wired/l1-prompt-ch{N}.txt",
        "targets": [
-        "a253",
         "a254",
         "a255",
         "a256",
@@ -3735,19 +3803,20 @@
         "a259",
         "a260",
         "a261",
-        "a262"
+        "a262",
+        "a263"
        ],
        "perChapter": {
-        "1": "a253",
-        "2": "a254",
-        "3": "a255",
-        "4": "a256",
-        "5": "a257",
-        "6": "a258",
-        "7": "a259",
-        "8": "a260",
-        "9": "a261",
-        "10": "a262"
+        "1": "a254",
+        "2": "a255",
+        "3": "a256",
+        "4": "a257",
+        "5": "a258",
+        "6": "a259",
+        "7": "a260",
+        "8": "a261",
+        "9": "a262",
+        "10": "a263"
        },
        "absent": {},
        "why": null
@@ -3788,70 +3857,70 @@
       {
        "chapter": 1,
        "artifacts": [
-        "a263"
+        "a264"
        ],
        "unbound": null
       },
       {
        "chapter": 2,
        "artifacts": [
-        "a264"
+        "a265"
        ],
        "unbound": null
       },
       {
        "chapter": 3,
        "artifacts": [
-        "a265"
+        "a266"
        ],
        "unbound": null
       },
       {
        "chapter": 4,
        "artifacts": [
-        "a266"
+        "a267"
        ],
        "unbound": null
       },
       {
        "chapter": 5,
        "artifacts": [
-        "a267"
+        "a268"
        ],
        "unbound": null
       },
       {
        "chapter": 6,
        "artifacts": [
-        "a268"
+        "a269"
        ],
        "unbound": null
       },
       {
        "chapter": 7,
        "artifacts": [
-        "a269"
+        "a270"
        ],
        "unbound": null
       },
       {
        "chapter": 8,
        "artifacts": [
-        "a270"
+        "a271"
        ],
        "unbound": null
       },
       {
        "chapter": 9,
        "artifacts": [
-        "a271"
+        "a272"
        ],
        "unbound": null
       },
       {
        "chapter": 10,
        "artifacts": [
-        "a272"
+        "a273"
        ],
        "unbound": null
       }
@@ -3891,7 +3960,6 @@
        "fromStep": "screenplay",
        "art": "experiments/e23-l05-huxian/l1wired/l1-output-ch{N}.yaml",
        "targets": [
-        "a263",
         "a264",
         "a265",
         "a266",
@@ -3900,19 +3968,20 @@
         "a269",
         "a270",
         "a271",
-        "a272"
+        "a272",
+        "a273"
        ],
        "perChapter": {
-        "1": "a263",
-        "2": "a264",
-        "3": "a265",
-        "4": "a266",
-        "5": "a267",
-        "6": "a268",
-        "7": "a269",
-        "8": "a270",
-        "9": "a271",
-        "10": "a272"
+        "1": "a264",
+        "2": "a265",
+        "3": "a266",
+        "4": "a267",
+        "5": "a268",
+        "6": "a269",
+        "7": "a270",
+        "8": "a271",
+        "9": "a272",
+        "10": "a273"
        },
        "absent": {},
        "why": null
@@ -3998,7 +4067,6 @@
        "fromStep": "screenplay",
        "art": "experiments/e23-l05-huxian/l1wired/l1-output-ch{N}.yaml",
        "targets": [
-        "a263",
         "a264",
         "a265",
         "a266",
@@ -4007,19 +4075,20 @@
         "a269",
         "a270",
         "a271",
-        "a272"
+        "a272",
+        "a273"
        ],
        "perChapter": {
-        "1": "a263",
-        "2": "a264",
-        "3": "a265",
-        "4": "a266",
-        "5": "a267",
-        "6": "a268",
-        "7": "a269",
-        "8": "a270",
-        "9": "a271",
-        "10": "a272"
+        "1": "a264",
+        "2": "a265",
+        "3": "a266",
+        "4": "a267",
+        "5": "a268",
+        "6": "a269",
+        "7": "a270",
+        "8": "a271",
+        "9": "a272",
+        "10": "a273"
        },
        "absent": {},
        "why": null
@@ -4060,70 +4129,70 @@
       {
        "chapter": 1,
        "artifacts": [
-        "a273"
+        "a274"
        ],
        "unbound": null
       },
       {
        "chapter": 2,
        "artifacts": [
-        "a273"
+        "a274"
        ],
        "unbound": null
       },
       {
        "chapter": 3,
        "artifacts": [
-        "a273"
+        "a274"
        ],
        "unbound": null
       },
       {
        "chapter": 4,
        "artifacts": [
-        "a273"
+        "a274"
        ],
        "unbound": null
       },
       {
        "chapter": 5,
        "artifacts": [
-        "a273"
+        "a274"
        ],
        "unbound": null
       },
       {
        "chapter": 6,
        "artifacts": [
-        "a273"
+        "a274"
        ],
        "unbound": null
       },
       {
        "chapter": 7,
        "artifacts": [
-        "a274"
+        "a275"
        ],
        "unbound": null
       },
       {
        "chapter": 8,
        "artifacts": [
-        "a275"
+        "a276"
        ],
        "unbound": null
       },
       {
        "chapter": 9,
        "artifacts": [
-        "a274"
+        "a275"
        ],
        "unbound": null
       },
       {
        "chapter": 10,
        "artifacts": [
-        "a273"
+        "a274"
        ],
        "unbound": null
       }
@@ -4158,7 +4227,7 @@
        "fromStep": "screenplay",
        "art": "experiments/e23-l05-huxian/l1wired/book-audit.md",
        "targets": [
-        "a273"
+        "a274"
        ],
        "perChapter": {},
        "absent": {},
@@ -4169,70 +4238,70 @@
       {
        "chapter": 1,
        "artifacts": [
-        "a263"
+        "a264"
        ],
        "unbound": null
       },
       {
        "chapter": 2,
        "artifacts": [
-        "a264"
+        "a265"
        ],
        "unbound": null
       },
       {
        "chapter": 3,
        "artifacts": [
-        "a265"
+        "a266"
        ],
        "unbound": null
       },
       {
        "chapter": 4,
        "artifacts": [
-        "a266"
+        "a267"
        ],
        "unbound": null
       },
       {
        "chapter": 5,
        "artifacts": [
-        "a267"
+        "a268"
        ],
        "unbound": null
       },
       {
        "chapter": 6,
        "artifacts": [
-        "a268"
+        "a269"
        ],
        "unbound": null
       },
       {
        "chapter": 7,
        "artifacts": [
-        "a269"
+        "a270"
        ],
        "unbound": null
       },
       {
        "chapter": 8,
        "artifacts": [
-        "a270"
+        "a271"
        ],
        "unbound": null
       },
       {
        "chapter": 9,
        "artifacts": [
-        "a271"
+        "a272"
        ],
        "unbound": null
       },
       {
        "chapter": 10,
        "artifacts": [
-        "a272"
+        "a273"
        ],
        "unbound": null
       }
@@ -4267,7 +4336,6 @@
        "fromStep": "screenplay",
        "art": "experiments/e23-l05-huxian/l1wired/l1-output-ch{N}.yaml",
        "targets": [
-        "a263",
         "a264",
         "a265",
         "a266",
@@ -4276,19 +4344,20 @@
         "a269",
         "a270",
         "a271",
-        "a272"
+        "a272",
+        "a273"
        ],
        "perChapter": {
-        "1": "a263",
-        "2": "a264",
-        "3": "a265",
-        "4": "a266",
-        "5": "a267",
-        "6": "a268",
-        "7": "a269",
-        "8": "a270",
-        "9": "a271",
-        "10": "a272"
+        "1": "a264",
+        "2": "a265",
+        "3": "a266",
+        "4": "a267",
+        "5": "a268",
+        "6": "a269",
+        "7": "a270",
+        "8": "a271",
+        "9": "a272",
+        "10": "a273"
        },
        "absent": {},
        "why": null
@@ -4298,80 +4367,80 @@
       {
        "chapter": 1,
        "artifacts": [
-        "a277",
-        "a276"
+        "a278",
+        "a277"
        ],
        "unbound": null
       },
       {
        "chapter": 2,
        "artifacts": [
-        "a279",
-        "a278"
+        "a280",
+        "a279"
        ],
        "unbound": null
       },
       {
        "chapter": 3,
        "artifacts": [
-        "a281",
-        "a280"
+        "a282",
+        "a281"
        ],
        "unbound": null
       },
       {
        "chapter": 4,
        "artifacts": [
-        "a283",
-        "a282"
+        "a284",
+        "a283"
        ],
        "unbound": null
       },
       {
        "chapter": 5,
        "artifacts": [
-        "a285",
-        "a284"
+        "a286",
+        "a285"
        ],
        "unbound": null
       },
       {
        "chapter": 6,
        "artifacts": [
-        "a287",
-        "a286"
+        "a288",
+        "a287"
        ],
        "unbound": null
       },
       {
        "chapter": 7,
        "artifacts": [
-        "a289",
-        "a288"
+        "a290",
+        "a289"
        ],
        "unbound": null
       },
       {
        "chapter": 8,
        "artifacts": [
-        "a291",
-        "a290"
+        "a292",
+        "a291"
        ],
        "unbound": null
       },
       {
        "chapter": 9,
        "artifacts": [
-        "a293",
-        "a292"
+        "a294",
+        "a293"
        ],
        "unbound": null
       },
       {
        "chapter": 10,
        "artifacts": [
-        "a295",
-        "a294"
+        "a296",
+        "a295"
        ],
        "unbound": null
       }
@@ -4381,16 +4450,16 @@
    "checks": [],
    "open": null,
    "openByChapter": {
-    "1": "a263",
-    "2": "a264",
-    "3": "a265",
-    "4": "a266",
-    "5": "a267",
-    "6": "a268",
-    "7": "a269",
-    "8": "a270",
-    "9": "a271",
-    "10": "a272"
+    "1": "a264",
+    "2": "a265",
+    "3": "a266",
+    "4": "a267",
+    "5": "a268",
+    "6": "a269",
+    "7": "a270",
+    "8": "a271",
+    "9": "a272",
+    "10": "a273"
    },
    "dependsNotes": {}
   },
@@ -4432,7 +4501,6 @@
        "fromStep": "screenplay",
        "art": "experiments/e23-l05-huxian/l1wired/l1-output-ch{N}.yaml",
        "targets": [
-        "a263",
         "a264",
         "a265",
         "a266",
@@ -4441,19 +4509,20 @@
         "a269",
         "a270",
         "a271",
-        "a272"
+        "a272",
+        "a273"
        ],
        "perChapter": {
-        "1": "a263",
-        "2": "a264",
-        "3": "a265",
-        "4": "a266",
-        "5": "a267",
-        "6": "a268",
-        "7": "a269",
-        "8": "a270",
-        "9": "a271",
-        "10": "a272"
+        "1": "a264",
+        "2": "a265",
+        "3": "a266",
+        "4": "a267",
+        "5": "a268",
+        "6": "a269",
+        "7": "a270",
+        "8": "a271",
+        "9": "a272",
+        "10": "a273"
        },
        "absent": {},
        "why": null
@@ -4463,21 +4532,21 @@
        "fromStep": "breakdown",
        "art": "experiments/e23-l05-huxian/l1wired/stage2-{B}.txt",
        "targets": [
-        "a234",
-        "a236",
-        "a241",
-        "a238"
+        "a235",
+        "a237",
+        "a242",
+        "a239"
        ],
        "perChapter": {
-        "1": "a234",
-        "2": "a234",
-        "3": "a234",
-        "4": "a236",
-        "5": "a236",
-        "6": "a236",
-        "7": "a238",
-        "9": "a238",
-        "10": "a241"
+        "1": "a235",
+        "2": "a235",
+        "3": "a235",
+        "4": "a237",
+        "5": "a237",
+        "6": "a237",
+        "7": "a239",
+        "9": "a239",
+        "10": "a242"
        },
        "absent": {},
        "why": null
@@ -4487,23 +4556,23 @@
        "fromStep": "breakdown",
        "art": "experiments/e23-l05-huxian/l1wired/batch-text-{B}.txt",
        "targets": [
-        "a198",
         "a199",
+        "a200",
+        "a203",
         "a202",
-        "a201",
-        "a200"
+        "a201"
        ],
        "perChapter": {
-        "1": "a198",
-        "2": "a198",
-        "3": "a198",
-        "4": "a199",
-        "5": "a199",
-        "6": "a199",
-        "7": "a200",
-        "8": "a201",
-        "9": "a200",
-        "10": "a202"
+        "1": "a199",
+        "2": "a199",
+        "3": "a199",
+        "4": "a200",
+        "5": "a200",
+        "6": "a200",
+        "7": "a201",
+        "8": "a202",
+        "9": "a201",
+        "10": "a203"
        },
        "absent": {},
        "why": null
@@ -4535,70 +4604,70 @@
       {
        "chapter": 1,
        "artifacts": [
-        "a296"
+        "a297"
        ],
        "unbound": null
       },
       {
        "chapter": 2,
        "artifacts": [
-        "a297"
+        "a298"
        ],
        "unbound": null
       },
       {
        "chapter": 3,
        "artifacts": [
-        "a298"
+        "a299"
        ],
        "unbound": null
       },
       {
        "chapter": 4,
        "artifacts": [
-        "a299"
+        "a300"
        ],
        "unbound": null
       },
       {
        "chapter": 5,
        "artifacts": [
-        "a300"
+        "a301"
        ],
        "unbound": null
       },
       {
        "chapter": 6,
        "artifacts": [
-        "a301"
+        "a302"
        ],
        "unbound": null
       },
       {
        "chapter": 7,
        "artifacts": [
-        "a302"
+        "a303"
        ],
        "unbound": null
       },
       {
        "chapter": 8,
        "artifacts": [
-        "a303"
+        "a304"
        ],
        "unbound": null
       },
       {
        "chapter": 9,
        "artifacts": [
-        "a304"
+        "a305"
        ],
        "unbound": null
       },
       {
        "chapter": 10,
        "artifacts": [
-        "a305"
+        "a306"
        ],
        "unbound": null
       }
@@ -4620,7 +4689,6 @@
        "fromStep": "shooting",
        "art": "experiments/e23-l05-huxian/l1wired/l2-prompt-ch{N}.txt",
        "targets": [
-        "a296",
         "a297",
         "a298",
         "a299",
@@ -4629,19 +4697,20 @@
         "a302",
         "a303",
         "a304",
-        "a305"
+        "a305",
+        "a306"
        ],
        "perChapter": {
-        "1": "a296",
-        "2": "a297",
-        "3": "a298",
-        "4": "a299",
-        "5": "a300",
-        "6": "a301",
-        "7": "a302",
-        "8": "a303",
-        "9": "a304",
-        "10": "a305"
+        "1": "a297",
+        "2": "a298",
+        "3": "a299",
+        "4": "a300",
+        "5": "a301",
+        "6": "a302",
+        "7": "a303",
+        "8": "a304",
+        "9": "a305",
+        "10": "a306"
        },
        "absent": {},
        "why": null
@@ -4651,70 +4720,70 @@
       {
        "chapter": 1,
        "artifacts": [
-        "a306"
+        "a307"
        ],
        "unbound": null
       },
       {
        "chapter": 2,
        "artifacts": [
-        "a307"
+        "a308"
        ],
        "unbound": null
       },
       {
        "chapter": 3,
        "artifacts": [
-        "a308"
+        "a309"
        ],
        "unbound": null
       },
       {
        "chapter": 4,
        "artifacts": [
-        "a309"
+        "a310"
        ],
        "unbound": null
       },
       {
        "chapter": 5,
        "artifacts": [
-        "a310"
+        "a311"
        ],
        "unbound": null
       },
       {
        "chapter": 6,
        "artifacts": [
-        "a311"
+        "a312"
        ],
        "unbound": null
       },
       {
        "chapter": 7,
        "artifacts": [
-        "a312"
+        "a313"
        ],
        "unbound": null
       },
       {
        "chapter": 8,
        "artifacts": [
-        "a313"
+        "a314"
        ],
        "unbound": null
       },
       {
        "chapter": 9,
        "artifacts": [
-        "a314"
+        "a315"
        ],
        "unbound": null
       },
       {
        "chapter": 10,
        "artifacts": [
-        "a315"
+        "a316"
        ],
        "unbound": null
       }
@@ -4754,7 +4823,6 @@
        "fromStep": "shooting",
        "art": "experiments/e23-l05-huxian/l1wired/l2-output-ch{N}.yaml",
        "targets": [
-        "a306",
         "a307",
         "a308",
         "a309",
@@ -4763,19 +4831,20 @@
         "a312",
         "a313",
         "a314",
-        "a315"
+        "a315",
+        "a316"
        ],
        "perChapter": {
-        "1": "a306",
-        "2": "a307",
-        "3": "a308",
-        "4": "a309",
-        "5": "a310",
-        "6": "a311",
-        "7": "a312",
-        "8": "a313",
-        "9": "a314",
-        "10": "a315"
+        "1": "a307",
+        "2": "a308",
+        "3": "a309",
+        "4": "a310",
+        "5": "a311",
+        "6": "a312",
+        "7": "a313",
+        "8": "a314",
+        "9": "a315",
+        "10": "a316"
        },
        "absent": {},
        "why": null
@@ -4785,70 +4854,70 @@
       {
        "chapter": 1,
        "artifacts": [
-        "a306"
+        "a307"
        ],
        "unbound": null
       },
       {
        "chapter": 2,
        "artifacts": [
-        "a307"
+        "a308"
        ],
        "unbound": null
       },
       {
        "chapter": 3,
        "artifacts": [
-        "a308"
+        "a309"
        ],
        "unbound": null
       },
       {
        "chapter": 4,
        "artifacts": [
-        "a309"
+        "a310"
        ],
        "unbound": null
       },
       {
        "chapter": 5,
        "artifacts": [
-        "a310"
+        "a311"
        ],
        "unbound": null
       },
       {
        "chapter": 6,
        "artifacts": [
-        "a311"
+        "a312"
        ],
        "unbound": null
       },
       {
        "chapter": 7,
        "artifacts": [
-        "a312"
+        "a313"
        ],
        "unbound": null
       },
       {
        "chapter": 8,
        "artifacts": [
-        "a313"
+        "a314"
        ],
        "unbound": null
       },
       {
        "chapter": 9,
        "artifacts": [
-        "a314"
+        "a315"
        ],
        "unbound": null
       },
       {
        "chapter": 10,
        "artifacts": [
-        "a315"
+        "a316"
        ],
        "unbound": null
       }
@@ -4883,7 +4952,6 @@
        "fromStep": "shooting",
        "art": "experiments/e23-l05-huxian/l1wired/l2-output-ch{N}.yaml",
        "targets": [
-        "a306",
         "a307",
         "a308",
         "a309",
@@ -4892,19 +4960,20 @@
         "a312",
         "a313",
         "a314",
-        "a315"
+        "a315",
+        "a316"
        ],
        "perChapter": {
-        "1": "a306",
-        "2": "a307",
-        "3": "a308",
-        "4": "a309",
-        "5": "a310",
-        "6": "a311",
-        "7": "a312",
-        "8": "a313",
-        "9": "a314",
-        "10": "a315"
+        "1": "a307",
+        "2": "a308",
+        "3": "a309",
+        "4": "a310",
+        "5": "a311",
+        "6": "a312",
+        "7": "a313",
+        "8": "a314",
+        "9": "a315",
+        "10": "a316"
        },
        "absent": {},
        "why": null
@@ -4914,7 +4983,6 @@
        "fromStep": "screenplay",
        "art": "experiments/e23-l05-huxian/l1wired/l1-output-ch{N}.yaml",
        "targets": [
-        "a263",
         "a264",
         "a265",
         "a266",
@@ -4923,19 +4991,20 @@
         "a269",
         "a270",
         "a271",
-        "a272"
+        "a272",
+        "a273"
        ],
        "perChapter": {
-        "1": "a263",
-        "2": "a264",
-        "3": "a265",
-        "4": "a266",
-        "5": "a267",
-        "6": "a268",
-        "7": "a269",
-        "8": "a270",
-        "9": "a271",
-        "10": "a272"
+        "1": "a264",
+        "2": "a265",
+        "3": "a266",
+        "4": "a267",
+        "5": "a268",
+        "6": "a269",
+        "7": "a270",
+        "8": "a271",
+        "9": "a272",
+        "10": "a273"
        },
        "absent": {},
        "why": null
@@ -5010,7 +5079,6 @@
        "fromStep": "shooting",
        "art": "experiments/e23-l05-huxian/l1wired/l2-output-ch{N}.yaml",
        "targets": [
-        "a306",
         "a307",
         "a308",
         "a309",
@@ -5019,19 +5087,20 @@
         "a312",
         "a313",
         "a314",
-        "a315"
+        "a315",
+        "a316"
        ],
        "perChapter": {
-        "1": "a306",
-        "2": "a307",
-        "3": "a308",
-        "4": "a309",
-        "5": "a310",
-        "6": "a311",
-        "7": "a312",
-        "8": "a313",
-        "9": "a314",
-        "10": "a315"
+        "1": "a307",
+        "2": "a308",
+        "3": "a309",
+        "4": "a310",
+        "5": "a311",
+        "6": "a312",
+        "7": "a313",
+        "8": "a314",
+        "9": "a315",
+        "10": "a316"
        },
        "absent": {},
        "why": null
@@ -5041,7 +5110,6 @@
        "fromStep": "screenplay",
        "art": "experiments/e23-l05-huxian/l1wired/l1-output-ch{N}.yaml",
        "targets": [
-        "a263",
         "a264",
         "a265",
         "a266",
@@ -5050,19 +5118,20 @@
         "a269",
         "a270",
         "a271",
-        "a272"
+        "a272",
+        "a273"
        ],
        "perChapter": {
-        "1": "a263",
-        "2": "a264",
-        "3": "a265",
-        "4": "a266",
-        "5": "a267",
-        "6": "a268",
-        "7": "a269",
-        "8": "a270",
-        "9": "a271",
-        "10": "a272"
+        "1": "a264",
+        "2": "a265",
+        "3": "a266",
+        "4": "a267",
+        "5": "a268",
+        "6": "a269",
+        "7": "a270",
+        "8": "a271",
+        "9": "a272",
+        "10": "a273"
        },
        "absent": {},
        "why": null
@@ -5102,29 +5171,29 @@
       {
        "chapter": 7,
        "artifacts": [
-        "a316"
+        "a317"
        ],
        "unbound": null
       },
       {
        "chapter": 8,
        "artifacts": [
-        "a317",
-        "a318"
+        "a318",
+        "a319"
        ],
        "unbound": null
       },
       {
        "chapter": 9,
        "artifacts": [
-        "a319"
+        "a320"
        ],
        "unbound": null
       },
       {
        "chapter": 10,
        "artifacts": [
-        "a320"
+        "a321"
        ],
        "unbound": null
       }
@@ -5159,7 +5228,7 @@
        "fromStep": "shooting",
        "art": "experiments/e23-l05-huxian/l1wired/l2-audit-ch7.md",
        "targets": [
-        "a316"
+        "a317"
        ],
        "perChapter": {},
        "absent": {},
@@ -5170,7 +5239,7 @@
        "fromStep": "shooting",
        "art": "experiments/e23-l05-huxian/l1wired/l2-audit-ch8v2.md",
        "targets": [
-        "a317"
+        "a318"
        ],
        "perChapter": {},
        "absent": {},
@@ -5211,28 +5280,28 @@
       {
        "chapter": 7,
        "artifacts": [
-        "a312"
+        "a313"
        ],
        "unbound": null
       },
       {
        "chapter": 8,
        "artifacts": [
-        "a313"
+        "a314"
        ],
        "unbound": null
       },
       {
        "chapter": 9,
        "artifacts": [
-        "a314"
+        "a315"
        ],
        "unbound": null
       },
       {
        "chapter": 10,
        "artifacts": [
-        "a315"
+        "a316"
        ],
        "unbound": null
       }
@@ -5255,16 +5324,16 @@
    "checks": [],
    "open": null,
    "openByChapter": {
-    "1": "a306",
-    "2": "a307",
-    "3": "a308",
-    "4": "a309",
-    "5": "a310",
-    "6": "a311",
-    "7": "a312",
-    "8": "a313",
-    "9": "a314",
-    "10": "a315"
+    "1": "a307",
+    "2": "a308",
+    "3": "a309",
+    "4": "a310",
+    "5": "a311",
+    "6": "a312",
+    "7": "a313",
+    "8": "a314",
+    "9": "a315",
+    "10": "a316"
    },
    "dependsNotes": {}
   },
@@ -5306,7 +5375,6 @@
        "fromStep": "screenplay",
        "art": "experiments/e23-l05-huxian/l1wired/l1-output-ch{N}.yaml",
        "targets": [
-        "a263",
         "a264",
         "a265",
         "a266",
@@ -5315,19 +5383,20 @@
         "a269",
         "a270",
         "a271",
-        "a272"
+        "a272",
+        "a273"
        ],
        "perChapter": {
-        "1": "a263",
-        "2": "a264",
-        "3": "a265",
-        "4": "a266",
-        "5": "a267",
-        "6": "a268",
-        "7": "a269",
-        "8": "a270",
-        "9": "a271",
-        "10": "a272"
+        "1": "a264",
+        "2": "a265",
+        "3": "a266",
+        "4": "a267",
+        "5": "a268",
+        "6": "a269",
+        "7": "a270",
+        "8": "a271",
+        "9": "a272",
+        "10": "a273"
        },
        "absent": {},
        "why": null
@@ -5337,7 +5406,6 @@
        "fromStep": "shooting",
        "art": "experiments/e23-l05-huxian/l1wired/l2-output-ch{N}.yaml",
        "targets": [
-        "a306",
         "a307",
         "a308",
         "a309",
@@ -5346,19 +5414,20 @@
         "a312",
         "a313",
         "a314",
-        "a315"
+        "a315",
+        "a316"
        ],
        "perChapter": {
-        "1": "a306",
-        "2": "a307",
-        "3": "a308",
-        "4": "a309",
-        "5": "a310",
-        "6": "a311",
-        "7": "a312",
-        "8": "a313",
-        "9": "a314",
-        "10": "a315"
+        "1": "a307",
+        "2": "a308",
+        "3": "a309",
+        "4": "a310",
+        "5": "a311",
+        "6": "a312",
+        "7": "a313",
+        "8": "a314",
+        "9": "a315",
+        "10": "a316"
        },
        "absent": {},
        "why": null
@@ -5368,7 +5437,6 @@
        "fromStep": "breakdown",
        "art": "experiments/e23-l05-huxian/l1wired/stage1-output-ch{N}.txt",
        "targets": [
-        "a213",
         "a214",
         "a215",
         "a216",
@@ -5377,19 +5445,20 @@
         "a219",
         "a220",
         "a221",
-        "a222"
+        "a222",
+        "a223"
        ],
        "perChapter": {
-        "1": "a213",
-        "2": "a214",
-        "3": "a215",
-        "4": "a216",
-        "5": "a217",
-        "6": "a218",
-        "7": "a219",
-        "8": "a220",
-        "9": "a221",
-        "10": "a222"
+        "1": "a214",
+        "2": "a215",
+        "3": "a216",
+        "4": "a217",
+        "5": "a218",
+        "6": "a219",
+        "7": "a220",
+        "8": "a221",
+        "9": "a222",
+        "10": "a223"
        },
        "absent": {},
        "why": null
@@ -5399,20 +5468,20 @@
        "fromStep": "handoff",
        "art": "experiments/e23-l05-huxian/l1wired/seam-ch{N}.json",
        "targets": [
-        "a344",
         "a345",
         "a346",
         "a347",
         "a348",
-        "a349"
+        "a349",
+        "a350"
        ],
        "perChapter": {
-        "2": "a344",
-        "3": "a345",
-        "4": "a346",
-        "5": "a347",
-        "6": "a348",
-        "9": "a349"
+        "2": "a345",
+        "3": "a346",
+        "4": "a347",
+        "5": "a348",
+        "6": "a349",
+        "9": "a350"
        },
        "absent": {
         "1": "The book opening has no previous chapter, so there is no hand-off into it.",
@@ -5427,70 +5496,70 @@
       {
        "chapter": 1,
        "artifacts": [
-        "a321"
+        "a322"
        ],
        "unbound": null
       },
       {
        "chapter": 2,
        "artifacts": [
-        "a322"
+        "a323"
        ],
        "unbound": null
       },
       {
        "chapter": 3,
        "artifacts": [
-        "a323"
+        "a324"
        ],
        "unbound": null
       },
       {
        "chapter": 4,
        "artifacts": [
-        "a324"
+        "a325"
        ],
        "unbound": null
       },
       {
        "chapter": 5,
        "artifacts": [
-        "a325"
+        "a326"
        ],
        "unbound": null
       },
       {
        "chapter": 6,
        "artifacts": [
-        "a326"
+        "a327"
        ],
        "unbound": null
       },
       {
        "chapter": 7,
        "artifacts": [
-        "a327"
+        "a328"
        ],
        "unbound": null
       },
       {
        "chapter": 8,
        "artifacts": [
-        "a328"
+        "a329"
        ],
        "unbound": null
       },
       {
        "chapter": 9,
        "artifacts": [
-        "a329"
+        "a330"
        ],
        "unbound": null
       },
       {
        "chapter": 10,
        "artifacts": [
-        "a330"
+        "a331"
        ],
        "unbound": null
       }
@@ -5512,7 +5581,6 @@
        "fromStep": "shots",
        "art": "experiments/e23-l05-huxian/l1wired/l3-prompt-ch{N}.txt",
        "targets": [
-        "a321",
         "a322",
         "a323",
         "a324",
@@ -5521,19 +5589,20 @@
         "a327",
         "a328",
         "a329",
-        "a330"
+        "a330",
+        "a331"
        ],
        "perChapter": {
-        "1": "a321",
-        "2": "a322",
-        "3": "a323",
-        "4": "a324",
-        "5": "a325",
-        "6": "a326",
-        "7": "a327",
-        "8": "a328",
-        "9": "a329",
-        "10": "a330"
+        "1": "a322",
+        "2": "a323",
+        "3": "a324",
+        "4": "a325",
+        "5": "a326",
+        "6": "a327",
+        "7": "a328",
+        "8": "a329",
+        "9": "a330",
+        "10": "a331"
        },
        "absent": {},
        "why": null
@@ -5543,70 +5612,70 @@
       {
        "chapter": 1,
        "artifacts": [
-        "a331"
+        "a332"
        ],
        "unbound": null
       },
       {
        "chapter": 2,
        "artifacts": [
-        "a332"
+        "a333"
        ],
        "unbound": null
       },
       {
        "chapter": 3,
        "artifacts": [
-        "a333"
+        "a334"
        ],
        "unbound": null
       },
       {
        "chapter": 4,
        "artifacts": [
-        "a334"
+        "a335"
        ],
        "unbound": null
       },
       {
        "chapter": 5,
        "artifacts": [
-        "a335"
+        "a336"
        ],
        "unbound": null
       },
       {
        "chapter": 6,
        "artifacts": [
-        "a336"
+        "a337"
        ],
        "unbound": null
       },
       {
        "chapter": 7,
        "artifacts": [
-        "a337"
+        "a338"
        ],
        "unbound": null
       },
       {
        "chapter": 8,
        "artifacts": [
-        "a338"
+        "a339"
        ],
        "unbound": null
       },
       {
        "chapter": 9,
        "artifacts": [
-        "a339"
+        "a340"
        ],
        "unbound": null
       },
       {
        "chapter": 10,
        "artifacts": [
-        "a340"
+        "a341"
        ],
        "unbound": null
       }
@@ -5646,7 +5715,6 @@
        "fromStep": "shots",
        "art": "experiments/e23-l05-huxian/l1wired/l3-output-ch{N}.ndjson",
        "targets": [
-        "a331",
         "a332",
         "a333",
         "a334",
@@ -5655,19 +5723,20 @@
         "a337",
         "a338",
         "a339",
-        "a340"
+        "a340",
+        "a341"
        ],
        "perChapter": {
-        "1": "a331",
-        "2": "a332",
-        "3": "a333",
-        "4": "a334",
-        "5": "a335",
-        "6": "a336",
-        "7": "a337",
-        "8": "a338",
-        "9": "a339",
-        "10": "a340"
+        "1": "a332",
+        "2": "a333",
+        "3": "a334",
+        "4": "a335",
+        "5": "a336",
+        "6": "a337",
+        "7": "a338",
+        "8": "a339",
+        "9": "a340",
+        "10": "a341"
        },
        "absent": {},
        "why": null
@@ -5677,7 +5746,6 @@
        "fromStep": "screenplay",
        "art": "experiments/e23-l05-huxian/l1wired/l1-output-ch{N}.yaml",
        "targets": [
-        "a263",
         "a264",
         "a265",
         "a266",
@@ -5686,19 +5754,20 @@
         "a269",
         "a270",
         "a271",
-        "a272"
+        "a272",
+        "a273"
        ],
        "perChapter": {
-        "1": "a263",
-        "2": "a264",
-        "3": "a265",
-        "4": "a266",
-        "5": "a267",
-        "6": "a268",
-        "7": "a269",
-        "8": "a270",
-        "9": "a271",
-        "10": "a272"
+        "1": "a264",
+        "2": "a265",
+        "3": "a266",
+        "4": "a267",
+        "5": "a268",
+        "6": "a269",
+        "7": "a270",
+        "8": "a271",
+        "9": "a272",
+        "10": "a273"
        },
        "absent": {},
        "why": null
@@ -5708,20 +5777,20 @@
        "fromStep": "handoff",
        "art": "experiments/e23-l05-huxian/l1wired/seam-ch{N}.json",
        "targets": [
-        "a344",
         "a345",
         "a346",
         "a347",
         "a348",
-        "a349"
+        "a349",
+        "a350"
        ],
        "perChapter": {
-        "2": "a344",
-        "3": "a345",
-        "4": "a346",
-        "5": "a347",
-        "6": "a348",
-        "9": "a349"
+        "2": "a345",
+        "3": "a346",
+        "4": "a347",
+        "5": "a348",
+        "6": "a349",
+        "9": "a350"
        },
        "absent": {
         "1": "The book opening has no previous chapter, so there is no hand-off into it.",
@@ -5801,7 +5870,6 @@
        "fromStep": "shots",
        "art": "experiments/e23-l05-huxian/l1wired/l3-output-ch{N}.ndjson",
        "targets": [
-        "a331",
         "a332",
         "a333",
         "a334",
@@ -5810,19 +5878,20 @@
         "a337",
         "a338",
         "a339",
-        "a340"
+        "a340",
+        "a341"
        ],
        "perChapter": {
-        "1": "a331",
-        "2": "a332",
-        "3": "a333",
-        "4": "a334",
-        "5": "a335",
-        "6": "a336",
-        "7": "a337",
-        "8": "a338",
-        "9": "a339",
-        "10": "a340"
+        "1": "a332",
+        "2": "a333",
+        "3": "a334",
+        "4": "a335",
+        "5": "a336",
+        "6": "a337",
+        "7": "a338",
+        "8": "a339",
+        "9": "a340",
+        "10": "a341"
        },
        "absent": {},
        "why": null
@@ -5832,7 +5901,6 @@
        "fromStep": "shooting",
        "art": "experiments/e23-l05-huxian/l1wired/l2-output-ch{N}.yaml",
        "targets": [
-        "a306",
         "a307",
         "a308",
         "a309",
@@ -5841,19 +5909,20 @@
         "a312",
         "a313",
         "a314",
-        "a315"
+        "a315",
+        "a316"
        ],
        "perChapter": {
-        "1": "a306",
-        "2": "a307",
-        "3": "a308",
-        "4": "a309",
-        "5": "a310",
-        "6": "a311",
-        "7": "a312",
-        "8": "a313",
-        "9": "a314",
-        "10": "a315"
+        "1": "a307",
+        "2": "a308",
+        "3": "a309",
+        "4": "a310",
+        "5": "a311",
+        "6": "a312",
+        "7": "a313",
+        "8": "a314",
+        "9": "a315",
+        "10": "a316"
        },
        "absent": {},
        "why": null
@@ -5863,70 +5932,70 @@
       {
        "chapter": 1,
        "artifacts": [
-        "a341"
+        "a342"
        ],
        "unbound": null
       },
       {
        "chapter": 2,
        "artifacts": [
-        "a341"
+        "a342"
        ],
        "unbound": null
       },
       {
        "chapter": 3,
        "artifacts": [
-        "a341"
+        "a342"
        ],
        "unbound": null
       },
       {
        "chapter": 4,
        "artifacts": [
-        "a341"
+        "a342"
        ],
        "unbound": null
       },
       {
        "chapter": 5,
        "artifacts": [
-        "a341"
+        "a342"
        ],
        "unbound": null
       },
       {
        "chapter": 6,
        "artifacts": [
-        "a341"
+        "a342"
        ],
        "unbound": null
       },
       {
        "chapter": 7,
        "artifacts": [
-        "a342"
+        "a343"
        ],
        "unbound": null
       },
       {
        "chapter": 8,
        "artifacts": [
-        "a343"
+        "a344"
        ],
        "unbound": null
       },
       {
        "chapter": 9,
        "artifacts": [
-        "a342"
+        "a343"
        ],
        "unbound": null
       },
       {
        "chapter": 10,
        "artifacts": [
-        "a343"
+        "a344"
        ],
        "unbound": null
       }
@@ -5975,7 +6044,7 @@
        "fromStep": "shots",
        "art": "experiments/e23-l05-huxian/l1wired/l3-audit-ch1-6.md",
        "targets": [
-        "a341"
+        "a342"
        ],
        "perChapter": {},
        "absent": {},
@@ -5986,70 +6055,70 @@
       {
        "chapter": 1,
        "artifacts": [
-        "a331"
+        "a332"
        ],
        "unbound": null
       },
       {
        "chapter": 2,
        "artifacts": [
-        "a332"
+        "a333"
        ],
        "unbound": null
       },
       {
        "chapter": 3,
        "artifacts": [
-        "a333"
+        "a334"
        ],
        "unbound": null
       },
       {
        "chapter": 4,
        "artifacts": [
-        "a334"
+        "a335"
        ],
        "unbound": null
       },
       {
        "chapter": 5,
        "artifacts": [
-        "a335"
+        "a336"
        ],
        "unbound": null
       },
       {
        "chapter": 6,
        "artifacts": [
-        "a336"
+        "a337"
        ],
        "unbound": null
       },
       {
        "chapter": 7,
        "artifacts": [
-        "a337"
+        "a338"
        ],
        "unbound": null
       },
       {
        "chapter": 8,
        "artifacts": [
-        "a338"
+        "a339"
        ],
        "unbound": null
       },
       {
        "chapter": 9,
        "artifacts": [
-        "a339"
+        "a340"
        ],
        "unbound": null
       },
       {
        "chapter": 10,
        "artifacts": [
-        "a340"
+        "a341"
        ],
        "unbound": null
       }
@@ -6072,16 +6141,16 @@
    "checks": [],
    "open": null,
    "openByChapter": {
-    "1": "a331",
-    "2": "a332",
-    "3": "a333",
-    "4": "a334",
-    "5": "a335",
-    "6": "a336",
-    "7": "a337",
-    "8": "a338",
-    "9": "a339",
-    "10": "a340"
+    "1": "a332",
+    "2": "a333",
+    "3": "a334",
+    "4": "a335",
+    "5": "a336",
+    "6": "a337",
+    "7": "a338",
+    "8": "a339",
+    "9": "a340",
+    "10": "a341"
    },
    "dependsNotes": {}
   },
@@ -6126,7 +6195,6 @@
        "fromStep": "shots",
        "art": "experiments/e23-l05-huxian/l1wired/l3-output-ch{N-1}.ndjson",
        "targets": [
-        "a331",
         "a332",
         "a333",
         "a334",
@@ -6134,18 +6202,19 @@
         "a336",
         "a337",
         "a338",
-        "a339"
+        "a339",
+        "a340"
        ],
        "perChapter": {
-        "2": "a331",
-        "3": "a332",
-        "4": "a333",
-        "5": "a334",
-        "6": "a335",
-        "7": "a336",
-        "8": "a337",
-        "9": "a338",
-        "10": "a339"
+        "2": "a332",
+        "3": "a333",
+        "4": "a334",
+        "5": "a335",
+        "6": "a336",
+        "7": "a337",
+        "8": "a338",
+        "9": "a339",
+        "10": "a340"
        },
        "absent": {
         "1": "The book opening has no previous chapter, so there is no hand-off into it."
@@ -6162,35 +6231,35 @@
       {
        "chapter": 2,
        "artifacts": [
-        "a344"
+        "a345"
        ],
        "unbound": null
       },
       {
        "chapter": 3,
        "artifacts": [
-        "a345"
+        "a346"
        ],
        "unbound": null
       },
       {
        "chapter": 4,
        "artifacts": [
-        "a346"
+        "a347"
        ],
        "unbound": null
       },
       {
        "chapter": 5,
        "artifacts": [
-        "a347"
+        "a348"
        ],
        "unbound": null
       },
       {
        "chapter": 6,
        "artifacts": [
-        "a348"
+        "a349"
        ],
        "unbound": null
       },
@@ -6207,7 +6276,7 @@
       {
        "chapter": 9,
        "artifacts": [
-        "a349"
+        "a350"
        ],
        "unbound": null
       },
@@ -6234,7 +6303,6 @@
        "fromStep": "screenplay",
        "art": "experiments/e23-l05-huxian/l1wired/l1-output-ch{N}.yaml",
        "targets": [
-        "a263",
         "a264",
         "a265",
         "a266",
@@ -6243,19 +6311,20 @@
         "a269",
         "a270",
         "a271",
-        "a272"
+        "a272",
+        "a273"
        ],
        "perChapter": {
-        "1": "a263",
-        "2": "a264",
-        "3": "a265",
-        "4": "a266",
-        "5": "a267",
-        "6": "a268",
-        "7": "a269",
-        "8": "a270",
-        "9": "a271",
-        "10": "a272"
+        "1": "a264",
+        "2": "a265",
+        "3": "a266",
+        "4": "a267",
+        "5": "a268",
+        "6": "a269",
+        "7": "a270",
+        "8": "a271",
+        "9": "a272",
+        "10": "a273"
        },
        "absent": {},
        "why": null
@@ -6265,8 +6334,8 @@
       {
        "chapter": null,
        "artifacts": [
-        "a351",
-        "a350"
+        "a352",
+        "a351"
        ],
        "unbound": null
       }
@@ -6288,7 +6357,6 @@
        "fromStep": "shots",
        "art": "experiments/e23-l05-huxian/l1wired/l3-output-ch{N}.ndjson",
        "targets": [
-        "a331",
         "a332",
         "a333",
         "a334",
@@ -6297,19 +6365,20 @@
         "a337",
         "a338",
         "a339",
-        "a340"
+        "a340",
+        "a341"
        ],
        "perChapter": {
-        "1": "a331",
-        "2": "a332",
-        "3": "a333",
-        "4": "a334",
-        "5": "a335",
-        "6": "a336",
-        "7": "a337",
-        "8": "a338",
-        "9": "a339",
-        "10": "a340"
+        "1": "a332",
+        "2": "a333",
+        "3": "a334",
+        "4": "a335",
+        "5": "a336",
+        "6": "a337",
+        "7": "a338",
+        "8": "a339",
+        "9": "a340",
+        "10": "a341"
        },
        "absent": {},
        "why": null
@@ -6319,7 +6388,6 @@
        "fromStep": "screenplay",
        "art": "experiments/e23-l05-huxian/l1wired/l1-output-ch{N}.yaml",
        "targets": [
-        "a263",
         "a264",
         "a265",
         "a266",
@@ -6328,19 +6396,20 @@
         "a269",
         "a270",
         "a271",
-        "a272"
+        "a272",
+        "a273"
        ],
        "perChapter": {
-        "1": "a263",
-        "2": "a264",
-        "3": "a265",
-        "4": "a266",
-        "5": "a267",
-        "6": "a268",
-        "7": "a269",
-        "8": "a270",
-        "9": "a271",
-        "10": "a272"
+        "1": "a264",
+        "2": "a265",
+        "3": "a266",
+        "4": "a267",
+        "5": "a268",
+        "6": "a269",
+        "7": "a270",
+        "8": "a271",
+        "9": "a272",
+        "10": "a273"
        },
        "absent": {},
        "why": null
@@ -6350,7 +6419,6 @@
        "fromStep": "breakdown",
        "art": "experiments/e23-l05-huxian/l1wired/stage1-output-ch{N}.txt",
        "targets": [
-        "a213",
         "a214",
         "a215",
         "a216",
@@ -6359,19 +6427,20 @@
         "a219",
         "a220",
         "a221",
-        "a222"
+        "a222",
+        "a223"
        ],
        "perChapter": {
-        "1": "a213",
-        "2": "a214",
-        "3": "a215",
-        "4": "a216",
-        "5": "a217",
-        "6": "a218",
-        "7": "a219",
-        "8": "a220",
-        "9": "a221",
-        "10": "a222"
+        "1": "a214",
+        "2": "a215",
+        "3": "a216",
+        "4": "a217",
+        "5": "a218",
+        "6": "a219",
+        "7": "a220",
+        "8": "a221",
+        "9": "a222",
+        "10": "a223"
        },
        "absent": {},
        "why": null
@@ -6381,13 +6450,13 @@
       {
        "chapter": null,
        "artifacts": [
+        "a359",
+        "a353",
         "a358",
-        "a352",
         "a357",
         "a356",
-        "a355",
-        "a353",
-        "a354"
+        "a354",
+        "a355"
        ],
        "unbound": null
       }
@@ -9098,6 +9167,20 @@
   },
   "a148": {
    "id": "a148",
+   "path": "data/production-elements.json",
+   "dir": false,
+   "label": "Production element registry (book level)",
+   "format": "json",
+   "producer": "script",
+   "view": "elements",
+   "meta": "The book-level registry of production elements (R13c P1, s97): 9 elements (props/costumes/sets/animal) minted from the census with span/alias/state authority; 24 recurring unmatched keys in the PENDING tier; 13 ephemera exempt. Built by scripts/build-production-elements.py from census > cast-verdicts > board > L0.5 ledger; the read-time binder joins it against L3 prop_state keys (the Production-design view renders bound elements).",
+   "bytes": 14925,
+   "sha": "973f5c41bf657c7a2c68186cda9b4cee3ef78d856c474225f3ab78153ebaf154",
+   "url": "explorer/artifacts/data/production-elements.json",
+   "template": "data/production-elements.json"
+  },
+  "a149": {
+   "id": "a149",
    "path": "research/s75-density/data/chunks-ch1.txt",
    "dir": false,
    "label": "Chapter 1 paragraphs",
@@ -9110,8 +9193,8 @@
    "url": "explorer/artifacts/research/s75-density/data/chunks-ch1.txt",
    "template": "research/s75-density/data/chunks-ch{N}.txt"
   },
-  "a149": {
-   "id": "a149",
+  "a150": {
+   "id": "a150",
    "path": "research/s75-density/data/chunks-ch2.txt",
    "dir": false,
    "label": "Chapter 2 paragraphs",
@@ -9124,8 +9207,8 @@
    "url": "explorer/artifacts/research/s75-density/data/chunks-ch2.txt",
    "template": "research/s75-density/data/chunks-ch{N}.txt"
   },
-  "a150": {
-   "id": "a150",
+  "a151": {
+   "id": "a151",
    "path": "research/s75-density/data/chunks-ch3.txt",
    "dir": false,
    "label": "Chapter 3 paragraphs",
@@ -9138,8 +9221,8 @@
    "url": "explorer/artifacts/research/s75-density/data/chunks-ch3.txt",
    "template": "research/s75-density/data/chunks-ch{N}.txt"
   },
-  "a151": {
-   "id": "a151",
+  "a152": {
+   "id": "a152",
    "path": "research/s75-density/data/chunks-ch4.txt",
    "dir": false,
    "label": "Chapter 4 paragraphs",
@@ -9152,8 +9235,8 @@
    "url": "explorer/artifacts/research/s75-density/data/chunks-ch4.txt",
    "template": "research/s75-density/data/chunks-ch{N}.txt"
   },
-  "a152": {
-   "id": "a152",
+  "a153": {
+   "id": "a153",
    "path": "research/s75-density/data/chunks-ch5.txt",
    "dir": false,
    "label": "Chapter 5 paragraphs",
@@ -9166,8 +9249,8 @@
    "url": "explorer/artifacts/research/s75-density/data/chunks-ch5.txt",
    "template": "research/s75-density/data/chunks-ch{N}.txt"
   },
-  "a153": {
-   "id": "a153",
+  "a154": {
+   "id": "a154",
    "path": "research/s75-density/data/chunks-ch6.txt",
    "dir": false,
    "label": "Chapter 6 paragraphs",
@@ -9180,8 +9263,8 @@
    "url": "explorer/artifacts/research/s75-density/data/chunks-ch6.txt",
    "template": "research/s75-density/data/chunks-ch{N}.txt"
   },
-  "a154": {
-   "id": "a154",
+  "a155": {
+   "id": "a155",
    "path": "research/s75-density/data/chunks-ch7.txt",
    "dir": false,
    "label": "Chapter 7 paragraphs",
@@ -9194,8 +9277,8 @@
    "url": "explorer/artifacts/research/s75-density/data/chunks-ch7.txt",
    "template": "research/s75-density/data/chunks-ch{N}.txt"
   },
-  "a155": {
-   "id": "a155",
+  "a156": {
+   "id": "a156",
    "path": "research/s75-density/data/chunks-ch8.txt",
    "dir": false,
    "label": "Chapter 8 paragraphs",
@@ -9208,8 +9291,8 @@
    "url": "explorer/artifacts/research/s75-density/data/chunks-ch8.txt",
    "template": "research/s75-density/data/chunks-ch{N}.txt"
   },
-  "a156": {
-   "id": "a156",
+  "a157": {
+   "id": "a157",
    "path": "research/s75-density/data/chunks-ch9.txt",
    "dir": false,
    "label": "Chapter 9 paragraphs",
@@ -9222,8 +9305,8 @@
    "url": "explorer/artifacts/research/s75-density/data/chunks-ch9.txt",
    "template": "research/s75-density/data/chunks-ch{N}.txt"
   },
-  "a157": {
-   "id": "a157",
+  "a158": {
+   "id": "a158",
    "path": "research/s75-density/data/chunks-ch10.txt",
    "dir": false,
    "label": "Chapter 10 paragraphs",
@@ -9236,8 +9319,8 @@
    "url": "explorer/artifacts/research/s75-density/data/chunks-ch10.txt",
    "template": "research/s75-density/data/chunks-ch{N}.txt"
   },
-  "a158": {
-   "id": "a158",
+  "a159": {
+   "id": "a159",
    "path": "research/r1-pilot/r1/scene-map-ch1.json",
    "dir": false,
    "label": "Chapter 1 scene map",
@@ -9250,8 +9333,8 @@
    "url": "explorer/artifacts/research/r1-pilot/r1/scene-map-ch1.json",
    "template": "research/r1-pilot/r1/scene-map-ch{N}.json"
   },
-  "a159": {
-   "id": "a159",
+  "a160": {
+   "id": "a160",
    "path": "research/r1-pilot/r1/scene-map-ch2.json",
    "dir": false,
    "label": "Chapter 2 scene map",
@@ -9264,8 +9347,8 @@
    "url": "explorer/artifacts/research/r1-pilot/r1/scene-map-ch2.json",
    "template": "research/r1-pilot/r1/scene-map-ch{N}.json"
   },
-  "a160": {
-   "id": "a160",
+  "a161": {
+   "id": "a161",
    "path": "research/r1-pilot/r1/scene-map-ch3.json",
    "dir": false,
    "label": "Chapter 3 scene map",
@@ -9278,8 +9361,8 @@
    "url": "explorer/artifacts/research/r1-pilot/r1/scene-map-ch3.json",
    "template": "research/r1-pilot/r1/scene-map-ch{N}.json"
   },
-  "a161": {
-   "id": "a161",
+  "a162": {
+   "id": "a162",
    "path": "research/r1-pilot/r1/scene-map-ch4.json",
    "dir": false,
    "label": "Chapter 4 scene map",
@@ -9292,8 +9375,8 @@
    "url": "explorer/artifacts/research/r1-pilot/r1/scene-map-ch4.json",
    "template": "research/r1-pilot/r1/scene-map-ch{N}.json"
   },
-  "a162": {
-   "id": "a162",
+  "a163": {
+   "id": "a163",
    "path": "research/r1-pilot/r1/scene-map-ch5.json",
    "dir": false,
    "label": "Chapter 5 scene map",
@@ -9306,8 +9389,8 @@
    "url": "explorer/artifacts/research/r1-pilot/r1/scene-map-ch5.json",
    "template": "research/r1-pilot/r1/scene-map-ch{N}.json"
   },
-  "a163": {
-   "id": "a163",
+  "a164": {
+   "id": "a164",
    "path": "research/r1-pilot/r1/scene-map-ch6.json",
    "dir": false,
    "label": "Chapter 6 scene map",
@@ -9320,8 +9403,8 @@
    "url": "explorer/artifacts/research/r1-pilot/r1/scene-map-ch6.json",
    "template": "research/r1-pilot/r1/scene-map-ch{N}.json"
   },
-  "a164": {
-   "id": "a164",
+  "a165": {
+   "id": "a165",
    "path": "research/r1-pilot/r1/scene-map-ch7.json",
    "dir": false,
    "label": "Chapter 7 scene map",
@@ -9334,8 +9417,8 @@
    "url": "explorer/artifacts/research/r1-pilot/r1/scene-map-ch7.json",
    "template": "research/r1-pilot/r1/scene-map-ch{N}.json"
   },
-  "a165": {
-   "id": "a165",
+  "a166": {
+   "id": "a166",
    "path": "research/r1-pilot/r1/scene-map-ch8.json",
    "dir": false,
    "label": "Chapter 8 scene map",
@@ -9348,8 +9431,8 @@
    "url": "explorer/artifacts/research/r1-pilot/r1/scene-map-ch8.json",
    "template": "research/r1-pilot/r1/scene-map-ch{N}.json"
   },
-  "a166": {
-   "id": "a166",
+  "a167": {
+   "id": "a167",
    "path": "research/r1-pilot/r1/scene-map-ch9.json",
    "dir": false,
    "label": "Chapter 9 scene map",
@@ -9362,8 +9445,8 @@
    "url": "explorer/artifacts/research/r1-pilot/r1/scene-map-ch9.json",
    "template": "research/r1-pilot/r1/scene-map-ch{N}.json"
   },
-  "a167": {
-   "id": "a167",
+  "a168": {
+   "id": "a168",
    "path": "research/r1-pilot/r1/scene-map-ch10.json",
    "dir": false,
    "label": "Chapter 10 scene map",
@@ -9376,8 +9459,8 @@
    "url": "explorer/artifacts/research/r1-pilot/r1/scene-map-ch10.json",
    "template": "research/r1-pilot/r1/scene-map-ch{N}.json"
   },
-  "a168": {
-   "id": "a168",
+  "a169": {
+   "id": "a169",
    "path": "research/r1-pilot/r1/ledger-ch1.jsonl",
    "dir": false,
    "label": "Chapter 1 decision table",
@@ -9390,8 +9473,8 @@
    "url": "explorer/artifacts/research/r1-pilot/r1/ledger-ch1.jsonl",
    "template": "research/r1-pilot/r1/ledger-ch{N}.jsonl"
   },
-  "a169": {
-   "id": "a169",
+  "a170": {
+   "id": "a170",
    "path": "research/r1-pilot/r1/ledger-ch2.jsonl",
    "dir": false,
    "label": "Chapter 2 decision table",
@@ -9404,8 +9487,8 @@
    "url": "explorer/artifacts/research/r1-pilot/r1/ledger-ch2.jsonl",
    "template": "research/r1-pilot/r1/ledger-ch{N}.jsonl"
   },
-  "a170": {
-   "id": "a170",
+  "a171": {
+   "id": "a171",
    "path": "research/r1-pilot/r1/ledger-ch3.jsonl",
    "dir": false,
    "label": "Chapter 3 decision table",
@@ -9418,8 +9501,8 @@
    "url": "explorer/artifacts/research/r1-pilot/r1/ledger-ch3.jsonl",
    "template": "research/r1-pilot/r1/ledger-ch{N}.jsonl"
   },
-  "a171": {
-   "id": "a171",
+  "a172": {
+   "id": "a172",
    "path": "research/r1-pilot/r1/ledger-ch4.jsonl",
    "dir": false,
    "label": "Chapter 4 decision table",
@@ -9432,8 +9515,8 @@
    "url": "explorer/artifacts/research/r1-pilot/r1/ledger-ch4.jsonl",
    "template": "research/r1-pilot/r1/ledger-ch{N}.jsonl"
   },
-  "a172": {
-   "id": "a172",
+  "a173": {
+   "id": "a173",
    "path": "research/r1-pilot/r1/ledger-ch5.jsonl",
    "dir": false,
    "label": "Chapter 5 decision table",
@@ -9446,8 +9529,8 @@
    "url": "explorer/artifacts/research/r1-pilot/r1/ledger-ch5.jsonl",
    "template": "research/r1-pilot/r1/ledger-ch{N}.jsonl"
   },
-  "a173": {
-   "id": "a173",
+  "a174": {
+   "id": "a174",
    "path": "research/r1-pilot/r1/ledger-ch6.jsonl",
    "dir": false,
    "label": "Chapter 6 decision table",
@@ -9460,8 +9543,8 @@
    "url": "explorer/artifacts/research/r1-pilot/r1/ledger-ch6.jsonl",
    "template": "research/r1-pilot/r1/ledger-ch{N}.jsonl"
   },
-  "a174": {
-   "id": "a174",
+  "a175": {
+   "id": "a175",
    "path": "research/r1-pilot/r1/ledger-ch7.jsonl",
    "dir": false,
    "label": "Chapter 7 decision table",
@@ -9474,8 +9557,8 @@
    "url": "explorer/artifacts/research/r1-pilot/r1/ledger-ch7.jsonl",
    "template": "research/r1-pilot/r1/ledger-ch{N}.jsonl"
   },
-  "a175": {
-   "id": "a175",
+  "a176": {
+   "id": "a176",
    "path": "research/r1-pilot/r1/ledger-ch8.jsonl",
    "dir": false,
    "label": "Chapter 8 decision table",
@@ -9488,8 +9571,8 @@
    "url": "explorer/artifacts/research/r1-pilot/r1/ledger-ch8.jsonl",
    "template": "research/r1-pilot/r1/ledger-ch{N}.jsonl"
   },
-  "a176": {
-   "id": "a176",
+  "a177": {
+   "id": "a177",
    "path": "research/r1-pilot/r1/ledger-ch9.jsonl",
    "dir": false,
    "label": "Chapter 9 decision table",
@@ -9502,8 +9585,8 @@
    "url": "explorer/artifacts/research/r1-pilot/r1/ledger-ch9.jsonl",
    "template": "research/r1-pilot/r1/ledger-ch{N}.jsonl"
   },
-  "a177": {
-   "id": "a177",
+  "a178": {
+   "id": "a178",
    "path": "research/r1-pilot/r1/ledger-ch10.jsonl",
    "dir": false,
    "label": "Chapter 10 decision table",
@@ -9516,8 +9599,8 @@
    "url": "explorer/artifacts/research/r1-pilot/r1/ledger-ch10.jsonl",
    "template": "research/r1-pilot/r1/ledger-ch{N}.jsonl"
   },
-  "a178": {
-   "id": "a178",
+  "a179": {
+   "id": "a179",
    "path": "research/r1-pilot/r1/fragments-ch1.json",
    "dir": false,
    "label": "Chapter 1 full cut",
@@ -9530,8 +9613,8 @@
    "url": "explorer/artifacts/research/r1-pilot/r1/fragments-ch1.json",
    "template": "research/r1-pilot/r1/fragments-ch{N}.json"
   },
-  "a179": {
-   "id": "a179",
+  "a180": {
+   "id": "a180",
    "path": "research/r1-pilot/r1/fragments-ch2.json",
    "dir": false,
    "label": "Chapter 2 full cut",
@@ -9544,8 +9627,8 @@
    "url": "explorer/artifacts/research/r1-pilot/r1/fragments-ch2.json",
    "template": "research/r1-pilot/r1/fragments-ch{N}.json"
   },
-  "a180": {
-   "id": "a180",
+  "a181": {
+   "id": "a181",
    "path": "research/r1-pilot/r1/fragments-ch3.json",
    "dir": false,
    "label": "Chapter 3 full cut",
@@ -9558,8 +9641,8 @@
    "url": "explorer/artifacts/research/r1-pilot/r1/fragments-ch3.json",
    "template": "research/r1-pilot/r1/fragments-ch{N}.json"
   },
-  "a181": {
-   "id": "a181",
+  "a182": {
+   "id": "a182",
    "path": "research/r1-pilot/r1/fragments-ch4.json",
    "dir": false,
    "label": "Chapter 4 full cut",
@@ -9572,8 +9655,8 @@
    "url": "explorer/artifacts/research/r1-pilot/r1/fragments-ch4.json",
    "template": "research/r1-pilot/r1/fragments-ch{N}.json"
   },
-  "a182": {
-   "id": "a182",
+  "a183": {
+   "id": "a183",
    "path": "research/r1-pilot/r1/fragments-ch5.json",
    "dir": false,
    "label": "Chapter 5 full cut",
@@ -9586,8 +9669,8 @@
    "url": "explorer/artifacts/research/r1-pilot/r1/fragments-ch5.json",
    "template": "research/r1-pilot/r1/fragments-ch{N}.json"
   },
-  "a183": {
-   "id": "a183",
+  "a184": {
+   "id": "a184",
    "path": "research/r1-pilot/r1/fragments-ch6.json",
    "dir": false,
    "label": "Chapter 6 full cut",
@@ -9600,8 +9683,8 @@
    "url": "explorer/artifacts/research/r1-pilot/r1/fragments-ch6.json",
    "template": "research/r1-pilot/r1/fragments-ch{N}.json"
   },
-  "a184": {
-   "id": "a184",
+  "a185": {
+   "id": "a185",
    "path": "research/r1-pilot/r1/fragments-ch7.json",
    "dir": false,
    "label": "Chapter 7 full cut",
@@ -9614,8 +9697,8 @@
    "url": "explorer/artifacts/research/r1-pilot/r1/fragments-ch7.json",
    "template": "research/r1-pilot/r1/fragments-ch{N}.json"
   },
-  "a185": {
-   "id": "a185",
+  "a186": {
+   "id": "a186",
    "path": "research/r1-pilot/r1/fragments-ch8.json",
    "dir": false,
    "label": "Chapter 8 full cut",
@@ -9628,8 +9711,8 @@
    "url": "explorer/artifacts/research/r1-pilot/r1/fragments-ch8.json",
    "template": "research/r1-pilot/r1/fragments-ch{N}.json"
   },
-  "a186": {
-   "id": "a186",
+  "a187": {
+   "id": "a187",
    "path": "research/r1-pilot/r1/fragments-ch9.json",
    "dir": false,
    "label": "Chapter 9 full cut",
@@ -9642,8 +9725,8 @@
    "url": "explorer/artifacts/research/r1-pilot/r1/fragments-ch9.json",
    "template": "research/r1-pilot/r1/fragments-ch{N}.json"
   },
-  "a187": {
-   "id": "a187",
+  "a188": {
+   "id": "a188",
    "path": "research/r1-pilot/r1/fragments-ch10.json",
    "dir": false,
    "label": "Chapter 10 full cut",
@@ -9656,8 +9739,8 @@
    "url": "explorer/artifacts/research/r1-pilot/r1/fragments-ch10.json",
    "template": "research/r1-pilot/r1/fragments-ch{N}.json"
   },
-  "a188": {
-   "id": "a188",
+  "a189": {
+   "id": "a189",
    "path": "research/r1-pilot/r1/lint-first-pass-ch1.json",
    "dir": false,
    "label": "Chapter 1 check result (before repair)",
@@ -9670,8 +9753,8 @@
    "url": "explorer/artifacts/research/r1-pilot/r1/lint-first-pass-ch1.json",
    "template": "research/r1-pilot/r1/lint-first-pass-ch{N}.json"
   },
-  "a189": {
-   "id": "a189",
+  "a190": {
+   "id": "a190",
    "path": "research/r1-pilot/r1/lint-first-pass-ch2.json",
    "dir": false,
    "label": "Chapter 2 check result (before repair)",
@@ -9684,8 +9767,8 @@
    "url": "explorer/artifacts/research/r1-pilot/r1/lint-first-pass-ch2.json",
    "template": "research/r1-pilot/r1/lint-first-pass-ch{N}.json"
   },
-  "a190": {
-   "id": "a190",
+  "a191": {
+   "id": "a191",
    "path": "research/r1-pilot/r1/lint-first-pass-ch3.json",
    "dir": false,
    "label": "Chapter 3 check result (before repair)",
@@ -9698,8 +9781,8 @@
    "url": "explorer/artifacts/research/r1-pilot/r1/lint-first-pass-ch3.json",
    "template": "research/r1-pilot/r1/lint-first-pass-ch{N}.json"
   },
-  "a191": {
-   "id": "a191",
+  "a192": {
+   "id": "a192",
    "path": "research/r1-pilot/r1/lint-first-pass-ch4.json",
    "dir": false,
    "label": "Chapter 4 check result (before repair)",
@@ -9712,8 +9795,8 @@
    "url": "explorer/artifacts/research/r1-pilot/r1/lint-first-pass-ch4.json",
    "template": "research/r1-pilot/r1/lint-first-pass-ch{N}.json"
   },
-  "a192": {
-   "id": "a192",
+  "a193": {
+   "id": "a193",
    "path": "research/r1-pilot/r1/lint-first-pass-ch5.json",
    "dir": false,
    "label": "Chapter 5 check result (before repair)",
@@ -9726,8 +9809,8 @@
    "url": "explorer/artifacts/research/r1-pilot/r1/lint-first-pass-ch5.json",
    "template": "research/r1-pilot/r1/lint-first-pass-ch{N}.json"
   },
-  "a193": {
-   "id": "a193",
+  "a194": {
+   "id": "a194",
    "path": "research/r1-pilot/r1/lint-first-pass-ch6.json",
    "dir": false,
    "label": "Chapter 6 check result (before repair)",
@@ -9740,8 +9823,8 @@
    "url": "explorer/artifacts/research/r1-pilot/r1/lint-first-pass-ch6.json",
    "template": "research/r1-pilot/r1/lint-first-pass-ch{N}.json"
   },
-  "a194": {
-   "id": "a194",
+  "a195": {
+   "id": "a195",
    "path": "research/r1-pilot/r1/lint-first-pass-ch7.json",
    "dir": false,
    "label": "Chapter 7 check result (before repair)",
@@ -9754,8 +9837,8 @@
    "url": "explorer/artifacts/research/r1-pilot/r1/lint-first-pass-ch7.json",
    "template": "research/r1-pilot/r1/lint-first-pass-ch{N}.json"
   },
-  "a195": {
-   "id": "a195",
+  "a196": {
+   "id": "a196",
    "path": "research/r1-pilot/r1/lint-first-pass-ch8.json",
    "dir": false,
    "label": "Chapter 8 check result (before repair)",
@@ -9768,8 +9851,8 @@
    "url": "explorer/artifacts/research/r1-pilot/r1/lint-first-pass-ch8.json",
    "template": "research/r1-pilot/r1/lint-first-pass-ch{N}.json"
   },
-  "a196": {
-   "id": "a196",
+  "a197": {
+   "id": "a197",
    "path": "research/r1-pilot/r1/lint-first-pass-ch9.json",
    "dir": false,
    "label": "Chapter 9 check result (before repair)",
@@ -9782,8 +9865,8 @@
    "url": "explorer/artifacts/research/r1-pilot/r1/lint-first-pass-ch9.json",
    "template": "research/r1-pilot/r1/lint-first-pass-ch{N}.json"
   },
-  "a197": {
-   "id": "a197",
+  "a198": {
+   "id": "a198",
    "path": "research/r1-pilot/r1/lint-first-pass-ch10.json",
    "dir": false,
    "label": "Chapter 10 check result (before repair)",
@@ -9796,8 +9879,8 @@
    "url": "explorer/artifacts/research/r1-pilot/r1/lint-first-pass-ch10.json",
    "template": "research/r1-pilot/r1/lint-first-pass-ch{N}.json"
   },
-  "a198": {
-   "id": "a198",
+  "a199": {
+   "id": "a199",
    "path": "experiments/e23-l05-huxian/l1wired/batch-text-A.txt",
    "dir": false,
    "label": "Batch text A",
@@ -9810,8 +9893,8 @@
    "url": "explorer/artifacts/experiments/e23-l05-huxian/l1wired/batch-text-A.txt",
    "template": "experiments/e23-l05-huxian/l1wired/batch-text-{B}.txt"
   },
-  "a199": {
-   "id": "a199",
+  "a200": {
+   "id": "a200",
    "path": "experiments/e23-l05-huxian/l1wired/batch-text-B.txt",
    "dir": false,
    "label": "Batch text B",
@@ -9824,8 +9907,8 @@
    "url": "explorer/artifacts/experiments/e23-l05-huxian/l1wired/batch-text-B.txt",
    "template": "experiments/e23-l05-huxian/l1wired/batch-text-{B}.txt"
   },
-  "a200": {
-   "id": "a200",
+  "a201": {
+   "id": "a201",
    "path": "experiments/e23-l05-huxian/l1wired/batch-text-trio.txt",
    "dir": false,
    "label": "Batch text trio",
@@ -9838,8 +9921,8 @@
    "url": "explorer/artifacts/experiments/e23-l05-huxian/l1wired/batch-text-trio.txt",
    "template": "experiments/e23-l05-huxian/l1wired/batch-text-{B}.txt"
   },
-  "a201": {
-   "id": "a201",
+  "a202": {
+   "id": "a202",
    "path": "experiments/e23-l05-huxian/l1wired/batch-text-ch8.txt",
    "dir": false,
    "label": "Batch text ch8",
@@ -9852,8 +9935,8 @@
    "url": "explorer/artifacts/experiments/e23-l05-huxian/l1wired/batch-text-ch8.txt",
    "template": "experiments/e23-l05-huxian/l1wired/batch-text-{B}.txt"
   },
-  "a202": {
-   "id": "a202",
+  "a203": {
+   "id": "a203",
    "path": "experiments/e23-l05-huxian/l1wired/batch-text-C.txt",
    "dir": false,
    "label": "Batch text C",
@@ -9866,8 +9949,8 @@
    "url": "explorer/artifacts/experiments/e23-l05-huxian/l1wired/batch-text-C.txt",
    "template": "experiments/e23-l05-huxian/l1wired/batch-text-{B}.txt"
   },
-  "a203": {
-   "id": "a203",
+  "a204": {
+   "id": "a204",
    "path": "experiments/e23-l05-huxian/l1wired/stage1-prompt-ch1.txt",
    "dir": false,
    "label": "Chapter 1 premise prompt",
@@ -9880,8 +9963,8 @@
    "url": "explorer/artifacts/experiments/e23-l05-huxian/l1wired/stage1-prompt-ch1.txt",
    "template": "experiments/e23-l05-huxian/l1wired/stage1-prompt-ch{N}.txt"
   },
-  "a204": {
-   "id": "a204",
+  "a205": {
+   "id": "a205",
    "path": "experiments/e23-l05-huxian/l1wired/stage1-prompt-ch2.txt",
    "dir": false,
    "label": "Chapter 2 premise prompt",
@@ -9894,8 +9977,8 @@
    "url": "explorer/artifacts/experiments/e23-l05-huxian/l1wired/stage1-prompt-ch2.txt",
    "template": "experiments/e23-l05-huxian/l1wired/stage1-prompt-ch{N}.txt"
   },
-  "a205": {
-   "id": "a205",
+  "a206": {
+   "id": "a206",
    "path": "experiments/e23-l05-huxian/l1wired/stage1-prompt-ch3.txt",
    "dir": false,
    "label": "Chapter 3 premise prompt",
@@ -9908,8 +9991,8 @@
    "url": "explorer/artifacts/experiments/e23-l05-huxian/l1wired/stage1-prompt-ch3.txt",
    "template": "experiments/e23-l05-huxian/l1wired/stage1-prompt-ch{N}.txt"
   },
-  "a206": {
-   "id": "a206",
+  "a207": {
+   "id": "a207",
    "path": "experiments/e23-l05-huxian/l1wired/stage1-prompt-ch4.txt",
    "dir": false,
    "label": "Chapter 4 premise prompt",
@@ -9922,8 +10005,8 @@
    "url": "explorer/artifacts/experiments/e23-l05-huxian/l1wired/stage1-prompt-ch4.txt",
    "template": "experiments/e23-l05-huxian/l1wired/stage1-prompt-ch{N}.txt"
   },
-  "a207": {
-   "id": "a207",
+  "a208": {
+   "id": "a208",
    "path": "experiments/e23-l05-huxian/l1wired/stage1-prompt-ch5.txt",
    "dir": false,
    "label": "Chapter 5 premise prompt",
@@ -9936,8 +10019,8 @@
    "url": "explorer/artifacts/experiments/e23-l05-huxian/l1wired/stage1-prompt-ch5.txt",
    "template": "experiments/e23-l05-huxian/l1wired/stage1-prompt-ch{N}.txt"
   },
-  "a208": {
-   "id": "a208",
+  "a209": {
+   "id": "a209",
    "path": "experiments/e23-l05-huxian/l1wired/stage1-prompt-ch6.txt",
    "dir": false,
    "label": "Chapter 6 premise prompt",
@@ -9950,8 +10033,8 @@
    "url": "explorer/artifacts/experiments/e23-l05-huxian/l1wired/stage1-prompt-ch6.txt",
    "template": "experiments/e23-l05-huxian/l1wired/stage1-prompt-ch{N}.txt"
   },
-  "a209": {
-   "id": "a209",
+  "a210": {
+   "id": "a210",
    "path": "experiments/e23-l05-huxian/l1wired/stage1-prompt-ch7.txt",
    "dir": false,
    "label": "Chapter 7 premise prompt",
@@ -9964,8 +10047,8 @@
    "url": "explorer/artifacts/experiments/e23-l05-huxian/l1wired/stage1-prompt-ch7.txt",
    "template": "experiments/e23-l05-huxian/l1wired/stage1-prompt-ch{N}.txt"
   },
-  "a210": {
-   "id": "a210",
+  "a211": {
+   "id": "a211",
    "path": "experiments/e23-l05-huxian/l1wired/stage1-prompt-ch8.txt",
    "dir": false,
    "label": "Chapter 8 premise prompt",
@@ -9978,8 +10061,8 @@
    "url": "explorer/artifacts/experiments/e23-l05-huxian/l1wired/stage1-prompt-ch8.txt",
    "template": "experiments/e23-l05-huxian/l1wired/stage1-prompt-ch{N}.txt"
   },
-  "a211": {
-   "id": "a211",
+  "a212": {
+   "id": "a212",
    "path": "experiments/e23-l05-huxian/l1wired/stage1-prompt-ch9.txt",
    "dir": false,
    "label": "Chapter 9 premise prompt",
@@ -9992,8 +10075,8 @@
    "url": "explorer/artifacts/experiments/e23-l05-huxian/l1wired/stage1-prompt-ch9.txt",
    "template": "experiments/e23-l05-huxian/l1wired/stage1-prompt-ch{N}.txt"
   },
-  "a212": {
-   "id": "a212",
+  "a213": {
+   "id": "a213",
    "path": "experiments/e23-l05-huxian/l1wired/stage1-prompt-ch10.txt",
    "dir": false,
    "label": "Chapter 10 premise prompt",
@@ -10006,8 +10089,8 @@
    "url": "explorer/artifacts/experiments/e23-l05-huxian/l1wired/stage1-prompt-ch10.txt",
    "template": "experiments/e23-l05-huxian/l1wired/stage1-prompt-ch{N}.txt"
   },
-  "a213": {
-   "id": "a213",
+  "a214": {
+   "id": "a214",
    "path": "experiments/e23-l05-huxian/l1wired/stage1-output-ch1.txt",
    "dir": false,
    "label": "Chapter 1 premise document",
@@ -10020,8 +10103,8 @@
    "url": "explorer/artifacts/experiments/e23-l05-huxian/l1wired/stage1-output-ch1.txt",
    "template": "experiments/e23-l05-huxian/l1wired/stage1-output-ch{N}.txt"
   },
-  "a214": {
-   "id": "a214",
+  "a215": {
+   "id": "a215",
    "path": "experiments/e23-l05-huxian/l1wired/stage1-output-ch2.txt",
    "dir": false,
    "label": "Chapter 2 premise document",
@@ -10034,8 +10117,8 @@
    "url": "explorer/artifacts/experiments/e23-l05-huxian/l1wired/stage1-output-ch2.txt",
    "template": "experiments/e23-l05-huxian/l1wired/stage1-output-ch{N}.txt"
   },
-  "a215": {
-   "id": "a215",
+  "a216": {
+   "id": "a216",
    "path": "experiments/e23-l05-huxian/l1wired/stage1-output-ch3.txt",
    "dir": false,
    "label": "Chapter 3 premise document",
@@ -10048,8 +10131,8 @@
    "url": "explorer/artifacts/experiments/e23-l05-huxian/l1wired/stage1-output-ch3.txt",
    "template": "experiments/e23-l05-huxian/l1wired/stage1-output-ch{N}.txt"
   },
-  "a216": {
-   "id": "a216",
+  "a217": {
+   "id": "a217",
    "path": "experiments/e23-l05-huxian/l1wired/stage1-output-ch4.txt",
    "dir": false,
    "label": "Chapter 4 premise document",
@@ -10062,8 +10145,8 @@
    "url": "explorer/artifacts/experiments/e23-l05-huxian/l1wired/stage1-output-ch4.txt",
    "template": "experiments/e23-l05-huxian/l1wired/stage1-output-ch{N}.txt"
   },
-  "a217": {
-   "id": "a217",
+  "a218": {
+   "id": "a218",
    "path": "experiments/e23-l05-huxian/l1wired/stage1-output-ch5.txt",
    "dir": false,
    "label": "Chapter 5 premise document",
@@ -10076,8 +10159,8 @@
    "url": "explorer/artifacts/experiments/e23-l05-huxian/l1wired/stage1-output-ch5.txt",
    "template": "experiments/e23-l05-huxian/l1wired/stage1-output-ch{N}.txt"
   },
-  "a218": {
-   "id": "a218",
+  "a219": {
+   "id": "a219",
    "path": "experiments/e23-l05-huxian/l1wired/stage1-output-ch6.txt",
    "dir": false,
    "label": "Chapter 6 premise document",
@@ -10090,8 +10173,8 @@
    "url": "explorer/artifacts/experiments/e23-l05-huxian/l1wired/stage1-output-ch6.txt",
    "template": "experiments/e23-l05-huxian/l1wired/stage1-output-ch{N}.txt"
   },
-  "a219": {
-   "id": "a219",
+  "a220": {
+   "id": "a220",
    "path": "experiments/e23-l05-huxian/l1wired/stage1-output-ch7.txt",
    "dir": false,
    "label": "Chapter 7 premise document",
@@ -10104,8 +10187,8 @@
    "url": "explorer/artifacts/experiments/e23-l05-huxian/l1wired/stage1-output-ch7.txt",
    "template": "experiments/e23-l05-huxian/l1wired/stage1-output-ch{N}.txt"
   },
-  "a220": {
-   "id": "a220",
+  "a221": {
+   "id": "a221",
    "path": "experiments/e23-l05-huxian/l1wired/stage1-output-ch8.txt",
    "dir": false,
    "label": "Chapter 8 premise document",
@@ -10118,8 +10201,8 @@
    "url": "explorer/artifacts/experiments/e23-l05-huxian/l1wired/stage1-output-ch8.txt",
    "template": "experiments/e23-l05-huxian/l1wired/stage1-output-ch{N}.txt"
   },
-  "a221": {
-   "id": "a221",
+  "a222": {
+   "id": "a222",
    "path": "experiments/e23-l05-huxian/l1wired/stage1-output-ch9.txt",
    "dir": false,
    "label": "Chapter 9 premise document",
@@ -10132,8 +10215,8 @@
    "url": "explorer/artifacts/experiments/e23-l05-huxian/l1wired/stage1-output-ch9.txt",
    "template": "experiments/e23-l05-huxian/l1wired/stage1-output-ch{N}.txt"
   },
-  "a222": {
-   "id": "a222",
+  "a223": {
+   "id": "a223",
    "path": "experiments/e23-l05-huxian/l1wired/stage1-output-ch10.txt",
    "dir": false,
    "label": "Chapter 10 premise document",
@@ -10146,8 +10229,8 @@
    "url": "explorer/artifacts/experiments/e23-l05-huxian/l1wired/stage1-output-ch10.txt",
    "template": "experiments/e23-l05-huxian/l1wired/stage1-output-ch{N}.txt"
   },
-  "a223": {
-   "id": "a223",
+  "a224": {
+   "id": "a224",
    "path": "experiments/e23-l05-huxian/l1wired/stage2-output-ch1.txt",
    "dir": false,
    "label": "Chapter 1 formatted fragments (JSON)",
@@ -10160,8 +10243,8 @@
    "url": "explorer/artifacts/experiments/e23-l05-huxian/l1wired/stage2-output-ch1.txt",
    "template": "experiments/e23-l05-huxian/l1wired/stage2-output-ch{N}.txt"
   },
-  "a224": {
-   "id": "a224",
+  "a225": {
+   "id": "a225",
    "path": "experiments/e23-l05-huxian/l1wired/stage2-template.txt",
    "dir": false,
    "label": "Formatting template (head only)",
@@ -10174,8 +10257,8 @@
    "url": "explorer/artifacts/experiments/e23-l05-huxian/l1wired/stage2-template.txt",
    "template": "experiments/e23-l05-huxian/l1wired/stage2-template.txt"
   },
-  "a225": {
-   "id": "a225",
+  "a226": {
+   "id": "a226",
    "path": "experiments/e23-l05-huxian/l1wired/stage2-output-ch2.txt",
    "dir": false,
    "label": "Chapter 2 formatted fragments (JSON)",
@@ -10188,8 +10271,8 @@
    "url": "explorer/artifacts/experiments/e23-l05-huxian/l1wired/stage2-output-ch2.txt",
    "template": "experiments/e23-l05-huxian/l1wired/stage2-output-ch{N}.txt"
   },
-  "a226": {
-   "id": "a226",
+  "a227": {
+   "id": "a227",
    "path": "experiments/e23-l05-huxian/l1wired/stage2-output-ch3.txt",
    "dir": false,
    "label": "Chapter 3 formatted fragments (JSON)",
@@ -10202,8 +10285,8 @@
    "url": "explorer/artifacts/experiments/e23-l05-huxian/l1wired/stage2-output-ch3.txt",
    "template": "experiments/e23-l05-huxian/l1wired/stage2-output-ch{N}.txt"
   },
-  "a227": {
-   "id": "a227",
+  "a228": {
+   "id": "a228",
    "path": "experiments/e23-l05-huxian/l1wired/stage2-output-ch4.txt",
    "dir": false,
    "label": "Chapter 4 formatted fragments (JSON)",
@@ -10216,8 +10299,8 @@
    "url": "explorer/artifacts/experiments/e23-l05-huxian/l1wired/stage2-output-ch4.txt",
    "template": "experiments/e23-l05-huxian/l1wired/stage2-output-ch{N}.txt"
   },
-  "a228": {
-   "id": "a228",
+  "a229": {
+   "id": "a229",
    "path": "experiments/e23-l05-huxian/l1wired/stage2-output-ch5.txt",
    "dir": false,
    "label": "Chapter 5 formatted fragments (JSON)",
@@ -10230,8 +10313,8 @@
    "url": "explorer/artifacts/experiments/e23-l05-huxian/l1wired/stage2-output-ch5.txt",
    "template": "experiments/e23-l05-huxian/l1wired/stage2-output-ch{N}.txt"
   },
-  "a229": {
-   "id": "a229",
+  "a230": {
+   "id": "a230",
    "path": "experiments/e23-l05-huxian/l1wired/stage2-output-ch6.txt",
    "dir": false,
    "label": "Chapter 6 formatted fragments (JSON)",
@@ -10244,8 +10327,8 @@
    "url": "explorer/artifacts/experiments/e23-l05-huxian/l1wired/stage2-output-ch6.txt",
    "template": "experiments/e23-l05-huxian/l1wired/stage2-output-ch{N}.txt"
   },
-  "a230": {
-   "id": "a230",
+  "a231": {
+   "id": "a231",
    "path": "experiments/e23-l05-huxian/l1wired/stage2-output-ch7.txt",
    "dir": false,
    "label": "Chapter 7 formatted fragments (JSON)",
@@ -10258,8 +10341,8 @@
    "url": "explorer/artifacts/experiments/e23-l05-huxian/l1wired/stage2-output-ch7.txt",
    "template": "experiments/e23-l05-huxian/l1wired/stage2-output-ch{N}.txt"
   },
-  "a231": {
-   "id": "a231",
+  "a232": {
+   "id": "a232",
    "path": "experiments/e23-l05-huxian/l1wired/stage2-output-ch8.txt",
    "dir": false,
    "label": "Chapter 8 formatted fragments (JSON)",
@@ -10272,8 +10355,8 @@
    "url": "explorer/artifacts/experiments/e23-l05-huxian/l1wired/stage2-output-ch8.txt",
    "template": "experiments/e23-l05-huxian/l1wired/stage2-output-ch{N}.txt"
   },
-  "a232": {
-   "id": "a232",
+  "a233": {
+   "id": "a233",
    "path": "experiments/e23-l05-huxian/l1wired/stage2-output-ch9.txt",
    "dir": false,
    "label": "Chapter 9 formatted fragments (JSON)",
@@ -10286,8 +10369,8 @@
    "url": "explorer/artifacts/experiments/e23-l05-huxian/l1wired/stage2-output-ch9.txt",
    "template": "experiments/e23-l05-huxian/l1wired/stage2-output-ch{N}.txt"
   },
-  "a233": {
-   "id": "a233",
+  "a234": {
+   "id": "a234",
    "path": "experiments/e23-l05-huxian/l1wired/stage2-output-ch10.txt",
    "dir": false,
    "label": "Chapter 10 formatted fragments (JSON)",
@@ -10300,8 +10383,8 @@
    "url": "explorer/artifacts/experiments/e23-l05-huxian/l1wired/stage2-output-ch10.txt",
    "template": "experiments/e23-l05-huxian/l1wired/stage2-output-ch{N}.txt"
   },
-  "a234": {
-   "id": "a234",
+  "a235": {
+   "id": "a235",
    "path": "experiments/e23-l05-huxian/l1wired/stage2-A.txt",
    "dir": false,
    "label": "Merged fragments, batch A",
@@ -10314,8 +10397,8 @@
    "url": "explorer/artifacts/experiments/e23-l05-huxian/l1wired/stage2-A.txt",
    "template": "experiments/e23-l05-huxian/l1wired/stage2-{B}.txt"
   },
-  "a235": {
-   "id": "a235",
+  "a236": {
+   "id": "a236",
    "path": "experiments/e23-l05-huxian/l1wired/frag-map-A.json",
    "dir": false,
    "label": "Fragment-to-chapter map, batch A",
@@ -10328,8 +10411,8 @@
    "url": "explorer/artifacts/experiments/e23-l05-huxian/l1wired/frag-map-A.json",
    "template": "experiments/e23-l05-huxian/l1wired/frag-map-{B}.json"
   },
-  "a236": {
-   "id": "a236",
+  "a237": {
+   "id": "a237",
    "path": "experiments/e23-l05-huxian/l1wired/stage2-B.txt",
    "dir": false,
    "label": "Merged fragments, batch B",
@@ -10342,8 +10425,8 @@
    "url": "explorer/artifacts/experiments/e23-l05-huxian/l1wired/stage2-B.txt",
    "template": "experiments/e23-l05-huxian/l1wired/stage2-{B}.txt"
   },
-  "a237": {
-   "id": "a237",
+  "a238": {
+   "id": "a238",
    "path": "experiments/e23-l05-huxian/l1wired/frag-map-B.json",
    "dir": false,
    "label": "Fragment-to-chapter map, batch B",
@@ -10356,8 +10439,8 @@
    "url": "explorer/artifacts/experiments/e23-l05-huxian/l1wired/frag-map-B.json",
    "template": "experiments/e23-l05-huxian/l1wired/frag-map-{B}.json"
   },
-  "a238": {
-   "id": "a238",
+  "a239": {
+   "id": "a239",
    "path": "experiments/e23-l05-huxian/l1wired/stage2-trio.txt",
    "dir": false,
    "label": "Merged fragments, batch trio",
@@ -10370,8 +10453,8 @@
    "url": "explorer/artifacts/experiments/e23-l05-huxian/l1wired/stage2-trio.txt",
    "template": "experiments/e23-l05-huxian/l1wired/stage2-{B}.txt"
   },
-  "a239": {
-   "id": "a239",
+  "a240": {
+   "id": "a240",
    "path": "experiments/e23-l05-huxian/l1wired/frag-map-trio.json",
    "dir": false,
    "label": "Fragment-to-chapter map, batch trio",
@@ -10384,8 +10467,8 @@
    "url": "explorer/artifacts/experiments/e23-l05-huxian/l1wired/frag-map-trio.json",
    "template": "experiments/e23-l05-huxian/l1wired/frag-map-{B}.json"
   },
-  "a240": {
-   "id": "a240",
+  "a241": {
+   "id": "a241",
    "path": "experiments/e23-l05-huxian/l1wired/frag-map-ch8.json",
    "dir": false,
    "label": "Fragment-to-chapter map, batch ch8",
@@ -10398,8 +10481,8 @@
    "url": "explorer/artifacts/experiments/e23-l05-huxian/l1wired/frag-map-ch8.json",
    "template": "experiments/e23-l05-huxian/l1wired/frag-map-{B}.json"
   },
-  "a241": {
-   "id": "a241",
+  "a242": {
+   "id": "a242",
    "path": "experiments/e23-l05-huxian/l1wired/stage2-C.txt",
    "dir": false,
    "label": "Merged fragments, batch C",
@@ -10412,8 +10495,8 @@
    "url": "explorer/artifacts/experiments/e23-l05-huxian/l1wired/stage2-C.txt",
    "template": "experiments/e23-l05-huxian/l1wired/stage2-{B}.txt"
   },
-  "a242": {
-   "id": "a242",
+  "a243": {
+   "id": "a243",
    "path": "experiments/e23-l05-huxian/l1wired/frag-map-C.json",
    "dir": false,
    "label": "Fragment-to-chapter map, batch C",
@@ -10426,8 +10509,8 @@
    "url": "explorer/artifacts/experiments/e23-l05-huxian/l1wired/frag-map-C.json",
    "template": "experiments/e23-l05-huxian/l1wired/frag-map-{B}.json"
   },
-  "a243": {
-   "id": "a243",
+  "a244": {
+   "id": "a244",
    "path": "research/r2-bridge/bridge-r1-ch1.txt",
    "dir": false,
    "label": "Chapter 1 bridge render (check, not a step)",
@@ -10440,8 +10523,8 @@
    "url": "explorer/artifacts/research/r2-bridge/bridge-r1-ch1.txt",
    "template": "research/r2-bridge/bridge-r1-ch{N}.txt"
   },
-  "a244": {
-   "id": "a244",
+  "a245": {
+   "id": "a245",
    "path": "research/r2-bridge/bridge-r1-ch2.txt",
    "dir": false,
    "label": "Chapter 2 bridge render (check, not a step)",
@@ -10454,8 +10537,8 @@
    "url": "explorer/artifacts/research/r2-bridge/bridge-r1-ch2.txt",
    "template": "research/r2-bridge/bridge-r1-ch{N}.txt"
   },
-  "a245": {
-   "id": "a245",
+  "a246": {
+   "id": "a246",
    "path": "research/r2-bridge/bridge-r1-ch3.txt",
    "dir": false,
    "label": "Chapter 3 bridge render (check, not a step)",
@@ -10468,8 +10551,8 @@
    "url": "explorer/artifacts/research/r2-bridge/bridge-r1-ch3.txt",
    "template": "research/r2-bridge/bridge-r1-ch{N}.txt"
   },
-  "a246": {
-   "id": "a246",
+  "a247": {
+   "id": "a247",
    "path": "research/r2-bridge/bridge-r1-ch4.txt",
    "dir": false,
    "label": "Chapter 4 bridge render (check, not a step)",
@@ -10482,8 +10565,8 @@
    "url": "explorer/artifacts/research/r2-bridge/bridge-r1-ch4.txt",
    "template": "research/r2-bridge/bridge-r1-ch{N}.txt"
   },
-  "a247": {
-   "id": "a247",
+  "a248": {
+   "id": "a248",
    "path": "research/r2-bridge/bridge-r1-ch5.txt",
    "dir": false,
    "label": "Chapter 5 bridge render (check, not a step)",
@@ -10496,8 +10579,8 @@
    "url": "explorer/artifacts/research/r2-bridge/bridge-r1-ch5.txt",
    "template": "research/r2-bridge/bridge-r1-ch{N}.txt"
   },
-  "a248": {
-   "id": "a248",
+  "a249": {
+   "id": "a249",
    "path": "research/r2-bridge/bridge-r1-ch6.txt",
    "dir": false,
    "label": "Chapter 6 bridge render (check, not a step)",
@@ -10510,8 +10593,8 @@
    "url": "explorer/artifacts/research/r2-bridge/bridge-r1-ch6.txt",
    "template": "research/r2-bridge/bridge-r1-ch{N}.txt"
   },
-  "a249": {
-   "id": "a249",
+  "a250": {
+   "id": "a250",
    "path": "research/r2-bridge/bridge-r1-ch7.txt",
    "dir": false,
    "label": "Chapter 7 bridge render (check, not a step)",
@@ -10524,8 +10607,8 @@
    "url": "explorer/artifacts/research/r2-bridge/bridge-r1-ch7.txt",
    "template": "research/r2-bridge/bridge-r1-ch{N}.txt"
   },
-  "a250": {
-   "id": "a250",
+  "a251": {
+   "id": "a251",
    "path": "research/r2-bridge/bridge-r1-ch8.txt",
    "dir": false,
    "label": "Chapter 8 bridge render (check, not a step)",
@@ -10538,8 +10621,8 @@
    "url": "explorer/artifacts/research/r2-bridge/bridge-r1-ch8.txt",
    "template": "research/r2-bridge/bridge-r1-ch{N}.txt"
   },
-  "a251": {
-   "id": "a251",
+  "a252": {
+   "id": "a252",
    "path": "research/r2-bridge/bridge-r1-ch9.txt",
    "dir": false,
    "label": "Chapter 9 bridge render (check, not a step)",
@@ -10552,8 +10635,8 @@
    "url": "explorer/artifacts/research/r2-bridge/bridge-r1-ch9.txt",
    "template": "research/r2-bridge/bridge-r1-ch{N}.txt"
   },
-  "a252": {
-   "id": "a252",
+  "a253": {
+   "id": "a253",
    "path": "research/r2-bridge/bridge-r1-ch10.txt",
    "dir": false,
    "label": "Chapter 10 bridge render (check, not a step)",
@@ -10566,8 +10649,8 @@
    "url": "explorer/artifacts/research/r2-bridge/bridge-r1-ch10.txt",
    "template": "research/r2-bridge/bridge-r1-ch{N}.txt"
   },
-  "a253": {
-   "id": "a253",
+  "a254": {
+   "id": "a254",
    "path": "experiments/e23-l05-huxian/l1wired/l1-prompt-ch1.txt",
    "dir": false,
    "label": "Chapter 1 screenplay brief",
@@ -10580,8 +10663,8 @@
    "url": "explorer/artifacts/experiments/e23-l05-huxian/l1wired/l1-prompt-ch1.txt",
    "template": "experiments/e23-l05-huxian/l1wired/l1-prompt-ch{N}.txt"
   },
-  "a254": {
-   "id": "a254",
+  "a255": {
+   "id": "a255",
    "path": "experiments/e23-l05-huxian/l1wired/l1-prompt-ch2.txt",
    "dir": false,
    "label": "Chapter 2 screenplay brief",
@@ -10594,8 +10677,8 @@
    "url": "explorer/artifacts/experiments/e23-l05-huxian/l1wired/l1-prompt-ch2.txt",
    "template": "experiments/e23-l05-huxian/l1wired/l1-prompt-ch{N}.txt"
   },
-  "a255": {
-   "id": "a255",
+  "a256": {
+   "id": "a256",
    "path": "experiments/e23-l05-huxian/l1wired/l1-prompt-ch3.txt",
    "dir": false,
    "label": "Chapter 3 screenplay brief",
@@ -10608,8 +10691,8 @@
    "url": "explorer/artifacts/experiments/e23-l05-huxian/l1wired/l1-prompt-ch3.txt",
    "template": "experiments/e23-l05-huxian/l1wired/l1-prompt-ch{N}.txt"
   },
-  "a256": {
-   "id": "a256",
+  "a257": {
+   "id": "a257",
    "path": "experiments/e23-l05-huxian/l1wired/l1-prompt-ch4.txt",
    "dir": false,
    "label": "Chapter 4 screenplay brief",
@@ -10622,8 +10705,8 @@
    "url": "explorer/artifacts/experiments/e23-l05-huxian/l1wired/l1-prompt-ch4.txt",
    "template": "experiments/e23-l05-huxian/l1wired/l1-prompt-ch{N}.txt"
   },
-  "a257": {
-   "id": "a257",
+  "a258": {
+   "id": "a258",
    "path": "experiments/e23-l05-huxian/l1wired/l1-prompt-ch5.txt",
    "dir": false,
    "label": "Chapter 5 screenplay brief",
@@ -10636,8 +10719,8 @@
    "url": "explorer/artifacts/experiments/e23-l05-huxian/l1wired/l1-prompt-ch5.txt",
    "template": "experiments/e23-l05-huxian/l1wired/l1-prompt-ch{N}.txt"
   },
-  "a258": {
-   "id": "a258",
+  "a259": {
+   "id": "a259",
    "path": "experiments/e23-l05-huxian/l1wired/l1-prompt-ch6.txt",
    "dir": false,
    "label": "Chapter 6 screenplay brief",
@@ -10650,8 +10733,8 @@
    "url": "explorer/artifacts/experiments/e23-l05-huxian/l1wired/l1-prompt-ch6.txt",
    "template": "experiments/e23-l05-huxian/l1wired/l1-prompt-ch{N}.txt"
   },
-  "a259": {
-   "id": "a259",
+  "a260": {
+   "id": "a260",
    "path": "experiments/e23-l05-huxian/l1wired/l1-prompt-ch7.txt",
    "dir": false,
    "label": "Chapter 7 screenplay brief",
@@ -10664,8 +10747,8 @@
    "url": "explorer/artifacts/experiments/e23-l05-huxian/l1wired/l1-prompt-ch7.txt",
    "template": "experiments/e23-l05-huxian/l1wired/l1-prompt-ch{N}.txt"
   },
-  "a260": {
-   "id": "a260",
+  "a261": {
+   "id": "a261",
    "path": "experiments/e23-l05-huxian/l1wired/l1-prompt-ch8.txt",
    "dir": false,
    "label": "Chapter 8 screenplay brief",
@@ -10678,8 +10761,8 @@
    "url": "explorer/artifacts/experiments/e23-l05-huxian/l1wired/l1-prompt-ch8.txt",
    "template": "experiments/e23-l05-huxian/l1wired/l1-prompt-ch{N}.txt"
   },
-  "a261": {
-   "id": "a261",
+  "a262": {
+   "id": "a262",
    "path": "experiments/e23-l05-huxian/l1wired/l1-prompt-ch9.txt",
    "dir": false,
    "label": "Chapter 9 screenplay brief",
@@ -10692,8 +10775,8 @@
    "url": "explorer/artifacts/experiments/e23-l05-huxian/l1wired/l1-prompt-ch9.txt",
    "template": "experiments/e23-l05-huxian/l1wired/l1-prompt-ch{N}.txt"
   },
-  "a262": {
-   "id": "a262",
+  "a263": {
+   "id": "a263",
    "path": "experiments/e23-l05-huxian/l1wired/l1-prompt-ch10.txt",
    "dir": false,
    "label": "Chapter 10 screenplay brief",
@@ -10706,8 +10789,8 @@
    "url": "explorer/artifacts/experiments/e23-l05-huxian/l1wired/l1-prompt-ch10.txt",
    "template": "experiments/e23-l05-huxian/l1wired/l1-prompt-ch{N}.txt"
   },
-  "a263": {
-   "id": "a263",
+  "a264": {
+   "id": "a264",
    "path": "experiments/e23-l05-huxian/l1wired/l1-output-ch1.yaml",
    "dir": false,
    "label": "Chapter 1 screenplay",
@@ -10720,8 +10803,8 @@
    "url": "explorer/artifacts/experiments/e23-l05-huxian/l1wired/l1-output-ch1.yaml",
    "template": "experiments/e23-l05-huxian/l1wired/l1-output-ch{N}.yaml"
   },
-  "a264": {
-   "id": "a264",
+  "a265": {
+   "id": "a265",
    "path": "experiments/e23-l05-huxian/l1wired/l1-output-ch2.yaml",
    "dir": false,
    "label": "Chapter 2 screenplay",
@@ -10734,8 +10817,8 @@
    "url": "explorer/artifacts/experiments/e23-l05-huxian/l1wired/l1-output-ch2.yaml",
    "template": "experiments/e23-l05-huxian/l1wired/l1-output-ch{N}.yaml"
   },
-  "a265": {
-   "id": "a265",
+  "a266": {
+   "id": "a266",
    "path": "experiments/e23-l05-huxian/l1wired/l1-output-ch3.yaml",
    "dir": false,
    "label": "Chapter 3 screenplay",
@@ -10748,8 +10831,8 @@
    "url": "explorer/artifacts/experiments/e23-l05-huxian/l1wired/l1-output-ch3.yaml",
    "template": "experiments/e23-l05-huxian/l1wired/l1-output-ch{N}.yaml"
   },
-  "a266": {
-   "id": "a266",
+  "a267": {
+   "id": "a267",
    "path": "experiments/e23-l05-huxian/l1wired/l1-output-ch4.yaml",
    "dir": false,
    "label": "Chapter 4 screenplay",
@@ -10762,8 +10845,8 @@
    "url": "explorer/artifacts/experiments/e23-l05-huxian/l1wired/l1-output-ch4.yaml",
    "template": "experiments/e23-l05-huxian/l1wired/l1-output-ch{N}.yaml"
   },
-  "a267": {
-   "id": "a267",
+  "a268": {
+   "id": "a268",
    "path": "experiments/e23-l05-huxian/l1wired/l1-output-ch5.yaml",
    "dir": false,
    "label": "Chapter 5 screenplay",
@@ -10776,8 +10859,8 @@
    "url": "explorer/artifacts/experiments/e23-l05-huxian/l1wired/l1-output-ch5.yaml",
    "template": "experiments/e23-l05-huxian/l1wired/l1-output-ch{N}.yaml"
   },
-  "a268": {
-   "id": "a268",
+  "a269": {
+   "id": "a269",
    "path": "experiments/e23-l05-huxian/l1wired/l1-output-ch6.yaml",
    "dir": false,
    "label": "Chapter 6 screenplay",
@@ -10790,8 +10873,8 @@
    "url": "explorer/artifacts/experiments/e23-l05-huxian/l1wired/l1-output-ch6.yaml",
    "template": "experiments/e23-l05-huxian/l1wired/l1-output-ch{N}.yaml"
   },
-  "a269": {
-   "id": "a269",
+  "a270": {
+   "id": "a270",
    "path": "experiments/e23-l05-huxian/l1wired/l1-output-ch7.yaml",
    "dir": false,
    "label": "Chapter 7 screenplay",
@@ -10804,8 +10887,8 @@
    "url": "explorer/artifacts/experiments/e23-l05-huxian/l1wired/l1-output-ch7.yaml",
    "template": "experiments/e23-l05-huxian/l1wired/l1-output-ch{N}.yaml"
   },
-  "a270": {
-   "id": "a270",
+  "a271": {
+   "id": "a271",
    "path": "experiments/e23-l05-huxian/l1wired/l1-output-ch8.yaml",
    "dir": false,
    "label": "Chapter 8 screenplay",
@@ -10818,8 +10901,8 @@
    "url": "explorer/artifacts/experiments/e23-l05-huxian/l1wired/l1-output-ch8.yaml",
    "template": "experiments/e23-l05-huxian/l1wired/l1-output-ch{N}.yaml"
   },
-  "a271": {
-   "id": "a271",
+  "a272": {
+   "id": "a272",
    "path": "experiments/e23-l05-huxian/l1wired/l1-output-ch9.yaml",
    "dir": false,
    "label": "Chapter 9 screenplay",
@@ -10832,8 +10915,8 @@
    "url": "explorer/artifacts/experiments/e23-l05-huxian/l1wired/l1-output-ch9.yaml",
    "template": "experiments/e23-l05-huxian/l1wired/l1-output-ch{N}.yaml"
   },
-  "a272": {
-   "id": "a272",
+  "a273": {
+   "id": "a273",
    "path": "experiments/e23-l05-huxian/l1wired/l1-output-ch10.yaml",
    "dir": false,
    "label": "Chapter 10 screenplay",
@@ -10846,8 +10929,8 @@
    "url": "explorer/artifacts/experiments/e23-l05-huxian/l1wired/l1-output-ch10.yaml",
    "template": "experiments/e23-l05-huxian/l1wired/l1-output-ch{N}.yaml"
   },
-  "a273": {
-   "id": "a273",
+  "a274": {
+   "id": "a274",
    "path": "experiments/e23-l05-huxian/l1wired/book-audit.md",
    "dir": false,
    "label": "Screenplay audit — chapters 1–6 and 10",
@@ -10860,8 +10943,8 @@
    "url": "explorer/artifacts/experiments/e23-l05-huxian/l1wired/book-audit.md",
    "template": "experiments/e23-l05-huxian/l1wired/book-audit.md"
   },
-  "a274": {
-   "id": "a274",
+  "a275": {
+   "id": "a275",
    "path": "experiments/e23-l05-huxian/l1wired/trio-audit.md",
    "dir": false,
    "label": "Screenplay audit — chapters 7 and 9",
@@ -10874,8 +10957,8 @@
    "url": "explorer/artifacts/experiments/e23-l05-huxian/l1wired/trio-audit.md",
    "template": "experiments/e23-l05-huxian/l1wired/trio-audit.md"
   },
-  "a275": {
-   "id": "a275",
+  "a276": {
+   "id": "a276",
    "path": "experiments/e23-l05-huxian/l1wired/wired-audit.md",
    "dir": false,
    "label": "Screenplay audit — chapter 8",
@@ -10888,8 +10971,8 @@
    "url": "explorer/artifacts/experiments/e23-l05-huxian/l1wired/wired-audit.md",
    "template": "experiments/e23-l05-huxian/l1wired/wired-audit.md"
   },
-  "a276": {
-   "id": "a276",
+  "a277": {
+   "id": "a277",
    "path": "experiments/e23-l05-huxian/l1wired/l1-script-ch1.yaml",
    "dir": false,
    "label": "Chapter 1 reader script (split from the screenplay)",
@@ -10902,8 +10985,8 @@
    "url": "explorer/artifacts/experiments/e23-l05-huxian/l1wired/l1-script-ch1.yaml",
    "template": "experiments/e23-l05-huxian/l1wired/l1-script-ch{N}.yaml"
   },
-  "a277": {
-   "id": "a277",
+  "a278": {
+   "id": "a278",
    "path": "experiments/e23-l05-huxian/l1wired/l1-proddesign-ch1.yaml",
    "dir": false,
    "label": "Chapter 1 production-design sidecar (split from the screenplay)",
@@ -10916,8 +10999,8 @@
    "url": "explorer/artifacts/experiments/e23-l05-huxian/l1wired/l1-proddesign-ch1.yaml",
    "template": "experiments/e23-l05-huxian/l1wired/l1-proddesign-ch{N}.yaml"
   },
-  "a278": {
-   "id": "a278",
+  "a279": {
+   "id": "a279",
    "path": "experiments/e23-l05-huxian/l1wired/l1-script-ch2.yaml",
    "dir": false,
    "label": "Chapter 2 reader script (split from the screenplay)",
@@ -10930,8 +11013,8 @@
    "url": "explorer/artifacts/experiments/e23-l05-huxian/l1wired/l1-script-ch2.yaml",
    "template": "experiments/e23-l05-huxian/l1wired/l1-script-ch{N}.yaml"
   },
-  "a279": {
-   "id": "a279",
+  "a280": {
+   "id": "a280",
    "path": "experiments/e23-l05-huxian/l1wired/l1-proddesign-ch2.yaml",
    "dir": false,
    "label": "Chapter 2 production-design sidecar (split from the screenplay)",
@@ -10944,8 +11027,8 @@
    "url": "explorer/artifacts/experiments/e23-l05-huxian/l1wired/l1-proddesign-ch2.yaml",
    "template": "experiments/e23-l05-huxian/l1wired/l1-proddesign-ch{N}.yaml"
   },
-  "a280": {
-   "id": "a280",
+  "a281": {
+   "id": "a281",
    "path": "experiments/e23-l05-huxian/l1wired/l1-script-ch3.yaml",
    "dir": false,
    "label": "Chapter 3 reader script (split from the screenplay)",
@@ -10958,8 +11041,8 @@
    "url": "explorer/artifacts/experiments/e23-l05-huxian/l1wired/l1-script-ch3.yaml",
    "template": "experiments/e23-l05-huxian/l1wired/l1-script-ch{N}.yaml"
   },
-  "a281": {
-   "id": "a281",
+  "a282": {
+   "id": "a282",
    "path": "experiments/e23-l05-huxian/l1wired/l1-proddesign-ch3.yaml",
    "dir": false,
    "label": "Chapter 3 production-design sidecar (split from the screenplay)",
@@ -10972,8 +11055,8 @@
    "url": "explorer/artifacts/experiments/e23-l05-huxian/l1wired/l1-proddesign-ch3.yaml",
    "template": "experiments/e23-l05-huxian/l1wired/l1-proddesign-ch{N}.yaml"
   },
-  "a282": {
-   "id": "a282",
+  "a283": {
+   "id": "a283",
    "path": "experiments/e23-l05-huxian/l1wired/l1-script-ch4.yaml",
    "dir": false,
    "label": "Chapter 4 reader script (split from the screenplay)",
@@ -10986,8 +11069,8 @@
    "url": "explorer/artifacts/experiments/e23-l05-huxian/l1wired/l1-script-ch4.yaml",
    "template": "experiments/e23-l05-huxian/l1wired/l1-script-ch{N}.yaml"
   },
-  "a283": {
-   "id": "a283",
+  "a284": {
+   "id": "a284",
    "path": "experiments/e23-l05-huxian/l1wired/l1-proddesign-ch4.yaml",
    "dir": false,
    "label": "Chapter 4 production-design sidecar (split from the screenplay)",
@@ -11000,8 +11083,8 @@
    "url": "explorer/artifacts/experiments/e23-l05-huxian/l1wired/l1-proddesign-ch4.yaml",
    "template": "experiments/e23-l05-huxian/l1wired/l1-proddesign-ch{N}.yaml"
   },
-  "a284": {
-   "id": "a284",
+  "a285": {
+   "id": "a285",
    "path": "experiments/e23-l05-huxian/l1wired/l1-script-ch5.yaml",
    "dir": false,
    "label": "Chapter 5 reader script (split from the screenplay)",
@@ -11014,8 +11097,8 @@
    "url": "explorer/artifacts/experiments/e23-l05-huxian/l1wired/l1-script-ch5.yaml",
    "template": "experiments/e23-l05-huxian/l1wired/l1-script-ch{N}.yaml"
   },
-  "a285": {
-   "id": "a285",
+  "a286": {
+   "id": "a286",
    "path": "experiments/e23-l05-huxian/l1wired/l1-proddesign-ch5.yaml",
    "dir": false,
    "label": "Chapter 5 production-design sidecar (split from the screenplay)",
@@ -11028,8 +11111,8 @@
    "url": "explorer/artifacts/experiments/e23-l05-huxian/l1wired/l1-proddesign-ch5.yaml",
    "template": "experiments/e23-l05-huxian/l1wired/l1-proddesign-ch{N}.yaml"
   },
-  "a286": {
-   "id": "a286",
+  "a287": {
+   "id": "a287",
    "path": "experiments/e23-l05-huxian/l1wired/l1-script-ch6.yaml",
    "dir": false,
    "label": "Chapter 6 reader script (split from the screenplay)",
@@ -11042,8 +11125,8 @@
    "url": "explorer/artifacts/experiments/e23-l05-huxian/l1wired/l1-script-ch6.yaml",
    "template": "experiments/e23-l05-huxian/l1wired/l1-script-ch{N}.yaml"
   },
-  "a287": {
-   "id": "a287",
+  "a288": {
+   "id": "a288",
    "path": "experiments/e23-l05-huxian/l1wired/l1-proddesign-ch6.yaml",
    "dir": false,
    "label": "Chapter 6 production-design sidecar (split from the screenplay)",
@@ -11056,8 +11139,8 @@
    "url": "explorer/artifacts/experiments/e23-l05-huxian/l1wired/l1-proddesign-ch6.yaml",
    "template": "experiments/e23-l05-huxian/l1wired/l1-proddesign-ch{N}.yaml"
   },
-  "a288": {
-   "id": "a288",
+  "a289": {
+   "id": "a289",
    "path": "experiments/e23-l05-huxian/l1wired/l1-script-ch7.yaml",
    "dir": false,
    "label": "Chapter 7 reader script (split from the screenplay)",
@@ -11070,8 +11153,8 @@
    "url": "explorer/artifacts/experiments/e23-l05-huxian/l1wired/l1-script-ch7.yaml",
    "template": "experiments/e23-l05-huxian/l1wired/l1-script-ch{N}.yaml"
   },
-  "a289": {
-   "id": "a289",
+  "a290": {
+   "id": "a290",
    "path": "experiments/e23-l05-huxian/l1wired/l1-proddesign-ch7.yaml",
    "dir": false,
    "label": "Chapter 7 production-design sidecar (split from the screenplay)",
@@ -11084,8 +11167,8 @@
    "url": "explorer/artifacts/experiments/e23-l05-huxian/l1wired/l1-proddesign-ch7.yaml",
    "template": "experiments/e23-l05-huxian/l1wired/l1-proddesign-ch{N}.yaml"
   },
-  "a290": {
-   "id": "a290",
+  "a291": {
+   "id": "a291",
    "path": "experiments/e23-l05-huxian/l1wired/l1-script-ch8.yaml",
    "dir": false,
    "label": "Chapter 8 reader script (split from the screenplay)",
@@ -11098,8 +11181,8 @@
    "url": "explorer/artifacts/experiments/e23-l05-huxian/l1wired/l1-script-ch8.yaml",
    "template": "experiments/e23-l05-huxian/l1wired/l1-script-ch{N}.yaml"
   },
-  "a291": {
-   "id": "a291",
+  "a292": {
+   "id": "a292",
    "path": "experiments/e23-l05-huxian/l1wired/l1-proddesign-ch8.yaml",
    "dir": false,
    "label": "Chapter 8 production-design sidecar (split from the screenplay)",
@@ -11112,8 +11195,8 @@
    "url": "explorer/artifacts/experiments/e23-l05-huxian/l1wired/l1-proddesign-ch8.yaml",
    "template": "experiments/e23-l05-huxian/l1wired/l1-proddesign-ch{N}.yaml"
   },
-  "a292": {
-   "id": "a292",
+  "a293": {
+   "id": "a293",
    "path": "experiments/e23-l05-huxian/l1wired/l1-script-ch9.yaml",
    "dir": false,
    "label": "Chapter 9 reader script (split from the screenplay)",
@@ -11126,8 +11209,8 @@
    "url": "explorer/artifacts/experiments/e23-l05-huxian/l1wired/l1-script-ch9.yaml",
    "template": "experiments/e23-l05-huxian/l1wired/l1-script-ch{N}.yaml"
   },
-  "a293": {
-   "id": "a293",
+  "a294": {
+   "id": "a294",
    "path": "experiments/e23-l05-huxian/l1wired/l1-proddesign-ch9.yaml",
    "dir": false,
    "label": "Chapter 9 production-design sidecar (split from the screenplay)",
@@ -11140,8 +11223,8 @@
    "url": "explorer/artifacts/experiments/e23-l05-huxian/l1wired/l1-proddesign-ch9.yaml",
    "template": "experiments/e23-l05-huxian/l1wired/l1-proddesign-ch{N}.yaml"
   },
-  "a294": {
-   "id": "a294",
+  "a295": {
+   "id": "a295",
    "path": "experiments/e23-l05-huxian/l1wired/l1-script-ch10.yaml",
    "dir": false,
    "label": "Chapter 10 reader script (split from the screenplay)",
@@ -11154,8 +11237,8 @@
    "url": "explorer/artifacts/experiments/e23-l05-huxian/l1wired/l1-script-ch10.yaml",
    "template": "experiments/e23-l05-huxian/l1wired/l1-script-ch{N}.yaml"
   },
-  "a295": {
-   "id": "a295",
+  "a296": {
+   "id": "a296",
    "path": "experiments/e23-l05-huxian/l1wired/l1-proddesign-ch10.yaml",
    "dir": false,
    "label": "Chapter 10 production-design sidecar (split from the screenplay)",
@@ -11168,8 +11251,8 @@
    "url": "explorer/artifacts/experiments/e23-l05-huxian/l1wired/l1-proddesign-ch10.yaml",
    "template": "experiments/e23-l05-huxian/l1wired/l1-proddesign-ch{N}.yaml"
   },
-  "a296": {
-   "id": "a296",
+  "a297": {
+   "id": "a297",
    "path": "experiments/e23-l05-huxian/l1wired/l2-prompt-ch1.txt",
    "dir": false,
    "label": "Chapter 1 shooting-script brief",
@@ -11182,8 +11265,8 @@
    "url": "explorer/artifacts/experiments/e23-l05-huxian/l1wired/l2-prompt-ch1.txt",
    "template": "experiments/e23-l05-huxian/l1wired/l2-prompt-ch{N}.txt"
   },
-  "a297": {
-   "id": "a297",
+  "a298": {
+   "id": "a298",
    "path": "experiments/e23-l05-huxian/l1wired/l2-prompt-ch2.txt",
    "dir": false,
    "label": "Chapter 2 shooting-script brief",
@@ -11196,8 +11279,8 @@
    "url": "explorer/artifacts/experiments/e23-l05-huxian/l1wired/l2-prompt-ch2.txt",
    "template": "experiments/e23-l05-huxian/l1wired/l2-prompt-ch{N}.txt"
   },
-  "a298": {
-   "id": "a298",
+  "a299": {
+   "id": "a299",
    "path": "experiments/e23-l05-huxian/l1wired/l2-prompt-ch3.txt",
    "dir": false,
    "label": "Chapter 3 shooting-script brief",
@@ -11210,8 +11293,8 @@
    "url": "explorer/artifacts/experiments/e23-l05-huxian/l1wired/l2-prompt-ch3.txt",
    "template": "experiments/e23-l05-huxian/l1wired/l2-prompt-ch{N}.txt"
   },
-  "a299": {
-   "id": "a299",
+  "a300": {
+   "id": "a300",
    "path": "experiments/e23-l05-huxian/l1wired/l2-prompt-ch4.txt",
    "dir": false,
    "label": "Chapter 4 shooting-script brief",
@@ -11224,8 +11307,8 @@
    "url": "explorer/artifacts/experiments/e23-l05-huxian/l1wired/l2-prompt-ch4.txt",
    "template": "experiments/e23-l05-huxian/l1wired/l2-prompt-ch{N}.txt"
   },
-  "a300": {
-   "id": "a300",
+  "a301": {
+   "id": "a301",
    "path": "experiments/e23-l05-huxian/l1wired/l2-prompt-ch5.txt",
    "dir": false,
    "label": "Chapter 5 shooting-script brief",
@@ -11238,8 +11321,8 @@
    "url": "explorer/artifacts/experiments/e23-l05-huxian/l1wired/l2-prompt-ch5.txt",
    "template": "experiments/e23-l05-huxian/l1wired/l2-prompt-ch{N}.txt"
   },
-  "a301": {
-   "id": "a301",
+  "a302": {
+   "id": "a302",
    "path": "experiments/e23-l05-huxian/l1wired/l2-prompt-ch6.txt",
    "dir": false,
    "label": "Chapter 6 shooting-script brief",
@@ -11252,8 +11335,8 @@
    "url": "explorer/artifacts/experiments/e23-l05-huxian/l1wired/l2-prompt-ch6.txt",
    "template": "experiments/e23-l05-huxian/l1wired/l2-prompt-ch{N}.txt"
   },
-  "a302": {
-   "id": "a302",
+  "a303": {
+   "id": "a303",
    "path": "experiments/e23-l05-huxian/l1wired/l2-prompt-ch7.txt",
    "dir": false,
    "label": "Chapter 7 shooting-script brief",
@@ -11266,8 +11349,8 @@
    "url": "explorer/artifacts/experiments/e23-l05-huxian/l1wired/l2-prompt-ch7.txt",
    "template": "experiments/e23-l05-huxian/l1wired/l2-prompt-ch{N}.txt"
   },
-  "a303": {
-   "id": "a303",
+  "a304": {
+   "id": "a304",
    "path": "experiments/e23-l05-huxian/l1wired/l2-prompt-ch8.txt",
    "dir": false,
    "label": "Chapter 8 shooting-script brief",
@@ -11280,8 +11363,8 @@
    "url": "explorer/artifacts/experiments/e23-l05-huxian/l1wired/l2-prompt-ch8.txt",
    "template": "experiments/e23-l05-huxian/l1wired/l2-prompt-ch{N}.txt"
   },
-  "a304": {
-   "id": "a304",
+  "a305": {
+   "id": "a305",
    "path": "experiments/e23-l05-huxian/l1wired/l2-prompt-ch9.txt",
    "dir": false,
    "label": "Chapter 9 shooting-script brief",
@@ -11294,8 +11377,8 @@
    "url": "explorer/artifacts/experiments/e23-l05-huxian/l1wired/l2-prompt-ch9.txt",
    "template": "experiments/e23-l05-huxian/l1wired/l2-prompt-ch{N}.txt"
   },
-  "a305": {
-   "id": "a305",
+  "a306": {
+   "id": "a306",
    "path": "experiments/e23-l05-huxian/l1wired/l2-prompt-ch10.txt",
    "dir": false,
    "label": "Chapter 10 shooting-script brief",
@@ -11308,8 +11391,8 @@
    "url": "explorer/artifacts/experiments/e23-l05-huxian/l1wired/l2-prompt-ch10.txt",
    "template": "experiments/e23-l05-huxian/l1wired/l2-prompt-ch{N}.txt"
   },
-  "a306": {
-   "id": "a306",
+  "a307": {
+   "id": "a307",
    "path": "experiments/e23-l05-huxian/l1wired/l2-output-ch1.yaml",
    "dir": false,
    "label": "Chapter 1 shooting script",
@@ -11322,8 +11405,8 @@
    "url": "explorer/artifacts/experiments/e23-l05-huxian/l1wired/l2-output-ch1.yaml",
    "template": "experiments/e23-l05-huxian/l1wired/l2-output-ch{N}.yaml"
   },
-  "a307": {
-   "id": "a307",
+  "a308": {
+   "id": "a308",
    "path": "experiments/e23-l05-huxian/l1wired/l2-output-ch2.yaml",
    "dir": false,
    "label": "Chapter 2 shooting script",
@@ -11336,8 +11419,8 @@
    "url": "explorer/artifacts/experiments/e23-l05-huxian/l1wired/l2-output-ch2.yaml",
    "template": "experiments/e23-l05-huxian/l1wired/l2-output-ch{N}.yaml"
   },
-  "a308": {
-   "id": "a308",
+  "a309": {
+   "id": "a309",
    "path": "experiments/e23-l05-huxian/l1wired/l2-output-ch3.yaml",
    "dir": false,
    "label": "Chapter 3 shooting script",
@@ -11350,8 +11433,8 @@
    "url": "explorer/artifacts/experiments/e23-l05-huxian/l1wired/l2-output-ch3.yaml",
    "template": "experiments/e23-l05-huxian/l1wired/l2-output-ch{N}.yaml"
   },
-  "a309": {
-   "id": "a309",
+  "a310": {
+   "id": "a310",
    "path": "experiments/e23-l05-huxian/l1wired/l2-output-ch4.yaml",
    "dir": false,
    "label": "Chapter 4 shooting script",
@@ -11364,8 +11447,8 @@
    "url": "explorer/artifacts/experiments/e23-l05-huxian/l1wired/l2-output-ch4.yaml",
    "template": "experiments/e23-l05-huxian/l1wired/l2-output-ch{N}.yaml"
   },
-  "a310": {
-   "id": "a310",
+  "a311": {
+   "id": "a311",
    "path": "experiments/e23-l05-huxian/l1wired/l2-output-ch5.yaml",
    "dir": false,
    "label": "Chapter 5 shooting script",
@@ -11378,8 +11461,8 @@
    "url": "explorer/artifacts/experiments/e23-l05-huxian/l1wired/l2-output-ch5.yaml",
    "template": "experiments/e23-l05-huxian/l1wired/l2-output-ch{N}.yaml"
   },
-  "a311": {
-   "id": "a311",
+  "a312": {
+   "id": "a312",
    "path": "experiments/e23-l05-huxian/l1wired/l2-output-ch6.yaml",
    "dir": false,
    "label": "Chapter 6 shooting script",
@@ -11392,8 +11475,8 @@
    "url": "explorer/artifacts/experiments/e23-l05-huxian/l1wired/l2-output-ch6.yaml",
    "template": "experiments/e23-l05-huxian/l1wired/l2-output-ch{N}.yaml"
   },
-  "a312": {
-   "id": "a312",
+  "a313": {
+   "id": "a313",
    "path": "experiments/e23-l05-huxian/l1wired/l2-output-ch7.yaml",
    "dir": false,
    "label": "Chapter 7 shooting script",
@@ -11406,8 +11489,8 @@
    "url": "explorer/artifacts/experiments/e23-l05-huxian/l1wired/l2-output-ch7.yaml",
    "template": "experiments/e23-l05-huxian/l1wired/l2-output-ch{N}.yaml"
   },
-  "a313": {
-   "id": "a313",
+  "a314": {
+   "id": "a314",
    "path": "experiments/e23-l05-huxian/l1wired/l2-output-ch8.yaml",
    "dir": false,
    "label": "Chapter 8 shooting script",
@@ -11420,8 +11503,8 @@
    "url": "explorer/artifacts/experiments/e23-l05-huxian/l1wired/l2-output-ch8.yaml",
    "template": "experiments/e23-l05-huxian/l1wired/l2-output-ch{N}.yaml"
   },
-  "a314": {
-   "id": "a314",
+  "a315": {
+   "id": "a315",
    "path": "experiments/e23-l05-huxian/l1wired/l2-output-ch9.yaml",
    "dir": false,
    "label": "Chapter 9 shooting script",
@@ -11434,8 +11517,8 @@
    "url": "explorer/artifacts/experiments/e23-l05-huxian/l1wired/l2-output-ch9.yaml",
    "template": "experiments/e23-l05-huxian/l1wired/l2-output-ch{N}.yaml"
   },
-  "a315": {
-   "id": "a315",
+  "a316": {
+   "id": "a316",
    "path": "experiments/e23-l05-huxian/l1wired/l2-output-ch10.yaml",
    "dir": false,
    "label": "Chapter 10 shooting script",
@@ -11448,8 +11531,8 @@
    "url": "explorer/artifacts/experiments/e23-l05-huxian/l1wired/l2-output-ch10.yaml",
    "template": "experiments/e23-l05-huxian/l1wired/l2-output-ch{N}.yaml"
   },
-  "a316": {
-   "id": "a316",
+  "a317": {
+   "id": "a317",
    "path": "experiments/e23-l05-huxian/l1wired/l2-audit-ch7.md",
    "dir": false,
    "label": "Shooting-script audit — chapter 7",
@@ -11462,8 +11545,8 @@
    "url": "explorer/artifacts/experiments/e23-l05-huxian/l1wired/l2-audit-ch7.md",
    "template": "experiments/e23-l05-huxian/l1wired/l2-audit-ch7.md"
   },
-  "a317": {
-   "id": "a317",
+  "a318": {
+   "id": "a318",
    "path": "experiments/e23-l05-huxian/l1wired/l2-audit-ch8v2.md",
    "dir": false,
    "label": "Shooting-script audit — chapter 8 (second pass)",
@@ -11476,8 +11559,8 @@
    "url": "explorer/artifacts/experiments/e23-l05-huxian/l1wired/l2-audit-ch8v2.md",
    "template": "experiments/e23-l05-huxian/l1wired/l2-audit-ch8v2.md"
   },
-  "a318": {
-   "id": "a318",
+  "a319": {
+   "id": "a319",
    "path": "experiments/e23-l05-huxian/l1wired/l2-audit.md",
    "dir": false,
    "label": "Shooting-script audit — chapter 8, first pass (superseded)",
@@ -11490,8 +11573,8 @@
    "url": "explorer/artifacts/experiments/e23-l05-huxian/l1wired/l2-audit.md",
    "template": "experiments/e23-l05-huxian/l1wired/l2-audit.md"
   },
-  "a319": {
-   "id": "a319",
+  "a320": {
+   "id": "a320",
    "path": "experiments/e23-l05-huxian/l1wired/l2-audit-ch9.md",
    "dir": false,
    "label": "Shooting-script audit — chapter 9",
@@ -11504,8 +11587,8 @@
    "url": "explorer/artifacts/experiments/e23-l05-huxian/l1wired/l2-audit-ch9.md",
    "template": "experiments/e23-l05-huxian/l1wired/l2-audit-ch9.md"
   },
-  "a320": {
-   "id": "a320",
+  "a321": {
+   "id": "a321",
    "path": "experiments/e23-l05-huxian/l1wired/l2-audit-ch10.md",
    "dir": false,
    "label": "Shooting-script audit — chapter 10",
@@ -11518,8 +11601,8 @@
    "url": "explorer/artifacts/experiments/e23-l05-huxian/l1wired/l2-audit-ch10.md",
    "template": "experiments/e23-l05-huxian/l1wired/l2-audit-ch10.md"
   },
-  "a321": {
-   "id": "a321",
+  "a322": {
+   "id": "a322",
    "path": "experiments/e23-l05-huxian/l1wired/l3-prompt-ch1.txt",
    "dir": false,
    "label": "Chapter 1 shot-definition brief",
@@ -11532,8 +11615,8 @@
    "url": "explorer/artifacts/experiments/e23-l05-huxian/l1wired/l3-prompt-ch1.txt",
    "template": "experiments/e23-l05-huxian/l1wired/l3-prompt-ch{N}.txt"
   },
-  "a322": {
-   "id": "a322",
+  "a323": {
+   "id": "a323",
    "path": "experiments/e23-l05-huxian/l1wired/l3-prompt-ch2.txt",
    "dir": false,
    "label": "Chapter 2 shot-definition brief",
@@ -11546,8 +11629,8 @@
    "url": "explorer/artifacts/experiments/e23-l05-huxian/l1wired/l3-prompt-ch2.txt",
    "template": "experiments/e23-l05-huxian/l1wired/l3-prompt-ch{N}.txt"
   },
-  "a323": {
-   "id": "a323",
+  "a324": {
+   "id": "a324",
    "path": "experiments/e23-l05-huxian/l1wired/l3-prompt-ch3.txt",
    "dir": false,
    "label": "Chapter 3 shot-definition brief",
@@ -11560,8 +11643,8 @@
    "url": "explorer/artifacts/experiments/e23-l05-huxian/l1wired/l3-prompt-ch3.txt",
    "template": "experiments/e23-l05-huxian/l1wired/l3-prompt-ch{N}.txt"
   },
-  "a324": {
-   "id": "a324",
+  "a325": {
+   "id": "a325",
    "path": "experiments/e23-l05-huxian/l1wired/l3-prompt-ch4.txt",
    "dir": false,
    "label": "Chapter 4 shot-definition brief",
@@ -11574,8 +11657,8 @@
    "url": "explorer/artifacts/experiments/e23-l05-huxian/l1wired/l3-prompt-ch4.txt",
    "template": "experiments/e23-l05-huxian/l1wired/l3-prompt-ch{N}.txt"
   },
-  "a325": {
-   "id": "a325",
+  "a326": {
+   "id": "a326",
    "path": "experiments/e23-l05-huxian/l1wired/l3-prompt-ch5.txt",
    "dir": false,
    "label": "Chapter 5 shot-definition brief",
@@ -11588,8 +11671,8 @@
    "url": "explorer/artifacts/experiments/e23-l05-huxian/l1wired/l3-prompt-ch5.txt",
    "template": "experiments/e23-l05-huxian/l1wired/l3-prompt-ch{N}.txt"
   },
-  "a326": {
-   "id": "a326",
+  "a327": {
+   "id": "a327",
    "path": "experiments/e23-l05-huxian/l1wired/l3-prompt-ch6.txt",
    "dir": false,
    "label": "Chapter 6 shot-definition brief",
@@ -11602,8 +11685,8 @@
    "url": "explorer/artifacts/experiments/e23-l05-huxian/l1wired/l3-prompt-ch6.txt",
    "template": "experiments/e23-l05-huxian/l1wired/l3-prompt-ch{N}.txt"
   },
-  "a327": {
-   "id": "a327",
+  "a328": {
+   "id": "a328",
    "path": "experiments/e23-l05-huxian/l1wired/l3-prompt-ch7.txt",
    "dir": false,
    "label": "Chapter 7 shot-definition brief",
@@ -11616,8 +11699,8 @@
    "url": "explorer/artifacts/experiments/e23-l05-huxian/l1wired/l3-prompt-ch7.txt",
    "template": "experiments/e23-l05-huxian/l1wired/l3-prompt-ch{N}.txt"
   },
-  "a328": {
-   "id": "a328",
+  "a329": {
+   "id": "a329",
    "path": "experiments/e23-l05-huxian/l1wired/l3-prompt-ch8.txt",
    "dir": false,
    "label": "Chapter 8 shot-definition brief",
@@ -11630,8 +11713,8 @@
    "url": "explorer/artifacts/experiments/e23-l05-huxian/l1wired/l3-prompt-ch8.txt",
    "template": "experiments/e23-l05-huxian/l1wired/l3-prompt-ch{N}.txt"
   },
-  "a329": {
-   "id": "a329",
+  "a330": {
+   "id": "a330",
    "path": "experiments/e23-l05-huxian/l1wired/l3-prompt-ch9.txt",
    "dir": false,
    "label": "Chapter 9 shot-definition brief",
@@ -11644,8 +11727,8 @@
    "url": "explorer/artifacts/experiments/e23-l05-huxian/l1wired/l3-prompt-ch9.txt",
    "template": "experiments/e23-l05-huxian/l1wired/l3-prompt-ch{N}.txt"
   },
-  "a330": {
-   "id": "a330",
+  "a331": {
+   "id": "a331",
    "path": "experiments/e23-l05-huxian/l1wired/l3-prompt-ch10.txt",
    "dir": false,
    "label": "Chapter 10 shot-definition brief",
@@ -11658,8 +11741,8 @@
    "url": "explorer/artifacts/experiments/e23-l05-huxian/l1wired/l3-prompt-ch10.txt",
    "template": "experiments/e23-l05-huxian/l1wired/l3-prompt-ch{N}.txt"
   },
-  "a331": {
-   "id": "a331",
+  "a332": {
+   "id": "a332",
    "path": "experiments/e23-l05-huxian/l1wired/l3-output-ch1.ndjson",
    "dir": false,
    "label": "Chapter 1 shot definitions",
@@ -11672,8 +11755,8 @@
    "url": "explorer/artifacts/experiments/e23-l05-huxian/l1wired/l3-output-ch1.ndjson",
    "template": "experiments/e23-l05-huxian/l1wired/l3-output-ch{N}.ndjson"
   },
-  "a332": {
-   "id": "a332",
+  "a333": {
+   "id": "a333",
    "path": "experiments/e23-l05-huxian/l1wired/l3-output-ch2.ndjson",
    "dir": false,
    "label": "Chapter 2 shot definitions",
@@ -11686,8 +11769,8 @@
    "url": "explorer/artifacts/experiments/e23-l05-huxian/l1wired/l3-output-ch2.ndjson",
    "template": "experiments/e23-l05-huxian/l1wired/l3-output-ch{N}.ndjson"
   },
-  "a333": {
-   "id": "a333",
+  "a334": {
+   "id": "a334",
    "path": "experiments/e23-l05-huxian/l1wired/l3-output-ch3.ndjson",
    "dir": false,
    "label": "Chapter 3 shot definitions",
@@ -11700,8 +11783,8 @@
    "url": "explorer/artifacts/experiments/e23-l05-huxian/l1wired/l3-output-ch3.ndjson",
    "template": "experiments/e23-l05-huxian/l1wired/l3-output-ch{N}.ndjson"
   },
-  "a334": {
-   "id": "a334",
+  "a335": {
+   "id": "a335",
    "path": "experiments/e23-l05-huxian/l1wired/l3-output-ch4.ndjson",
    "dir": false,
    "label": "Chapter 4 shot definitions",
@@ -11714,8 +11797,8 @@
    "url": "explorer/artifacts/experiments/e23-l05-huxian/l1wired/l3-output-ch4.ndjson",
    "template": "experiments/e23-l05-huxian/l1wired/l3-output-ch{N}.ndjson"
   },
-  "a335": {
-   "id": "a335",
+  "a336": {
+   "id": "a336",
    "path": "experiments/e23-l05-huxian/l1wired/l3-output-ch5.ndjson",
    "dir": false,
    "label": "Chapter 5 shot definitions",
@@ -11728,8 +11811,8 @@
    "url": "explorer/artifacts/experiments/e23-l05-huxian/l1wired/l3-output-ch5.ndjson",
    "template": "experiments/e23-l05-huxian/l1wired/l3-output-ch{N}.ndjson"
   },
-  "a336": {
-   "id": "a336",
+  "a337": {
+   "id": "a337",
    "path": "experiments/e23-l05-huxian/l1wired/l3-output-ch6.ndjson",
    "dir": false,
    "label": "Chapter 6 shot definitions",
@@ -11742,8 +11825,8 @@
    "url": "explorer/artifacts/experiments/e23-l05-huxian/l1wired/l3-output-ch6.ndjson",
    "template": "experiments/e23-l05-huxian/l1wired/l3-output-ch{N}.ndjson"
   },
-  "a337": {
-   "id": "a337",
+  "a338": {
+   "id": "a338",
    "path": "experiments/e23-l05-huxian/l1wired/l3-output-ch7.ndjson",
    "dir": false,
    "label": "Chapter 7 shot definitions",
@@ -11756,8 +11839,8 @@
    "url": "explorer/artifacts/experiments/e23-l05-huxian/l1wired/l3-output-ch7.ndjson",
    "template": "experiments/e23-l05-huxian/l1wired/l3-output-ch{N}.ndjson"
   },
-  "a338": {
-   "id": "a338",
+  "a339": {
+   "id": "a339",
    "path": "experiments/e23-l05-huxian/l1wired/l3-output-ch8.ndjson",
    "dir": false,
    "label": "Chapter 8 shot definitions",
@@ -11770,8 +11853,8 @@
    "url": "explorer/artifacts/experiments/e23-l05-huxian/l1wired/l3-output-ch8.ndjson",
    "template": "experiments/e23-l05-huxian/l1wired/l3-output-ch{N}.ndjson"
   },
-  "a339": {
-   "id": "a339",
+  "a340": {
+   "id": "a340",
    "path": "experiments/e23-l05-huxian/l1wired/l3-output-ch9.ndjson",
    "dir": false,
    "label": "Chapter 9 shot definitions",
@@ -11784,8 +11867,8 @@
    "url": "explorer/artifacts/experiments/e23-l05-huxian/l1wired/l3-output-ch9.ndjson",
    "template": "experiments/e23-l05-huxian/l1wired/l3-output-ch{N}.ndjson"
   },
-  "a340": {
-   "id": "a340",
+  "a341": {
+   "id": "a341",
    "path": "experiments/e23-l05-huxian/l1wired/l3-output-ch10.ndjson",
    "dir": false,
    "label": "Chapter 10 shot definitions",
@@ -11798,8 +11881,8 @@
    "url": "explorer/artifacts/experiments/e23-l05-huxian/l1wired/l3-output-ch10.ndjson",
    "template": "experiments/e23-l05-huxian/l1wired/l3-output-ch{N}.ndjson"
   },
-  "a341": {
-   "id": "a341",
+  "a342": {
+   "id": "a342",
    "path": "experiments/e23-l05-huxian/l1wired/l3-audit-ch1-6.md",
    "dir": false,
    "label": "Shot-definition audit — chapters 1–6",
@@ -11812,8 +11895,8 @@
    "url": "explorer/artifacts/experiments/e23-l05-huxian/l1wired/l3-audit-ch1-6.md",
    "template": "experiments/e23-l05-huxian/l1wired/l3-audit-ch1-6.md"
   },
-  "a342": {
-   "id": "a342",
+  "a343": {
+   "id": "a343",
    "path": "experiments/e23-l05-huxian/l1wired/l3-audit-ch7-ch9.md",
    "dir": false,
    "label": "Shot-definition audit — chapters 7 and 9",
@@ -11826,8 +11909,8 @@
    "url": "explorer/artifacts/experiments/e23-l05-huxian/l1wired/l3-audit-ch7-ch9.md",
    "template": "experiments/e23-l05-huxian/l1wired/l3-audit-ch7-ch9.md"
   },
-  "a343": {
-   "id": "a343",
+  "a344": {
+   "id": "a344",
    "path": "experiments/e23-l05-huxian/l1wired/l3-audit-ch8-ch10.md",
    "dir": false,
    "label": "Shot-definition audit — chapters 8 and 10",
@@ -11840,8 +11923,8 @@
    "url": "explorer/artifacts/experiments/e23-l05-huxian/l1wired/l3-audit-ch8-ch10.md",
    "template": "experiments/e23-l05-huxian/l1wired/l3-audit-ch8-ch10.md"
   },
-  "a344": {
-   "id": "a344",
+  "a345": {
+   "id": "a345",
    "path": "experiments/e23-l05-huxian/l1wired/seam-ch2.json",
    "dir": false,
    "label": "Hand-off into chapter 2",
@@ -11854,8 +11937,8 @@
    "url": "explorer/artifacts/experiments/e23-l05-huxian/l1wired/seam-ch2.json",
    "template": "experiments/e23-l05-huxian/l1wired/seam-ch{N}.json"
   },
-  "a345": {
-   "id": "a345",
+  "a346": {
+   "id": "a346",
    "path": "experiments/e23-l05-huxian/l1wired/seam-ch3.json",
    "dir": false,
    "label": "Hand-off into chapter 3",
@@ -11868,8 +11951,8 @@
    "url": "explorer/artifacts/experiments/e23-l05-huxian/l1wired/seam-ch3.json",
    "template": "experiments/e23-l05-huxian/l1wired/seam-ch{N}.json"
   },
-  "a346": {
-   "id": "a346",
+  "a347": {
+   "id": "a347",
    "path": "experiments/e23-l05-huxian/l1wired/seam-ch4.json",
    "dir": false,
    "label": "Hand-off into chapter 4",
@@ -11882,8 +11965,8 @@
    "url": "explorer/artifacts/experiments/e23-l05-huxian/l1wired/seam-ch4.json",
    "template": "experiments/e23-l05-huxian/l1wired/seam-ch{N}.json"
   },
-  "a347": {
-   "id": "a347",
+  "a348": {
+   "id": "a348",
    "path": "experiments/e23-l05-huxian/l1wired/seam-ch5.json",
    "dir": false,
    "label": "Hand-off into chapter 5",
@@ -11896,8 +11979,8 @@
    "url": "explorer/artifacts/experiments/e23-l05-huxian/l1wired/seam-ch5.json",
    "template": "experiments/e23-l05-huxian/l1wired/seam-ch{N}.json"
   },
-  "a348": {
-   "id": "a348",
+  "a349": {
+   "id": "a349",
    "path": "experiments/e23-l05-huxian/l1wired/seam-ch6.json",
    "dir": false,
    "label": "Hand-off into chapter 6",
@@ -11910,8 +11993,8 @@
    "url": "explorer/artifacts/experiments/e23-l05-huxian/l1wired/seam-ch6.json",
    "template": "experiments/e23-l05-huxian/l1wired/seam-ch{N}.json"
   },
-  "a349": {
-   "id": "a349",
+  "a350": {
+   "id": "a350",
    "path": "experiments/e23-l05-huxian/l1wired/seam-ch9.json",
    "dir": false,
    "label": "Hand-off into chapter 9",
@@ -11924,8 +12007,8 @@
    "url": "explorer/artifacts/experiments/e23-l05-huxian/l1wired/seam-ch9.json",
    "template": "experiments/e23-l05-huxian/l1wired/seam-ch{N}.json"
   },
-  "a350": {
-   "id": "a350",
+  "a351": {
+   "id": "a351",
    "path": "experiments/e23-l05-huxian/l1wired/slug-table.json",
    "dir": false,
    "label": "Location-key table",
@@ -11938,8 +12021,8 @@
    "url": "explorer/artifacts/experiments/e23-l05-huxian/l1wired/slug-table.json",
    "template": "experiments/e23-l05-huxian/l1wired/slug-table.json"
   },
-  "a351": {
-   "id": "a351",
+  "a352": {
+   "id": "a352",
    "path": "experiments/e23-l05-huxian/l1wired/slug-aliases.json",
    "dir": false,
    "label": "Location-key aliases",
@@ -11952,8 +12035,8 @@
    "url": "explorer/artifacts/experiments/e23-l05-huxian/l1wired/slug-aliases.json",
    "template": "experiments/e23-l05-huxian/l1wired/slug-aliases.json"
   },
-  "a352": {
-   "id": "a352",
+  "a353": {
+   "id": "a353",
    "path": "experiments/e23-l05-huxian/l1wired/seam-package/combined-l3.ndjson",
    "dir": false,
    "label": "Combined shot definitions (all chapters)",
@@ -11966,8 +12049,8 @@
    "url": "explorer/artifacts/experiments/e23-l05-huxian/l1wired/seam-package/combined-l3.ndjson",
    "template": "experiments/e23-l05-huxian/l1wired/seam-package/combined-l3.ndjson"
   },
-  "a353": {
-   "id": "a353",
+  "a354": {
+   "id": "a354",
    "path": "experiments/e23-l05-huxian/l1wired/seam-package/roster.txt",
    "dir": false,
    "label": "Cast roster",
@@ -11980,8 +12063,8 @@
    "url": "explorer/artifacts/experiments/e23-l05-huxian/l1wired/seam-package/roster.txt",
    "template": "experiments/e23-l05-huxian/l1wired/seam-package/roster.txt"
   },
-  "a354": {
-   "id": "a354",
+  "a355": {
+   "id": "a355",
    "path": "experiments/e23-l05-huxian/l1wired/seam-package/seam-chains.json",
    "dir": false,
    "label": "Hand-off chains",
@@ -11994,8 +12077,8 @@
    "url": "explorer/artifacts/experiments/e23-l05-huxian/l1wired/seam-package/seam-chains.json",
    "template": "experiments/e23-l05-huxian/l1wired/seam-package/seam-chains.json"
   },
-  "a355": {
-   "id": "a355",
+  "a356": {
+   "id": "a356",
    "path": "experiments/e23-l05-huxian/l1wired/seam-package/manifest.json",
    "dir": false,
    "label": "Package manifest",
@@ -12008,8 +12091,8 @@
    "url": "explorer/artifacts/experiments/e23-l05-huxian/l1wired/seam-package/manifest.json",
    "template": "experiments/e23-l05-huxian/l1wired/seam-package/manifest.json"
   },
-  "a356": {
-   "id": "a356",
+  "a357": {
+   "id": "a357",
    "path": "experiments/e23-l05-huxian/l1wired/seam-package/golden-positive.ndjson",
    "dir": false,
    "label": "Sample scene the next stage must accept",
@@ -12022,8 +12105,8 @@
    "url": "explorer/artifacts/experiments/e23-l05-huxian/l1wired/seam-package/golden-positive.ndjson",
    "template": "experiments/e23-l05-huxian/l1wired/seam-package/golden-positive.ndjson"
   },
-  "a357": {
-   "id": "a357",
+  "a358": {
+   "id": "a358",
    "path": "experiments/e23-l05-huxian/l1wired/seam-package/golden-negative.ndjson",
    "dir": false,
    "label": "Sample scene the next stage must reject",
@@ -12036,8 +12119,8 @@
    "url": "explorer/artifacts/experiments/e23-l05-huxian/l1wired/seam-package/golden-negative.ndjson",
    "template": "experiments/e23-l05-huxian/l1wired/seam-package/golden-negative.ndjson"
   },
-  "a358": {
-   "id": "a358",
+  "a359": {
+   "id": "a359",
    "path": "experiments/e23-l05-huxian/l1wired/seam-package/",
    "dir": true,
    "label": "Hand-off package folder",
@@ -12047,42 +12130,42 @@
    "meta": "The book-level contract handed to the next stage.",
    "listing": [
     {
-     "id": "a352",
+     "id": "a353",
      "label": "Combined shot definitions (all chapters)",
      "path": "experiments/e23-l05-huxian/l1wired/seam-package/combined-l3.ndjson",
      "bytes": 938263,
      "format": "ndjson"
     },
     {
-     "id": "a353",
+     "id": "a354",
      "label": "Cast roster",
      "path": "experiments/e23-l05-huxian/l1wired/seam-package/roster.txt",
      "bytes": 1409,
      "format": "txt"
     },
     {
-     "id": "a354",
+     "id": "a355",
      "label": "Hand-off chains",
      "path": "experiments/e23-l05-huxian/l1wired/seam-package/seam-chains.json",
      "bytes": 5563,
      "format": "json"
     },
     {
-     "id": "a355",
+     "id": "a356",
      "label": "Package manifest",
      "path": "experiments/e23-l05-huxian/l1wired/seam-package/manifest.json",
      "bytes": 1546,
      "format": "json"
     },
     {
-     "id": "a356",
+     "id": "a357",
      "label": "Sample scene the next stage must accept",
      "path": "experiments/e23-l05-huxian/l1wired/seam-package/golden-positive.ndjson",
      "bytes": 1805,
      "format": "ndjson"
     },
     {
-     "id": "a357",
+     "id": "a358",
      "label": "Sample scene the next stage must reject",
      "path": "experiments/e23-l05-huxian/l1wired/seam-package/golden-negative.ndjson",
      "bytes": 337,
@@ -12148,6 +12231,6 @@
    "links": 801,
    "withLocalCopy": 30
   },
-  "edges": 22
+  "edges": 23
  }
 }

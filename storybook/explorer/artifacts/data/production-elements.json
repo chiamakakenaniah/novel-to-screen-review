@@ -1,0 +1,675 @@
+{
+ "v": 1,
+ "generated": "2026-12-05T13:28:58Z",
+ "book": "我以狐仙镇百鬼 (e23, ch1-10)",
+ "kindEnum": [
+  "prop",
+  "costume",
+  "set",
+  "vehicle",
+  "animal",
+  "makeup"
+ ],
+ "kindEnumVersion": 1,
+ "elements": [
+  {
+   "eid": "p-九山村",
+   "kind": "set",
+   "name": "九山村",
+   "aliases": [],
+   "owners": [],
+   "tier": "standard",
+   "attrs": {
+    "fx": false,
+    "creature": false,
+    "consumable": false,
+    "graphics": false
+   },
+   "slugRefs": [
+    "九山村"
+   ],
+   "boardGroup": null,
+   "chapterSpan": [
+    1,
+    10
+   ],
+   "states": [],
+   "notes": "",
+   "provenance": {
+    "census": "experiments/e23-l05-huxian/l06/census-ch1-10.json",
+    "verdictStatus": "SUPPORTING",
+    "ledgerState": false,
+    "l3KeySurfaces": []
+   }
+  },
+  {
+   "eid": "p-吴家宅院",
+   "kind": "set",
+   "name": "吴家宅院",
+   "aliases": [],
+   "owners": [],
+   "tier": "standard",
+   "attrs": {
+    "fx": false,
+    "creature": false,
+    "consumable": false,
+    "graphics": false
+   },
+   "slugRefs": [
+    "吴家宅院"
+   ],
+   "boardGroup": "环境·吴家宅院夜",
+   "chapterSpan": [
+    1,
+    10
+   ],
+   "states": [],
+   "notes": "",
+   "provenance": {
+    "census": "experiments/e23-l05-huxian/l06/census-ch1-10.json",
+    "verdictStatus": "SUPPORTING",
+    "ledgerState": false,
+    "l3KeySurfaces": []
+   }
+  },
+  {
+   "eid": "p-后山",
+   "kind": "set",
+   "name": "后山",
+   "aliases": [],
+   "owners": [],
+   "tier": "standard",
+   "attrs": {
+    "fx": false,
+    "creature": false,
+    "consumable": false,
+    "graphics": false
+   },
+   "slugRefs": [
+    "后山"
+   ],
+   "boardGroup": null,
+   "chapterSpan": [
+    1,
+    10
+   ],
+   "states": [],
+   "notes": "",
+   "provenance": {
+    "census": "experiments/e23-l05-huxian/l06/census-ch1-10.json",
+    "verdictStatus": "SUPPORTING",
+    "ledgerState": false,
+    "l3KeySurfaces": []
+   }
+  },
+  {
+   "eid": "p-三十里铺",
+   "kind": "set",
+   "name": "三十里铺",
+   "aliases": [],
+   "owners": [],
+   "tier": "standard",
+   "attrs": {
+    "fx": false,
+    "creature": false,
+    "consumable": false,
+    "graphics": false
+   },
+   "slugRefs": [
+    "三十里铺"
+   ],
+   "boardGroup": null,
+   "chapterSpan": [
+    6,
+    8
+   ],
+   "states": [],
+   "notes": "",
+   "provenance": {
+    "census": "experiments/e23-l05-huxian/l06/census-ch1-10.json",
+    "verdictStatus": "EPISODIC",
+    "ledgerState": false,
+    "l3KeySurfaces": []
+   }
+  },
+  {
+   "eid": "p-马老三家（含新坟）",
+   "kind": "set",
+   "name": "马老三家（含新坟）",
+   "aliases": [],
+   "owners": [],
+   "tier": "standard",
+   "attrs": {
+    "fx": false,
+    "creature": false,
+    "consumable": false,
+    "graphics": false
+   },
+   "slugRefs": [
+    "马老三家（含新坟）"
+   ],
+   "boardGroup": null,
+   "chapterSpan": [
+    4,
+    10
+   ],
+   "states": [],
+   "notes": "",
+   "provenance": {
+    "census": "experiments/e23-l05-huxian/l06/census-ch1-10.json",
+    "verdictStatus": "EPISODIC",
+    "ledgerState": false,
+    "l3KeySurfaces": []
+   }
+  },
+  {
+   "eid": "p-爷爷的大刀",
+   "kind": "prop",
+   "name": "爷爷的大刀",
+   "aliases": [
+    "卷刃大砍刀",
+    "大刀",
+    "大刀片",
+    "大砍刀",
+    "宽背大砍刀"
+   ],
+   "owners": [
+    "爷爷"
+   ],
+   "tier": "hero",
+   "attrs": {
+    "fx": false,
+    "creature": false,
+    "consumable": false,
+    "graphics": false
+   },
+   "slugRefs": [],
+   "boardGroup": "道具·刀与烟锅",
+   "chapterSpan": [
+    2,
+    10
+   ],
+   "states": [
+    {
+     "chapter": 2,
+     "anchor": "宽背大砍刀",
+     "to_state": "in-use",
+     "cause": "L3 台账在册"
+    },
+    {
+     "chapter": 5,
+     "anchor": "宽背大砍刀",
+     "to_state": "in-use",
+     "cause": "L3 台账在册"
+    },
+    {
+     "chapter": 6,
+     "anchor": "宽背大砍刀",
+     "to_state": "in-use",
+     "cause": "L3 台账在册"
+    },
+    {
+     "chapter": 8,
+     "anchor": "宽背大砍刀",
+     "to_state": "in-use",
+     "cause": "L3 台账在册"
+    },
+    {
+     "chapter": 9,
+     "anchor": "宽背大砍刀",
+     "to_state": "in-use",
+     "cause": "L3 台账在册"
+    },
+    {
+     "chapter": 7,
+     "anchor": "大砍刀",
+     "to_state": "in-use",
+     "cause": "L3 台账在册"
+    },
+    {
+     "chapter": 10,
+     "anchor": "卷刃大砍刀",
+     "to_state": "in-use",
+     "cause": "L3 台账在册"
+    },
+    {
+     "chapter": 9,
+     "anchor": "L0.5 ledger",
+     "to_state": "爷爷的杀生刃（杀过日本兵，妖魔皆惧）；头七夜劈尸鬼如劈石、刃口已卷，旋被尸鬼空手",
+     "cause": "story-ledger terminal state"
+    }
+   ],
+   "notes": "爷爷的杀生刃（杀过日本兵，妖魔皆惧）；头七夜劈尸鬼如劈石、刃口已卷，旋被尸鬼空手夺走，此后下落未叙。",
+   "provenance": {
+    "census": "experiments/e23-l05-huxian/l06/census-ch1-10.json",
+    "verdictStatus": "SUPPORTING",
+    "ledgerState": true,
+    "l3KeySurfaces": [
+     "宽背大砍刀",
+     "大砍刀",
+     "卷刃大砍刀"
+    ]
+   }
+  },
+  {
+   "eid": "p-吴劫的寿衣",
+   "kind": "prop",
+   "name": "吴劫的寿衣",
+   "aliases": [
+    "寿衣",
+    "小孩寿衣",
+    "道具_寿衣"
+   ],
+   "owners": [
+    "吴劫"
+   ],
+   "tier": "hero",
+   "attrs": {
+    "fx": false,
+    "creature": false,
+    "consumable": false,
+    "graphics": false
+   },
+   "slugRefs": [],
+   "boardGroup": "道具·寿衣红布",
+   "chapterSpan": [
+    7,
+    9
+   ],
+   "states": [
+    {
+     "chapter": 9,
+     "anchor": "L0.5 ledger",
+     "to_state": "爸爸专程赴寿衣店为吴劫订做；保命之物——尸鬼凭活人生气索敌，寿衣能蔽生气令邪祟无",
+     "cause": "story-ledger terminal state"
+    }
+   ],
+   "notes": "爸爸专程赴寿衣店为吴劫订做；保命之物——尸鬼凭活人生气索敌，寿衣能蔽生气令邪祟无感。现已被母亲给吴劫穿上。",
+   "provenance": {
+    "census": "experiments/e23-l05-huxian/l06/census-ch1-10.json",
+    "verdictStatus": "SUPPORTING",
+    "ledgerState": true,
+    "l3KeySurfaces": [
+     "道具_寿衣"
+    ]
+   }
+  },
+  {
+   "eid": "p-刘婆子的大烟锅子",
+   "kind": "prop",
+   "name": "刘婆子的大烟锅子",
+   "aliases": [
+    "大烟袋",
+    "大烟锅子",
+    "烟袋锅子",
+    "烟锅子",
+    "道具_大烟锅",
+    "道具_大烟锅子"
+   ],
+   "owners": [
+    "刘婆子"
+   ],
+   "tier": "hero",
+   "attrs": {
+    "fx": false,
+    "creature": false,
+    "consumable": false,
+    "graphics": false
+   },
+   "slugRefs": [],
+   "boardGroup": "道具·刀与烟锅",
+   "chapterSpan": [
+    6,
+    10
+   ],
+   "states": [
+    {
+     "chapter": 7,
+     "anchor": "道具_大烟锅子",
+     "to_state": "in-use",
+     "cause": "L3 台账在册"
+    },
+    {
+     "chapter": 8,
+     "anchor": "道具_大烟锅子",
+     "to_state": "in-use",
+     "cause": "L3 台账在册"
+    },
+    {
+     "chapter": 9,
+     "anchor": "道具_大烟锅子",
+     "to_state": "in-use",
+     "cause": "L3 台账在册"
+    },
+    {
+     "chapter": 10,
+     "anchor": "道具_大烟锅子",
+     "to_state": "in-use",
+     "cause": "L3 台账在册"
+    },
+    {
+     "chapter": 6,
+     "anchor": "道具_大烟锅",
+     "to_state": "in-use",
+     "cause": "L3 台账在册"
+    },
+    {
+     "chapter": 10,
+     "anchor": "L0.5 ledger",
+     "to_state": "刘婆子持于手中；烟锅可烧红，烟能化黑尸气，敲邪祟生火光。头七夜以此了结尸鬼，战后",
+     "cause": "story-ledger terminal state"
+    }
+   ],
+   "notes": "刘婆子持于手中；烟锅可烧红，烟能化黑尸气，敲邪祟生火光。头七夜以此了结尸鬼，战后仍随身，就医途中犹在抽用。",
+   "provenance": {
+    "census": "experiments/e23-l05-huxian/l06/census-ch1-10.json",
+    "verdictStatus": "SUPPORTING",
+    "ledgerState": true,
+    "l3KeySurfaces": [
+     "道具_大烟锅子",
+     "道具_大烟锅"
+    ]
+   }
+  },
+  {
+   "eid": "p-大黑狗",
+   "kind": "animal",
+   "name": "大黑狗",
+   "aliases": [
+    "黑狗"
+   ],
+   "owners": [],
+   "tier": "standard",
+   "attrs": {
+    "fx": false,
+    "creature": true,
+    "consumable": false,
+    "graphics": false
+   },
+   "slugRefs": [],
+   "boardGroup": "道具·动物组",
+   "chapterSpan": [
+    7,
+    10
+   ],
+   "states": [
+    {
+     "chapter": 10,
+     "anchor": "L0.5 ledger",
+     "to_state": "刘婆子命备、由父亲牵至门口堵尸鬼逃路之犬；通体纯黑无杂毛、阳气重。头七夜扑尸鬼未",
+     "cause": "story-ledger terminal state"
+    }
+   ],
+   "notes": "刘婆子命备、由父亲牵至门口堵尸鬼逃路之犬；通体纯黑无杂毛、阳气重。头七夜扑尸鬼未倒、仅能挂身，终被尸鬼剖腹而死。",
+   "provenance": {
+    "census": "experiments/e23-l05-huxian/l06/census-ch1-10.json",
+    "verdictStatus": "EPISODIC",
+    "ledgerState": true,
+    "l3KeySurfaces": []
+   }
+  }
+ ],
+ "pending": [
+  {
+   "key": "堂屋窗纸油灯",
+   "chapters": [
+    1,
+    2,
+    3
+   ],
+   "surfaces": 57,
+   "tier": "pending",
+   "reason": "recurring ≥2 chapters, unmatched to census/board names — PENDING tier, mechanical traced promotion only"
+  },
+  {
+   "key": "油灯",
+   "chapters": [
+    7,
+    9,
+    10
+   ],
+   "surfaces": 171,
+   "tier": "pending",
+   "reason": "recurring ≥2 chapters, unmatched to census/board names — PENDING tier, mechanical traced promotion only"
+  },
+  {
+   "key": "妖狐眷属",
+   "chapters": [
+    2,
+    3,
+    4
+   ],
+   "surfaces": 58,
+   "tier": "pending",
+   "reason": "recurring ≥2 chapters, unmatched to census/board names — PENDING tier, mechanical traced promotion only"
+  },
+  {
+   "key": "南窗窗纸",
+   "chapters": [
+    5,
+    6,
+    9
+   ],
+   "surfaces": 134,
+   "tier": "pending",
+   "reason": "recurring ≥2 chapters, unmatched to census/board names — PENDING tier, mechanical traced promotion only"
+  },
+  {
+   "key": "麻绳",
+   "chapters": [
+    7,
+    8,
+    9
+   ],
+   "surfaces": 31,
+   "tier": "pending",
+   "reason": "recurring ≥2 chapters, unmatched to census/board names — PENDING tier, mechanical traced promotion only"
+  },
+  {
+   "key": "襁褓",
+   "chapters": [
+    1,
+    2
+   ],
+   "surfaces": 82,
+   "tier": "pending",
+   "reason": "recurring ≥2 chapters, unmatched to census/board names — PENDING tier, mechanical traced promotion only"
+  },
+  {
+   "key": "褡裢",
+   "chapters": [
+    1,
+    2
+   ],
+   "surfaces": 43,
+   "tier": "pending",
+   "reason": "recurring ≥2 chapters, unmatched to census/board names — PENDING tier, mechanical traced promotion only"
+  },
+  {
+   "key": "粗木棍",
+   "chapters": [
+    1,
+    2
+   ],
+   "surfaces": 17,
+   "tier": "pending",
+   "reason": "recurring ≥2 chapters, unmatched to census/board names — PENDING tier, mechanical traced promotion only"
+  },
+  {
+   "key": "熄冷油灯",
+   "chapters": [
+    1,
+    2
+   ],
+   "surfaces": 36,
+   "tier": "pending",
+   "reason": "recurring ≥2 chapters, unmatched to census/board names — PENDING tier, mechanical traced promotion only"
+  },
+  {
+   "key": "吴半仙",
+   "chapters": [
+    1,
+    2
+   ],
+   "surfaces": 13,
+   "tier": "pending",
+   "reason": "recurring ≥2 chapters, unmatched to census/board names — PENDING tier, mechanical traced promotion only"
+  },
+  {
+   "key": "夜供野味",
+   "chapters": [
+    2,
+    3
+   ],
+   "surfaces": 15,
+   "tier": "pending",
+   "reason": "recurring ≥2 chapters, unmatched to census/board names — PENDING tier, mechanical traced promotion only"
+  },
+  {
+   "key": "旱夜院砖",
+   "chapters": [
+    2,
+    3
+   ],
+   "surfaces": 8,
+   "tier": "pending",
+   "reason": "recurring ≥2 chapters, unmatched to census/board names — PENDING tier, mechanical traced promotion only"
+  },
+  {
+   "key": "后山尸身",
+   "chapters": [
+    3,
+    4
+   ],
+   "surfaces": 18,
+   "tier": "pending",
+   "reason": "recurring ≥2 chapters, unmatched to census/board names — PENDING tier, mechanical traced promotion only"
+  },
+  {
+   "key": "枯草狼藉",
+   "chapters": [
+    3,
+    4
+   ],
+   "surfaces": 18,
+   "tier": "pending",
+   "reason": "recurring ≥2 chapters, unmatched to census/board names — PENDING tier, mechanical traced promotion only"
+  },
+  {
+   "key": "捆棺麻绳",
+   "chapters": [
+    4,
+    5
+   ],
+   "surfaces": 26,
+   "tier": "pending",
+   "reason": "recurring ≥2 chapters, unmatched to census/board names — PENDING tier, mechanical traced promotion only"
+  },
+  {
+   "key": "棺木",
+   "chapters": [
+    4,
+    5
+   ],
+   "surfaces": 26,
+   "tier": "pending",
+   "reason": "recurring ≥2 chapters, unmatched to census/board names — PENDING tier, mechanical traced promotion only"
+  },
+  {
+   "key": "空坟",
+   "chapters": [
+    4,
+    5
+   ],
+   "surfaces": 13,
+   "tier": "pending",
+   "reason": "recurring ≥2 chapters, unmatched to census/board names — PENDING tier, mechanical traced promotion only"
+  },
+  {
+   "key": "翻出湿土",
+   "chapters": [
+    4,
+    5
+   ],
+   "surfaces": 13,
+   "tier": "pending",
+   "reason": "recurring ≥2 chapters, unmatched to census/board names — PENDING tier, mechanical traced promotion only"
+  },
+  {
+   "key": "煤油灯",
+   "chapters": [
+    5,
+    6
+   ],
+   "surfaces": 63,
+   "tier": "pending",
+   "reason": "recurring ≥2 chapters, unmatched to census/board names — PENDING tier, mechanical traced promotion only"
+  },
+  {
+   "key": "道具_窗闩",
+   "chapters": [
+    5,
+    6
+   ],
+   "surfaces": 62,
+   "tier": "pending",
+   "reason": "recurring ≥2 chapters, unmatched to census/board names — PENDING tier, mechanical traced promotion only"
+  },
+  {
+   "key": "炕头木棍",
+   "chapters": [
+    5,
+    6
+   ],
+   "surfaces": 41,
+   "tier": "pending",
+   "reason": "recurring ≥2 chapters, unmatched to census/board names — PENDING tier, mechanical traced promotion only"
+  },
+  {
+   "key": "怀揣钱沓",
+   "chapters": [
+    6,
+    7
+   ],
+   "surfaces": 27,
+   "tier": "pending",
+   "reason": "recurring ≥2 chapters, unmatched to census/board names — PENDING tier, mechanical traced promotion only"
+  },
+  {
+   "key": "老榆树长凳",
+   "chapters": [
+    8,
+    9
+   ],
+   "surfaces": 26,
+   "tier": "pending",
+   "reason": "recurring ≥2 chapters, unmatched to census/board names — PENDING tier, mechanical traced promotion only"
+  },
+  {
+   "key": "大公鸡群",
+   "chapters": [
+    8,
+    9
+   ],
+   "surfaces": 25,
+   "tier": "pending",
+   "reason": "recurring ≥2 chapters, unmatched to census/board names — PENDING tier, mechanical traced promotion only"
+  }
+ ],
+ "ephemeraExempt": [
+  "窗纸老榆树焦影",
+  "老榆树焦影",
+  "绿眼星阵",
+  "院心血渍",
+  "远处吴家火色",
+  "灶膛火光",
+  "集市人头",
+  "东窗麻纸天光",
+  "灶台荤香",
+  "蒙黄晕月亮",
+  "堂屋窗纸余光",
+  "烟酒礼品",
+  "桌上早饭"
+ ],
+ "report": []
+}
