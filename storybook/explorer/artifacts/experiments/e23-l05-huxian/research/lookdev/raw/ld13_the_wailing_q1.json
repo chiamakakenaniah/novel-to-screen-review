@@ -1,0 +1,374 @@
+[
+ {
+  "id": "1b082139-0b02-4cf1-8d64-228445cf20f9",
+  "film_id": "9102b81e-ff19-4997-8c1a-776a03e42015",
+  "type": "scene_still",
+  "media_url": "https://cdn.flick.art/films/tt0103767/images/20260221_062117_3f695dc9.jpg",
+  "metadata": {
+   "r2_key": "films/tt0103767/images/20260221_062117_3f695dc9.jpg",
+   "file_size": 548879,
+   "film_info": "Baraka\n (1992) Directed By: Ron Fricke. Description: A collection of expertly photographed scenes of human life and religion.. Stars: Patrick Disanto. Writers: Ron Fricke, Mark Magidson, Genevieve Nicholas.",
+   "created_at": "2026-02-21T06:21:18.118233+00:00",
+   "source_url": "https://m.media-amazon.com/images/M/MV5BNjA1OGU2YzUtYjlhNS00MGNlLWFmNjUtMzk5N2U2Y2MzZDJkXkEyXkFqcGc@._V1_.jpg",
+   "techniques": {
+    "lens": "wide-angle; deep focus to keep all figures in sharp relief",
+    "mood": "serenity within ritual; collective discipline; solemn grandeur",
+    "lighting": "natural light; soft, diffuse; even across figures; slight underexposure for depth",
+    "shot_type": "establishing/large crowd-wide",
+    "composition": "radial/central convergence; leading lines from arms toward center; dense crowd fills frame",
+    "performance": "uniform posture; synchronized reaching; minimal individual expression",
+    "camera_angle": "high angle; expansive overview; no single focal subject",
+    "color_palette": "desaturated earth tones; occasional checkered cloths provide contrast",
+    "production_design": "minimal props; traditional attire; natural setting; mud/rock terrain"
+   },
+   "description": "Scene still: A panoramic, dense gathering of barefoot men, all topless, arranged in concentric, outward-reaching arm positions. Bodies fill the frame from edge to edge, creating a tidal pattern around a central negative space on the ground. The composition emphasizes collective ritual and physical convergence, with uniform, disciplined gesture suggesting ceremony or communal practice. The color palette leans earthy, with browns and greens and the checkered cloths providing brief contrast. The shot conveys scale, anonymity, and a sense of timeless ritual filtered through documentary realism. The mood suggests solemnity and shared focus, bordering on trance-like unity. The image\u2019s texture shows natural light, rough terrain, and the tactile repetition of arms, generating visual rhythm and cinematic gravitas.",
+   "content_type": "image/jpeg",
+   "local_filename": "image_00313.jpg"
+  },
+  "status": "indexed",
+  "similarity": 0.438939788288735,
+  "reranker_score": 0.4349097013473511,
+  "diversity_score": 0.4349097013473511
+ },
+ {
+  "id": "5c91a3b2-ea91-49e0-b13c-ef9a97e5129f",
+  "film_id": "86887bf4-f9ab-48bd-8692-1512a3033106",
+  "type": "scene_still",
+  "media_url": "https://cdn.flick.art/films/tt13345606/images/20260221_120443_67ba3f86.jpg",
+  "metadata": {
+   "r2_key": "films/tt13345606/images/20260221_120443_67ba3f86.jpg",
+   "file_size": 450612,
+   "film_info": "Evil Dead Rise\n (2023) Directed By: Lee Cronin. Description: A twisted tale of two estranged sisters whose reunion is cut short by the rise of flesh-possessing demons, thrusting them into a primal battle for survival as they face the most nightmarish version of family imaginable.. Stars: Mirabai Pease, Richard Crouchley, Anna-Maree Thomas. Writers: Lee Cronin.",
+   "created_at": "2026-02-21T12:04:44.061955+00:00",
+   "source_url": "https://m.media-amazon.com/images/M/MV5BMDQ2YjAwYmQtY2VmYi00NTJkLTgxNGQtOGE2YjkwNjk2Y2MyXkEyXkFqcGc@._V1_.jpg",
+   "techniques": {
+    "lens": "not applicable; still frame from film",
+    "mood": "tension, claustrophobia, ancient ritual menace",
+    "lighting": "low-key, warm tungsten; chiaroscuro hints",
+    "shot_type": "establishing-like texture shot within scene",
+    "composition": "diagonal emphasis; strong negative space around figure; layered foreground texture",
+    "performance": "not applicable; static carved figure conveys danger",
+    "camera_angle": "not applicable; still frame from film",
+    "color_palette": "warm, desaturated amber-brown",
+    "production_design": "ritual carving, cave-like setting; aged, mythic artifact"
+   },
+   "description": "The image appears to be a still frame from Evil Dead Rise (2023), depicting a carved or etched figure resembling a contorted demon emerging from a rough, carved surface. The warm, orange-brown palette and the textural grain suggest a scene inside an abandoned, ritualistic space\u2014the stakes and menace typical of the film escalate from this visual. The composition emphasizes a looming, heroic or monstrous silhouette with an outstretched arm, hinting at possession or attack. The texture and lighting imply a tactile, primal mood, aligning with the film\u2019s focus on family as a nightmarish battleground. Overall, it reads as a narrative still intended to convey foreboding through mythic motif and material grain, rather than a candid behind-the-scenes or promotional image.",
+   "content_type": "image/jpeg",
+   "local_filename": "image_01535.jpg"
+  },
+  "status": "indexed",
+  "similarity": 0.475655607684317,
+  "reranker_score": 0.37688660621643066,
+  "diversity_score": 0.37688660621643066
+ },
+ {
+  "id": "92c54455-c927-43c6-89d2-0c9e24747ece",
+  "film_id": "d98526f1-5a85-431e-9d37-a0e9b9f27ead",
+  "type": "scene_still",
+  "media_url": "https://cdn.flick.art/films/tt0071615/images/20260221_104841_1d4417c6.jpg",
+  "metadata": {
+   "r2_key": "films/tt0071615/images/20260221_104841_1d4417c6.jpg",
+   "file_size": 143632,
+   "film_info": "The Holy Mountain\n (1973) Directed By: Alejandro Jodorowsky. Description: In a corrupt, greed-fueled world, a powerful alchemist leads a messianic character and seven materialistic figures to the Holy Mountain, where they hope to achieve enlightenment.. Stars: Alejandro Jodorowsky, Horacio Salinas, Zamira Saunders. Writers: Alejandro Jodorowsky.",
+   "created_at": "2026-02-21T10:48:42.123500+00:00",
+   "source_url": "https://m.media-amazon.com/images/M/MV5BOGQ3MzE5NTQtNmRkZS00MTE3LTgyODctYmIzNTVhZDJhMDE2XkEyXkFqcGc@._V1_.jpg",
+   "techniques": {
+    "lens": "standard, shallow depth for isolation",
+    "mood": "grotesque ritual, solemn, claustrophobic",
+    "lighting": "natural-looking daylight, soft shadows, even fill",
+    "shot_type": "full",
+    "composition": "central figure, low depth, foreground body dominates frame",
+    "performance": "still, reclined, ritual calm",
+    "camera_angle": "eye-level, horizontal",
+    "color_palette": "desaturated, earth tones",
+    "production_design": "practical effects, prosthetics, live crustaceans, barren set"
+   },
+   "description": "This image is a true scene still from The Holy Mountain (1973). It depicts a nude figure lying on a desolate, rocky ground, covered with swarming crustaceans clinging to the body. The composition emphasizes vulnerability and ritual grotesquerie, central to Jodorowsky\u2019s surreal, allegorical vision. The figure lies supine with hands clasped over the chest, head tilted back, and an open mouth, suggesting a moment of suspended pain or transcendence. The barren, ash-gray terrain provides a stark, almost lunar backdrop that amplifies the figure\u2019s isolation and the surreal intrusion of the crustaceans. The practical makeup and prosthetics, along with the live or animatronic shellfish, create a visceral texture that anchors the film\u2019s dreamlogic in tactile materiality. This frame communicates themes of corporeal fragility, ritualization, and the confrontation with nature\u2019s abrasive forms as a path toward enlightenment. The color palette is muted earth tones, with the pale flesh contrasting against the dark, assaulted ground and the brown crustaceans, enhancing the image\u2019s eerie, ceremonial mood.",
+   "content_type": "image/jpeg",
+   "local_filename": "image_00889.jpg"
+  },
+  "status": "indexed",
+  "similarity": 0.435905691929896,
+  "reranker_score": 0.36646294593811035,
+  "diversity_score": 0.36646294593811035
+ },
+ {
+  "id": "3cd650ea-08f4-488a-97c3-2bc57347881b",
+  "film_id": "e8eb4645-a643-4730-ab4d-c419f5fcd1df",
+  "type": "scene_still",
+  "media_url": "https://cdn.flick.art/films/tt0089087/images/20260221_182041_e23d2510.jpg",
+  "metadata": {
+   "r2_key": "films/tt0089087/images/20260221_182041_e23d2510.jpg",
+   "file_size": 169758,
+   "film_info": "The Emerald Forest\n (1985) Directed By: John Boorman. Description: After the son of engineer Bill Markham is abducted by an aboriginal tribe on the edge of the rain forest, the engineer spends the next 10 years searching for him.. Stars: Powers Boothe, Meg Foster, Yara Vaneau. Writers: Rospo Pallenberg, Leonard Greenwood.",
+   "created_at": "2026-02-21T18:20:41.250214+00:00",
+   "source_url": "https://m.media-amazon.com/images/M/MV5BYjdhYjg1OWUtMGFlZC00NWIyLTg1YjEtNTU4NDc4MzQxNTg4XkEyXkFqcGc@._V1_.jpg",
+   "techniques": {
+    "lens": "Standard zoom; shallow depth of field accentuates foreground drama",
+    "mood": "Tension, urgency, ritualistic gravity",
+    "lighting": "Warm firelight; low-key, soft shadows; naturalistic hue",
+    "shot_type": "Medium close-up to wide in crowd; establishes enclosure",
+    "composition": "Foreground dominance; crowd as depth layer; central care/urgency focus; implied three-column balance",
+    "performance": "Expressive, restrained agitation; protective gestures; crowd spectatorship",
+    "camera_angle": "Eye-level, slight tilt toward action; medium shot",
+    "color_palette": "Warm earth tones; desaturated skin tones; chiaroscuro between light and shadow",
+    "production_design": "Bespoke tribal huts; bare-chested costumes; primitive d\u00e9cor; crowd authenticity"
+   },
+   "description": "The image shows a tense moment inside a tribal communal space with naked adults and a shirtless man foregrounded, who appears injured or exhausted. A blond man leans toward him with concern or urgency, while a dark-skinned figure approaches from the right, reaching toward the foreground man. In the background, a crowd of onlookers watches, creating a crowded, ritualistic atmosphere. The lighting is warm and diffuse, suggesting firelight or torches, giving a primitive, sunken-in ambiance. The scene seems to capture a critical narrative beat\u2014likely a confrontation, revelation, or rescue\u2014within a close, claustrophobic space that emphasizes physicality, vulnerability, and power dynamics. The composition centers the foreground figure\u2019s vulnerability, with the blond rescuer and approaching figure framing the action on either side, while the crowd reinforces social tension and ritual context. The image conveys emotional intensity, danger, and a clash between cultures, typical of the film\u2019s exploration of survival and contact with indigenous people.",
+   "content_type": "image/jpeg",
+   "local_filename": "image_00671.jpg"
+  },
+  "status": "indexed",
+  "similarity": 0.451078338051786,
+  "reranker_score": 0.3553425967693329,
+  "diversity_score": 0.3553425967693329
+ },
+ {
+  "id": "60cb9110-8027-4e01-a6db-1db17ea3dbd2",
+  "film_id": "3d21b53b-facf-45ff-8424-d0a037fd2868",
+  "type": "scene_still",
+  "media_url": "https://cdn.flick.art/films/tt1288558/images/20260221_095354_e0bf3f84.jpg",
+  "metadata": {
+   "r2_key": "films/tt1288558/images/20260221_095354_e0bf3f84.jpg",
+   "file_size": 196498,
+   "film_info": "Evil Dead\n (2013) Directed By: Fede Alvarez. Description: Five friends head to a remote cabin, where the discovery of a Book of the Dead leads them to unwittingly summon up demons living in the nearby woods.. Stars: Jane Levy, Shiloh Fernandez, Jessica Lucas. Writers: Fede Alvarez, Rodo Sayagues, Sam Raimi.",
+   "created_at": "2026-02-21T09:53:54.847149+00:00",
+   "source_url": "https://m.media-amazon.com/images/M/MV5BOThjNTVjZGEtMTI0Yi00NGEwLTlhZWMtYmRjYWI4MWI4NjZhXkEyXkFqcGc@._V1_.jpg",
+   "techniques": {
+    "lens": "standard to short-telephoto, shallow depth of field",
+    "mood": "tension, claustrophobia, dread",
+    "lighting": "low-key, red practicals, high contrast, silhouette hints",
+    "shot_type": "full or medium, foreground tree framing",
+    "composition": "centered figure, vertical tree lines, diagonal arm, foreground/background depth",
+    "performance": "intense scream, strained posture, arm reach as threat cue",
+    "camera_angle": "eye-level, slightly low to empower distress",
+    "color_palette": "monochromatic red with dark greens/browns",
+    "production_design": "muddy forest, drenched clothing, rustic cabin backdrop, supernatural cues"
+   },
+   "description": "The image is a true scene still from Evil Dead (2013). A female character is in a forest at night, drenched and screaming with an outstretched arm, illuminated by a red-tinted light that suggests demonic presence or danger. The background reveals a cabin silhouette, enhancing isolation and threat. The composition centers the figure against trees, with strong verticals and a raised arm creating a dynamic diagonal line. The color grading and practical effects imply a supernatural, visceral moment rather than a posed promo image. The lighting floods the frame with a harsh red hue, amplifying fear and urgency while keeping the face partially obscured, maintaining ambiguity about the demon\u2019s influence. The scene exploits claustrophobic forest space, heightening tension as the protagonist confronts an otherworldly force. The performance communicates agony and surrender, reinforced by body tension and open mouth. Production design emphasizes a rustic setting, wet textures, and haunting atmosphere consistent with the film\u2019s ritual nightmare motif.",
+   "content_type": "image/jpeg",
+   "local_filename": "image_00953.jpg"
+  },
+  "status": "indexed",
+  "similarity": 0.487569679716092,
+  "reranker_score": 0.35468634963035583,
+  "diversity_score": 0.35468634963035583
+ },
+ {
+  "id": "31ddc212-8c88-443f-ae59-10b4ec1e1423",
+  "film_id": "ac135abb-db11-48d4-b3a8-2ea07ee76cd4",
+  "type": "scene_still",
+  "media_url": "https://cdn.flick.art/films/tt29485149/images/20260222_102920_ace52215.jpg",
+  "metadata": {
+   "r2_key": "films/tt29485149/images/20260222_102920_ace52215.jpg",
+   "file_size": 135918,
+   "film_info": "Dragon Ball Daima\n (2024) Description: Due to a conspiracy, Goku and friends are transformed into children. They intend to travel to a mysterious new world to undo this change.. Stars: Masako Nozawa, K\u00f4ki Uchiyama, Yumiko Kobayashi.",
+   "created_at": "2026-02-22T10:29:20.712071+00:00",
+   "source_url": "https://m.media-amazon.com/images/M/MV5BZGUzZGQ3ODMtNGU2ZC00MmE4LWJlMDYtOTgxMmI4ZmNiZDhjXkEyXkFqcGc@._V1_.jpg",
+   "techniques": {
+    "lens": "Standard to short-telephoto; shallow depth of field",
+    "mood": "Intense, aggressive, urgent",
+    "lighting": "High-contrast; directional lighting; warm highlights on skin",
+    "shot_type": "Close-up",
+    "composition": "Rule of thirds; profile frame; strong diagonal line from hair to jaw",
+    "performance": "Aggressive posture; clenched teeth; vocal exertion",
+    "camera_angle": "Eye-to-hip level profile; dynamic action cue",
+    "color_palette": "Vibrant warm pinks and skin tones; high saturation",
+    "production_design": "CGI animation with bold color blocking; stylized scars and hair"
+   },
+   "description": "The image shows a close-up of a character with pink hair and heavy scarring, shouting with clenched teeth. The art style is bold, cel-shaded, with strong color contrast and defined line work. The framing focuses on the profile, emphasizing tension and emotion. Given the dramatic lighting and dynamic expression, this appears to be a frame captured during an intense moment in the narrative, rather than a posed promotional shot or fan-made art. The composition, color intensity, and motion cues align with a scene still from the film\u2019s action sequence where the character confronts a conflict, likely mid-conversation or battle. The character\u2019s damaged face, the forward tilt of the head, and the visible mouth open in a yell suggest active dialogue or combat. Overall, it reads as a genuine in-film moment rather than a non-narrative image.",
+   "content_type": "image/jpeg",
+   "local_filename": "image_00358.jpg"
+  },
+  "status": "indexed",
+  "similarity": 0.451237030418889,
+  "reranker_score": 0.3464636504650116,
+  "diversity_score": 0.3464636504650116
+ },
+ {
+  "id": "4129bf83-4e52-4556-b000-5c4e63e40e35",
+  "film_id": "e8eb4645-a643-4730-ab4d-c419f5fcd1df",
+  "type": "scene_still",
+  "media_url": "https://cdn.flick.art/films/tt0089087/images/20260221_181941_773efd4b.jpg",
+  "metadata": {
+   "r2_key": "films/tt0089087/images/20260221_181941_773efd4b.jpg",
+   "file_size": 82952,
+   "film_info": "The Emerald Forest\n (1985) Directed By: John Boorman. Description: After the son of engineer Bill Markham is abducted by an aboriginal tribe on the edge of the rain forest, the engineer spends the next 10 years searching for him.. Stars: Powers Boothe, Meg Foster, Yara Vaneau. Writers: Rospo Pallenberg, Leonard Greenwood.",
+   "created_at": "2026-02-21T18:19:41.284517+00:00",
+   "source_url": "https://m.media-amazon.com/images/M/MV5BMWNhZmIzNWItNDVjMy00N2I1LWI1MjYtZjMwZWUwYWFmMmE4XkEyXkFqcGc@._V1_.jpg",
+   "techniques": {
+    "lens": "standard, shallow depth of field",
+    "mood": "serious, ceremonial, reverent",
+    "lighting": "soft natural light, even illumination, subtle highlights",
+    "shot_type": "full/medium shot",
+    "composition": "centred subject, foreground focus, contextual allies provide depth",
+    "performance": "stoic, ceremonial posture, restrained expression",
+    "camera_angle": "eye-level, frontal",
+    "color_palette": "desaturated earth tones with turquoise accents",
+    "production_design": "authentic tribal regalia, face paint, feathered headdress, natural textures"
+   },
+   "description": "The image presents a frame with indigenous characters in ceremonial attire. Foreground figure wears face paint with turquoise stripes, a large feather headdress, and a carved necklace; two companions flank him, also adorned with face paint and traditional regalia. The setting appears forested with soft natural light, suggesting a scene of ritual or confrontation. The composition centers the main figure, with a shallow depth of field sharpening his expression while the others provide context and texture. The color palette includes earthy tones, turquoise accents, and organic textures from feathers and jewelry. This likely captures a pivotal moment of dialogue or ceremonial reveal tied to the film\u2019s immersion into rainforest cultures and the protagonist\u2019s cross-cultural contact. The framing implies the audience\u2019s focus on cultural ceremony and the gravity of the moment, possibly preceding a turning point in the protagonist\u2019s interpretation of the forest\u2019s inhabitants. The emotional register is serious and reverent, with a hint of unease or awe as the tribe\u2019s presence dominates the frame.",
+   "content_type": "image/jpeg",
+   "local_filename": "image_00625.jpg"
+  },
+  "status": "indexed",
+  "similarity": 0.459261031043364,
+  "reranker_score": 0.3428480923175812,
+  "diversity_score": 0.33256264954805376
+ },
+ {
+  "id": "caf11eb5-90ca-49da-9c2b-776c1646d457",
+  "film_id": "d96503c2-7b20-40b6-8083-03d9a155dfc3",
+  "type": "scene_still",
+  "media_url": "https://cdn.flick.art/films/tt8119752/images/20260222_012543_4f512e19.jpg",
+  "metadata": {
+   "r2_key": "films/tt8119752/images/20260222_012543_4f512e19.jpg",
+   "file_size": 56313,
+   "film_info": "Gonjiam: Haunted Asylum\n (2018) Directed By: Jung Bum-shik. Description: The crew of a horror web series travels to an abandoned asylum for a live broadcast. It soon encounters much more than expected as it moves deeper inside the nightmarish old building.. Stars: Oh Ah-yeon, Wi Ha-joon, Yoo Je-Yoon. Writers: Jung Bum-shik, Sang-min Park.",
+   "created_at": "2026-02-22T01:25:43.770084+00:00",
+   "source_url": "https://m.media-amazon.com/images/M/MV5BYWRkNDVhYWItYWYyNS00ZGZjLTk1ZjctY2U5YmQ0ZjhkMDQyXkEyXkFqcGc@._V1_.jpg",
+   "techniques": {
+    "lens": "Wide to emphasize claustrophobia; deep focus across foreground to background",
+    "mood": "Claustrophobia, tension, anticipation of danger",
+    "lighting": "Low-key with practical light sources; limited visibility heightens suspense",
+    "shot_type": "Medium to wide establishing within interior space",
+    "composition": "Off-center subjects; diagonal corridor + doorway create depth and sense of pursuit",
+    "performance": "Hushed, alert body language; backward glances; staged movement toward unseen threat",
+    "camera_angle": "High, slightly tilted; dynamic perspective conveys unease",
+    "color_palette": "Desaturated cool tones with greenish cast; minor color accents from lights",
+    "production_design": "Industrial asylum-like walls, graffiti, rough concrete, worn doors, improvised tech rigs"
+   },
+   "description": "A dim, claustrophobic corridor inside an abandoned building, shot from a high, oblique angle. A group of night-vision torches and handheld cameras skulk around a graffiti-covered wall, with a doorway on the left and shadowy figures advancing toward a distant, unclear end. The frame conveys creeping menace as the crew\u2019s silhouettes and glow-stick lights cut through the darkness, suggesting an imminent encounter within a contaminated, derelict space. The image captures the web series\u2019 live-broadcast premise, translating a tense exploration into a cinematic still that emphasizes confinement, uncertainty, and ritualized descent into the unknown.",
+   "content_type": "image/jpeg",
+   "local_filename": "image_00131.jpg"
+  },
+  "status": "indexed",
+  "similarity": 0.54822938469112,
+  "reranker_score": 0.3225713074207306,
+  "diversity_score": 0.3225713074207306
+ },
+ {
+  "id": "7ff4e95e-44b7-4939-8f1f-4401c951a78a",
+  "film_id": "fc04b019-340a-4713-a7ed-f3fbe8ca2be6",
+  "type": "scene_still",
+  "media_url": "https://cdn.flick.art/films/tt0770802/images/20260221_065718_c6fa0b1e.jpg",
+  "metadata": {
+   "r2_key": "films/tt0770802/images/20260221_065718_c6fa0b1e.jpg",
+   "file_size": 130344,
+   "film_info": "Samsara\n (2011) Directed By: Ron Fricke. Description: Filmed over nearly five years in twenty-five countries on five continents, and shot on seventy-millimetre film, Samsara transports us to the varied worlds of sacred grounds, disaster zones, industrial complexes, and natural wonders.. Stars: Balinese Tari Legong Dancers, Ni Made Megahadi Pratiwi, Puti Sri Candra Dewi. Writers: Ron Fricke, Mark Magidson.",
+   "created_at": "2026-02-21T06:57:18.958242+00:00",
+   "source_url": "https://m.media-amazon.com/images/M/MV5BNjIyNDZlNWYtN2NiNC00MjZhLWE2NzAtNmE0MmM1NjFmODZkXkEyXkFqcGc@._V1_.jpg",
+   "techniques": {
+    "lens": "medium focal length, shallow depth of field",
+    "mood": "intensity, unease, ritual tension",
+    "lighting": "soft, diffuse, cool color temperature with muted highlights",
+    "shot_type": "full to medium close-up",
+    "composition": "centered figure, negative space, layered textures behind",
+    "performance": "unsettled, visceral body language, masked scream",
+    "camera_angle": "eye-level, restrained framing",
+    "color_palette": "cool desaturated with stark red accent",
+    "production_design": "clinical, grungy backdrop with smeared paint and fabric shift"
+   },
+   "description": "This image resembles a frame from Samsara\u2019s observational, non-narrative exploration of human rituals and industrial environments. A figure stands center, soaked in blood with a distorted, masked face, half-dressed and contorted in a moment of extreme vulnerability or ritual-like performance. The surrounding wall bears smeared paint or residue, suggesting a confrontation with chaos or a backstage moment revealed to the viewer. The composition emphasizes the figure as a focal point against a barren, tactile backdrop, blurring the line between performance and staged tableau. Its visceral, documentary-like approach aligns with Samsara\u2019s broader meditation on humanity\u2019s rituals, production, and transcendence. The image does not appear to be a conventional publicity still or a posed actor portrait; instead, it reads as a scene frame capturing a provocative, symbolic moment that could be part of Samsara\u2019s sequences on ritualized bodies, transformation, or industrial rites. The lighting is diffuse and muted, reinforcing a sense of immediacy and unease, while the color palette emphasizes red and pale skin against a desaturated gray backdrop, heightening the image\u2019s emotional gravity.",
+   "content_type": "image/jpeg",
+   "local_filename": "image_01109.jpg"
+  },
+  "status": "indexed",
+  "similarity": 0.444945650619326,
+  "reranker_score": 0.31114450097084045,
+  "diversity_score": 0.31114450097084045
+ },
+ {
+  "id": "3e7eccb8-05a9-48c6-b558-819192804795",
+  "film_id": "e8eb4645-a643-4730-ab4d-c419f5fcd1df",
+  "type": "scene_still",
+  "media_url": "https://cdn.flick.art/films/tt0089087/images/20260221_182022_4ef9ce14.jpg",
+  "metadata": {
+   "r2_key": "films/tt0089087/images/20260221_182022_4ef9ce14.jpg",
+   "file_size": 69860,
+   "film_info": "The Emerald Forest\n (1985) Directed By: John Boorman. Description: After the son of engineer Bill Markham is abducted by an aboriginal tribe on the edge of the rain forest, the engineer spends the next 10 years searching for him.. Stars: Powers Boothe, Meg Foster, Yara Vaneau. Writers: Rospo Pallenberg, Leonard Greenwood.",
+   "created_at": "2026-02-21T18:20:22.393684+00:00",
+   "source_url": "https://m.media-amazon.com/images/M/MV5BZTc0M2UyNWQtM2MzMy00MDk1LTk5YzEtYTI5MThlNGQ5ZTljXkEyXkFqcGc@._V1_.jpg",
+   "techniques": {
+    "lens": "Standard to short-telephoto with shallow focus",
+    "mood": "Intense, ritualistic, immersive",
+    "lighting": "Naturalistic, soft key; diffuse fill creates atmosphere",
+    "shot_type": "Close-up",
+    "composition": "Framing centers subject; diagonal arm leads eye toward instrument; shallow depth for isolation",
+    "performance": "Focused, ritualistic posture; immediate engagement with instrument",
+    "camera_angle": "Low to eye-level; slight upward angle enhancing intensity",
+    "color_palette": "Warm skin tones with cool blue-green background; desaturated midtones",
+    "production_design": "Warpaint, feathers, primitive costume; jungle setting implied"
+   },
+   "description": "The image shows a close-up of a young man with warpaint and feathers in his hair, gripping a long wooden spear or pole and speaking/singing into it or using it as a primitive horn. The lighting is diffuse and slightly hazy, with a shallow depth of field that isolates the subject from a blurred background, suggesting a moment of ritual or communication in a jungle setting. The framing emphasizes the intensity of the figure\u2019s expression and the tactile texture of the instrument, implying an in-scene moment tied to tribal culture within the film\u2019s rainforest environment. The image reads as a genuine frame from the narrative rather than a posed or promotional still, capturing action and emotion in a specific scene.",
+   "content_type": "image/jpeg",
+   "local_filename": "image_00656.jpg"
+  },
+  "status": "indexed",
+  "similarity": 0.449991199787043,
+  "reranker_score": 0.32753878831863403,
+  "diversity_score": 0.307886461019516
+ },
+ {
+  "id": "7d30c6c3-80dd-445a-b352-91c9f3eb9349",
+  "film_id": "9102b81e-ff19-4997-8c1a-776a03e42015",
+  "type": "scene_still",
+  "media_url": "https://cdn.flick.art/films/tt0103767/images/20260221_062214_15992abb.jpg",
+  "metadata": {
+   "r2_key": "films/tt0103767/images/20260221_062214_15992abb.jpg",
+   "file_size": 490595,
+   "film_info": "Baraka\n (1992) Directed By: Ron Fricke. Description: A collection of expertly photographed scenes of human life and religion.. Stars: Patrick Disanto. Writers: Ron Fricke, Mark Magidson, Genevieve Nicholas.",
+   "created_at": "2026-02-21T06:22:14.257863+00:00",
+   "source_url": "https://m.media-amazon.com/images/M/MV5BM2ZmMTRlMGUtZTlkNy00NjBiLWI4ZWEtNzFiZmRkODEwMTU0XkEyXkFqcGc@._V1_.jpg",
+   "techniques": {
+    "lens": "standard to short telephoto; shallow depth of field around faces",
+    "mood": "ceremonial; solemn; communal",
+    "lighting": "natural warm light; soft shadows; even illumination on faces",
+    "shot_type": "full to medium group; tight framing around torsos and heads",
+    "composition": "rule of thirds; central cluster; layered foreground beads create depth",
+    "performance": "static pose; ceremonial masking of individuality; collective focus",
+    "camera_angle": "eye-level; stable; slight elevation for grouping",
+    "color_palette": "warm; saturated reds, blues, and earth tones",
+    "production_design": "traditional Maasai garments; beaded jewelry; ceremonial headpieces; cultural props"
+   },
+   "description": "The image depicts a ceremonial group portrait of Maasai people in traditional dress, standing close together with faces forward or downward, suggesting a moment within a ritual or communal gathering. The composition centers the central figure slightly and uses a shallow foreground/background separation created by the beads and garments, conveying collective identity and cultural ritual. Light is warm and natural, revealing the textures of beadwork, fabrics, and skin tones. The mood feels solemn and ceremonial, with a quiet intensity that hints at significance beyond a casual snapshot. While it resembles a posed moment, the alignment of bodies and serious expressions imply it could be a moment within a larger ceremonial sequence rather than a random leisure image. The vibrant costumes and adornments function as both character and narrative element within a documentary-like ethnographic frame. The image captures a cultural register through costume, posture, and proximity, inviting viewers to read ritual importance and communal memory rather than individual character arcs.",
+   "content_type": "image/jpeg",
+   "local_filename": "image_00360.jpg"
+  },
+  "status": "indexed",
+  "similarity": 0.435675534428682,
+  "reranker_score": 0.3148212432861328,
+  "diversity_score": 0.30537660598754884
+ },
+ {
+  "id": "20024ff9-216c-455a-8e99-f05ed402f78a",
+  "film_id": "0b7c8aaf-ac80-4713-b330-3c246b6f69d0",
+  "type": "scene_still",
+  "media_url": "https://cdn.flick.art/films/tt5516328/images/20260221_085828_1ec21851.jpg",
+  "metadata": {
+   "r2_key": "films/tt5516328/images/20260221_085828_1ec21851.jpg",
+   "file_size": 51622,
+   "film_info": "Ghost Stories\n (2017) Directed By: Jeremy Dyson, Andy Nyman. Description: After receiving a file with details of three unexplained cases of apparitions, skeptical professor Phillip Goodman embarks on a terrifying trip.. Stars: Samuel Bottomley, Deborah Wastell, Amy Doyle. Writers: Jeremy Dyson, Andy Nyman.",
+   "created_at": "2026-02-21T08:58:29.522771+00:00",
+   "source_url": "https://m.media-amazon.com/images/M/MV5BOTExNTI3NmYtYmE5MC00NTBjLWEwZGMtNDBlZTk5ODhiZWMwXkEyXkFqcGc@._V1_.jpg",
+   "techniques": {
+    "lens": "standard/medium, shallow depth for background blur",
+    "mood": "tension, claustrophobia, unease",
+    "lighting": "low-key, minimal fill, natural moon-like feel, muted highlights",
+    "shot_type": "establishing/medium",
+    "composition": "leading lines, off-center subject, negative space, depth via forest layers",
+    "performance": "neutral, tense posture, wary gaze implied by body language",
+    "camera_angle": "eye-level, slight low tilt to emphasize threat",
+    "color_palette": "desaturated, cool tones, subtle blue-grey",
+    "production_design": "dark forest set, creature practical effects, wet textured surface"
+   },
+   "description": "Scene still: A dark, wooded night frame featuring a gnarled, tree-like apparition looming toward a lone figure wearing a light-colored shirt at the bottom left. The creature appears organic, almost root-like, with a wet, textured surface that blends into the shadowed undergrowth. The frame conveys claustrophobic menace, suggesting a supernatural encounter as the protagonist edges closer to the unknown. The lighting is minimal, with faint highlights catching the creature\u2019s silhouette and the character\u2019s shoulder, heightening mystery. The composition leans on negative space and the creature\u2019s elongated form to draw the viewer\u2019s eye across the frame, implying a sudden, terrifying reveal just off-screen. This shot plays on fear of the unseen and uses darkness to conceal details, forcing the audience to fill in the horror. The scene is likely a crucial turning point where skepticism confronts evidence of the paranormal, maintaining a restrained, atmospheric approach rather than explicit gore.",
+   "content_type": "image/jpeg",
+   "local_filename": "image_00462.jpg"
+  },
+  "status": "indexed",
+  "similarity": 0.507944426999927,
+  "reranker_score": 0.3047805726528168,
+  "diversity_score": 0.3047805726528168
+ }
+]

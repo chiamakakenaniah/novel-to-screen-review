@@ -1,0 +1,51 @@
+{
+  "success": true,
+  "query": "九十年代农村土路村口白天",
+  "count": 6,
+  "ranked": true,
+  "captioned_count": 6,
+  "results": [
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/51f22b510b25.jpg",
+      "caption": "乡村土路旁有木屋和木栅栏，一位提水桶的妇女走在路上。图片略显模糊，有老照片痕迹，无水印或文字。",
+      "source": "知乎专栏",
+      "original_width": "1440px",
+      "original_height": "932px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/78391fb16c3f.png",
+      "caption": "黑白老照片，中式燕尾脊古建筑，门前空地荒芜，照片边缘破损、画质模糊。",
+      "source": "台海杂志",
+      "original_width": "1280px",
+      "original_height": "851px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/8b001a19deb5.png",
+      "caption": "乡村绿色影壁墙，写有“为人民服务”，有CCTV.com央视网水印。",
+      "source": "人物频道- 央视网",
+      "original_width": "1232px",
+      "original_height": "821px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/babcfcfe4f3b.jpg",
+      "caption": "两位戴草帽的农民在菜园劳作，背景是白色房屋与绿树蓝天。",
+      "source": "文化读书- 凤凰网",
+      "original_width": "1080px",
+      "original_height": "809px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/70b8df6323ac.jpg",
+      "caption": "田间的绿瓦小庙，旁有石碑和红旗，图片右下角有水印：知乎@李国军。",
+      "source": "知乎专栏",
+      "original_width": "1440px",
+      "original_height": "1920px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/3364a3c7b0e8.jpg",
+      "caption": "四张乡村老旧砖房照片，黑白图含标语“坚决扎根农村”，有水印：知乎@外星来客。",
+      "source": "知乎专栏",
+      "original_width": "1440px",
+      "original_height": "1080px"
+    }
+  ]
+}

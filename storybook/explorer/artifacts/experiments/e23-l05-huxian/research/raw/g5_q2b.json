@@ -1,0 +1,51 @@
+{
+  "success": true,
+  "query": "九尾狐狐仙题材的中国画",
+  "count": 6,
+  "ranked": true,
+  "captioned_count": 4,
+  "results": [
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/0696c1f4d800.jpg",
+      "caption": "博物馆展出的古代神兽纹样石刻浮雕，画面清晰无文字。",
+      "source": "知乎专栏",
+      "original_width": "1440px",
+      "original_height": "1378px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/130ef2a33681.jpg",
+      "caption": "水墨画：一只鹭鸟立于石上，配竹荷题款印章。",
+      "source": "拍卖行",
+      "original_width": "1080px",
+      "original_height": "1999px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/dea54d8bce90.jpg",
+      "caption": "泰国佛牌九尾狐仙正反面展示，包含文字：阿贊威帝 2563 正法九尾狐仙、供金 1000、人緣 桃花 和合 鎖心 勾心 異性緣 同性緣、人見人愛 連殼約：高6cm 闊3.8cm 厚1.1cm，背景黄色符布上有泰文。",
+      "source": "Carousell",
+      "original_width": "1080px",
+      "original_height": "1080px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/fbf2a7be5d90.jpg",
+      "caption": "",
+      "source": "Scribd",
+      "original_width": "768px",
+      "original_height": "1024px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/3ffef604c9af.jpeg",
+      "caption": "",
+      "source": "中国书画展赛网",
+      "original_width": "945px",
+      "original_height": "1567px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/c7683b7ae1cc.jpg",
+      "caption": "油画中三位古装女子荡秋千赏桃花，含“美讯网”水印和“2015.5”字样。",
+      "source": "美讯网",
+      "original_width": "1000px",
+      "original_height": "2993px"
+    }
+  ]
+}

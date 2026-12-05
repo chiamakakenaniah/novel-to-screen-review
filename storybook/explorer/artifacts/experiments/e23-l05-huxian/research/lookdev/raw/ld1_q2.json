@@ -1,0 +1,374 @@
+[
+ {
+  "id": "c58c4a3b-9130-48d4-980e-e8cbe177ecde",
+  "film_id": "2589f75c-f136-4a54-baa2-d2fbb92dbaaa",
+  "type": "scene_still",
+  "media_url": "https://cdn.flick.art/films/tt0368447/images/20260221_144005_a70ef30d.jpg",
+  "metadata": {
+   "r2_key": "films/tt0368447/images/20260221_144005_a70ef30d.jpg",
+   "file_size": 460047,
+   "film_info": "The Village\n (2004) Directed By: M. Night Shyamalan. Description: A series of events tests the beliefs of a small isolated countryside village.. Stars: Sigourney Weaver, William Hurt, Joaquin Phoenix. Writers: M. Night Shyamalan.",
+   "created_at": "2026-02-21T14:40:05.343456+00:00",
+   "source_url": "https://m.media-amazon.com/images/M/MV5BMjdlYmE1MGQtZjdjYi00NTk0LTlmMDItM2I0ZTE2NTgxNGNjXkEyXkFqcGc@._V1_.jpg",
+   "techniques": {
+    "lens": "normal to short telephoto; shallow depth of field",
+    "mood": "tension, secrecy",
+    "lighting": "warm practical lanterns; low-key, amber color temperature",
+    "shot_type": "medium shot",
+    "composition": "rule of thirds; foreground grasses frame subject",
+    "performance": " restrained, formal posture; quiet dialogue implication",
+    "camera_angle": "eye-level slightly off-center",
+    "color_palette": "warm, desaturated; amber-and-earth tones",
+    "production_design": " period costume; rustic outdoor set; lantern-prop lighting"
+   },
+   "description": "The image appears to be a still from the film The Village (2004). It shows a woman in period attire standing in a grassy outdoor setting at night, illuminated by warm lantern light. She holds a cane and looks toward a man whose back is to the camera, creating a confrontation or intimate exchange. The composition centers the woman with soft, amber lighting and a dark background, suggesting a quiet, tense moment in the village\u2019s boundary area. The environment conveys rustic, early 1900s craftsmanship, with tall grasses and lanterns framing the scene. The mood is uneasy, with a sense of secrecy or warning as the two characters face each other near the edge of the light. The shot implies a controlled, staged encounter, typical of the village\u2019s claustrophobic, isolated world.",
+   "content_type": "image/jpeg",
+   "local_filename": "image_00826.jpg"
+  },
+  "status": "indexed",
+  "similarity": 0.512714988768475,
+  "reranker_score": 0.8392863273620605,
+  "diversity_score": 0.8392863273620605
+ },
+ {
+  "id": "1b732536-901a-41ed-a975-a41492748ef7",
+  "film_id": "2589f75c-f136-4a54-baa2-d2fbb92dbaaa",
+  "type": "scene_still",
+  "media_url": "https://cdn.flick.art/films/tt0368447/images/20260221_143941_39c0f0b5.jpg",
+  "metadata": {
+   "r2_key": "films/tt0368447/images/20260221_143941_39c0f0b5.jpg",
+   "file_size": 979894,
+   "film_info": "The Village\n (2004) Directed By: M. Night Shyamalan. Description: A series of events tests the beliefs of a small isolated countryside village.. Stars: Sigourney Weaver, William Hurt, Joaquin Phoenix. Writers: M. Night Shyamalan.",
+   "created_at": "2026-02-21T14:39:41.881797+00:00",
+   "source_url": "https://m.media-amazon.com/images/M/MV5BMTM4MjQyMTAxM15BMl5BanBnXkFtZTcwMDI3NzcyMw@@._V1_.jpg",
+   "techniques": {
+    "lens": " moderate telephoto feel; shallow depth of field on foreground",
+    " mood": "isolation mixed with urgency; impending tension",
+    "lighting": "low-key; practical warm interiors; distant ambient glow",
+    " shot_type": "full to medium; medium-long range establishing with movement",
+    "composition": "leading lines from hill; foreground figures; village as backlit focal point",
+    " performance": "staccato fleeing gestures; concealed expressions; dynamic blocking",
+    "camera_angle": "eye-level; mild dolly/steadicam feel implied by motion",
+    "color_palette": "warm yellows/oranges vs cool night; desaturated overall",
+    " production_design": " period-appropriate rural homes; period costumes; convincing night setting"
+   },
+   "description": "The image appears to be a true scene still from a drama/horror setting in a secluded village at night. A rolling hill foreground leads the eye toward a cluster of warmly lit houses and a central building, all softly backlit by a diffuse glow suggesting a distant fire or spotlight. In the lower left, three figures in coats hurry downhill, their movements slightly blurred by motion, implying urgency or danger. The composition places the village as a quiet, luminous anchor while the dark expanse around it amplifies isolation. The contrast between the warm interior lights and the cold, dark exterior evokes a sense of intrusion into a peaceful landscape. The shallow depth of field keeps the figures in the foreground slightly ambiguous, while the village remains legible, hinting at narrative stakes beyond the frame. The overall mood balances suspense with a restrained, almost pastoral stillness, characteristic of a late-night scene that will precipitate a confrontation or revelation. The image feels like a captured moment of a sequence rather than a posed promotional shot, aligning with a cinematic narrative device of pursuit through a rural setting.",
+   "content_type": "image/jpeg",
+   "local_filename": "image_00807.jpg"
+  },
+  "status": "indexed",
+  "similarity": 0.489023758867189,
+  "reranker_score": 0.8096125721931458,
+  "diversity_score": 0.7853241950273514
+ },
+ {
+  "id": "1caa5851-b01b-49a1-b2bd-53dfea447dee",
+  "film_id": "2589f75c-f136-4a54-baa2-d2fbb92dbaaa",
+  "type": "scene_still",
+  "media_url": "https://cdn.flick.art/films/tt0368447/images/20260221_143954_240185cd.jpg",
+  "metadata": {
+   "r2_key": "films/tt0368447/images/20260221_143954_240185cd.jpg",
+   "file_size": 839739,
+   "film_info": "The Village\n (2004) Directed By: M. Night Shyamalan. Description: A series of events tests the beliefs of a small isolated countryside village.. Stars: Sigourney Weaver, William Hurt, Joaquin Phoenix. Writers: M. Night Shyamalan.",
+   "created_at": "2026-02-21T14:39:54.686880+00:00",
+   "source_url": "https://m.media-amazon.com/images/M/MV5BMjA1ODMxNjg2MV5BMl5BanBnXkFtZTcwMTQ2NzcyMw@@._V1_.jpg",
+   "techniques": {
+    "lens": "Standard, shallow depth of field; foreground texture emphasized",
+    "mood": "Isolation, quiet tension, looming mystery",
+    "lighting": "Low-key, practical porch light with moonlight; warm glow vs cool night",
+    "shot_type": "Medium to long establishing; porch as frame",
+    "composition": "Rule of thirds; chair off-center, leading lines from porch planks toward darkness",
+    "performance": "Non-action frame; implied idle presence; viewer's anticipation",
+    "camera_angle": "Eye-level, stable, static",
+    "color_palette": "Desaturated, cool tones with warm wood highlight",
+    "production_design": "Period-accurate porch, stone wall, rocking chair, weathered wood, subtle fog"
+   },
+   "description": "The image appears to be a true scene still from The Village (2004). It shows a dimly lit, moonlit porch of a stone house, with a solitary wooden rocking chair center-right, casting long shadows along a weathered plank deck. The open night sky and distant foggy field create a quiet, uneasy atmosphere typical of Shyamalan\u2019s rural setting. The composition isolates the chair as a focal point, suggesting anticipation or memory while hinting at unseen presences beyond the porch. Textural details\u2014stone wall, wooden decking, window shutters, and hanging light\u2014anchor the period feel and the village\u2019s isolation. The lighting emphasizes texture and depth, while the dusk-to-dark transition implies a boundary between safe domestic space and unknown external menace. The scene operates as a calm before tension moment, inviting audience curiosity about what lies beyond the frame. The chair\u2019s orientation toward the darkness intensifies narrative suspense, implying waiting, memory, or a forthcoming interruption. Overall, the image functions as a narrative frame rather than a posed or promotional still, aligning with the film\u2019s quiet dread and rural hush. ",
+   "content_type": "image/jpeg",
+   "local_filename": "image_00818.jpg"
+  },
+  "status": "indexed",
+  "similarity": 0.45935070769565,
+  "reranker_score": 0.807106077671051,
+  "diversity_score": 0.758679713010788
+ },
+ {
+  "id": "b9ece56e-b499-4f49-a2c4-e6b0cffb56d4",
+  "film_id": "2589f75c-f136-4a54-baa2-d2fbb92dbaaa",
+  "type": "scene_still",
+  "media_url": "https://cdn.flick.art/films/tt0368447/images/20260221_144205_60e982b5.jpg",
+  "metadata": {
+   "r2_key": "films/tt0368447/images/20260221_144205_60e982b5.jpg",
+   "file_size": 373698,
+   "film_info": "The Village\n (2004) Directed By: M. Night Shyamalan. Description: A series of events tests the beliefs of a small isolated countryside village.. Stars: Sigourney Weaver, William Hurt, Joaquin Phoenix. Writers: M. Night Shyamalan.",
+   "created_at": "2026-02-21T14:42:05.702176+00:00",
+   "source_url": "https://m.media-amazon.com/images/M/MV5BOTg5MGQwNDMtNzBhMy00ZjMxLWFlZDEtY2Y3Y2UyNDAzYTQ0XkEyXkFqcGc@._V1_.jpg",
+   "techniques": {
+    "lens": "standard lens; shallow depth of field keeps focus on faces while background soft",
+    "mood": "tension, secrecy, quiet menace",
+    "lighting": "warm, directional key; practical-like glow with controlled shadows; night exterior with selective highlights",
+    "shot_type": "medium",
+    "composition": "rule of thirds; two figures framed against open background; foreground porch leg adds vertical anchor",
+    "performance": " restrained posture; distance in body language; implied history and conflict",
+    "camera_angle": "eye-level, medium shot; balanced perspective between characters",
+    "color_palette": "warm tones; desaturated greens and browns; subtle color contrast between white dress and dark suit",
+    "production_design": " period-appropriate 19th/early 20th century attire; porch setting with simple, rural landscape"
+   },
+   "description": "Scene still from The Village (2004): A night exterior at the edge of a village porch where a woman in a long white dress stands with a cane, facing a man in a dark suit. The lighting is warm and controlled, highlighting the two figures while the background remains softly lit, suggesting a quiet, charged conversation or confrontation. The composition centers the pair with negative space to the right, establishing distance and societal tension. The woman\u2019s posture is slightly bowed, hands gripping the cane, while the man stands with arms folded, projecting authority and guardedness. The scene implies secrecy, moral questioning, and a breach of the community\u2019s calm facade, consistent with M. Night Shyamalan\u2019s themes of fear and revelation within a secluded setting. The setting reads as an intimate, late-night exchange staged on a porch, with performance emphasizing restraint and implied threat rather than overt action.",
+   "content_type": "image/jpeg",
+   "local_filename": "image_00915.jpg"
+  },
+  "status": "indexed",
+  "similarity": 0.445795647777596,
+  "reranker_score": 0.7974945902824402,
+  "diversity_score": 0.7257200771570206
+ },
+ {
+  "id": "9e43c60e-28c3-4304-902a-f5ec73aa85ad",
+  "film_id": "c4906468-5a55-425f-8f16-6825680a59be",
+  "type": "scene_still",
+  "media_url": "https://cdn.flick.art/films/tt10229558/images/20260221_204220_e0e69fe3.jpg",
+  "metadata": {
+   "r2_key": "films/tt10229558/images/20260221_204220_e0e69fe3.jpg",
+   "file_size": 72018,
+   "film_info": "The Dark and the Wicked\n (2020) Directed By: Bryan Bertino. Description: On a secluded farm in a nondescript rural town, a man is slowly dying. His family gathers to mourn, and soon a darkness grows, marked by waking nightmares and a growing sense that something evil is taking over the family.. Stars: Marin Ireland, Michael Abbott Jr., Julie Oliver-Touchstone. Writers: Bryan Bertino.",
+   "created_at": "2026-02-21T20:42:21.151211+00:00",
+   "source_url": "https://m.media-amazon.com/images/M/MV5BMDZhOGYyY2QtNjE2MS00ZjJlLThiOGItYzgwNWYxMzdjZjM4XkEyXkFqcGc@._V1_.jpg",
+   "techniques": {
+    "lens": "Standard/normal lens for natural perspective, shallow depth",
+    "mood": "Isolation, unease, looming dread",
+    "lighting": "Low-key, practical lamp light, hard shadows, minimal fill",
+    "shot_type": "Medium shot",
+    "composition": "Central figure, negative space, foreground darkness; streetlamp provides subtle depth cue",
+    "performance": "Stagnant, restrained posture; enigmatic concealment of face",
+    "camera_angle": "Eye-level, static stance, slight downward gaze",
+    "color_palette": "Muted, cool tones with greenish hue from streetlamp",
+    "production_design": "Night exterior, rural setting, period-appropriate clothing, sparse set dressing"
+   },
+   "description": "The frame depicts a solitary figure in a night scene, partially illuminated by a distant streetlamp. The figure wears a light-colored gown or robe and stands in a dark, open exterior space, suggesting a moment of quiet tension or supernatural intrusion. The composition emphasizes isolation, with the character centered and bathed in low-key, directional light that reveals a creased texture in the garment. The atmosphere signals an impending confrontation with an unseen menace, aligning with The Dark and the Wicked\u2019s themes of creeping dread and familial doom. The image communicates a boundary-crossing moment where ordinary rural life intersects with malevolent forces, and the absence of other figures heightens the sense of vulnerability and suspense.",
+   "content_type": "image/jpeg",
+   "local_filename": "image_00572.jpg"
+  },
+  "status": "indexed",
+  "similarity": 0.503966385247387,
+  "reranker_score": 0.7149819135665894,
+  "diversity_score": 0.7149819135665894
+ },
+ {
+  "id": "329c3d8a-7787-44f8-ba20-1336f32475d8",
+  "film_id": "6224a1a8-bb00-42e2-967e-8494f4df69ed",
+  "type": "scene_still",
+  "media_url": "https://cdn.flick.art/films/tt32332404/images/20260222_123535_8810f3b9.jpg",
+  "metadata": {
+   "r2_key": "films/tt32332404/images/20260222_123535_8810f3b9.jpg",
+   "file_size": 1364831,
+   "film_info": "Keeper\n (2025) Directed By: Osgood Perkins. Description: A romantic anniversary trip to a secluded cabin turns sinister when a dark presence reveals itself, forcing a couple to confront the property's haunting past.. Stars: Tatiana Maslany, Rossif Sutherland, Birkett Turton. Writers: Nick Lepard.",
+   "created_at": "2026-02-22T12:35:35.755018+00:00",
+   "source_url": "https://m.media-amazon.com/images/M/MV5BYzVlOTMxMWItYjViMS00NzQ3LTg3YmEtM2JmMjVhMDIzOWZlXkEyXkFqcGc@._V1_.jpg",
+   "techniques": {
+    "lens": "Standard/normal lens for natural perspective",
+    "mood": "Mischievous calm masking looming tension",
+    "lighting": "Natural ambient light with practical flame in lantern",
+    "shot_type": "Medium close-up",
+    "composition": "Center-framed subject; lantern creates a leading foreground element",
+    "performance": "Quiet, upward gaze; subtle smile; controlled stance",
+    "camera_angle": "Eye-level",
+    "color_palette": "Warm earthy tones; desaturated overall",
+    "production_design": "Period costume; rustic lantern; weathered wood backdrop"
+   },
+   "description": "The image shows a young person in period-inspired clothing holding a rustic lantern with a small flame inside, standing outdoors near a wooden shed. The expression is calm and slightly mischievous, suggesting a moment of quiet before something unsettles the scene. The framing centers the subject, with the lantern as a foreground prop that hints at warmth and potential danger. The era-costume and practical light imply a crafted, intimate moment within a rural, potentially haunted setting. The background includes farm-like clutter and weathered wood, reinforcing a secluded, timeless atmosphere. This still communicates character-driven mood and hints at an ongoing narrative rather than a posed promotional shot. Given the hopeful/sly smile paired with the lantern, it could be a preparatory beat leading to a confrontation with supernatural elements hinted in the film\u2019s premise.",
+   "content_type": "image/jpeg",
+   "local_filename": "image_00077.jpg"
+  },
+  "status": "indexed",
+  "similarity": 0.521007410909753,
+  "reranker_score": 0.7055178880691528,
+  "diversity_score": 0.7055178880691528
+ },
+ {
+  "id": "84290971-ff19-4d08-bd21-622aa0b56793",
+  "film_id": "2589f75c-f136-4a54-baa2-d2fbb92dbaaa",
+  "type": "scene_still",
+  "media_url": "https://cdn.flick.art/films/tt0368447/images/20260221_143931_6473556b.jpg",
+  "metadata": {
+   "r2_key": "films/tt0368447/images/20260221_143931_6473556b.jpg",
+   "file_size": 1913689,
+   "film_info": "The Village\n (2004) Directed By: M. Night Shyamalan. Description: A series of events tests the beliefs of a small isolated countryside village.. Stars: Sigourney Weaver, William Hurt, Joaquin Phoenix. Writers: M. Night Shyamalan.",
+   "created_at": "2026-02-21T14:39:31.949959+00:00",
+   "source_url": "https://m.media-amazon.com/images/M/MV5BMTkwNTAwMDk1NV5BMl5BanBnXkFtZTcwMjQ2NzcyMw@@._V1_.jpg",
+   "techniques": {
+    "lens": "mid to telephoto, shallow depth of field",
+    "mood": "tension, isolation, foreboding",
+    "lighting": "low-key, practical torches, warm amber contrast",
+    "shot_type": "medium long shot",
+    "composition": "rule of thirds, depth from foreground torches, framing with trees",
+    "performance": "stoic, guarded posture, direct gaze",
+    "camera_angle": "eye-level, slight lateral turn",
+    "color_palette": "warm amber, desaturated dark greens/browns",
+    "production_design": "period-appropriate clothing, torch props, rustic set dressing"
+   },
+   "description": "Scene still from The Village (2004): a solitary male figure stands at night along a wooded path, lit by torches. The dim, amber light creates a jagged, chiaroscuro silhouette with bare trees behind, suggesting solitude, foreboding, and a moment of quiet vigilance. The actor\u2019s posture and gaze imply tension or anticipation, as if alerted to something off-screen. The composition centers the character slightly to the right, with torches providing practical light sources that sculpt the scene and hint at a ritual or checkpoint within the village\u2019s border. The mood is unsettling yet intimate, focusing on the character\u2019s internal state amidst a remote, controlled environment. The image seems to be a direct capture of a moment from the film\u2019s narrative rather than a posed or promotional still, given the natural awkwardness and environmental integration.",
+   "content_type": "image/jpeg",
+   "local_filename": "image_00800.jpg"
+  },
+  "status": "indexed",
+  "similarity": 0.497949223709952,
+  "reranker_score": 0.7892420887947083,
+  "diversity_score": 0.6945330381393433
+ },
+ {
+  "id": "4069a800-9455-40aa-bb41-58a271da6bd4",
+  "film_id": "2589f75c-f136-4a54-baa2-d2fbb92dbaaa",
+  "type": "scene_still",
+  "media_url": "https://cdn.flick.art/films/tt0368447/images/20260221_143842_24886a2d.jpg",
+  "metadata": {
+   "r2_key": "films/tt0368447/images/20260221_143842_24886a2d.jpg",
+   "file_size": 825307,
+   "film_info": "The Village\n (2004) Directed By: M. Night Shyamalan. Description: A series of events tests the beliefs of a small isolated countryside village.. Stars: Sigourney Weaver, William Hurt, Joaquin Phoenix. Writers: M. Night Shyamalan.",
+   "created_at": "2026-02-21T14:38:43.044099+00:00",
+   "source_url": "https://m.media-amazon.com/images/M/MV5BODYwNzI1NTIxOV5BMl5BanBnXkFtZTcwNjE3NzcyMw@@._V1_.jpg",
+   "techniques": {
+    "lens": "Normal to short-telephoto; shallow depth of field",
+    "mood": "Isolation, tension, quiet unease",
+    "lighting": "Low-key, practical lantern glow, warm tungsten; shadows sculpt the face",
+    "shot_type": "Medium shot; subject from chest up",
+    "composition": "Rule of thirds; subject left, leading line of wall; foreground and background depth",
+    "performance": "Contained, introspective posture; subdued facial expression, minimal movement",
+    "camera_angle": "Eye-level, slight side tilt; intimate perspective",
+    "color_palette": "Warm, desaturated; amber and brown tones",
+    "production_design": "Weathered wood siding; period-appropriate coat; dim exterior setting"
+   },
+   "description": "The image depicts a somber, night-time exterior of a rural house with a single male figure leaning against the wooden wall in shadow. Warm porch light contrasts with surrounding darkness, suggesting a private, uneasy moment within the village\u2019s perimeter. The composition centers the figure at left, partial face softly lit, while a corridor-like structure recedes to the right, hinting at a doorway and a dimly lit background field. The mood is introspective and tense, implying concealment or a quiet confrontation. The color temperature leans warm yet muted, with textures of weathered siding and fabric jacket adding tactile realism. This appears to be a performance moment drawn from the film\u2019s quiet suspense, rather than a generic promotional image. The framing and lighting emphasize isolation and the siege of uncertainty characteristic of The Village\u2019s atmosphere. Given the film\u2019s themes, the shot likely operates as a scene-still intended to convey character psychology and the village\u2019s guarded ethos without explicit action.",
+   "content_type": "image/jpeg",
+   "local_filename": "image_00762.jpg"
+  },
+  "status": "indexed",
+  "similarity": 0.47197698803951,
+  "reranker_score": 0.7888084650039673,
+  "diversity_score": 0.6704871952533722
+ },
+ {
+  "id": "fb6ccff2-b18d-459d-b3c3-6160a7b9b8b3",
+  "film_id": "bd9aeb61-9c9a-4375-9cc1-1d86681b89f0",
+  "type": "scene_still",
+  "media_url": "https://cdn.flick.art/films/tt10574558/images/20260317_035437_c8c9695e.jpg",
+  "metadata": {
+   "r2_key": "films/tt10574558/images/20260317_035437_c8c9695e.jpg",
+   "file_size": 51999,
+   "film_info": "Midnight Mass\n (2021) Description: An isolated island community experiences miraculous events - and frightening omens - after the arrival of a charismatic, mysterious young priest.. Stars: Kate Siegel, Zach Gilford, Kristin Lehman. Writers: Mike Flanagan.",
+   "created_at": "2026-03-17T03:54:38.300848+00:00",
+   "source_url": "https://m.media-amazon.com/images/M/MV5BYjUzZDIwMjktMmIwMC00OWE3LWI3MGQtYWYyNmU4YjBhNDA3XkEyXkFqcGc@._V1_.jpg",
+   "techniques": {
+    "lens": "mid to telephoto with shallow depth",
+    "mood": "tension, fear, isolation",
+    "lighting": "low-key, practical lamplight with blue-green spill",
+    "shot_type": "medium",
+    "composition": "leading lines from lamppost and figure draw eye to faces",
+    "performance": "frantic, protective, overwhelmed, reeling backward",
+    "camera_angle": "eye-level with slight tilt implied by motion blur",
+    "color_palette": "cool, desaturated with subtle greenish tint",
+    "production_design": "period-appropriate island night setting; clothing suggests rural villagers"
+   },
+   "description": "This image appears to be a true scene still from Midnight Mass. It depicts a nighttime outdoor moment where a cloaked figure looms over a frightened woman, with a lamppost and distant houses softly illuminated in the background. The composition centers the tension between threat and vulnerability, capturing a critical, high-stakes beat as the characters react to an unseen catalyst. The low key lighting and motion blur suggest a moment of sudden danger, underscored by the island\u2019s eerie atmosphere. The blocking places the woman near the ground, trapped by the taller figure, while the lamppost provides a vertical anchor that divides space and heightens the sense of foreboding. Overall, the frame communicates fear, imbalance, and a sense of encroaching mystery characteristic of the series\u2019 nocturnal dread.",
+   "content_type": "image/jpeg",
+   "local_filename": "image_00359.jpg"
+  },
+  "status": "indexed",
+  "similarity": 0.515563223525361,
+  "reranker_score": 0.6646588444709778,
+  "diversity_score": 0.6646588444709778
+ },
+ {
+  "id": "8705f48c-a9c7-44dd-8f7c-fe476d4ccad6",
+  "film_id": "e87dd9b6-8c3b-4ce0-90e3-e42371514e16",
+  "type": "scene_still",
+  "media_url": "https://cdn.flick.art/films/tt4574334/images/20260318_032656_b2f532a7.jpg",
+  "metadata": {
+   "r2_key": "films/tt4574334/images/20260318_032656_b2f532a7.jpg",
+   "file_size": 51029,
+   "film_info": "Stranger Things\n (2016) Description: In 1980s Indiana, a group of young friends witness supernatural forces and secret government exploits. As they search for answers, the children unravel a series of extraordinary mysteries.. Stars: Millie Bobby Brown, Finn Wolfhard, Winona Ryder. Writers: Matt Duffer, Ross Duffer.",
+   "created_at": "2026-03-18T03:26:57.420599+00:00",
+   "source_url": "https://m.media-amazon.com/images/M/MV5BZjZlZDBlZDgtMmM2Ny00N2ZhLThiMzYtYTJkNzk5ZTM3ZmM4XkEyXkFqcGc@._V1_.jpg",
+   "techniques": {
+    "lens": "Standard/near-portrait focal length; moderate depth of field, subtle separation.",
+    "mood": "Tension and mystery; isolation in a vast, dark environment.",
+    "lighting": "Low-key with practical light hints; cool blues with warm highlights from fire/smoke.",
+    "shot_type": "Long shot to silhouette figures within night terrain.",
+    "composition": "Leading lines from the slope guide viewer\u2019s eye toward the figures; creates depth via layers.",
+    "performance": "Minimal visible detail; silhouettes suggest stealth or fear, restrained motion.",
+    "camera_angle": "Eye-level to slightly low, implying observers at a distance.",
+    "color_palette": "Desaturated cool tones; occasional amber glow for contrast.",
+    "production_design": "Period-accurate 1980s rural setting; foliage, flashlight/smoke dynamics imply danger."
+   },
+   "description": "This image appears to be a night-time landscape fragment with silhouettes and faint light sources along a grassy slope, suggesting a chase or concealment moment in a wooded/hilly terrain. The darkness dominates the frame, with a small cluster of figures or objects near the left-center area, and a soft glow or firelight toward the right edge. The composition implies a narrative beat away from the camera, likely part of a broader sequence in Stranger Things where characters explore ambiguous danger at night. If it is a frame from the film, it communicates tension through limited visibility, environmental mood, and the sense of danger lurking off-frame. The lack of explicit facial detail and the presence of obscured figures emphasize suspense and the unknown, typical of the show\u2019s late-night peril scenes. The image\u2019s apparent depth (foreground slope, mid-ground figures, background smoke or fog) supports a moment of pursuit or retreat, where the audience must infer action rather than witness it directly.",
+   "content_type": "image/jpeg",
+   "local_filename": "image_04480.jpg"
+  },
+  "status": "indexed",
+  "similarity": 0.443873716086242,
+  "reranker_score": 0.6609001159667969,
+  "diversity_score": 0.6609001159667969
+ },
+ {
+  "id": "292c32d3-a20e-4d47-b91d-f601cb43e8c0",
+  "film_id": "b3db7385-7f27-415c-9056-4009056babe3",
+  "type": "scene_still",
+  "media_url": "https://cdn.flick.art/films/tt5085924/images/20260223_060048_77897144.jpg",
+  "metadata": {
+   "r2_key": "films/tt5085924/images/20260223_060048_77897144.jpg",
+   "file_size": 65497,
+   "film_info": "Wildling\n (2018) Directed By: Fritz B\u00f6hm. Description: A teenager discovers the dark secret behind her strange childhood.. Stars: Bel Powley, Brad Dourif, Liv Tyler. Writers: Fritz B\u00f6hm, Florian Eder.",
+   "created_at": "2026-02-23T06:00:48.342349+00:00",
+   "source_url": "https://m.media-amazon.com/images/M/MV5BNTUyYTUwZmMtOTZmOC00NWRjLWI3MjgtOWFmMDUzZjBjZWFjXkEyXkFqcGc@._V1_.jpg",
+   "techniques": {
+    "lens": "normal to short-telephoto; shallow depth with background trees softened",
+    "mood": "isolation, tension, subtle foreboding",
+    "lighting": "low-key; practical window light; cold moonlight with warm interior contrast",
+    "shot_type": "establishing / full; figure silhouetted against sky",
+    "composition": "rule of thirds; figure on upper-right third; roofline creates horizontal anchor",
+    "performance": "minimal, observational; figure poised, momentary stillness",
+    "camera_angle": "eye-level to slightly low; static framing",
+    "color_palette": "cool desaturated blues with warm yellow/orange accents",
+    "production_design": "timber cabin; forest backdrop; night wardrobe with muted tones"
+   },
+   "description": "A lone figure stands atop a dark roof at night, illuminated by a distant window glow. The surrounding forest looms, branches stark against the night sky, while a small cottage with warm light provides a counterpoint on the left. The image suggests an uneasy balance between domestic refuge and uncanny isolation, hinting at hidden danger beneath ordinary suburban quiet. The mist or snowfall adds texture to the air, sharpening the suspense as the character confronts the unknown. This frame feels like a pivotal, atmospheric beat in Wildling, where the boundaries between safety and threat blur and the protagonist's secrets surface in a nocturnal, liminal space. The tonal contrast between cool blue-night and the candle-warm interior intensifies the moral tension, while the roofline frames the character as a solitary figure navigating a periphery of threat and curiosity.",
+   "content_type": "image/jpeg",
+   "local_filename": "image_00157.jpg"
+  },
+  "status": "indexed",
+  "similarity": 0.478432690868371,
+  "reranker_score": 0.66023188829422,
+  "diversity_score": 0.66023188829422
+ },
+ {
+  "id": "5c8387f9-85c6-4064-986c-4e5e88bdca85",
+  "film_id": "773292a6-9f30-41e6-99ad-a0d601949a31",
+  "type": "scene_still",
+  "media_url": "https://cdn.flick.art/films/tt2474976/images/20260222_172950_92504ce8.jpg",
+  "metadata": {
+   "r2_key": "films/tt2474976/images/20260222_172950_92504ce8.jpg",
+   "file_size": 69437,
+   "film_info": "The Hallow\n (2015) Directed By: Corin Hardy. Description: A family who moved into a remote mill house in Ireland find themselves in a fight for survival with demonic creatures living in the woods.. Stars: Joseph Mawle, Bojana Novakovic, Michael McElhatton. Writers: Corin Hardy, Felipe Marino, Tom de Ville.",
+   "created_at": "2026-02-22T17:29:50.677618+00:00",
+   "source_url": "https://m.media-amazon.com/images/M/MV5BODA0YzU1ZTYtYTUyNS00ZDk5LTg3YWMtYTNkNTA0ZDY5ZmRhXkEyXkFqcGc@._V1_.jpg",
+   "techniques": {
+    "lens": "standard to short-telephoto; shallow depth of field",
+    "mood": "isolation; tension; primal fear",
+    "lighting": "low-key, practical fire light; warm color temperature; hard shadows",
+    "shot_type": "medium; slightly off-center framing",
+    "composition": "rule of thirds; foreground figure against fire glow; depth from trees",
+    "performance": "calm but tense posture; body angled toward danger",
+    "camera_angle": "eye-level; slightly low to foreground emphasis",
+    "color_palette": "desaturated earth tones; warm amber accents",
+    "production_design": "rugged forest set; worn workwear; makeshift torch; tactile textures"
+   },
+   "description": "A man stands with his back to the camera in a dark forest, facing a blazing torch he holds in one hand. The fire casts warm, flickering light on the character and nearby foliage, creating high-contrast shadows that reveal rough, worn clothing and a tense, alert posture. The dense trees envelop the frame, suggesting isolation and imminent danger from unseen forces. The composition centers the figure against the glow, using the fire as a practical light source that also acts as a narrative beacon, hinting at a defensive stance or imminent confrontation. The image conveys survival stakes, primal fear, and the uncanny quiet of a woodland menace encroaching on a domestic space. The atmosphere teeters between rustic realism and folkloric dread, with tactile textures from dirt, fabric, and bark grounding the scene in physical space. The moment feels authentic to a late-night outdoor sequence, likely shot on location with naturalistic acting and restrained sound design to emphasize the hush before confrontation.",
+   "content_type": "image/jpeg",
+   "local_filename": "image_01226.jpg"
+  },
+  "status": "indexed",
+  "similarity": 0.497256067573454,
+  "reranker_score": 0.646388828754425,
+  "diversity_score": 0.646388828754425
+ }
+]

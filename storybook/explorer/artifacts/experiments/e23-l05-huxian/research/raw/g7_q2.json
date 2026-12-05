@@ -1,0 +1,51 @@
+{
+  "success": true,
+  "query": "中式恐怖片农村院子深夜昏暗恐怖氛围",
+  "count": 6,
+  "ranked": true,
+  "captioned_count": 6,
+  "results": [
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/c2a02b008ee7.jpg",
+      "caption": "月夜下的中式庭院，圆月高悬，有AIGC水印及编号No.20241231193141052133 By:35479210。",
+      "source": "nipic.com",
+      "original_width": "1024px",
+      "original_height": "683px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/6aba1e6df312.jpg",
+      "caption": "阴森诡异的中式古宅夜景，红灯笼发光，氛围恐怖。",
+      "source": "699pic.com",
+      "original_width": "535px",
+      "original_height": "300px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/466cf2a77363.jpg",
+      "caption": "雾夜墓地场景，路灯昏黄，图片有水印“摄图网 699pic.com”。",
+      "source": "699pic.com",
+      "original_width": "860px",
+      "original_height": "573px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/cc3ad8002352.jpg",
+      "caption": "中式恐怖婚房场景，红盖头新娘对坐，文字：《纸人回魂》2023年最值得推荐的中式恐怖片",
+      "source": "v.qq.com",
+      "original_width": "496px",
+      "original_height": "280px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/bc9459c48aef.jpg",
+      "caption": "古装女子红盖头前男子俯身，左侧黄色大字：画皮",
+      "source": "v.qq.com",
+      "original_width": "Nonepx",
+      "original_height": "Nonepx"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/64e24af0c96a.jpg",
+      "caption": "月光下阴森的哥特式城堡，适合做背景图。",
+      "source": "699pic.com",
+      "original_width": "535px",
+      "original_height": "300px"
+    }
+  ]
+}

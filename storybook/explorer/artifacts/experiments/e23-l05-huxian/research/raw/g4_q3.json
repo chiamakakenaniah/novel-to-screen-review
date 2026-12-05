@@ -1,0 +1,51 @@
+{
+  "success": true,
+  "query": "中式恐怖片里深夜出现脸色惨白的女鬼，昏暗恐怖氛围",
+  "count": 6,
+  "ranked": true,
+  "captioned_count": 6,
+  "results": [
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/41e094154d42.jpg",
+      "caption": "白粉发动漫少女和服持伞，粉色清新画风。",
+      "source": "萌娘百科",
+      "original_width": "2508px",
+      "original_height": "3541px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/1d1c5a1f695a.jpg",
+      "caption": "书籍《鸳鸯六七四》封面，作者马家辉，黑底圆点设计。",
+      "source": "Scribd",
+      "original_width": "768px",
+      "original_height": "1024px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/2f88202356ea.jpg",
+      "caption": "剧集《七根心简》海报，六位主角站立于红色荒野，含文字：优酷出品、七根心简、GEN XINJIAN、导演蔡岳勋、主演宋威龙、刘浩存、敖瑞鹏、王奕婷、张亦驰、杨皓宇、原著特邀剧本编审尾鱼、优酷全网独播敬请期待、播出平台优酷、酷喵TV、出品方优酷、联合出品上海影视传媒、工作室。（图含logo）",
+      "source": "水星人的怪咖時代- 痞客邦",
+      "original_width": "2000px",
+      "original_height": "1125px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/7e9d5ac79ba4.jpg",
+      "caption": "道路旁墙体坍塌，青绿色管状结构倾斜，摩托车驶过。",
+      "source": "凤凰网",
+      "original_width": "2000px",
+      "original_height": "1417px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/f6446b80e0e6.jpg",
+      "caption": "书籍封面《杭州鲁迅先生》，房伟著，含推荐文字与译林出版社标识。",
+      "source": "Scribd",
+      "original_width": "768px",
+      "original_height": "1024px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/52844cc12d66.jpg",
+      "caption": "爆炸头女歌手舞台上张开双臂热情演唱，画面略模糊。",
+      "source": "爱奇艺",
+      "original_width": "1248px",
+      "original_height": "720px"
+    }
+  ]
+}

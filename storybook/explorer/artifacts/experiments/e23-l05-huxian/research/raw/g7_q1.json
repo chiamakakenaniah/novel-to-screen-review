@@ -1,0 +1,51 @@
+{
+  "success": true,
+  "query": "90年代中国北方农村院落夜晚老照片",
+  "count": 6,
+  "ranked": true,
+  "captioned_count": 4,
+  "results": [
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/a5bfaae4751c.png",
+      "caption": "中式古宅庭院，匾额文字“椿荣叠晋”，挂红灯笼贴春联，右下水印“搜狐号@关山听风”。",
+      "source": "搜狐",
+      "original_width": "1200px",
+      "original_height": "734px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/95e6f8818307.jpg",
+      "caption": "航拍黄土塬上的地坑院村落，冬季景色。",
+      "source": "百度百科",
+      "original_width": "973px",
+      "original_height": "973px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/5623c9cf0840.jpg",
+      "caption": "男子仰望一座红木搭建的高耸塔楼，画面清晰。",
+      "source": "新京报",
+      "original_width": "1280px",
+      "original_height": "1919px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/4fe112875ef5.png",
+      "caption": "复古老街景，老式汽车与 buses，建筑上有“大佳行”、“五佳食品特產”等招牌。",
+      "source": "中国现代文学馆",
+      "original_width": "1280px",
+      "original_height": "782px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/1b9c81fadce9.jpg",
+      "caption": "",
+      "source": "北京日报",
+      "original_width": "1080px",
+      "original_height": "1920px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/6167aa72d434.jpg",
+      "caption": "",
+      "source": "川观新闻- 四川在线",
+      "original_width": "1700px",
+      "original_height": "1133px"
+    }
+  ]
+}

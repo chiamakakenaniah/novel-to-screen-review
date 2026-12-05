@@ -1,0 +1,38 @@
+{
+ "chapter": 5,
+ "scenes": [
+  {
+   "setting": "九山村“我”家（夜一：下葬当晚）→ 村中/坟地（次日晨）→ “我”家（夜二）",
+   "time": "下葬当晚午夜子时 → 次日清晨 → 第二天深夜",
+   "ids": ["c5p1", "c5p2", "c5p3", "c5p4", "c5p5", "c5p6", "c5p7", "c5p8", "c5p9", "c5p10", "c5p11", "c5p12", "c5p13", "c5p14", "c5p15", "c5p16", "c5p17", "c5p18", "c5p19", "c5p20", "c5p21", "c5p22", "c5p23", "c5p24", "c5p25", "c5p26", "c5p27", "c5p28", "c5p29", "c5p30", "c5p31", "c5p32", "c5p33", "c5p34", "c5p35", "c5p36", "c5p37", "c5p38", "c5p39", "c5p40", "c5p41", "c5p42", "c5p43"],
+   "premise_ids": ["c5p1", "c5p4", "c5p22", "c5p29"],
+   "turn_at": "c5p8"
+  }
+ ],
+ "spine_refs": [
+  "尸语倒计时：还有四天→还有三天（全家死期？）",
+  "爷爷以大刀镇退怨尸（两晚）",
+  "空坟自掘真相：土外翻/碎棺板=自己爬出（c4p46 坟掘之谜的揭底）",
+  "老吴家隐瞒夜访之事不声张（两家关系已僵）"
+ ],
+ "plants": [
+  {"plant_ref": "尸语倒计时“还有四天/还有三天”", "state": "planted_open", "chunk": "c5p14"},
+  {"plant_ref": "c4p46 墓被掘尸体不翼而飞 → 空坟自掘（土外翻/碎棺板）", "state": "payoff_cross_chapter", "chunk": "c5p22"},
+  {"plant_ref": "c4p6 死不安息之相再现：尸斑浮肿大脸+诡笑+腐臭", "state": "payoff_cross_chapter", "chunk": "c5p8"},
+  {"plant_ref": "盗尸之陋/马老三误判尸体被盗", "state": "planted", "chunk": "c5p26"}
+ ],
+ "episode_hook": {
+  "ends_on_hook": true,
+  "internal_hooks": [
+   "三天之后，全家会被她害死吗？（c5p43 章末开放）",
+   "倒计时归零那晚会发生什么？（c5p14→c5p40 递减）",
+   "爷爷的大刀还能镇住几晚？（c5p17/c5p38）"
+  ]
+ },
+ "source_defects": [
+  {"chunk": "c5p19", "defect": "“走的的时候”衍字（重复字）"},
+  {"chunk": "c5p26", "defect": "盗尸“用途”含混回避（“在这里就不必多说了”），信息被作者掐断"}
+ ],
+ "confidence": "high",
+ "flags": ["countdown_chapter", "repeat_visit_structure", "cross_chapter_payoff_c4p46"]
+}

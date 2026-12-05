@@ -1,0 +1,232 @@
+meta:
+  chapter: 3
+  dialogue_budget: 60
+  kind: production-design-sidecar
+  split:
+    tool: scripts/l1_split_reader_proddesign.py (R9a, deterministic)
+    source: l1-output-ch3.yaml
+scenes:
+- setting_slug: 吴家宅院-日
+  source_fragments:
+  - 13
+  wardrobe_note: '大旱酷暑的单日场，无人换装。吴劫（首次出场）：三岁男童，白毛褪尽、狐相尽转、眉眼越长越秀气，着不合身的旧白布小褂、开裆裤，被毒日头晒得小脸通红；本场景仅他一人在场。
+
+    '
+  narrative_focus: 这场戏用空院与门缝把吴劫三年的孤立具象化——对玩伴的渴望被顶到极限，他下一场推门越界才有了必然性。
+  dressing_intent: '白晃晃的日头当院直晒，四野无风，青砖院墙与院心地面晒得发白起碱；前景是墙根一团黑乎乎的蚂蚁窝与被冲出的小泥痕；院心那棵遭天雷劈过的焦黑老榆树枝干皴裂、雷痕犹在，撑起纵深骨架，正房门虚掩，堂屋深处的方桌上留着一碗野鸡血——他一天的口粮；色彩是晒褪了色的土黄与灰白，热浪里死寂得只剩蝉燥与孩子细碎的动静，氛围是酷暑空院的孤零零。
+
+    '
+  override_note:
+    changes:
+    - field: wardrobe_note
+      from: 男童吴劫穿小红花棉袄、开裆棉裤与虎头棉鞋
+      to: 吴劫着不合身的旧白布小褂、开裆裤——满村衣色灰黑、独他一身白
+      grounding: 视觉参考方向冲突规则——参考方向优先于阶段稿造型：吴劫专有一件不合身的旧白布小褂，众人灰黑、他独白；且本章大旱酷暑、日头毒辣、玩沙满头大汗，棉袄棉鞋与季节相悖；台账对其着装无约束
+      provenance: 场景库覆盖
+    - field: 全场角色命名（beats[].cast与dialogue[].speaker）
+      from: 男童吴劫、吴父、吴母、黄皮子狐狸群
+      to: 吴劫、父亲、小娟、妖狐眷属
+      grounding: 台账为命名权威——男童吴劫、吴父、吴母为阶段稿名，黄皮子狐狸群为阶段稿群体名，别名命中台账即用台账名
+      provenance: 同一指代归一
+    - field: beats[C3S2.B2].dialogue[].speaker
+      from: 年龄大点儿的小孩（无名个体）
+      to: 沙丘孩童
+      grounding: 无名群像中的个体以名单群体名承载（硬性规则4：单个人物属于名单里的群体时，用群体名表达），不另立个体名；该喊话逐字引自原文直接引语；台账缺口另记beat_ledger
+      provenance: 同一指代归一
+    note: null
+  beats:
+  - id: B1
+    visual_text: []
+    filler: false
+  - id: B2
+    visual_text: []
+    filler: false
+  - id: B3
+    visual_text: []
+    filler: false
+- setting_slug: 院门外沙丘-日
+  source_fragments:
+  - 14
+  - 15
+  wardrobe_note: '承上场同日同时。吴劫：不合身的旧白布小褂、开裆裤。小胖子（首次出场）：三岁胖乎乎男孩，鼻下挂着两串大鼻涕，穿戴倒是干净齐整。沙丘孩童：四五个三五岁村童，粗布衣衫，无名群像、不立个体名。
+
+    '
+  narrative_focus: 吴劫头一回主动走出孤岛：群童以怪胎之名把他惊散，小胖子一个留下、一块糖，让他尝到生平第一份善意，也埋下以血回赠的祸根。
+  dressing_intent: '新地点。日头把沙丘晒得白亮刺眼，沙粒干得发烫；前景是沙丘上散落的玩沙家什——小铲、小桶与半成的沙堆，孩童的脚印与跪痕密布；沙丘边缘贴着大片枯黄草丛，纵深尽头是吴家青砖院墙与黑木门，门缝一线阴影；色彩是燥白、土黄与院墙的青灰，热浪蒸腾；氛围是村童嬉闹的鲜活，衬出吴劫插不进去的孤单。
+
+    '
+  override_note: null
+  beats:
+  - id: B1
+    visual_text: []
+    filler: false
+  - id: B2
+    visual_text: []
+    filler: false
+  - id: B3
+    visual_text: []
+    filler: false
+  - id: B4
+    visual_text: []
+    filler: false
+  - id: B5
+    visual_text: []
+    filler: false
+  - id: B6
+    visual_text: []
+    filler: false
+  - id: B7
+    visual_text: []
+    filler: false
+  - id: B8
+    visual_text: []
+    filler: false
+  - id: B9
+    visual_text: []
+    filler: false
+  - id: B10
+    visual_text: []
+    filler: false
+  - id: B11
+    visual_text: []
+    filler: false
+  - id: B12
+    visual_text: []
+    filler: false
+  - id: B13
+    visual_text: []
+    filler: false
+- setting_slug: 院门外沙丘-日
+  source_fragments:
+  - 16
+  - 17
+  wardrobe_note: '承上场同一时地：吴劫旧白布小褂前襟溅了血点；小胖子前襟血糊糊。老三媳妇（首次出场）：不到三十岁的悍蛮村妇，体格粗壮，头发胡乱挽髻，穿深色粗布衣裤。爷爷（本章首次出场）：六十多岁清瘦老农，灰白短发、皱纹深刻，深灰色对襟布褂、黑布鞋，扛一把旧锄头进场（撂在沙地后未再拿起）。
+
+    '
+  narrative_focus: 恶妇把三岁孩子的善意定成罪状当众毒打，草丛里的绿眼冷冷记下这笔账——爷爷赶到护住的只是当下，护不住已经在转的因果。
+  dressing_intent: '承上场同地：白亮沙丘、枯黄草丛、青灰院墙；前景兴趣点移到沙地上翻倒的粗瓷空碗与滩开的暗红血渍；草丛在侧后铺开，绿油油的眼睛自草缝间次第亮起，成为燥白天地里唯一冷色的光；色彩是黄土、血污的黑与那一点幽绿；氛围从孩童的鲜活陡转为暴戾，与被无声注视的阴冷。
+
+    '
+  override_note: null
+  beats:
+  - id: B1
+    visual_text: []
+    filler: false
+  - id: B2
+    visual_text: []
+    filler: false
+  - id: B3
+    visual_text: []
+    filler: false
+  - id: B4
+    visual_text: []
+    filler: false
+  - id: B5
+    visual_text: []
+    filler: false
+  - id: B6
+    visual_text: []
+    filler: false
+  - id: B7
+    visual_text: []
+    filler: false
+  - id: B8
+    visual_text: []
+    filler: false
+  - id: B9
+    visual_text: []
+    filler: false
+  - id: B10
+    visual_text: []
+    filler: false
+  - id: B11
+    visual_text: []
+    filler: false
+  - id: B12
+    visual_text: []
+    filler: false
+- setting_slug: 吴家宅院-日
+  source_fragments:
+  - 17
+  wardrobe_note: '承上场同时——爷爷抱着前襟溅血点的吴劫跨进院门，老三媳妇抱着血糊糊的小胖子追至门口堵骂；围观邻居为无名村人群像，不立名。
+
+    '
+  narrative_focus: 恶妇堵门叫骂、邻人围观，把吴家理亏示众的处境钉在大门口——人间的骂声与草丛里的注视叠在一处，为次日血案上闩。
+  dressing_intent: '场景移到吴家宅院院门一带：黑木门板与青砖门垛立在前，门环被撞得微微晃动；门内一线是院心焦黑老榆树与白亮亮的日头；门外黄土道上人影越攒越多，围拢的村人远远站着看；色彩是青灰门墙、深色人群与沙尘的黄；氛围是当众受辱的燥热，与侧后草丛那一点不动声色的绿。
+
+    '
+  override_note: null
+  beats:
+  - id: B1
+    visual_text: []
+    filler: false
+  - id: B2
+    visual_text: []
+    filler: false
+  - id: B3
+    visual_text: []
+    filler: false
+- setting_slug: 吴家堂屋-日
+  source_fragments:
+  - 18
+  wardrobe_note: '承上场同日，无人换装：吴劫泪脸未干、前襟血点、膝头沙土；爷爷深灰色对襟布褂沾着地里的尘土汗碱，锄头撂在门外沙丘边，未随人进屋。
+
+    '
+  narrative_focus: 祖孙对答把白天的事故还原成一颗好心——吴劫名字里十八道劫数的来历重被点起，为这个不设防的孩子往后每一次越界定调。
+  dressing_intent: '堂屋光线昏暗，方桌条凳与土炕沉在半明半暗里，麻纸窗滤进一方白亮亮的日光，照见浮尘缓缓浮动；门外的白光与屋里的阴凉对出内外两重天地；色彩是老木头的暗褐与土墙的灰黄；氛围是酷暑午后一场骂不出口的心疼。
+
+    '
+  override_note: null
+  beats:
+  - id: B1
+    visual_text: []
+    filler: false
+  - id: B2
+    visual_text: []
+    filler: false
+  - id: B3
+    visual_text: []
+    filler: false
+- setting_slug: 吴家堂屋-傍晚
+  source_fragments:
+  - 18
+  wardrobe_note: '同日入暮，承上场。父亲（本章首次出场）：三十多岁壮实青年农民，短黑发、浓眉方脸，深蓝色粗布对襟褂、黑布鞋，浇地归来一身泥汗。小娟（本章首次出场）：二十多岁年轻农妇，乌发挽髻，枣红色粗布斜襟褂，裤脚沾泥。吴劫泪痕未干、前襟血点。
+
+    '
+  narrative_focus: 父母的二次训诫落下禁足令，全家都当风波已过——这场戏以一句旁白戳破这份侥幸，收住全弧的同时把真正的劫数推到门外。
+  dressing_intent: '傍晚的堂屋，麻纸窗透进最后一层橘红暮光，屋里一层层暗下去；方桌条凳的轮廓渐渐发沉，院外蝉声歇了；色彩从土黄沉入青灰，一屋子人影昏昏；氛围是劳作归家的疲乏、余怒未消，与山雨欲来前的安静。
+
+    '
+  override_note: null
+  beats:
+  - id: B1
+    visual_text: []
+    filler: false
+  - id: B2
+    visual_text: []
+    filler: false
+  - id: B3
+    visual_text: []
+    filler: false
+- setting_slug: 后山-晨
+  source_fragments:
+  - 18
+  wardrobe_note: '次日清晨。老三媳妇（尸体）：仍是那身深色粗布衣裤、头发散乱——死状惨烈，尸身千疮百孔、没有一块好肉，一只脚被啃得只剩白骨；发现尸体的村人为无名群像，不立个体名。
+
+    '
+  narrative_focus: 全弧收口的一记闷雷——老三媳妇横尸后山、那只踢过孩子的脚被啃到见骨，把第二劫从村人传言变成眼前的报应实景，嫌疑也随之钉回吴家。
+  dressing_intent: '次日清晨的后山：低斜的晨光贴着荒山扫过来，草叶上没有露水，只有干尘；前景是乱石间那具被野兽啃烂的女尸——成片咬痕、暗干发黑的血污，一只脚只剩森森白骨；四周枯黄乱草被踩踏出一片狼藉，纵深是层叠灰黄的山脊与铅白的天；色彩是枯黄、灰褐与血污的黑；氛围是大旱荒山死寂的晨，惨烈得无处躲藏。
+
+    '
+  override_note: null
+  beats:
+  - id: B1
+    visual_text: []
+    filler: false
+  - id: B2
+    visual_text: []
+    filler: false
+  - id: B3
+    visual_text: []
+    filler: false
+beat_ledger: []

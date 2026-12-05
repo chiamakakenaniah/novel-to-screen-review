@@ -1,0 +1,374 @@
+[
+ {
+  "id": "bd9a325c-7762-4877-8481-c56a372ffbc0",
+  "film_id": "6c76eaef-96d1-41d7-9bb6-ccfe69e02719",
+  "type": "scene_still",
+  "media_url": "https://cdn.flick.art/films/tt0110081/images/20260223_041832_17fa53a7.jpg",
+  "metadata": {
+   "r2_key": "films/tt0110081/images/20260223_041832_17fa53a7.jpg",
+   "file_size": 172820,
+   "film_info": "Huo zhe\n (1994) Directed By: Yimou Zhang. Description: After Fugui and Jiazhen lose their personal fortunes, they raise a family and survive difficult cultural changes during 1940s to 1970s China.. Stars: You Ge, Gong Li, Ben Niu. Writers: Yu Hua, Wei Lu.",
+   "created_at": "2026-02-23T04:18:33.318163+00:00",
+   "source_url": "https://m.media-amazon.com/images/M/MV5BMDRjZDJkYzktYjU0OC00YWYwLTg4ODAtNDAzY2EyMjMxNjRlXkEyXkFqcGc@._V1_.jpg",
+   "techniques": {
+    "lens": "normal to short-telephoto, shallow focus",
+    "mood": "intimacy, resilience, quiet tension",
+    "lighting": "warm, soft key light, low-key shadow, amber tint",
+    "shot_type": "medium",
+    "composition": "rule of thirds, framing with railing, shallow depth",
+    "performance": "calm, protective stance, subtle gaze, restrained emotion",
+    "camera_angle": "eye-level",
+    "color_palette": "desaturated warm tones, red accents",
+    "production_design": "period costumes, traditional cheongsam, set hints of 1940s-60s interior"
+   },
+   "description": "This is a scene still from To Live (1994). A woman in a dark cheongsam with circular red patterns stands on a dim, warm-toned interior staircase, her gaze directed past the camera. A younger girl in a pink cheongsam clings to her, partially turned away, creating a protective, intimate dynamic. The frame centers the elder figure as a calm, resolute anchor while the child folds into her side, suggesting family endurance amid upheaval. The warm amber lighting and shallow depth of field isolate the characters from a softly blurred background, hinting at a private, charged moment within a larger historical trajectory. Their traditional costumes signal cultural continuity against the backdrop of broader social change. The composition uses vertical railing posts to frame the pair, with the elder\u2019s face slightly off-center, producing a sense of poised tension and maternal protection. The shot conveys quiet resilience, domestic intimacy, and the emotional weight of sustaining a family through crisis.",
+   "content_type": "image/jpeg",
+   "local_filename": "image_00645.jpg"
+  },
+  "status": "indexed",
+  "similarity": 0.739863630769235,
+  "reranker_score": 0.8470386266708374,
+  "diversity_score": 0.8470386266708374
+ },
+ {
+  "id": "9e8ec882-8bd7-44dd-b7fc-9f878d38df4a",
+  "film_id": "6c76eaef-96d1-41d7-9bb6-ccfe69e02719",
+  "type": "scene_still",
+  "media_url": "https://cdn.flick.art/films/tt0110081/images/20260223_041829_345cf4cc.jpg",
+  "metadata": {
+   "r2_key": "films/tt0110081/images/20260223_041829_345cf4cc.jpg",
+   "file_size": 4126848,
+   "film_info": "Huo zhe\n (1994) Directed By: Yimou Zhang. Description: After Fugui and Jiazhen lose their personal fortunes, they raise a family and survive difficult cultural changes during 1940s to 1970s China.. Stars: You Ge, Gong Li, Ben Niu. Writers: Yu Hua, Wei Lu.",
+   "created_at": "2026-02-23T04:18:32.498558+00:00",
+   "source_url": "https://m.media-amazon.com/images/M/MV5BMzhhMDYwZWQtOTUwMS00YjAzLWE0YmYtYmU3MjQ5MjBkZmM3XkEyXkFqcGc@._V1_.jpg",
+   "techniques": {
+    "lens": "standard",
+    "mood": "nostalgic, reflective",
+    "lighting": "soft, diffuse; naturalistic fill from multiple sources",
+    "shot_type": "medium",
+    "composition": "layered collage foreground; central figure; torn edge diagonals",
+    "performance": "subdued, introspective; restrained gestures",
+    "camera_angle": "eye-level",
+    "color_palette": "desaturated with warm highlights",
+    "production_design": "period costume; collage props; stage-like set integration"
+   },
+   "description": "\"Huo zhe\" (1994) frame or collage-styled image appears to be a constructed promotional or montage still rather than a direct frame from the film\u2019s narrative content. The composition layers a central figure (a woman in a cheongsam) with torn-paper collage elements, poster fragments, and symbolic motifs, blending documentary textures with a filmic aura. The woman\u2019s calm, inward gaze suggests a moment of personal reflection, but the shredded-paper collage and inserted newspaper-style graphics detach it from a single, continuous shot. Given the poster-like construction, it reads more as a marketing or artistic interpretation than an in-scene capture, though it still evokes the film\u2019s cultural milieu and themes of memory, loss, and social upheaval. The overall tonality leans toward nostalgic elegy, reflecting the era\u2019s hardships depicted in the narrative. If this is a scene still, it functions as a meta-artifact rather than a pure, in-context frame. The juxtaposition of traditional attire with modern collage suggests a cross-temporal meditation on identity and resilience in mid-20th-century China.",
+   "content_type": "image/jpeg",
+   "local_filename": "image_00641.jpg"
+  },
+  "status": "indexed",
+  "similarity": 0.562267764100754,
+  "reranker_score": 0.7948051691055298,
+  "diversity_score": 0.7709610140323638
+ },
+ {
+  "id": "f16fe5c6-7663-478f-9bbc-644b27b5f089",
+  "film_id": "6c76eaef-96d1-41d7-9bb6-ccfe69e02719",
+  "type": "scene_still",
+  "media_url": "https://cdn.flick.art/films/tt0110081/images/20260223_041839_af717d4c.jpg",
+  "metadata": {
+   "r2_key": "films/tt0110081/images/20260223_041839_af717d4c.jpg",
+   "file_size": 1025465,
+   "film_info": "Huo zhe\n (1994) Directed By: Yimou Zhang. Description: After Fugui and Jiazhen lose their personal fortunes, they raise a family and survive difficult cultural changes during 1940s to 1970s China.. Stars: You Ge, Gong Li, Ben Niu. Writers: Yu Hua, Wei Lu.",
+   "created_at": "2026-02-23T04:18:40.668100+00:00",
+   "source_url": "https://m.media-amazon.com/images/M/MV5BMjA2ODQwMjYzM15BMl5BanBnXkFtZTcwNTQ1NjgwMw@@._V1_.jpg",
+   "techniques": {
+    "lens": "Standard/normal focal length, shallow depth of field",
+    "mood": "Intimacy, quiet resilience",
+    "lighting": "Natural, diffuse daylight, soft shadows",
+    "shot_type": "Medium wide",
+    "composition": "Centered mother with two children; foreground clarity, background blur; leading line from street to subjects",
+    "performance": "Calm, restrained expressions; subtle gestures of care and burden",
+    "camera_angle": "Eye-level",
+    "color_palette": "Monochromatic grayscale",
+    "production_design": "Period-accurate clothing; baby carrier; street setting; props (bags, cart) imply era and economy"
+   },
+   "description": "Scene still: A woman stands center frame on a sunlit street, holding a baby in her arms and a large cloth bundle slung over her shoulder, while a young girl clutches a patterned bag beside her. The trio faces forward with subdued, contemplative expressions, suggesting displacement and endurance amid surrounding activity\u2014peddlers, carts, and blurred figures in the background imply a bustling urban milieu. The image conveys quiet resilience and the weight of daily survival, typical of Huo zhe\u2019s focus on ordinary lives under upheaval. The monochrome tonal range emphasizes texture and temperature: the woman\u2019s plaid shirt, the child\u2019s delicate features, and the soft fabric of the bundle all appearing with tactile clarity. The composition centers the mother as an anchor, with the children flanking her, reinforcing themes of family cohesion and generational continuity amid social change. The shallow depth of field keeps the foreground relatively sharp while the background dissolves, guiding the viewer\u2019s gaze to the characters\u2019 intimate moment within a vast, historical cityscape. Lighting is natural and diffuse, with subtle contrasts suggesting mid-morning or late afternoon sunlight. Overall, the frame reads as a narrative moment rather than a posed stock image, aligning with the film\u2019s milieu of post-revolutionary hardship and personal endurance.",
+   "content_type": "image/jpeg",
+   "local_filename": "image_00647.jpg"
+  },
+  "status": "indexed",
+  "similarity": 0.675471061189007,
+  "reranker_score": 0.794517457485199,
+  "diversity_score": 0.746846410036087
+ },
+ {
+  "id": "99dc6551-5b8a-40b0-b83f-e9eb27a0feb3",
+  "film_id": "6c76eaef-96d1-41d7-9bb6-ccfe69e02719",
+  "type": "scene_still",
+  "media_url": "https://cdn.flick.art/films/tt0110081/images/20260223_041840_fbb930f4.jpg",
+  "metadata": {
+   "r2_key": "films/tt0110081/images/20260223_041840_fbb930f4.jpg",
+   "file_size": 136612,
+   "film_info": "Huo zhe\n (1994) Directed By: Yimou Zhang. Description: After Fugui and Jiazhen lose their personal fortunes, they raise a family and survive difficult cultural changes during 1940s to 1970s China.. Stars: You Ge, Gong Li, Ben Niu. Writers: Yu Hua, Wei Lu.",
+   "created_at": "2026-02-23T04:18:42.055039+00:00",
+   "source_url": "https://m.media-amazon.com/images/M/MV5BMDRmN2JlODYtZmJkMC00ZWY1LTgxOTUtNGRkNDViMWY5OGQ3XkEyXkFqcGc@._V1_.jpg",
+   "techniques": {
+    "lens": "Standard/normal lens; subtle depth",
+    "mood": "Resilience; quiet tension",
+    "lighting": "Natural diffused light; high-key background; soft contrast",
+    "shot_type": "Medium; full-body of subjects",
+    "composition": "Central trio; foreground focus; shallow depth; leading lines from street edge",
+    "performance": "Contained, somber; maternal protectiveness; child\u2019s wary stance",
+    "camera_angle": "Eye-level",
+    "color_palette": "Monochrome; desaturated tones",
+    "production_design": "Period-accurate clothing; simple cart; large travel sack; urban set"
+   },
+   "description": "Scene still. A black-and-white frame showing a mother with two children on a street: the older girl stands with a patterned bag, the mother holds a baby and a large cloth sack, backlit by a cart and blurred passersby. The composition centers the trio, conveying displacement and quiet endurance amid urban bustle. The image emphasizes maternal resolve within societal upheaval, likely from Huo zhe\u2019s portrayal of post-fortune hardship and cultural change.",
+   "content_type": "image/jpeg",
+   "local_filename": "image_00650.jpg"
+  },
+  "status": "indexed",
+  "similarity": 0.673023187740884,
+  "reranker_score": 0.7919992208480835,
+  "diversity_score": 0.720719290971756
+ },
+ {
+  "id": "57a7cf68-997f-4124-9111-72671fb8d67b",
+  "film_id": "48ba5030-6b72-4aa0-a085-c7f6bf625b0e",
+  "type": "scene_still",
+  "media_url": "https://cdn.flick.art/films/tt0235060/images/20260221_145643_4fac4314.jpg",
+  "metadata": {
+   "r2_key": "films/tt0235060/images/20260221_145643_4fac4314.jpg",
+   "file_size": 1271414,
+   "film_info": "The Road Home\n (1999) Directed By: Yimou Zhang. Description: Prompted by the death of his father and the grief of his mother, a man recalls the story of how they met in flashback.. Stars: Ziyi Zhang, Honglei Sun, Hao Zheng. Writers: Shi Bao.",
+   "created_at": "2026-02-21T14:56:44.536184+00:00",
+   "source_url": "https://m.media-amazon.com/images/M/MV5BMzU3MWU5MWYtZWM5My00ZWFjLWIzNmMtMWEyNWE5YWRjMjI2XkEyXkFqcGc@._V1_.jpg",
+   "techniques": {
+    "lens": "Standard or 50mm equivalent; shallow DOF",
+    "mood": "Intimate, contemplative, restrained tenderness",
+    "lighting": "Natural daytime; soft, even light; minimal contrast",
+    "shot_type": "Close-up to medium; two-shot framing",
+    "composition": "Rule of thirds; foreground subjects; shallow depth of field; intimate framing",
+    "performance": "Subtle, composed; quiet exchange; gentle gesture",
+    "camera_angle": "Eye-level; close-enough to capture facial nuance",
+    "color_palette": "Warm but desaturated; pink/purple garments against desert tones",
+    "production_design": "Period costumes; traditional dress; arid exterior landscape; minimal props"
+   },
+   "description": "The image shows a young Chinese couple standing close, the woman in a purple traditional dress with braided hair, and the man in dark clothing. They gaze downward in a quiet, intimate moment set against a barren, sunlit landscape. This looks like a frame from the film\u2019s narrative, capturing a private exchange between the lovers in a pastoral/outdoor setting. The composition centers them in the foreground with a shallow depth of field that softens the background, emphasizing their faces and emotional subtext. The lighting is natural daytime, with even, soft shadows suggesting diffused sun. The costuming signals period-appropriate attire that anchors the love story within the late 1940s-1950s rural China. The image resembles a film still designed to convey tenderness, restraint, and the initial meeting that foreshadows the later recollection narrative.",
+   "content_type": "image/jpeg",
+   "local_filename": "image_00008.jpg"
+  },
+  "status": "indexed",
+  "similarity": 0.685819151239968,
+  "reranker_score": 0.546464741230011,
+  "diversity_score": 0.546464741230011
+ },
+ {
+  "id": "13a16940-dfab-4fc0-be53-213cf6c10272",
+  "film_id": "48ba5030-6b72-4aa0-a085-c7f6bf625b0e",
+  "type": "scene_still",
+  "media_url": "https://cdn.flick.art/films/tt0235060/images/20260221_145655_54220afd.jpg",
+  "metadata": {
+   "r2_key": "films/tt0235060/images/20260221_145655_54220afd.jpg",
+   "file_size": 190335,
+   "film_info": "The Road Home\n (1999) Directed By: Yimou Zhang. Description: Prompted by the death of his father and the grief of his mother, a man recalls the story of how they met in flashback.. Stars: Ziyi Zhang, Honglei Sun, Hao Zheng. Writers: Shi Bao.",
+   "created_at": "2026-02-21T14:56:57.113658+00:00",
+   "source_url": "https://m.media-amazon.com/images/M/MV5BNTUyMTY4NDUtMjgyYy00NjZmLWJiZTgtNjY2ZTAwZmU5MmMwXkEyXkFqcGc@._V1_.jpg",
+   "techniques": {
+    "lens": "Standard or short-telephoto; moderate depth of field",
+    "mood": "Warmth, nostalgia, gentle joy",
+    "lighting": "Natural soft light; warm color temperature; even fill",
+    "shot_type": "Medium close-up to full body on a candid action moment",
+    "composition": "Leading lines from pole; rule of thirds with subject off-center; shallow depth of field",
+    "performance": "Relaxed, open smile; casual physicality with light movement",
+    "camera_angle": "Eye-level; stable framing; slight three-quarter view",
+    "color_palette": "Warm, desaturated earth tones; pink jacket as focal accent",
+    "production_design": "Period-appropriate clothing; simple rural set dressing; braided hairstyle"
+   },
+   "description": "The image shows a young woman in a pink floral jacket and red scarf, smiling while walking a simple wooden pole balanced across a rudimentary rope swing. The setting is outdoors with a blurred, warm-toned natural background, suggesting a moment of playfulness or lighthearted respite within a rural landscape. Her traditional braided hairstyle and the garment design hint at a period or rural setting, potentially reflecting a memory or intergenerational scene. Given the character\u2019s expression and modest action without explicit narrative context, this could be a still from a montage or flashback sequence rather than a posed actor portrait or marketing still. The warm color palette and candid pose imply a scene intentionally centered on human warmth and everyday life, aligning with emotional beats of reconciliation or nostalgia common to The Road Home\u2019s storytelling structure.",
+   "content_type": "image/jpeg",
+   "local_filename": "image_00017.jpg"
+  },
+  "status": "indexed",
+  "similarity": 0.653489332550304,
+  "reranker_score": 0.5338432788848877,
+  "diversity_score": 0.517827980518341
+ },
+ {
+  "id": "1507da58-4368-4da6-9fcc-fba562e25341",
+  "film_id": "48ba5030-6b72-4aa0-a085-c7f6bf625b0e",
+  "type": "scene_still",
+  "media_url": "https://cdn.flick.art/films/tt0235060/images/20260221_145645_ef01a371.jpg",
+  "metadata": {
+   "r2_key": "films/tt0235060/images/20260221_145645_ef01a371.jpg",
+   "file_size": 382861,
+   "film_info": "The Road Home\n (1999) Directed By: Yimou Zhang. Description: Prompted by the death of his father and the grief of his mother, a man recalls the story of how they met in flashback.. Stars: Ziyi Zhang, Honglei Sun, Hao Zheng. Writers: Shi Bao.",
+   "created_at": "2026-02-21T14:56:47.064848+00:00",
+   "source_url": "https://m.media-amazon.com/images/M/MV5BNTZlY2E4NmUtYjljNy00YzkwLThiODgtMTQzZjI0OWM2YjYxXkEyXkFqcGc@._V1_.jpg",
+   "techniques": {
+    "lens": "short telephoto; shallow depth of field",
+    "mood": "intimacy, nostalgia",
+    "lighting": "natural backlight; soft, warm; gentle bloom",
+    "shot_type": "medium close-up",
+    "composition": "rule of thirds; subject kept central with slight tilt",
+    "performance": "smiling, open body language; forward lean suggests invitation",
+    "camera_angle": "eye-level with slight tilt",
+    "color_palette": "warm, pastel, desaturated greens/browns",
+    "production_design": "costume pink floral coat; braided hair; rural setting"
+   },
+   "description": "This is a still from The Road Home (1999) depicting a young woman in a pink floral coat with a red scarf and braided pigtails, smiling toward the camera as she leans forward. The shallow depth of field keeps her in sharp relief while the background blurs into warm countryside tones, suggesting a moment of intimate memory within a flashback sequence. The composition centers the character using a slight Dutch tilt, implying a personal, emotional recollection rather than a formal scene. The wardrobe and color palette convey a rural, nostalgic mood, aligning with Zhang Yimou\u2019s storytelling approach that blends lyric visuals with memory-driven narration.",
+   "content_type": "image/jpeg",
+   "local_filename": "image_00010.jpg"
+  },
+  "status": "indexed",
+  "similarity": 0.664564267214611,
+  "reranker_score": 0.5079503655433655,
+  "diversity_score": 0.47747334361076355
+ },
+ {
+  "id": "041939c2-00bd-43ac-ac3d-8f317350eedb",
+  "film_id": "48ba5030-6b72-4aa0-a085-c7f6bf625b0e",
+  "type": "scene_still",
+  "media_url": "https://cdn.flick.art/films/tt0235060/images/20260221_145638_60575632.jpg",
+  "metadata": {
+   "r2_key": "films/tt0235060/images/20260221_145638_60575632.jpg",
+   "file_size": 1360802,
+   "film_info": "The Road Home\n (1999) Directed By: Yimou Zhang. Description: Prompted by the death of his father and the grief of his mother, a man recalls the story of how they met in flashback.. Stars: Ziyi Zhang, Honglei Sun, Hao Zheng. Writers: Shi Bao.",
+   "created_at": "2026-02-21T14:56:39.363146+00:00",
+   "source_url": "https://m.media-amazon.com/images/M/MV5BYTMxMGU5ODItNDNjOS00ZTAyLTgyNTMtMDE1OGU4NTdjYTQ4XkEyXkFqcGc@._V1_.jpg",
+   "techniques": {
+    "lens": "normal to short-telephoto; shallow depth not emphasized; overall broad scene",
+    "mood": "affectionate, nostalgic, intimate",
+    "lighting": "natural daylight; soft, even across faces; warm tones",
+    "shot_type": "establishing / medium two-shot",
+    "composition": "rule of thirds; foreground figures balanced, background landscape as depth cue",
+    "performance": "calm, gentle exchange; restrained gestures; emphasis on contact and gaze",
+    "camera_angle": "eye-level; static framing; two-person interaction",
+    "color_palette": "warm, desaturated with autumn yellows and pinks; high contrast against dark clothing",
+    "production_design": "period-appropriate costumes; rustic basket; outdoor rural setting; hand-crafted props"
+   },
+   "description": "The image shows a young man and woman exchanging a wicker basket in a bright outdoor setting, with autumn-foliage hills in the background. The scene feels staged as a promotional still, with the couple facing one another and hands meeting at center, suggesting a storytelling moment rather than a spontaneous action shot. The pastel clothing and soft lighting give it a lyrical, romantic tone that aligns with the film\u2019s reminiscence of a meeting. Given the composition and the printed title area at the bottom, it resembles a poster or publicity still rather than a live-shot moment from the narrative. The image conveys key thematic mood\u2014simple human connection amid vast landscape\u2014consistent with the film\u2019s memory-driven structure.",
+   "content_type": "image/jpeg",
+   "local_filename": "image_00002.jpg"
+  },
+  "status": "indexed",
+  "similarity": 0.683227702985541,
+  "reranker_score": 0.5059244632720947,
+  "diversity_score": 0.46039126157760624
+ },
+ {
+  "id": "9807c886-c34e-4ae7-b8a4-7e229b4447c2",
+  "film_id": "48ba5030-6b72-4aa0-a085-c7f6bf625b0e",
+  "type": "scene_still",
+  "media_url": "https://cdn.flick.art/films/tt0235060/images/20260221_145657_4052acfa.jpg",
+  "metadata": {
+   "r2_key": "films/tt0235060/images/20260221_145657_4052acfa.jpg",
+   "file_size": 1351320,
+   "film_info": "The Road Home\n (1999) Directed By: Yimou Zhang. Description: Prompted by the death of his father and the grief of his mother, a man recalls the story of how they met in flashback.. Stars: Ziyi Zhang, Honglei Sun, Hao Zheng. Writers: Shi Bao.",
+   "created_at": "2026-02-21T14:56:59.593484+00:00",
+   "source_url": "https://m.media-amazon.com/images/M/MV5BZDcwZDRjNjMtN2MwMC00NWMyLWEyNDEtNmVjMzRlMWE1ZTU5XkEyXkFqcGc@._V1_.jpg",
+   "techniques": {
+    "lens": "Normal to short-telephoto; shallow focus",
+    "mood": "Intimate, curious",
+    "lighting": "Natural, soft daylight; warm palette; gentle shadows",
+    "shot_type": "Close-up",
+    "composition": "Central face; foreground trees create natural frame; shallow depth of field isolates subject",
+    "performance": "Calm, alert expression; gaze aimed slightly off-camera",
+    "camera_angle": "Eye-level, intimate",
+    "color_palette": "Warm, saturated; pinks/purples contrast with pale bark",
+    "production_design": "Period-appropriate rural clothing; birch fence; authentic outdoor setting"
+   },
+   "description": "This image appears to be a film still from The Road Home (1999), showing a close-up of a young girl peeking through a cluster of birch branches. The composition centers her face, with soft depth of field isolating her from the blurred background, suggesting a moment of perceived discovery or quiet tension within a rural setting. The warm, natural lighting enhances the intimate mood, and the vivid magenta and purple of her clothing contrasts with the pale bark, signaling a focal point within a memory-driven narrative. Given the prominent film title typography at the bottom, it also resembles a production/stills release or promotional still rather than a frame from the interior-son narrative. However, the framing and expression align with a scene moment rather than an off-screen publicity shot, indicating it is a true scene still captured during the film\u2019s narrative content, not a studio portrait or poster.",
+   "content_type": "image/jpeg",
+   "local_filename": "image_00019.jpg"
+  },
+  "status": "indexed",
+  "similarity": 0.650849159466578,
+  "reranker_score": 0.49866876006126404,
+  "diversity_score": 0.43882850885391234
+ },
+ {
+  "id": "2b0966f3-0184-4ccf-97ad-24e4e314e392",
+  "film_id": "a46af602-c9f4-44d0-a0ee-d65063189d84",
+  "type": "scene_still",
+  "media_url": "https://cdn.flick.art/films/tt0029192/images/20260223_055706_2687ea95.jpg",
+  "metadata": {
+   "r2_key": "films/tt0029192/images/20260223_055706_2687ea95.jpg",
+   "file_size": 216297,
+   "film_info": "Make Way for Tomorrow\n (1937) Directed By: Leo McCarey. Description: An elderly couple are forced to live hundreds of miles apart when they lose their house and none of their five children will take both parents in.. Stars: Victor Moore, Beulah Bondi, Fay Bainter. Writers: Vi\u00f1a Delmar, Josephine Lawrence, Helen Leary.",
+   "created_at": "2026-02-23T05:57:06.492424+00:00",
+   "source_url": "https://m.media-amazon.com/images/M/MV5BYjc5N2NjN2QtNzBmNC00YTIyLWJkYTctMGNlZTdiY2U4Zjc4XkEyXkFqcGc@._V1_.jpg",
+   "techniques": {
+    "lens": "standard/normal lens; shallow depth to separate figures from background",
+    "mood": "intimacy and quiet resilience; domestic warmth tempered by underlying strain",
+    "lighting": "soft, practical indoor lighting; even fill with punchy highlights on faces",
+    "shot_type": "medium full; shows three characters and environment",
+    "composition": "rule of thirds; seated center with two visitors creates triangle; foreground glass hints depth",
+    "performance": "naturalistic; relaxed postures; subtle smiles and gestures indicate camaraderie",
+    "camera_angle": "eye-level; stable framing suggesting a conversational tableau",
+    "color_palette": "desaturated black-and-white; tonal range emphasizes contrast between light clothing and darker furniture",
+    "production_design": "period-accurate furniture, framed photos, drapery; lived-in domestic space suggesting era"
+   },
+   "description": "The image shows an interior family living-room scene: an elderly man seated in a leather chair, flanked by a standing woman and a man in a suit, all holding or presenting drinks. The setting includes a shelf with framed photos and ornaments, a lamp, and a cozy, old-fashioned decor that suggests a domestic moment from the mid-20th century. The composition centers the seated patriarch, with conversational stance and relaxed posture, implying a social visit or a casual toast. The actors\u2019 expressions combine warmth and a hint of weariness, reflecting the film\u2019s themes of aging, displacement, and familial bonds set against economic hardship. The image conveys a sense of intimate domestic space, punctuated by period-accurate costumes: the woman in a cardigan and dress, the man in a suit, the elder in a robe or robe-like outerwear, all contributing to a believable wartime/postwar era domestic milieu. The shot reads as a concrete narrative moment rather than a posed promotional still: naturalistic blocking, props, and costumes support character-driven storytelling rather than spectacle.",
+   "content_type": "image/jpeg",
+   "local_filename": "image_00370.jpg"
+  },
+  "status": "indexed",
+  "similarity": 0.469852565994975,
+  "reranker_score": 0.41849231719970703,
+  "diversity_score": 0.41849231719970703
+ },
+ {
+  "id": "06c2f31c-a829-42c3-8773-67f921b5e31d",
+  "film_id": "f4a00798-4cf0-42b1-9104-9cb42e024798",
+  "type": "scene_still",
+  "media_url": "https://cdn.flick.art/films/tt0106332/images/20260222_073837_fee6d9cf.jpg",
+  "metadata": {
+   "r2_key": "films/tt0106332/images/20260222_073837_fee6d9cf.jpg",
+   "file_size": 446980,
+   "film_info": "Farewell My Concubine\n (1993) Directed By: Kaige Chen. Description: Two boys meet at an opera training school in Peking in 1924. Their resulting friendship will span nearly 70 years and endure some of the most troublesome times in China's history.. Stars: Leslie Cheung, Fengyi Zhang, Gong Li. Writers: Pik-Wah Lee, Wei Lu.",
+   "created_at": "2026-02-22T07:38:41.349157+00:00",
+   "source_url": "https://m.media-amazon.com/images/M/MV5BNGI0ZGM2MzEtZDg5YS00ODQ5LWJiNWUtY2Q2OWRmNTZjNWIzXkEyXkFqcGc@._V1_.jpg",
+   "techniques": {
+    "lens": "normal to short-telephoto; shallow depth",
+    "mood": "intimacy, claustrophobia, unease",
+    "lighting": "low-key, warm practical light; soft highlights on face",
+    "shot_type": "close-up",
+    "composition": "centered close-up with shallow depth; frames subject against vertical wooden planks",
+    "performance": "subtle restrained expression; silent distress; restrained body language",
+    "camera_angle": "eye-level, static frame",
+    "color_palette": "warm, desaturated with brown wood tones",
+    "production_design": "period-accurate quilted jacket; rough wooden wall; implies confinement"
+   },
+   "description": "Scene still: A young boy with disheveled hair and damp eyes is pressed against a weathered wooden wall, arms bound above and behind him. The frame centers his anguished, tear-filled face, catching the subtle glint of moisture and the soft, amber lighting that renders the wood grain and fabric texture with tactile realism. The composition isolates the character in a narrow space, conveying confinement and vulnerability within a dorm-like confinement scene. The emotional core rests on restraint and fear, hinting at a pivotal penalty or interrogation moment within the opera-school milieu that frames the broader historical storm surrounding the characters. The image captures a moment of fragile humanity amid a disciplined, austere setting, foreshadowing the endurance and traumas that will shape the protagonists\u2019 lifelong bond.",
+   "content_type": "image/jpeg",
+   "local_filename": "image_00736.jpg"
+  },
+  "status": "indexed",
+  "similarity": 0.582973211711018,
+  "reranker_score": 0.4125499427318573,
+  "diversity_score": 0.4125499427318573
+ },
+ {
+  "id": "974798ef-5dd9-4bd7-bd6f-8c8277b054ef",
+  "film_id": "48ba5030-6b72-4aa0-a085-c7f6bf625b0e",
+  "type": "scene_still",
+  "media_url": "https://cdn.flick.art/films/tt0235060/images/20260221_145650_92271c84.jpg",
+  "metadata": {
+   "r2_key": "films/tt0235060/images/20260221_145650_92271c84.jpg",
+   "file_size": 1305778,
+   "film_info": "The Road Home\n (1999) Directed By: Yimou Zhang. Description: Prompted by the death of his father and the grief of his mother, a man recalls the story of how they met in flashback.. Stars: Ziyi Zhang, Honglei Sun, Hao Zheng. Writers: Shi Bao.",
+   "created_at": "2026-02-21T14:56:51.752526+00:00",
+   "source_url": "https://m.media-amazon.com/images/M/MV5BNGUzZGY5ZmItOTg5NC00NzFjLWE3NWUtZDE4ZDUxZWNiNzU0XkEyXkFqcGc@._V1_.jpg",
+   "techniques": {
+    "lens": "standard lens, shallow depth of field",
+    "mood": "intimate, nostalgic",
+    "lighting": "soft, warm, backlit; natural window light with amber hue",
+    "shot_type": "medium close-up",
+    "composition": "centered subject, foreground gesture, warm backlight, grid-window framing",
+    "performance": "calm, focused gesture, childlike concentration",
+    "camera_angle": "eye-level, medium close-up",
+    "color_palette": "warm, desaturated pinks and yellows",
+    "production_design": "period costume, traditional patterned fabric, decorative cut-out prop"
+   },
+   "description": "The image presents a young Chinese girl with braided hair in a pink floral \u00e1o d\u00e0i-like garment, intently cutting a pink paper lantern or decorative cut-out in two hands. The warm backlight filters through a lattice window, casting a soft, amber glow on her face. The composition centers her figure in a medium close-up, capturing delicate gesture and focus. This appears to be a promotional still or cinematic production still rather than a candid or behind-the-scenes shot. The lower portion features bold red typography with 'Zhang Yimou: HEIMWEG THE ROAD HOME', indicating it is tied to the film\u2019s marketing materials. The color palette emphasizes pinks, warm yellows, and muted browns, reinforcing a nostalgic, domestic moment within the film\u2019s narrative. The character\u2019s calm but intent expression suggests a quiet, intimate scene from a memory or storytelling frame, consistent with the film\u2019s reflective mood. Given the stylized lighting, costume, and the explicit film poster typography, the image likely derives from a production still intended for promotion rather than a random in-scene frame.",
+   "content_type": "image/jpeg",
+   "local_filename": "image_00013.jpg"
+  },
+  "status": "indexed",
+  "similarity": 0.6487012413527,
+  "reranker_score": 0.4678589403629303,
+  "diversity_score": 0.39768009930849074
+ }
+]

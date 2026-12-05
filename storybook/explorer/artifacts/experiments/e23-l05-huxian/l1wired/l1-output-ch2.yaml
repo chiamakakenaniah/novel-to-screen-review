@@ -1,0 +1,565 @@
+meta:
+  chapter: 2
+  dialogue_budget: 60
+scenes:
+  - scene_id: C2S1
+    location: 吴家堂屋
+    time_of_day: 日
+    setting_slug: 吴家堂屋-日
+    interior: true
+    chapter: 2
+    source_fragments: [7]
+    wardrobe_note: |
+      接上章堂屋定策的当场，白日，无人换装。吴半仙：灰蓝色旧长袍、瓜皮小帽，肩挎褪色布褡裢，衣摆沾着连日赶路的尘土。爷爷：深灰色对襟布褂、黑布鞋，灰白短发，皱纹深刻。父亲：深蓝色粗布对襟褂、黑布鞋，短黑发浓眉方脸。吴劫：白布襁褓裹身，尖下巴的狐相小脸与一层细白毛在襁褓边缘露出一角。
+    narrative_focus: 拜师保命的抉择在这场戏里落成一场仓促的交接——吴半仙一刻不多留地抱婴离村，把一线生机变成拦不住的既成事实。
+    dressing_intent: |
+      雨后晌午的堂屋：麻纸窗透进洗过的白亮天光，油灯熄着；方桌条凳与土炕撑开纵深，里屋门洞黑黢黢退在最后；色彩基调是土墙灰黄与家什深褐，炕上那方白襁褓是全场最扎眼的一块白；前景兴趣点是桌上一只凉透的粗瓷碗；氛围是抉择落定后的滞重，谁也没敢道破这桩买卖的价码。
+    override_note:
+      changes:
+        - field: 全章角色命名（各场beats[].cast与dialogue[].speaker）
+          from: 妖胎男婴、男童吴劫、吴父、吴母、大白毛狐狸、黄皮子狐狸群
+          to: 吴劫、父亲、小娟、妖狐眷属
+          grounding: 台账为命名权威——妖胎男婴与男童吴劫同属台账吴劫的两个造型阶段，吴父、吴母命中台账父亲与小娟，大白毛狐狸与黄皮子狐狸群命中台账妖狐眷属（白毛狐狸、黄皮子皆其别名）；个体造型细节一律落action与wardrobe_note，群体以台账群体名上cast；九山村村民为无名群像，cast留空
+          provenance: 同一指代归一
+      note: null
+    beats:
+      - id: B1
+        cast: [吴半仙, 爷爷, 父亲, 吴劫]
+        action: |
+          话说到这份上，爷爷与父亲压着嗓子商量——活着总比死了强，起码还有个念想；两人对望一眼，爷爷咬了咬牙，重重点头应了下来。
+        dialogue: []
+        vo: []
+        visual_text: []
+        filler: false
+      - id: B2
+        cast: [吴半仙, 爷爷, 父亲, 吴劫]
+        action: |
+          吴半仙捻着花白山羊胡，沉声把利害交代尽：这孩子是应劫之命，留在吴家根本养不活，唯有随他修行玄门方有一线生机。
+        dialogue: []
+        vo:
+          - line: 他还说，就算跟他修行玄门之术，也很难渡过三劫之难——九岁那年遇到的劫难最厉害，这劫渡不过去就死，要是过去了，便会出现很大的转机。
+            kind: 旁白
+        visual_text: []
+        filler: false
+      - id: B3
+        cast: [吴半仙, 爷爷, 父亲, 吴劫]
+        action: |
+          话音才落，吴半仙当即上前抱起炕上的襁褓，长衫一撩转身便走，步子匆忙得很，倒像生怕吴家人反悔似的；爷爷与父亲都愣在原地。
+        dialogue: []
+        vo: []
+        visual_text: []
+        filler: false
+      - id: B4
+        cast: [爷爷, 父亲, 吴半仙, 吴劫]
+        action: |
+          爷爷与父亲追到门口，只见灰袍身影抱着白襁褓已经出了院门，头也不回地朝村口去了；院里剩下被带空的那半铺炕，静得发慌。
+        dialogue: []
+        vo: []
+        visual_text: []
+        filler: false
+  - scene_id: C2S2
+    location: 村口土路
+    time_of_day: 日
+    setting_slug: 村口土路-日
+    interior: false
+    chapter: 2
+    source_fragments: [7]
+    wardrobe_note: |
+      同日紧接前场。父亲仍是那身深蓝粗布对襟褂；小娟枣红粗布斜襟褂外仓促罩了件外衣，乌发松松挽着，产后脸色苍白、脚步虚浮；吴劫仍是同一方白襁褓。吴半仙仍是灰蓝旧长袍、瓜皮小帽，已成倒毙路心的尸身。围观村人为无名群像。
+    narrative_focus: 一尸一婴的静场对照兑现头一道劫——救人者横死道旁、妖胎安然无恙，灾星之名在全村围观里就此落地生根。
+    dressing_intent: |
+      日光惨白的村口土路，前夜雷雨的湿痕与车辙积水还没干透；路边老树立在田垄前，树影缩成一小团；色彩基调惨白与土黄，尸身的灰蓝长袍是路上最深的一块颜色，白襁褓是最近的一块白；前景兴趣点是路心洇开的一小片暗色；纵深顺着土路一直望到村口那头；氛围是围而远的死寂，议论全压成了气声。
+    override_note: null
+    beats:
+      - id: B1
+        cast: [吴半仙]
+        action: |
+          几个过路的村人远远望见土路上躺着个人，凑近一看吓得倒退——吴半仙直挺挺倒在路心，七窍流血，双眼瞪得老大，满脸惊恐，像被活活吓死；有人扯着嗓子朝村里喊人。
+        dialogue: []
+        vo: []
+        visual_text: []
+        filler: false
+      - id: B2
+        cast: [吴劫, 吴半仙]
+        action: |
+          尸身旁，襁褓里的吴劫好端端躺着，不哭也不闹；一双狐狸似的眼睛静静睁着，亮得不像个挨了好几天饿的新生儿。
+        dialogue: []
+        vo:
+          - line: 刚出村没多久，就有人发现了吴半仙的尸体；我却好端端地躺在吴半仙的身边，不哭也不闹。
+            kind: 旁白
+        visual_text: []
+        filler: false
+      - id: B3
+        cast: [父亲, 小娟, 吴劫, 吴半仙]
+        action: |
+          闻讯赶来的父亲拨开人圈抢上前，一把抱起襁褓从头到脚翻看；小娟凑上去把脸贴在婴儿胸口听了听，两口子对视一眼，谁也不敢多看地上的尸身，抱着孩子往回走。
+        dialogue: []
+        vo: []
+        visual_text: []
+        filler: false
+  - scene_id: C2S3
+    location: 吴家宅院
+    time_of_day: 日
+    setting_slug: 吴家宅院-日
+    interior: false
+    chapter: 2
+    source_fragments: [7]
+    wardrobe_note: |
+      同日稍晚。爷爷仍是深灰对襟布褂、黑布鞋；父亲仍是深蓝褂；爷爷捧出的是拿旧布层层包着的体己钱。上门的吴半仙家人为无名群像。
+    narrative_focus: 丧家寻衅被压成一桩认赔的哑巴亏——爷爷捧钱息事，把怪不得吴家的冤屈咽进肚里，也把本就见底的家底又掏去一层。
+    dressing_intent: |
+      雨后宅院：青砖院墙湿痕未干，院心老榆树焦黑的树冠压下大片阴影，柴垛石磨堆在墙根；色彩基调砖青、木褐与焦黑，院门口是全场压力的聚焦点；前景兴趣点是爷爷手里捧出的那个旧布包；纵深自敞开的院门退到正房门口；氛围是叫骂散去之后更沉的静。
+    override_note: null
+    beats:
+      - id: B1
+        cast: [爷爷, 父亲]
+        action: |
+          院门外涌来一行吴半仙的家人，堵着门口哭天抢地又骂又闹，一口咬定人是死在吴家孩子身上；爷爷铁青着脸立在门里，任凭指戳叫骂，一声不吭。
+        dialogue: []
+        vo: []
+        visual_text: []
+        filler: false
+      - id: B2
+        cast: [爷爷, 父亲]
+        action: |
+          半晌，爷爷转身进屋，捧出一个旧布包递了出去；钱货两讫，那伙人骂骂咧咧地散了。父亲蹲在墙根攥着拳头，爷爷背着手立在院心，久久没动。
+        dialogue: []
+        vo:
+          - line: 这事儿本怪不得我们家，吴半仙是自己死在了路上的，可吴家还是赔了一笔钱——本就贫困的家，这下更是雪上加霜。
+            kind: 旁白
+        visual_text: []
+        filler: false
+  - scene_id: C2S4
+    location: 村口土路
+    time_of_day: 日
+    setting_slug: 村口土路-日
+    interior: false
+    chapter: 2
+    source_fragments: [8]
+    wardrobe_note: |
+      数日后白日。父亲仍是那身洗得发白的深蓝粗布对襟褂，鞋面沾着土；路边村人为无名群像。
+    narrative_focus: 让丧门星的污名从背后议论变成当面看得见的孤立——父亲在自家村口的土路上成了外人，为往后全村的凉薄预先铺底。
+    dressing_intent: |
+      数日后的村口土路：路面晒得发白，田垄的绿意闷得发灰；村人三三两两聚在老树荫下说闲话；色彩基调土黄与灰蓝布衫，父亲那身深蓝褂子孤零零走在路中央；前景兴趣点是土墙后半探半缩的几颗脑袋；氛围是隔着一层看不见的墙的疏远。
+    override_note: null
+    beats:
+      - id: B1
+        cast: [父亲]
+        action: |
+          父亲独自走过村口，路边几簇村人立刻围拢了交头接耳，有人朝他指指点点，有人一把拽过自家孩子往身后藏。
+        dialogue: []
+        vo: []
+        visual_text: []
+        filler: false
+      - id: B2
+        cast: [父亲]
+        action: |
+          父亲把头一低，脚下加了快，逃也似的走过去；身后的指点声、议论声一路黏在他背上，出了老远还听得见。
+        dialogue: []
+        vo:
+          - line: 就连村子里的人都说我是个丧门星，一出生就害死了一个无辜之人。
+            kind: 旁白
+        visual_text: []
+        filler: false
+  - scene_id: C2S5
+    location: 吴家堂屋
+    time_of_day: 日
+    setting_slug: 吴家堂屋-日
+    interior: true
+    chapter: 2
+    source_fragments: [8]
+    wardrobe_note: |
+      数日后白日，堂屋愁云惨雾。爷爷、父亲仍是各自那身对襟褂；小娟枣红斜襟褂，眼窝陷了一圈；吴劫仍是白襁褓，襁褓里一双狐狸似的眼睛饿得发绿。
+    narrative_focus: 断粮把又怕又疼的两难逼到绝境——满屋人守着饿得眼睛发绿的孩子束手无策，母亲的泪与男人的枯坐写尽这个家丢不下也养不活的窘局。
+    dressing_intent: |
+      灰蒙蒙的堂屋：麻纸窗透进的天光发闷，油灯没点；桌上几样饭食早凉透了没人动一筷子；色彩基调灰黄压得极低；前景兴趣点是桌上纹丝未动的一双筷子；土炕上那方白襁褓是全场最刺眼的一块白，饿哭声一阵一阵从那里传出来；氛围是一屋子各怀心事的沉默。
+    override_note: null
+    beats:
+      - id: B1
+        cast: [爷爷, 父亲]
+        action: |
+          方桌两头，爷爷与父亲相对枯坐，桌上的饭食凉透了没人碰；一个盯着桌面发怔，一个隔会儿便朝炕上望一眼，谁也没言语。
+        dialogue: []
+        vo: []
+        visual_text: []
+        filler: false
+      - id: B2
+        cast: [小娟, 吴劫]
+        action: |
+          炕上，襁褓中的吴劫饿得哇哇大哭，哭声一阵弱过一阵；小娟解开衣襟再试喂奶，他扭头不吸，狐狸似的眼睛在昏光里饿得发绿。
+        dialogue: []
+        vo: []
+        visual_text: []
+        filler: false
+      - id: B3
+        cast: [小娟, 吴劫]
+        action: |
+          小娟讪讪收回手，背过身躲到炕梢的阴影里，一个人默默垂泪；肩膀一耸一耸，压着不敢出声。
+        dialogue: []
+        vo:
+          - line: 吴半仙突然横死，家里人对我又添了几分忌惮——他临走前那些话，谁知道是真是假？而我的口粮成了难题：我不喝奶，只认血，从生下来到现在一口东西没吃。
+            kind: 旁白
+        visual_text: []
+        filler: false
+  - scene_id: C2S6
+    location: 吴家宅院
+    time_of_day: 夜
+    setting_slug: 吴家宅院-夜
+    interior: false
+    chapter: 2
+    source_fragments: [9, 10]
+    wardrobe_note: |
+      同夜深更，接C2S5当日深夜。父亲中夜起身，只披了件外褂、趿着布鞋；爷爷惊起仓促披衣——老爷子年轻时当过兵、打过鬼子，做过大刀队的小队长，年近七十身子依旧硬朗；他顺手从里屋抄起多年裹布收着的宽背大砍刀，老铁刀身、刀柄缠布浸着陈年汗渍，裹布都来不及解净，刃口在夜里一线寒光（此刀平日裹布收着，与后章头七夜重新启用磨亮的形态衔接）。吴劫在屋内炕上，隔着窗纸只闻哭声。
+    narrative_focus: 掷砖与亮刀是人这一边恐惧的两次出手，也全落了空——兽群示好被当成了冒犯，门口那堆带血的野兔当场翻案，逼爷爷重新掂量畜生的来意。
+    dressing_intent: |
+      深夜宅院：青蓝夜色打底，正房窗纸透出油灯一点暖光，是全场唯一的人间光源；一双双兽眼在黑暗里发亮，是夜里唯一会动的光点；白狐黄鼬弓背缩颈、贴地穿行，剪影鬼鬼祟祟；前景兴趣点是窗台上那只大白毛狐狸与院里半块砖头；老榆树焦黑的枝干张在半空撑起纵深；氛围从死寂到炸裂，再落回面面相觑的余悸。
+    override_note: null
+    beats:
+      - id: B1
+        cast: [父亲]
+        action: |
+          深夜，父亲披衣趿鞋出来上茅房，刚走到院心，忽然听见一阵悉悉索索的声响；他脚步一顿，循声望去。
+        dialogue: []
+        vo: []
+        visual_text: []
+        filler: false
+      - id: B2
+        cast: [父亲, 妖狐眷属]
+        action: |
+          夜色里，几只白毛狐狸正悄没声地在院中走动，身后还跟着几只黄皮子；一双双眼睛在黑暗里闪闪发亮，走起来鬼鬼祟祟。
+        dialogue: []
+        vo: []
+        visual_text: []
+        filler: false
+      - id: B3
+        cast: [父亲, 妖狐眷属]
+        action: |
+          其中一只个头很大的大白毛狐狸竟纵身趴上了正房窗台，支着前爪偷偷朝屋里张望——屋里正是饿了好些天的吴劫。
+        dialogue: []
+        vo: []
+        visual_text: []
+        filler: false
+      - id: B4
+        cast: [父亲, 妖狐眷属]
+        action: |
+          父亲先是心头发毛，后脖颈一层层冒凉气；转念间怒从胆边生，弯腰抄起地上的半块砖头，攥紧了就要动手。
+        dialogue: []
+        vo:
+          - line: 父亲心里的想的是，本来家里生了个怪胎就已经够糟心了，这些畜生也跟着过来捣乱。
+            kind: 旁白
+        visual_text: []
+        filler: false
+      - id: B5
+        cast: [父亲, 妖狐眷属]
+        action: |
+          砖头狠狠掷出，正砸在窗台那只大白毛狐狸身上；一声凄厉的惨叫划破寂静的夜，惊得满院兽影齐齐一缩。
+        dialogue: []
+        vo: []
+        visual_text: []
+        filler: false
+      - id: B6
+        cast: [父亲, 妖狐眷属]
+        action: |
+          那白狐回头恶狠狠瞪住父亲，龇出满口锋利的獠牙；父亲当场僵在原地，攥砖的手心全是汗，一动不敢动。
+        dialogue: []
+        vo: []
+        visual_text: []
+        filler: false
+      - id: B7
+        cast: [爷爷, 父亲, 妖狐眷属]
+        action: |
+          屋门砰地打开，爷爷提着宽背大砍刀冲了出来——老爷子眼睛一瞪杀气十足，刀光在夜色里闪闪发亮；群兽一见他，顿时吓得灰溜溜逃出了院子。
+        dialogue: []
+        vo: []
+        visual_text: []
+        filler: false
+      - id: B8
+        cast: [爷爷, 父亲]
+        action: |
+          爷爷收住脚步，沉声问；父亲拍着胸口，话音还打着颤。
+        dialogue:
+          - speaker: 爷爷
+            line: 怎么回事儿？
+          - speaker: 父亲
+            line: 我看到这些畜生在院子里溜达，还有一只白毛狐狸趴在了窗口上往屋子里瞧。
+        vo: []
+        visual_text: []
+        filler: false
+      - id: B9
+        cast: [爷爷, 父亲]
+        action: |
+          爷爷回头望了望屋里饿得直哭的孩子，提刀的手缓缓垂了下来，冲着夜空长叹一声。
+        dialogue:
+          - speaker: 爷爷
+            line: 真是祸不单行啊，我老吴头一辈子积德行善，保家卫国，从来没做过孽，老了老了，怎么会摊上这么一档子事儿。
+        vo: []
+        visual_text: []
+        filler: false
+      - id: B10
+        cast: [爷爷, 父亲]
+        action: |
+          话音刚落，爷爷眼角忽然瞥见屋门口一侧有团黑乎乎的东西，好像还在动；他蹲下来一瞧，顿时纳了闷。
+        dialogue:
+          - speaker: 爷爷
+            line: 这些东西哪里来的？
+        vo: []
+        visual_text: []
+        filler: false
+      - id: B11
+        cast: [爷爷, 父亲]
+        action: |
+          父亲也凑过去一瞧，顿时愣住——屋门口一侧竟码着几只胖乎乎的野兔，个个奄奄一息；拿起一只，脖子上还有几个带血的血洞，像被什么野兽咬出来的。
+        dialogue:
+          - speaker: 父亲
+            line: 爹，这几只野兔不会是那些狐狸和黄皮子送过来的吧？
+        vo: []
+        visual_text: []
+        filler: false
+      - id: B12
+        cast: [爷爷, 父亲]
+        action: |
+          爷爷沉着脸，缓缓点了点头，声音压得又低又沉。
+        dialogue:
+          - speaker: 爷爷
+            line: 很有可能是它们，白天的时候，几百只黄皮子和狐狸对着咱们家跪拜，也不知道咱们家孩子跟这些畜生有什么渊源，既然送来了，咱们就留着，把血放了留给孩子，咱们吃肉。
+        vo: []
+        visual_text: []
+        filler: false
+  - scene_id: C2S7
+    location: 吴家堂屋
+    time_of_day: 夜
+    setting_slug: 吴家堂屋-夜
+    interior: true
+    chapter: 2
+    source_fragments: [10]
+    wardrobe_note: |
+      与C2S6同一夜的下半夜，连场无人换装；灶火燃起，桌上添了粗瓷大碗；吴劫仍是白襁褓。
+    narrative_focus: 一碗温热的兔血解开断粮死局——这家人头一回受用兽群的馈赠，灶火与荤香把连日的敌意炖成了过日子的实惠。
+    dressing_intent: |
+      当夜堂屋：灶膛火光一跳一跳，把一家人的影子放大在土墙上，是全场主光源；锅里兔肉的荤香与白汽漫开，油灯退成次一等的光；色彩基调暖橘头一回压过夜蓝；前景兴趣点是灶台边接血的粗瓷碗；土炕上襁褓小小一团渐渐安稳；氛围是连日阴云里难得的一口热乎气。
+    override_note: null
+    beats:
+      - id: B1
+        cast: [爷爷, 父亲, 小娟]
+        action: |
+          灶前，爷爷按着野兔利落地放血，殷红的血线细细接进粗瓷碗里；父亲蹲在灶口添柴，火光把两张脸映得忽明忽暗。
+        dialogue: []
+        vo: []
+        visual_text: []
+        filler: false
+      - id: B2
+        cast: [小娟, 吴劫]
+        action: |
+          小娟把温热的兔血一点点喂进吴劫嘴里；饿极了的他小口急促地吸，哭声渐歇，襁褓一起一伏，沉沉睡了过去；小娟悬了几天的心落回了原处。
+        dialogue: []
+        vo: []
+        visual_text: []
+        filler: false
+      - id: B3
+        cast: [爷爷, 父亲, 小娟, 吴劫]
+        action: |
+          灶上炖起了兔肉，一家三口围着条凳开了这阵子头一顿荤；谁也没多说话，可个个吃得额头冒汗。
+        dialogue: []
+        vo:
+          - line: 有了这兔子血，总算喂饱了我；我沉沉睡去，家里也跟着开了一顿荤。
+            kind: 旁白
+        visual_text: []
+        filler: false
+  - scene_id: C2S8
+    location: 吴家宅院
+    time_of_day: 夜
+    setting_slug: 吴家宅院-夜
+    interior: false
+    chapter: 2
+    source_fragments: [11]
+    wardrobe_note: |
+      自此以后的跨季夜院蒙太奇：父亲衣裳随季节由单褂换到絮棉袄；兽群皮毛随节气由清瘦换到丰绒；屋门口一侧的野味由野鸡肥兔到两条鱼轮换；吴劫的襁褓也随月龄换成了小衣小袄。
+    narrative_focus: 兽群由夜袭者变成准时的供货人——一次次不动声色的交割里，这家人从惊惧滑向心照不宣，人兽之间立起一套谁也不说破的默契。
+    dressing_intent: |
+      夜夜如此的宅院在季节里流转：雨湿的青砖、满地落叶、压实的积雪、开春化冻的泥泞，窗纸那点油灯暖光始终不变；兽群眼睛次第亮起又退入黑暗，屋门口一侧一次次码上野味；老榆树的影子随季节疏了又密；前景兴趣点是雪地上兽群一串浅浅的爪印；氛围由诡秘渐渐过成日常。
+    override_note: null
+    beats:
+      - id: B1
+        cast: [妖狐眷属]
+        action: |
+          打这以后，兽群几乎夜夜进院：白狐黄鼬们叼着野味鱼贯而来，在屋门口一侧轻轻放下，便退进黑暗里去。
+        dialogue: []
+        vo:
+          - line: 这些狐狸和黄皮子并不是只送这一次——自此以后，它们几乎天天晚上来我家转悠，每次总会留下点什么，有时是野鸡野兔，有时还会有两条鱼，甚至一天还送两顿。
+            kind: 旁白
+        visual_text: []
+        filler: false
+      - id: B2
+        cast: [父亲, 妖狐眷属]
+        action: |
+          落雪的一夜，父亲与兽群在院里走了个对脸；畜生们毫不怕他，叼着野味从他身边一晃而过，放下就走，头也不回，十分潇洒。
+        dialogue: []
+        vo: []
+        visual_text: []
+        filler: false
+      - id: B3
+        cast: [父亲, 妖狐眷属]
+        action: |
+          父亲站在原地，看看它们，又看看自家亮着灯的窗户，到底再没了驱赶的意思——看见了，也只当没看见。
+        dialogue: []
+        vo: []
+        visual_text: []
+        filler: false
+  - scene_id: C2S9
+    location: 集市
+    time_of_day: 日
+    setting_slug: 集市-日
+    interior: false
+    chapter: 2
+    source_fragments: [11]
+    wardrobe_note: |
+      集市白日。父亲仍是家常那身深蓝对襟褂，袖口挽起，面前支着简易木架；赶集的村人为无名群像。
+    narrative_focus: 把吴家的转运亮到全村眼前——摊前的荤腥与馋眼让这怪胎户头一回尝到被羡慕的滋味，村人的目光里从此掺进了嫉妒。
+    dressing_intent: |
+      尘土飞扬的乡集：摊棚挨着摊棚，人声牲口声混作一片；色彩基调是灰扑扑的土黄与蓝布，父亲的野味摊是全场唯一挂荤腥的一角，野鸡的毛色在灰底里扎出一点艳；前景兴趣点是摊前攒动的人头与直咽口水的喉结；氛围是热闹底下裹着一层酸溜溜的馋。
+    override_note: null
+    beats:
+      - id: B1
+        cast: [父亲]
+        action: |
+          吃不完的野味被父亲挑到集市上卖：木架上挂着野鸡、摆着肥兔，摊前转眼围了一圈人，不多时便被换购一空。
+        dialogue: []
+        vo: []
+        visual_text: []
+        filler: false
+      - id: B2
+        cast: [父亲]
+        action: |
+          围观的人散了又聚，不少双眼睛直勾勾黏在那点荤腥上咽口水，低声议论个不停；父亲收拾空架，把换来的钱贴身收好。
+        dialogue: []
+        vo:
+          - line: 那个年月，一般人家逢年过节才能吃顿肉；我家却天天见腥，吃不完还能拿到集市上去卖，让村子里很多人流下了羡慕的口水。
+            kind: 旁白
+        visual_text: []
+        filler: false
+  - scene_id: C2S10
+    location: 吴家堂屋
+    time_of_day: 日
+    setting_slug: 吴家堂屋-日
+    interior: true
+    chapter: 2
+    source_fragments: [12]
+    wardrobe_note: |
+      跨三年的蒙太奇：吴劫从襁褓到学步再到三岁，白毛一年年褪净、狐相一年年收敛，专有一件不合身的旧白布小褂常年罩身，满屋灰黑衣色里独他一身白；爷爷、父亲的衣褂浆洗得旧而干净；父亲与小娟肉眼可见地胖了一圈。
+    narrative_focus: 三年的饭桌把灾星养成了越长越秀气的孩子——吐饭的细节守住他永远的不正常，俊美与怪胎的反差为三岁这道劫坎攒足悬念。
+    dressing_intent: |
+      三年流转的堂屋：麻纸窗的天光随季节换着冷暖角度，饭桌上的荤腥一年比一年厚实；色彩基调从灰黄渐渐润出油光；前景兴趣点是桌上一碗永远归吴劫的血与小娟递到一半的饭勺；纵深退向炕上一年年长高的那一小只；氛围是日子过起来的松快，底下压着数到三岁就绷紧的那根弦。
+    override_note:
+      changes:
+        - field: wardrobe_note（吴劫造型）
+          from: 小红花棉袄与虎头棉鞋
+          to: 常年一件不合身的旧白布小褂，冬日内絮棉、满屋灰黑他独一身白
+          grounding: 视觉参考方向优先于阶段稿造型——吴劫专有一件不合身的旧白布小褂，与后章素白寿衣同色系暗扣；台账对其着装无约束；与ch7章同名覆盖保持一致
+          provenance: 场景库覆盖
+      note: null
+    beats:
+      - id: B1
+        cast: [爷爷, 父亲, 小娟, 吴劫]
+        action: |
+          转眼三年。堂屋的饭桌一年年丰盛起来，顿顿见荤；家里人吃肉，吴劫守着他那碗血，各安其事。
+        dialogue: []
+        vo: []
+        visual_text: []
+        filler: false
+      - id: B2
+        cast: [父亲, 小娟]
+        action: |
+          日子滋润，父亲和小娟都肉眼可见地胖了一圈；灶上的荤香里，这家人的眉头比三年前舒展了许多。
+        dialogue: []
+        vo: []
+        visual_text: []
+        filler: false
+      - id: B3
+        cast: [小娟, 吴劫]
+        action: |
+          家里人也试过喂他别的吃食——小娟哄着送进一小口，他嚼了两下立马皱起小脸全吐出来，怎么也咽不下；除此之外，他倒与寻常孩子没什么两样。
+        dialogue: []
+        vo: []
+        visual_text: []
+        filler: false
+      - id: B4
+        cast: [吴劫]
+        action: |
+          一年年过去：他身上的白毛渐渐褪尽，狐相的小脸一点点变得正常，眉眼越长越秀气；旧白布小褂晃晃荡荡，满屋灰黑里独他一身白。
+        dialogue: []
+        vo: []
+        visual_text: []
+        filler: false
+      - id: B5
+        cast: [爷爷, 父亲, 吴劫]
+        action: |
+          吴劫一满三岁，饭桌上爷爷与父亲的筷子都慢了下来；两道目光在孩子身上碰了碰又各自躲开，谁也没提吴半仙，谁也没忘吴半仙。
+        dialogue: []
+        vo:
+          - line: 他们还记得吴半仙的话——我是天生应劫之人，每三年一劫；如今正好三岁，也不知道会遇到什么劫难。
+            kind: 旁白
+        visual_text: []
+        filler: false
+  - scene_id: C2S11
+    location: 吴家宅院
+    time_of_day: 夜
+    setting_slug: 吴家宅院-夜
+    interior: false
+    chapter: 2
+    source_fragments: [12]
+    wardrobe_note: |
+      三岁生日前夜，盛夏旱象已显：夜行的兽群皮毛清瘦发暗；屋里的吴劫贴身那件旧白布小褂，睡熟的小影映在窗纸上。
+    narrative_focus: 以夜供仪式的如常反衬劫数的将临——当年惊悚的窗台白狐如今成了守望的剪影，一句追叙把三岁生日钉成悬在全村头顶的日子。
+    dressing_intent: |
+      闷热无风的旱夜宅院：夜空发浑，月亮蒙着黄晕；老榆树焦黑的枝叶纹丝不动，院里一丝风也没有；窗纸透着油灯一点暖光，兽眼次第亮起又次第隐去；色彩基调浑黄与青黑；前景兴趣点是窗台上大白毛狐狸回头一望又悄然跃下的剪影；氛围是如常底下透着不对劲的静，像在等什么落地。
+    override_note:
+      changes:
+        - field: 本场时序设定
+          from: 片段12止于追叙（三岁生日那一天果真应了劫），未给收束场景与时点
+          to: 设为三岁生日前夜的旱夜宅院，兽群夜供如常
+          grounding: ch3片段13明言三岁生日当天正逢村中大旱、大人一早下地浇地；本场只承载既定的夜供仪式与原文追叙旁白，不搬演任何后章事件
+          provenance: 时段推定
+      note: null
+    beats:
+      - id: B1
+        cast: [妖狐眷属]
+        action: |
+          三年来夜夜如此的时辰，兽群又一次鱼贯进院，把野味轻轻码在屋门口一侧——闷热无风的旱夜，连老榆树的叶子都纹丝不动。
+        dialogue: []
+        vo: []
+        visual_text: []
+        filler: false
+      - id: B2
+        cast: [妖狐眷属]
+        action: |
+          一只个头很大的白毛狐狸轻车熟路跃上正房窗台，朝屋里张望片刻——窗纸映着灯暖与孩子睡熟的小影；它悄然跃下，退进黑暗。
+        dialogue: []
+        vo: []
+        visual_text: []
+        filler: false
+      - id: B3
+        cast: []
+        action: |
+          兽影退尽，院子重新空了下来，只剩老榆树焦黑的枝干与窗纸那一点暖光；夜静得发沉，闷得像一口倒扣的锅。
+        dialogue: []
+        vo:
+          - line: 三岁生日那一天，果真应了劫——村子里死了一个人。村里人都说，是我害死的。
+            kind: 旁白
+        visual_text: []
+        filler: false
+beat_ledger:
+  - id: BL1
+    scene_ref: C2S3
+    novel_beat: 原文在吴家赔钱之后补叙后话——后来我听我师父说，那吴半仙之所以会死，是因为他心术不正，当初抱我走就是贪图我身上的一样东西，而且还想要了我的命；这些只是后话，暂且不表（corpus ch2:15-17）。片段7未收录此段师承揭秘。
+    status: dropped-in-fragments
+    proposal: 本章不搬演；师父为未现身实体、揭秘属后章内容，建议留待后续章节以伏笔旁白逐字回收，或在C2S3末拍以vo旁白点到即止（须逐字引用原文，不得展开成画面事件）。
+  - id: BL2
+    scene_ref: C2S2
+    novel_beat: 片段7村口土路上发现尸身并朝村里喊人的过路村人、片段8远远瞧见吴家人便指指点点的九山村村民、片段11集市上直流口水的村人——均为台账与取舍表之外的群像，于C2S2、C2S4、C2S9三场上场。
+    status: new-entity-gap
+    proposal: 本章以无名群像处理（cast留空、action以村人描述、不赋个体命名）；与台账地名实体九山村的公论功能互为表里，建议L0.5台账增补九山村村民群像实体，供下游统一视觉设计。
+  - id: BL3
+    scene_ref: C2S3
+    novel_beat: 片段7写吴半仙的家人随后寻上门大闹了一场——为台账与取舍表之外的实体，本场上场。
+    status: new-entity-gap
+    proposal: 本章以无名群像处理（cast留空、action以群体描述、不赋个体命名与形象）；若下游需要正面交锋或扩戏，建议L0.5台账增补该实体后再回补对白与造型。

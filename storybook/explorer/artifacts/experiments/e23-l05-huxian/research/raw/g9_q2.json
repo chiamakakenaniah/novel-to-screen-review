@@ -1,0 +1,51 @@
+{
+  "success": true,
+  "query": "中式恐怖昏暗油灯室内阴影恐怖片画面",
+  "count": 6,
+  "ranked": true,
+  "captioned_count": 6,
+  "results": [
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/f61eeb5c1082.jpg",
+      "caption": "书籍封面《那些活了很久很久的树》，绿色树木版画插图，含文字“未读”、“FIONA STAFFORD”、“The Long, Long Life of Trees”等。",
+      "source": "Scribd",
+      "original_width": "768px",
+      "original_height": "1024px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/3b57adb87cb5.jpg",
+      "caption": "图片模糊，有台标logo。白发老者持麦克风，文字：作家齊邦媛、談《巨流河》的寫作、齊邦媛、林文月 回顧百年對望河山、番新聞Anttw.com。",
+      "source": "文学城",
+      "original_width": "1280px",
+      "original_height": "720px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/38810372f78b.jpg",
+      "caption": "书籍《时间的果》封面，黎戈著，蓝色渐变与黄色树木插画。文字：时间的果、做滋养自己的事，一心一意成为自己、黎戈著、读书与生活随笔、以人生观照文学 以文学滋养生命、豆瓣年度中国文学榜单（非小说）Top2、“当我不知读什么书的时候，就去读黎戈”、莫兰迪的宁静致远 叶嘉莹的古典文心、永井荷风的慢走慢爱 奈保尔的无奈、从文学的气息到城市的脉搏、从书籍的体温到蔬食的滋味、在灵性觉醒的一瞬间、倾听内心深处的回响、北京时代华文书局。",
+      "source": "Scribd",
+      "original_width": "768px",
+      "original_height": "1024px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/cb85b52e9963.jpg",
+      "caption": "复古乡村集市插画封面，包含文字：人集市、乡村系列之、酒，右侧有红色印章图案。",
+      "source": "Scribd",
+      "original_width": "768px",
+      "original_height": "1024px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/755be91f4b34.jpg",
+      "caption": "《北洋夜行记2》书籍封面，黄色底，含老虎、哪吒插画，文字：北洋夜行记2、旧城案南、魔笛夜行者系列小说、金醉·著、中国友谊出版公司。",
+      "source": "Scribd",
+      "original_width": "768px",
+      "original_height": "1024px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/66c7b78ad571.jpg",
+      "caption": "书籍《万里无云》介绍页，含封面、作者书云简介及目录，包含大量文字信息。",
+      "source": "Scribd",
+      "original_width": "768px",
+      "original_height": "1024px"
+    }
+  ]
+}

@@ -1,0 +1,134 @@
+{
+ "source": "local: techniques_index + stills_index + search_corpus",
+ "film": "Huo zhe (To Live)",
+ "film_id": "6c76eaef-96d1-41d7-9bb6-ccfe69e02719",
+ "total_rows": 6,
+ "rows": [
+  {
+   "media_id": "bd9a325c-7762-4877-8481-c56a372ffbc0",
+   "media_url": "https://cdn.flick.art/films/tt0110081/images/20260223_041832_17fa53a7.jpg",
+   "film": "Huo zhe",
+   "film_year": "1994",
+   "type": "scene_still",
+   "director": "Yimou Zhang",
+   "techniques": {
+    "lens": "normal to short-telephoto, shallow focus",
+    "mood": "intimacy, resilience, quiet tension",
+    "lighting": "warm, soft key light, low-key shadow, amber tint",
+    "shot_type": "medium",
+    "composition": "rule of thirds, framing with railing, shallow depth",
+    "performance": "calm, protective stance, subtle gaze, restrained emotion",
+    "camera_angle": "eye-level",
+    "color_palette": "desaturated warm tones, red accents",
+    "production_design": "period costumes, traditional cheongsam, set hints of 1940s-60s interior"
+   },
+   "description": "This is a scene still from To Live (1994). A woman in a dark cheongsam with circular red patterns stands on a dim, warm-toned interior staircase, her gaze directed past the camera. A younger girl in a pink cheongsam clings to her, partially turned away, creating a protective, intimate dynamic. The frame centers the elder figure as a calm, resolute anchor while the child folds into her side, suggesting family endurance amid upheaval. The warm amber lighting and shallow depth of field isolate the characters from a softly blurred background, hinting at a private, charged moment within a larger historical trajectory. Their traditional costumes signal cultural continuity against the backdrop of broader social change. The composition uses vertical railing posts to frame the pair, with the elder’s face slightly off-center, producing a sense of poised tension and maternal protection. The shot conveys quiet resilience, domestic intimacy, and the emotional weight of sustaining a family through crisis.",
+   "relevance_score": 24.5
+  },
+  {
+   "media_id": "17d2e41b-2b35-4cf7-aad6-625c5a65c695",
+   "media_url": "",
+   "film": "Huo zhe",
+   "film_year": "1994",
+   "type": "poster",
+   "director": "",
+   "techniques": {
+    "lens": "not applicable",
+    "mood": "poised melancholy amid social change",
+    "lighting": "soft key on face; cooler left texture",
+    "shot_type": "not applicable",
+    "composition": "split composition; foreground subject with left texture panel",
+    "performance": "not applicable",
+    "camera_angle": "not applicable",
+    "color_palette": "warm reds/oranges vs cool blue-grey left",
+    "production_design": "period costumes; poster-ready styling; lush typography"
+   },
+   "description": "The image appears to be a film poster rather than a single frame from the narrative. It combines a foreground portrait of a poised woman in traditional dress with a stark vertical split showing a crowd-like texture or landscape on the left, suggesting a juxtaposition of intimate character focus and broader social milieu. The composition implies marketing visuals rather than a concrete moment in the film’s story, typical of festival posters that hint at themes of cultural change and personal endurance. The lighting emphasizes the actress’s calm, contemplative gaze, while the left pane uses a cooler, textured tonality to evoke hardship or collective memory. The typography and color palette reinforce a period-piece aura. If this were a true scene still, it would be a tightly composed, mid-shot of a protagonist in quiet tension, with a secondary, almost auxiliary environment conveying historical pressure. However, the image functions as promotional material designed to encapsulate mood rather than document a specific instant in the narrative.",
+   "relevance_score": 9.5
+  },
+  {
+   "media_id": "9e8ec882-8bd7-44dd-b7fc-9f878d38df4a",
+   "media_url": "https://cdn.flick.art/films/tt0110081/images/20260223_041829_345cf4cc.jpg",
+   "film": "Huo zhe",
+   "film_year": "1994",
+   "type": "scene_still",
+   "director": "Yimou Zhang",
+   "techniques": {
+    "lens": "standard",
+    "mood": "nostalgic, reflective",
+    "lighting": "soft, diffuse; naturalistic fill from multiple sources",
+    "shot_type": "medium",
+    "composition": "layered collage foreground; central figure; torn edge diagonals",
+    "performance": "subdued, introspective; restrained gestures",
+    "camera_angle": "eye-level",
+    "color_palette": "desaturated with warm highlights",
+    "production_design": "period costume; collage props; stage-like set integration"
+   },
+   "description": "\"Huo zhe\" (1994) frame or collage-styled image appears to be a constructed promotional or montage still rather than a direct frame from the film’s narrative content. The composition layers a central figure (a woman in a cheongsam) with torn-paper collage elements, poster fragments, and symbolic motifs, blending documentary textures with a filmic aura. The woman’s calm, inward gaze suggests a moment of personal reflection, but the shredded-paper collage and inserted newspaper-style graphics detach it from a single, continuous shot. Given the poster-like construction, it reads more as a marketing or artistic interpretation than an in-scene capture, though it still evokes the film’s cultural milieu and themes of memory, loss, and social upheaval. The overall tonality leans toward nostalgic elegy, reflecting the era’s hardships depicted in the narrative. If this is a scene still, it functions as a meta-artifact rather than a pure, in-context frame. The juxtaposition of traditional attire with modern collage suggests a cross-temporal meditation on identity and resilience in mid-20th-century China.",
+   "relevance_score": 7.5
+  },
+  {
+   "media_id": "f16fe5c6-7663-478f-9bbc-644b27b5f089",
+   "media_url": "https://cdn.flick.art/films/tt0110081/images/20260223_041839_af717d4c.jpg",
+   "film": "Huo zhe",
+   "film_year": "1994",
+   "type": "scene_still",
+   "director": "Yimou Zhang",
+   "techniques": {
+    "lens": "Standard/normal focal length, shallow depth of field",
+    "mood": "Intimacy, quiet resilience",
+    "lighting": "Natural, diffuse daylight, soft shadows",
+    "shot_type": "Medium wide",
+    "composition": "Centered mother with two children; foreground clarity, background blur; leading line from street to subjects",
+    "performance": "Calm, restrained expressions; subtle gestures of care and burden",
+    "camera_angle": "Eye-level",
+    "color_palette": "Monochromatic grayscale",
+    "production_design": "Period-accurate clothing; baby carrier; street setting; props (bags, cart) imply era and economy"
+   },
+   "description": "Scene still: A woman stands center frame on a sunlit street, holding a baby in her arms and a large cloth bundle slung over her shoulder, while a young girl clutches a patterned bag beside her. The trio faces forward with subdued, contemplative expressions, suggesting displacement and endurance amid surrounding activity—peddlers, carts, and blurred figures in the background imply a bustling urban milieu. The image conveys quiet resilience and the weight of daily survival, typical of Huo zhe’s focus on ordinary lives under upheaval. The monochrome tonal range emphasizes texture and temperature: the woman’s plaid shirt, the child’s delicate features, and the soft fabric of the bundle all appearing with tactile clarity. The composition centers the mother as an anchor, with the children flanking her, reinforcing themes of family cohesion and generational continuity amid social change. The shallow depth of field keeps the foreground relatively sharp while the background dissolves, guiding the viewer’s gaze to the characters’ intimate moment within a vast, historical cityscape. Lighting is natural and diffuse, with subtle contrasts suggesting mid-morning or late afternoon sunlight. Overall, the frame reads as a narrative moment rather than a posed stock image, aligning with the film’s milieu of post-revolutionary hardship and personal endurance.",
+   "relevance_score": 7.0
+  },
+  {
+   "media_id": "99dc6551-5b8a-40b0-b83f-e9eb27a0feb3",
+   "media_url": "https://cdn.flick.art/films/tt0110081/images/20260223_041840_fbb930f4.jpg",
+   "film": "Huo zhe",
+   "film_year": "1994",
+   "type": "scene_still",
+   "director": "Yimou Zhang",
+   "techniques": {
+    "lens": "Standard/normal lens; subtle depth",
+    "mood": "Resilience; quiet tension",
+    "lighting": "Natural diffused light; high-key background; soft contrast",
+    "shot_type": "Medium; full-body of subjects",
+    "composition": "Central trio; foreground focus; shallow depth; leading lines from street edge",
+    "performance": "Contained, somber; maternal protectiveness; child’s wary stance",
+    "camera_angle": "Eye-level",
+    "color_palette": "Monochrome; desaturated tones",
+    "production_design": "Period-accurate clothing; simple cart; large travel sack; urban set"
+   },
+   "description": "Scene still. A black-and-white frame showing a mother with two children on a street: the older girl stands with a patterned bag, the mother holds a baby and a large cloth sack, backlit by a cart and blurred passersby. The composition centers the trio, conveying displacement and quiet endurance amid urban bustle. The image emphasizes maternal resolve within societal upheaval, likely from Huo zhe’s portrayal of post-fortune hardship and cultural change.",
+   "relevance_score": 6.0
+  },
+  {
+   "media_id": "2357b59a-e173-4ceb-9b70-32da4d839ef3",
+   "media_url": "https://cdn.flick.art/films/tt0110081/images/20260223_041830_b0ecb5d0.jpg",
+   "film": "Huo zhe",
+   "film_year": "1994",
+   "type": "scene_still",
+   "director": "Yimou Zhang",
+   "techniques": {
+    "lens": "standard/normal lens, moderate sharpness",
+    "mood": "grim resolve, industrious realism",
+    "lighting": "natural/ambient, diffuse, high-contrast black-and-white",
+    "shot_type": "medium wide, documentary setup",
+    "composition": "framing centers camera, foreground gear, subject to right, depth from machinery",
+    "performance": "non-acted, candid focus, technician at work",
+    "camera_angle": "eye-level, documentary stance",
+    "color_palette": "monochromatic grayscale",
+    "production_design": "period-appropriate camera, vintage clothing, authentic gear"
+   },
+   "description": "The image appears to be a documentary-style fabrication set near a filmmaker operating a large vintage film camera. The subject, an older man in a fur-lined hood, peers through the viewfinder with a focused, weathered expression. The composition emphasizes the tactile machinery and collaboration of a crew, suggesting a production still rather than a moment from the fictional narrative. The stark grayscale, practical costume, and equipment cues imply a behind-the-scenes capture rather than a scene from Huo zhe’s diegetic drama. The image’s atmosphere conveys discipline, craft, and the historical practice of filmmaking in a harsh outdoor or on-location environment. Although it’s not a frame of Fugui and Jiazhen in 1940s-1970s China, it functions as a gatekeeper image about the making of cinema in that era. In the context of the film’s themes, this still foregrounds the labor and resilience behind cultural shifts, mirroring the endurance of the characters’ family story. If used in marketing or archival materials, it should be labeled as production/behind-the-scenes rather than a scene from the narrative.",
+   "relevance_score": 3.0
+  }
+ ]
+}

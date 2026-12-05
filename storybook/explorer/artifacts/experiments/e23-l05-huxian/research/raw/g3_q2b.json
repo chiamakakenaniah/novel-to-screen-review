@@ -1,0 +1,51 @@
+{
+  "success": true,
+  "query": "农村老太太拿着烟袋锅子抽烟的照片",
+  "count": 6,
+  "ranked": true,
+  "captioned_count": 6,
+  "results": [
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/c608ab3f9a1f.jpeg",
+      "caption": "戴传统帽抽烟斗的老妇，背景砖墙有模糊文字。",
+      "source": "历史- 凤凰网",
+      "original_width": "1080px",
+      "original_height": "1080px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/e5f96315507f.jpeg",
+      "caption": "老人抽长烟斗，图中包含大量文字信息。",
+      "source": "历史- 凤凰网",
+      "original_width": "1080px",
+      "original_height": "1080px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/10958360c87f.jpeg",
+      "caption": "黑白老照片，几位老人围坐喝茶，前景男子夹着点燃的香烟，烟雾袅袅，桌上摆着老式瓷杯茶壶，画面清晰无文字。",
+      "source": "历史- 凤凰网",
+      "original_width": "1080px",
+      "original_height": "1110px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/6ea69c89ed61.jpeg",
+      "caption": "老街摊贩戴棉帽叼烟斗抽烟，桌上摆烟丝与铜烟具。",
+      "source": "历史- 凤凰网",
+      "original_width": "1080px",
+      "original_height": "1080px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/60c2d723110b.jpeg",
+      "caption": "两位妇女整理烟叶，图中包含大量文字信息。",
+      "source": "历史- 凤凰网",
+      "original_width": "1080px",
+      "original_height": "1080px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/9eb67dc882cd.jpg",
+      "caption": "四支黄铜中式烟袋，文字：黄铜中式烟袋，带伸缩款长度可调节。",
+      "source": "Taobao",
+      "original_width": "918px",
+      "original_height": "918px"
+    }
+  ]
+}

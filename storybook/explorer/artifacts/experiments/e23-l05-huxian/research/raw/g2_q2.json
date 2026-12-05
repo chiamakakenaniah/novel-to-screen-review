@@ -1,0 +1,51 @@
+{
+  "success": true,
+  "query": "清朝民国时期的阴阳先生算命先生，穿长袍马褂拿着罗盘的老照片",
+  "count": 6,
+  "ranked": true,
+  "captioned_count": 6,
+  "results": [
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/4ebbdbae9e06.jpg",
+      "caption": "老照片：街头摊贩与几名男子围桌，画面泛黄模糊。",
+      "source": "baike.baidu.com",
+      "original_width": "1198px",
+      "original_height": "742px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/97ba6bf3092f.jpg",
+      "caption": "男子穿清代长袍马褂拱手行礼，右下角有“CRIonline”水印及文字。",
+      "source": "tao.hooos.com",
+      "original_width": "800px",
+      "original_height": "800px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/733a4ba248a4.jpg",
+      "caption": "老者坐凳持杆，摆摊看相算命，有“观察相处”“一年四季”“发财问喜”等文字，右下角有LIFE水印。",
+      "source": "laozhaopian5.com",
+      "original_width": "640px",
+      "original_height": "649px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/aae64af647f4.jpg",
+      "caption": "八款清朝男子古装定妆照，含水印“印月阁古装”。",
+      "source": "wenmiyuan.com",
+      "original_width": "800px",
+      "original_height": "800px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/57b1d6041ed5.jpg",
+      "caption": "黄色暗纹马褂，毛边镶饰，右下角有模糊水印。",
+      "source": "k.sina.com.cn",
+      "original_width": "640px",
+      "original_height": "506px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/90531d564de2.jpg",
+      "caption": "一件蓝色中式长衫平铺展示，白色盘扣，内衬白色。",
+      "source": "goods.taobao.com",
+      "original_width": "1656px",
+      "original_height": "2208px"
+    }
+  ]
+}

@@ -1,0 +1,121 @@
+meta:
+  chapter: 8
+  dialogue_budget: 60
+  kind: production-design-sidecar
+  split:
+    tool: scripts/l1_split_reader_proddesign.py (R9a, deterministic)
+    source: l1-output-ch8.yaml
+scenes:
+- setting_slug: 吴家宅院-夜
+  source_fragments:
+  - 1
+  - 2
+  - 3
+  - 4
+  - 5
+  - 6
+  wardrobe_note: '同一头七夜连场，与上章结尾直接衔接、全程无人换装。爷爷：深灰色对襟布褂、黑布鞋、灰白短发，双手紧握磨得雪亮的宽背大砍刀，刀柄缠布、刀身绑着红布条。刘婆子：靛蓝色粗布斜襟褂、满头银发挽髻、佝偻干瘦、小脚弓鞋，手持铜锅头乌木长杆大烟锅，锅头烧得通红；柳仙附体后状态：双眼泛幽绿寒芒、佝偻身形挺拔如年轻女子、声线转年轻姑娘腔，衣着不变。老三媳妇：全身浮肿腐烂、皮肉青紫，双眼惨白无瞳，龇出四颗大獠牙，双手生十多厘米青黑色利爪，双腿僵直难弯；寿衣破损褴褛、暗紫底金竹纹缎面仍残存光泽。妖狐眷属：上百只黄褐色黄皮子与赤毛狐狸，体小腿长，夜里绿油油发亮的眼睛。背有白毛的大黄皮子：体型硕大如犬，黄褐色油亮皮毛，后脊一道醒目白色长毛。父亲：粗布短褂，身影于章末出现。
+
+    '
+  narrative_focus: 这场戏把吴家的生死从人的血勇移交给看不见的仙家守护——刀会被弹回、兽群被撕吃，人力尽数失效，唯有柳仙附体与鸡鸣逼退尸鬼，再以父亲突然现身门口把危机推上顶点。
+  dressing_intent: '青蓝夜色沉底，冷月高悬、被薄云半掩；被撞碎的两扇厚重木门残骸与四溅木屑铺满院门内一线，是全场景的前景兴趣点；院心一棵焦痕累累的老榆树与倒放的长凳撑起纵深骨架，青砖院墙、石磨、柴垛的暗影层层退向正房；正房窗纸透出堂屋油灯一点暖光，是全场唯一的人间光源；兽群涌入后，满墙满脊绿油油的眼睛如鬼火般次第亮起，成为压过月色的第二重光源；腐臭味随夜风在院里漫开，阴冷杀伐与人间微暖对冲的氛围。
+
+    '
+  override_note:
+    changes:
+    - field: location
+      from: 农家院落
+      to: 吴家宅院
+      grounding: 章节场景列表名农家院落即台账吴家宅院——头七夜院门被尸鬼撞碎的吴家老宅院，别名归一到台账canonical名，沿用同一slug家族
+      provenance: 别名注记
+    - field: 全场角色命名（beats[].cast与dialogue[].speaker）
+      from: 尸鬼马老三媳妇、刘婆婆、刘婆婆_柳仙附体、黄皮子狐狸群、背白毛大黄皮子、我爸
+      to: 老三媳妇、刘婆子、刘婆子与柳仙、妖狐眷属、背有白毛的大黄皮子、父亲
+      grounding: 台账为命名权威——上述名单名为台账别名或阶段稿名，别名命中台账即用台账名；柳仙附体状态由台账实体柳仙（附于刘婆子之身、以年轻女子腔调喝斥邪祟）承载，附体后节拍cast并列刘婆子与柳仙
+      provenance: 同一指代归一
+    - field: beats[B4].dialogue
+      from: 让进尽快进入地府投胎
+      to: 让你尽快进入地府投胎
+      grounding: 刘婆子整段话皆对马老三媳妇而发（你死的冤屈、你若执迷不悟），此句同为劝喻，让进于语义不通，进为你之讹字，径改并留痕
+      provenance: 源文笔误订正
+    note: null
+  beats:
+  - id: B1
+    visual_text: []
+    filler: false
+  - id: B2
+    visual_text: []
+    filler: false
+  - id: B3
+    visual_text: []
+    filler: false
+  - id: B4
+    visual_text: []
+    filler: false
+  - id: B5
+    visual_text: []
+    filler: false
+  - id: B6
+    visual_text: []
+    filler: false
+  - id: B7
+    visual_text: []
+    filler: false
+  - id: B8
+    visual_text: []
+    filler: false
+  - id: B9
+    visual_text: []
+    filler: false
+  - id: B10
+    visual_text: []
+    filler: false
+  - id: B11
+    visual_text: []
+    filler: false
+  - id: B12
+    visual_text: []
+    filler: false
+  - id: B13
+    visual_text: []
+    filler: false
+  - id: B14
+    visual_text: []
+    filler: false
+  - id: B15
+    visual_text: []
+    filler: false
+  - id: B16
+    visual_text: []
+    filler: false
+  - id: B17
+    visual_text: []
+    filler: false
+  - id: B18
+    visual_text: []
+    filler: false
+  - id: B19
+    visual_text: []
+    filler: false
+  - id: B20
+    visual_text: []
+    filler: false
+  - id: B21
+    visual_text: []
+    filler: false
+  - id: B22
+    visual_text: []
+    filler: false
+  - id: B23
+    visual_text: []
+    filler: false
+  - id: B24
+    visual_text: []
+    filler: false
+  - id: B25
+    visual_text: []
+    filler: false
+  - id: B26
+    visual_text: []
+    filler: false
+beat_ledger: []

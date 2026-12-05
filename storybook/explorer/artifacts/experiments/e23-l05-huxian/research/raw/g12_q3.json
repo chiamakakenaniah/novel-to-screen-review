@@ -1,0 +1,51 @@
+{
+  "success": true,
+  "query": "中式恐怖片红布条辟邪道具",
+  "count": 6,
+  "ranked": true,
+  "captioned_count": 6,
+  "results": [
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/219282a03f8f.jpg",
+      "caption": "红嫁衣纸新娘电影海报，含文字：红嫁衣纸新娘、Red Wedding Dress、Paper Bride、导演 佛俊、出品公司 浙江两小无猜影业有限公司。",
+      "source": "360娱乐",
+      "original_width": "903px",
+      "original_height": "1282px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/7b4b4ebe3d17.jpg",
+      "caption": "恐怖剧照：白衣女鬼坐烛旁，男子提灯惊望，含文字“红嫁衣纸新娘”及英文。",
+      "source": "360娱乐",
+      "original_width": "2160px",
+      "original_height": "1215px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/6e012b0f893f.png",
+      "caption": "钟馗持剑踩小鬼的传统国画，红袍怒目，无文字。",
+      "source": "YOKAI.JP",
+      "original_width": "1024px",
+      "original_height": "1024px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/bd285bc694db.jpg",
+      "caption": "怪面角色设定图，红中面具与莲藕头，含文字“紅中”“蓮藕”。",
+      "source": "TapTap",
+      "original_width": "1080px",
+      "original_height": "903px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/115a22111cdb.jpg",
+      "caption": "古风插画：黑发红衣男子带血痴笑，附配饰设计图。",
+      "source": "TapTap",
+      "original_width": "1080px",
+      "original_height": "903px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/72a3c392e0c9.jpg",
+      "caption": "中式灵堂游戏战斗场景，Boss名为“腐蝼太”，界面含血条、物品栏及操作提示文字。",
+      "source": "Steam",
+      "original_width": "1920px",
+      "original_height": "1080px"
+    }
+  ]
+}

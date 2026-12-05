@@ -1,0 +1,44 @@
+{
+  "success": true,
+  "query": "夜晚的白狐狸在森林里",
+  "count": 5,
+  "ranked": true,
+  "captioned_count": 4,
+  "results": [
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/8b6aeca1e03f.jpg",
+      "caption": "梦幻发光蘑菇林中的白狐插画，图有水印“dreamstime.com”，文字：ID 301474129 © Pinny Pinny。",
+      "source": "Dreamstime",
+      "original_width": "1066px",
+      "original_height": "1690px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/4ade384f0ca0.jpg",
+      "caption": "舞台上男子坐在椅子上，两侧各有一个金属框架。适合做背景图。",
+      "source": "表演藝術評論台",
+      "original_width": "1980px",
+      "original_height": "1320px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/e99e5c046eb4.jpg",
+      "caption": "森林中数只羚牛觅食，画面右下角有“川观”水印。",
+      "source": "四川新闻- 四川在线",
+      "original_width": "1700px",
+      "original_height": "1125px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/f51930d03501.jpg",
+      "caption": "",
+      "source": "Room女子看展",
+      "original_width": "2000px",
+      "original_height": "1333px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/6952385662e2.jpg",
+      "caption": "佩戴绣花围巾和背圆包的女子，适合做背景图。",
+      "source": "Fable England",
+      "original_width": "1200px",
+      "original_height": "1485px"
+    }
+  ]
+}

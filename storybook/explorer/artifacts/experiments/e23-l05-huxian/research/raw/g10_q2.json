@@ -1,0 +1,51 @@
+{
+  "success": true,
+  "query": "中国农村坟地新坟夜晚恐怖氛围",
+  "count": 6,
+  "ranked": true,
+  "captioned_count": 6,
+  "results": [
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/ab4bf43a80eb.jpg",
+      "caption": "古墓石门雕刻纹饰带门环，旁有碑文，图略模糊。",
+      "source": "爱奇艺",
+      "original_width": "1280px",
+      "original_height": "720px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/755be91f4b34.jpg",
+      "caption": "《北洋夜行记2》书籍封面，橙色设计含老虎、哪吒等元素，文字：魔宙夜行者系列小说、北洋夜行记2、旧案城南、金醉·著、中国友谊出版公司。",
+      "source": "Scribd",
+      "original_width": "768px",
+      "original_height": "1024px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/e5e6da410005.jpg",
+      "caption": "书籍《北洋夜行记》封面，绿色设计，文字：魔宙夜行者系列小说、北京迷案、金醉·著、南方传媒、花城出版社。",
+      "source": "Scribd",
+      "original_width": "768px",
+      "original_height": "1024px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/5f8996d0ca29.jpg",
+      "caption": "一群中老年人在中式亭子台阶前合影留念。",
+      "source": "Tumblr",
+      "original_width": "2048px",
+      "original_height": "1536px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/b7a0d7345cf7.jpg",
+      "caption": "雨夜男子在马路中央行走，旁边白色轿车驶来，画面略有模糊。",
+      "source": "爱奇艺",
+      "original_width": "1248px",
+      "original_height": "720px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/3fbca046b8a0.jpg",
+      "caption": "古典宗教油画，圣徒显灵于海上船只上空",
+      "source": "PODash",
+      "original_width": "3000px",
+      "original_height": "3000px"
+    }
+  ]
+}

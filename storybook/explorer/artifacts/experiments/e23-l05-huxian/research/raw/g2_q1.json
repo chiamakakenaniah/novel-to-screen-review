@@ -1,0 +1,44 @@
+{
+  "success": true,
+  "query": "1980年代中国东北农村老农民老汉的黑白老照片，满脸皱纹穿着棉袄",
+  "count": 5,
+  "ranked": true,
+  "captioned_count": 3,
+  "results": [
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/9ba8d6bf492b.jpg",
+      "caption": "《丁玲的故事》书籍封面，含丁玲照片及文字：作家故事文库、主编靳禾、副主编霍红高玉兰、新禾周瑛赵爱光著、时代文艺出版社。",
+      "source": "Scribd",
+      "original_width": "768px",
+      "original_height": "1024px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/deac6c56d960.jpg",
+      "caption": "",
+      "source": "Scribd",
+      "original_width": "768px",
+      "original_height": "1024px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/e89bdb5ca92d.jpg",
+      "caption": "图片为书籍封面页，包含文字：GONGHEGUO ZUOJIA WENKU、Deng Xian、1949-2009、共和国作家文库。",
+      "source": "Scribd",
+      "original_width": "768px",
+      "original_height": "1024px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/adece3b4741f.jpg",
+      "caption": "龙应台《目送》书籍封面，含简介文字。",
+      "source": "Scribd",
+      "original_width": "768px",
+      "original_height": "1024px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/4faa80ef6380.jpg",
+      "caption": "",
+      "source": "Scribd",
+      "original_width": "768px",
+      "original_height": "1024px"
+    }
+  ]
+}

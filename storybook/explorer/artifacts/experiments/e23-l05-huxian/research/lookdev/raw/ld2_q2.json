@@ -1,0 +1,374 @@
+[
+ {
+  "id": "52d35068-c60b-4a5d-952e-41813b4b4a5c",
+  "film_id": "f4efae21-0746-4ca6-8563-9f336b8e0941",
+  "type": "scene_still",
+  "media_url": "https://cdn.flick.art/films/tt0023293/images/20260222_005415_dad8b2b9.jpg",
+  "metadata": {
+   "r2_key": "films/tt0023293/images/20260222_005415_dad8b2b9.jpg",
+   "file_size": 149285,
+   "film_info": "The Old Dark House\n (1932) Directed By: James Whale. Description: Seeking shelter from a storm, five travelers are in for a bizarre and terrifying night when they stumble upon the Femm family estate.. Stars: Boris Karloff, Melvyn Douglas, Charles Laughton. Writers: J.B. Priestley, Benn W. Levy, R.C. Sherriff.",
+   "created_at": "2026-02-22T00:54:15.968479+00:00",
+   "source_url": "https://m.media-amazon.com/images/M/MV5BM2Y5NWYzYjQtZmMzNi00YjRlLTg2MjYtM2UyODM5MTVkZWFlXkEyXkFqcGc@._V1_.jpg",
+   "techniques": {
+    "lens": "Standard to short-telephoto; shallow depth of field for crisp faces against dark background.",
+    "mood": "Tension and claustrophobia; restrained menace through posture and gaze.",
+    "lighting": "Chiaroscuro; candle as key light; deep shadows create mystery and menace.",
+    "shot_type": "Medium shot; torso-to-head framing for interaction and tension.",
+    "composition": "Rule of thirds; two strong profiles anchored left and right; shallow depth emphasizes intimacy.",
+    "performance": "Formal, disciplined stance; stern expression; protective touch signifying alliance.",
+    "camera_angle": "Eye-level with slight lateral tilt; intimate, confrontational framing.",
+    "color_palette": "Monochromatic grayscale; high contrast black-and-white.",
+    "production_design": "Period-accurate 1930s suits; candle, textured wall; practical lighting and set textures heighten realism."
+   },
+   "description": "Scene still: Two men stand close together in a dim, confined interior, lit by a single candle. The older man on the left wears a dark suit with a crisp white shirt and pocket square, gazing intently with a stern, weathered face. The younger man on the right, in a striped suit, leans in slightly, hand resting on the older man\u2019s arm, suggesting shared tension or protectiveness. The wall behind is rough, casting dramatic shadows that elongate their profiles. The candlelight creates high contrast, accentuating jawlines and textures of fabric, while the framing emphasizes their isolation within a narrow space. The photograph\u2019s composition, textures, and period attire convey a poised, eerie restraint typical of early 1930s gothic suspense, aligning with The Old Dark House\u2019s mood of claustrophobic unease and impending danger as travelers confront the Femm estate\u2019s enigmatic inhabitants.",
+   "content_type": "image/jpeg",
+   "local_filename": "image_00250.jpg"
+  },
+  "status": "indexed",
+  "similarity": 0.401120049474515,
+  "reranker_score": 0.724967896938324,
+  "diversity_score": 0.724967896938324
+ },
+ {
+  "id": "59902710-587e-4496-8220-495136f2451c",
+  "film_id": "eb42e7d5-060e-48ea-a041-a17cd3057553",
+  "type": "scene_still",
+  "media_url": "https://cdn.flick.art/films/tt1077368/images/20260221_160613_8e989f41.jpg",
+  "metadata": {
+   "r2_key": "films/tt1077368/images/20260221_160613_8e989f41.jpg",
+   "file_size": 123187,
+   "film_info": "Dark Shadows\n (2012) Directed By: Tim Burton. Description: An imprisoned vampire, Barnabas Collins, is set free and returns to his ancestral home, where his dysfunctional descendants are in need of his protection.. Stars: Johnny Depp, Michelle Pfeiffer, Eva Green. Writers: Seth Grahame-Smith, John August, Dan Curtis.",
+   "created_at": "2026-02-21T16:06:13.804601+00:00",
+   "source_url": "https://m.media-amazon.com/images/M/MV5BMjQ2NzQ4NDAtMDIwOC00M2M2LWIxNWEtNWIyMjZlN2U1MmRiXkEyXkFqcGc@._V1_.jpg",
+   "techniques": {
+    "lens": "Standard to short-telephoto, shallow depth of field",
+    "mood": "Mystery, tension, cloistered grandeur",
+    "lighting": "Low-key, practical lights, warm candle-like highlights",
+    "shot_type": "Medium to close-up within a larger frame",
+    "composition": "Rule of thirds; foreground woman, architectural depth behind",
+    "performance": "Calm, intent posture; restrained, cautious movement",
+    "camera_angle": "Eye-level, angled slightly from left to right",
+    "color_palette": "Desaturated, warm neutrals with amber accents",
+    "production_design": "Period-accurate gown, carved furniture, candleholders, wooden bucket"
+   },
+   "description": "The image presents a moment within a dim, ornate interior, where a woman crouches near a wooden bucket, eyes directed toward the camera. The setting resembles a grand, historical mansion interior with candleholders and carved furniture, suggesting a narrative cue of discovery or tension. The framing places the character in the lower left third, with architectural details receding into the background, implying depth and a sense of enclosure. The lighting is low-key, with selective highlights on the figure and foreground props, contributing to a somber, mysterious mood. The costume\u2014a pale, flowing dress\u2014reads as period-appropriate, aligning with the film\u2019s early 19th/18th-century aesthetic. The image\u2019s composition and material texture imply practical set pieces and controlled lighting typical of a production design-driven scene; the subject appears to be engaged in a deliberate action within the scene\u2019s narrative space.",
+   "content_type": "image/jpeg",
+   "local_filename": "image_01880.jpg"
+  },
+  "status": "indexed",
+  "similarity": 0.485447009578013,
+  "reranker_score": 0.7194459438323975,
+  "diversity_score": 0.7194459438323975
+ },
+ {
+  "id": "2cc41ee6-1e9c-47be-a2f7-e095605cdc90",
+  "film_id": "4638be83-7857-4638-a60a-ae21c3c89e75",
+  "type": "scene_still",
+  "media_url": "https://cdn.flick.art/films/tt3502262/images/20260317_203732_18526fb9.jpg",
+  "metadata": {
+   "r2_key": "films/tt3502262/images/20260317_203732_18526fb9.jpg",
+   "file_size": 1058196,
+   "film_info": "Transparent\n (2014) Description: An L.A. family with serious boundary issues have their past and future unravel when a dramatic admission causes everyone's secrets to spill out.. Stars: Jeffrey Tambor, Amy Landecker, Gaby Hoffmann. Writers: Joey Soloway.",
+   "created_at": "2026-03-17T20:37:32.978314+00:00",
+   "source_url": "https://m.media-amazon.com/images/M/MV5BMTcwNzA3NjA3NF5BMl5BanBnXkFtZTgwMjU5MTE3NjE@._V1_.jpg",
+   "techniques": {
+    "lens": "Standard zoom or 50mm; natural perspective; shallow depth of field in background.",
+    "mood": "Intimate yet tense; quiet anticipation of revelation.",
+    "lighting": "Warm tungsten, candlelight; soft fill from room; gentle shadows.",
+    "shot_type": "Medium shot; dinner table, full scene including characters.",
+    "composition": "Leading lines from table guide to speaker; depth via foreground figure; central authority node.",
+    "performance": "Naturalistic acting; conversational blocking; paused gestures and listening postures.",
+    "camera_angle": "Eye-level, medium shot; slight elevation to include candles and table.",
+    "color_palette": "Warm, desaturated tones; amber candle glow; muted greens and oranges.",
+    "production_design": "Contemporary home dining set; tableware, candles, framed art; subtle props imply domestic setting."
+   },
+   "description": "This is a scene-still frame from a dinner conversation in a late-evening family gathering. A man stands halfway through speaking with a casual gesture, while others are seated around a dining table, their plates half-finished and wine glasses prominent. Candles along the table cast warm, intimate light, and the composition centers the standing man as the pivot of the room, with the woman on the right arms crossed listening. The foreground shows the back of a seated person, creating depth and a sense of social dynamics under tension. The setting reads as domestic realism: soft d\u00e9cor, framed art, and a carefully arranged table that anchors a moment of potential revelation or confrontation among family members. The lighting emphasizes warmth yet hints at undercurrents through shadows and the contrast between the speaker\u2019s posture and others\u2019 body language. This is a true narrative frame intended to convey character relationships and power shifts within a family dinner scene.",
+   "content_type": "image/jpeg",
+   "local_filename": "image_06246.jpg"
+  },
+  "status": "indexed",
+  "similarity": 0.535404489968981,
+  "reranker_score": 0.6955356001853943,
+  "diversity_score": 0.6955356001853943
+ },
+ {
+  "id": "1a15739f-de7f-44d1-bcf8-c15606ec781f",
+  "film_id": "f4efae21-0746-4ca6-8563-9f336b8e0941",
+  "type": "scene_still",
+  "media_url": "https://cdn.flick.art/films/tt0023293/images/20260222_005415_95a1fa17.jpg",
+  "metadata": {
+   "r2_key": "films/tt0023293/images/20260222_005415_95a1fa17.jpg",
+   "file_size": 107402,
+   "film_info": "The Old Dark House\n (1932) Directed By: James Whale. Description: Seeking shelter from a storm, five travelers are in for a bizarre and terrifying night when they stumble upon the Femm family estate.. Stars: Boris Karloff, Melvyn Douglas, Charles Laughton. Writers: J.B. Priestley, Benn W. Levy, R.C. Sherriff.",
+   "created_at": "2026-02-22T00:54:16.168460+00:00",
+   "source_url": "https://m.media-amazon.com/images/M/MV5BMThlZWUzZjUtNjYwNy00YWEyLWIxMjItYWNmODk1YzAwZTMzXkEyXkFqcGc@._V1_.jpg",
+   "techniques": {
+    "lens": "Medium lens; shallow depth given proximity to table",
+    "mood": "Tension and claustrophobia; uneasy civility",
+    "lighting": "Low-key, practical candlelight; high contrast shadows; chiaroscuro texture",
+    "shot_type": "Medium shot",
+    "composition": "Foreground subject prominence; backward depth with second figure; candle as focal light",
+    "performance": "Subtle, composed; restrained interaction; wary gaze",
+    "camera_angle": "Eye-level, stable framing; slight off-center balance",
+    "color_palette": "Monochromatic grayscale; desaturated tone",
+    "production_design": "Period costume; ornate woodwork; candlelit dining set; Gothic interior"
+   },
+   "description": "The image shows an elderly woman at a dining table with a loaf of bread and a lit candle, accompanied by a bearded man in the background. The frame is in black and white, with ornate woodwork suggesting a Gothic interior. The woman leans on the table, smiling, while the man stands slightly back, watching. The composition places the woman in the foreground, using the candle as a warm practical source that casts soft highlights and shadows on her face, conveying a moment of uneasy hospitality within a foreboding environment. The set design\u2014a grand fireplace, carved motifs, period clothing\u2014establishes a claustrophobic, ritualistic mood. The image reads as a staged moment from a melodrama or early horror narrative, implying characters engaged in an exchange within a static, tense interior. The tone hints at underlying menace despite a veneer of civility, aligning with The Old Dark House\u2019s atmosphere of misdirection and confrontation in a secluded ancestral hall.",
+   "content_type": "image/jpeg",
+   "local_filename": "image_00251.jpg"
+  },
+  "status": "indexed",
+  "similarity": 0.436061499479046,
+  "reranker_score": 0.7165975570678711,
+  "diversity_score": 0.695099630355835
+ },
+ {
+  "id": "0b92ae1b-57b0-4931-953d-873b84a45b25",
+  "film_id": "8e257637-440a-432b-8040-3537cec8b98b",
+  "type": "scene_still",
+  "media_url": "https://cdn.flick.art/films/tt9764362/images/20260221_165228_70299e97.jpg",
+  "metadata": {
+   "r2_key": "films/tt9764362/images/20260221_165228_70299e97.jpg",
+   "file_size": 82730,
+   "film_info": "The Menu\n (2022) Directed By: Mark Mylod. Description: A young couple travels to a remote island to eat at an exclusive restaurant where the chef has prepared a lavish menu, with some shocking surprises.. Stars: Ralph Fiennes, Anya Taylor-Joy, Nicholas Hoult. Writers: Seth Reiss, Will Tracy.",
+   "created_at": "2026-02-21T16:52:28.600577+00:00",
+   "source_url": "https://m.media-amazon.com/images/M/MV5BOWU0OGEzYTMtYTRiYy00MGM0LWJjNjgtNTBiYTQ2OTBlYTE0XkEyXkFqcGc@._V1_.jpg",
+   "techniques": {
+    "lens": "standard portrait focal length, shallow depth of field",
+    "mood": "tension, claustrophobia",
+    "lighting": "low-key, warm tungsten, practical firelight",
+    "shot_type": "medium",
+    "composition": "foreground subject off-center, circular table as anchor, depth via background hearth",
+    "performance": "stoic, guarded posture; restrained anxiety",
+    "camera_angle": "eye-level, medium shot",
+    "color_palette": "warm, desaturated with amber highlights",
+    "production_design": "polished modern dining set, luxe foods, visible wine glass, hearth backdrop"
+   },
+   "description": "A tense, candlelit dining room on a remote island reveals a young woman seated at a round table with a man in the background. The woman grips a chair backs, eyes wary and distant, as a decadent spread sits center-stage: cake domes, wine, and a dramatic fire-lit hearth behind them. The composition isolates the woman in the foreground, suggesting control and fear, while the man\u2019s discreet posture hints at hidden power or threat. The warm glow from the flames bathes the scene in low-key light, creating rich shadows and a claustrophobic, almost ritual-like atmosphere. Subtle reflections and the glassware add texture to the table, elevating the sense of ceremony and danger within an intimate, controlled space. This frame appears to be a genuine moment from the film\u2019s narrative, likely a pivotal exchange or tension-building beat between the couple and their host.",
+   "content_type": "image/jpeg",
+   "local_filename": "image_00354.jpg"
+  },
+  "status": "indexed",
+  "similarity": 0.520055808484073,
+  "reranker_score": 0.6843474507331848,
+  "diversity_score": 0.6843474507331848
+ },
+ {
+  "id": "86be9145-9485-498a-a4f0-e2488d65b06e",
+  "film_id": "f4efae21-0746-4ca6-8563-9f336b8e0941",
+  "type": "scene_still",
+  "media_url": "https://cdn.flick.art/films/tt0023293/images/20260222_005400_2470d195.jpg",
+  "metadata": {
+   "r2_key": "films/tt0023293/images/20260222_005400_2470d195.jpg",
+   "file_size": 117005,
+   "film_info": "The Old Dark House\n (1932) Directed By: James Whale. Description: Seeking shelter from a storm, five travelers are in for a bizarre and terrifying night when they stumble upon the Femm family estate.. Stars: Boris Karloff, Melvyn Douglas, Charles Laughton. Writers: J.B. Priestley, Benn W. Levy, R.C. Sherriff.",
+   "created_at": "2026-02-22T00:54:00.372620+00:00",
+   "source_url": "https://m.media-amazon.com/images/M/MV5BMmZhODBjMTUtNTY3YS00MDA5LWJkMDEtMmNhMzJhYTc4NDA3XkEyXkFqcGc@._V1_.jpg",
+   "techniques": {
+    "lens": "standard to short-telephoto; shallow depth of field",
+    "mood": "tension; claustrophobia; unease within domestic space",
+    "lighting": "low-key; practical candlelight; high contrast shadows; filmic chiaroscuro",
+    "shot_type": "medium; two-shot; close proximity",
+    "composition": "central duo, near-profile; cluttered background enhances depth, framing anchors characters",
+    "performance": "subtle, restrained; wary eye contact; purposeful, intimate blocking",
+    "camera_angle": "eye-level; intimate framing; slight downward tilt to emphasize vulnerability",
+    "color_palette": "monochrome; desaturated grayscale with strong midtones",
+    "production_design": "period detail; lace, satin nightgown; candlelit parlor; ornate furniture; practical effects"
+   },
+   "description": "The image is a frame from a dramatic interior moment in The Old Dark House (1932), depicting two women in a dimly lit parlor. An older woman adjusts or folds a satin garment for the younger woman, who stands in a pale nightdress. The scene conveys tension through their proximity, worn costumes, and a cluttered, candlelit backdrop. The mood hints at domestic vulnerability amid looming dread, characteristic of the film\u2019s claustrophobic atmosphere and Gothic design. The lighting relies on practical candles and low-key shadows, with a shallow depth of field that isolates the characters from the busy background. The composition centers the two figures in a near-profile, creating an intimate exchange while the background objects\u2014candles, ornate furniture, and a framed sign\u2014establish period detail and an eerie, domestic stage. This is a true scene still captured from the narrative rather than a posed promotional shot.",
+   "content_type": "image/jpeg",
+   "local_filename": "image_00237.jpg"
+  },
+  "status": "indexed",
+  "similarity": 0.426327634153841,
+  "reranker_score": 0.7111731171607971,
+  "diversity_score": 0.6685027301311492
+ },
+ {
+  "id": "ccdc2040-a1f9-4f75-ac0a-04edb5308cc5",
+  "film_id": "eb42e7d5-060e-48ea-a041-a17cd3057553",
+  "type": "scene_still",
+  "media_url": "https://cdn.flick.art/films/tt1077368/images/20260221_160427_8ede1e60.jpg",
+  "metadata": {
+   "r2_key": "films/tt1077368/images/20260221_160427_8ede1e60.jpg",
+   "file_size": 56857,
+   "film_info": "Dark Shadows\n (2012) Directed By: Tim Burton. Description: An imprisoned vampire, Barnabas Collins, is set free and returns to his ancestral home, where his dysfunctional descendants are in need of his protection.. Stars: Johnny Depp, Michelle Pfeiffer, Eva Green. Writers: Seth Grahame-Smith, John August, Dan Curtis.",
+   "created_at": "2026-02-21T16:04:27.465473+00:00",
+   "source_url": "https://m.media-amazon.com/images/M/MV5BZjg2NTEwNjAtOTZhNS00OGFmLTg3MGUtNTgyZjBjYmYxYmI1XkEyXkFqcGc@._V1_.jpg",
+   "techniques": {
+    "lens": "normal to short telephoto; shallow depth of field enhances silhouette",
+    "mood": "tension, danger, impending confrontation",
+    "lighting": "high-contrast backlit; chiaroscuro with warm fire glow",
+    "shot_type": "medium full; figure occupies foreground with background fire",
+    "composition": "leading lines from flames; central figure framed by fire and open space",
+    "performance": "staggered, protective stance; feral posture; dramatic physicality",
+    "camera_angle": "eye-level; slight low angle emphasizing struggle",
+    "color_palette": "warm, amber/orange dominant; desaturated surroundings",
+    "production_design": "ruined interior; masonry, debris, scorched floor; period-appropriate costume silhouettes"
+   },
+   "description": "The image shows a dark, tense moment inside a crumbling, lit arena-like hall. A figure, likely a vampiric character, is on one knee amid scattered debris, backlit by a large blaze behind them. The environment suggests a dramatic confrontation or aftermath, with burning flames creating strong silhouettes and long shadows. The character\u2019s posture conveys vulnerability or sudden movement, while the setting\u2019s architecture hints at a staged, ancient interior. This appears to be a genuine frame from the film, capturing a moment of danger and transformation rather than a posed promotional shot.",
+   "content_type": "image/jpeg",
+   "local_filename": "image_01788.jpg"
+  },
+  "status": "indexed",
+  "similarity": 0.48014401135015,
+  "reranker_score": 0.6855258345603943,
+  "diversity_score": 0.6649600595235824
+ },
+ {
+  "id": "1f08dbb9-9553-4414-8a21-95ac5701500f",
+  "film_id": "8b2fcc0c-5b7b-464e-a5b4-2aeaad480de5",
+  "type": "scene_still",
+  "media_url": "https://cdn.flick.art/films/tt11703050/images/20260223_055725_e79b41eb.jpg",
+  "metadata": {
+   "r2_key": "films/tt11703050/images/20260223_055725_e79b41eb.jpg",
+   "file_size": 4207630,
+   "film_info": "The House\n (2022) Directed By: Paloma Baeza, Emma De Swaef, Niki Lindroth von Bahr. Description: Across different eras, a poor family, an anxious developer and a fed-up landlady become tied to the same mysterious house in this animated dark comedy.. Stars: Mia Goth, Matthew Goode, Claudie Blakley. Writers: Enda Walsh, Emma De Swaef, Marc James Roels.",
+   "created_at": "2026-02-23T05:57:25.840765+00:00",
+   "source_url": "https://m.media-amazon.com/images/M/MV5BZTg0ZjVkNGUtMzlkOC00YjNmLWE0NjktN2NlODI0ZGMwNmYxXkEyXkFqcGc@._V1_.jpg",
+   "techniques": {
+    "lens": "Standard/normal lens; shallow depth keeps figures crisp with mid-ground staircase",
+    "mood": "Tension and mystery mixed with curiosity; quiet foreboding",
+    "lighting": "Low-key with backlight from window; soft spill on foreground; warm wall lamps",
+    "shot_type": "Full shot; includes all characters and surrounding architecture",
+    "composition": "Central staircase axis; depth from foreground figures to backlit window; symmetrical wall panels framing the shot",
+    "performance": "Children grouped together, cautious stance; arm-around-another suggests protection or fear",
+    "camera_angle": "Eye-level, slightly ducked to include full figures and staircase",
+    "color_palette": "Cool desaturated blues; warm yellows from lamps; overall restrained palette",
+    "production_design": "Period-appropriate hallway; paneled walls, twin sconces, grand staircase, muted textures"
+   },
+   "description": "The image presents a framed, interior moment where four children (two facing away, one holding a small child) stand at the bottom of a grand staircase in a dim, moody hallway. Light pours from a window above, casting long shadows and highlighting the architectural details: paneled walls, white wainscoting, and brass wall lamps. The composition centers the staircase, creating a vertical axis that draws attention upward to the lit window, while the family silhouettes imply a narrative moment of pause or confrontation within a mysterious house. The setting suggests vintage or timeless design that aligns with a fable-like, ominous tone. The adult-free frame emphasizes the children\u2019s perspective, heightening curiosity about what lies beyond the stairwell. The overall ambience hints at a blend of comedy and unease characteristic of the film\u2019s dark, fantastical mood. The image reads as a true scene still, capturing a narrative beat rather than a promotional or behind-the-scenes photo.",
+   "content_type": "image/jpeg",
+   "local_filename": "image_00637.jpg"
+  },
+  "status": "indexed",
+  "similarity": 0.452062989457028,
+  "reranker_score": 0.6581847667694092,
+  "diversity_score": 0.6581847667694092
+ },
+ {
+  "id": "dc7ce67c-d120-476e-aebe-306be0f40e24",
+  "film_id": "caa693d0-6ee6-4500-9506-880664be93d5",
+  "type": "scene_still",
+  "media_url": "https://cdn.flick.art/films/tt5952138/images/20260222_071817_31efc13c.jpg",
+  "metadata": {
+   "r2_key": "films/tt5952138/images/20260222_071817_31efc13c.jpg",
+   "file_size": 317351,
+   "film_info": "We Have Always Lived in the Castle\n (2018) Directed By: Stacie Passon. Description: Merricat, Constance and their Uncle Julian live in isolation after experiencing a family tragedy six years earlier. When cousin Charles arrives to steal the family fortune, he also threatens a dark secret they've been hiding.. Stars: Taissa Farmiga, Alexandra Daddario, Crispin Glover. Writers: Mark Kruger, Shirley Jackson.",
+   "created_at": "2026-02-22T07:18:17.910289+00:00",
+   "source_url": "https://m.media-amazon.com/images/M/MV5BMDc5YmVhZjctMTNlNC00YjAzLWExMDEtZWI2NzMxMGQzZGU0XkEyXkFqcGc@._V1_.jpg",
+   "techniques": {
+    "lens": "Standard/50mm; shallow depth of field",
+    "mood": "Intimacy with undercurrent of tension and social performance",
+    "lighting": "Warm tungsten; soft key; subtle rim from candle; intimate, flattering",
+    "shot_type": "Medium close-up",
+    "composition": "Center-framed subject; shallow depth; foreground candle hints at warmth and distraction",
+    "performance": "Casual, conversational; controlled facial expressivity; poised posture",
+    "camera_angle": "Eye-level; medium close-up",
+    "color_palette": "Warm amber; desaturated skin tones; muted background",
+    "production_design": "Period-appropriate suit; ornate chair; candlelit parlor; rich textures; vintage decor"
+   },
+   "description": "The image shows a man in a light gray suit seated in a richly carved chair, indoors with warm candlelight and ornate decor blurred in the background. He gazes slightly off-camera with a relaxed, conversational expression. The lighting is soft and amber, suggesting an intimate or social setting rather than a tense outside scene. The framing centers the subject, with shallow depth of field isolating him from the background. This appears to be a posed moment or a candid within a dialogue scene, likely from a dinner or parlor sequence in the film\u2019s confined domestic world. The overall atmosphere conveys a blend of humor and underlying tension, consistent with Merricat\u2019s precarious household dynamic and the presence of intruders. While the actor\u2019s demeanor is casual, the setting\u2019s opulence hints at hidden stakes beneath the surface, aligning with the film\u2019s themes of isolation, secrecy, and social performance.",
+   "content_type": "image/jpeg",
+   "local_filename": "image_00137.jpg"
+  },
+  "status": "indexed",
+  "similarity": 0.451963637220618,
+  "reranker_score": 0.6448844075202942,
+  "diversity_score": 0.6448844075202942
+ },
+ {
+  "id": "33553f52-e4a7-4969-aa13-21dca32a143c",
+  "film_id": "caa693d0-6ee6-4500-9506-880664be93d5",
+  "type": "scene_still",
+  "media_url": "https://cdn.flick.art/films/tt5952138/images/20260222_071722_a5f352d9.jpg",
+  "metadata": {
+   "r2_key": "films/tt5952138/images/20260222_071722_a5f352d9.jpg",
+   "file_size": 56160,
+   "film_info": "We Have Always Lived in the Castle\n (2018) Directed By: Stacie Passon. Description: Merricat, Constance and their Uncle Julian live in isolation after experiencing a family tragedy six years earlier. When cousin Charles arrives to steal the family fortune, he also threatens a dark secret they've been hiding.. Stars: Taissa Farmiga, Alexandra Daddario, Crispin Glover. Writers: Mark Kruger, Shirley Jackson.",
+   "created_at": "2026-02-22T07:17:23.256038+00:00",
+   "source_url": "https://m.media-amazon.com/images/M/MV5BNGE2MThjMWItNDA2Yi00NmJmLTgxZGQtYTAyYmE0YWJhNTgzXkEyXkFqcGc@._V1_.jpg",
+   "techniques": {
+    "lens": "Standard to wide lens; deep depth of field",
+    "mood": "Isolation, mystery, foreboding calm",
+    "lighting": "Low key exterior; warm interior light; blue dusk sky for contrast",
+    "shot_type": "Establishing",
+    "composition": "Framed by dark foliage; central mansion balances symmetry; window light acts as focal points",
+    "performance": "Not applicable in still image",
+    "camera_angle": "Eye-level to slightly low, wide shot",
+    "color_palette": "Cool blues with warm amber/yellow window light",
+    "production_design": "Period house, Victorian/Edwardian cues; curtains, visible furniture through windows; period accuracy suggested"
+   },
+   "description": "The image shows a large mansion at dusk, lit windows glow through curtains, surrounding foliage silhouettes frame the house. The scene conveys isolation and mystery, suggesting a quiet, ominous domestic space where secrets may unfold. The warm interior light contrasts with the cool exterior, hinting at tension between interior life and outside threat. This is a single frame likely from a narrative sequence, capturing mood over action as characters dwell within a secluded estate.",
+   "content_type": "image/jpeg",
+   "local_filename": "image_00088.jpg"
+  },
+  "status": "indexed",
+  "similarity": 0.456654204841432,
+  "reranker_score": 0.6444039344787598,
+  "diversity_score": 0.6250718164443969
+ },
+ {
+  "id": "204b3896-edd6-467f-b5b0-e8918674ae0b",
+  "film_id": "eb42e7d5-060e-48ea-a041-a17cd3057553",
+  "type": "scene_still",
+  "media_url": "https://cdn.flick.art/films/tt1077368/images/20260221_160520_cd2dbd7c.jpg",
+  "metadata": {
+   "r2_key": "films/tt1077368/images/20260221_160520_cd2dbd7c.jpg",
+   "file_size": 103541,
+   "film_info": "Dark Shadows\n (2012) Directed By: Tim Burton. Description: An imprisoned vampire, Barnabas Collins, is set free and returns to his ancestral home, where his dysfunctional descendants are in need of his protection.. Stars: Johnny Depp, Michelle Pfeiffer, Eva Green. Writers: Seth Grahame-Smith, John August, Dan Curtis.",
+   "created_at": "2026-02-21T16:05:20.687400+00:00",
+   "source_url": "https://m.media-amazon.com/images/M/MV5BYTRjYzY2NjktYjliMy00NTk4LTliZjMtZTQ2MGY5NjgyYzQzXkEyXkFqcGc@._V1_.jpg",
+   "techniques": {
+    "lens": "Standard or slight tele for compression; shallow depth of field",
+    "mood": "Tension, impending danger, mystery",
+    "lighting": "Low-key interior with harsh firelight; chiaroscuro edges",
+    "shot_type": "Medium to wide establishing",
+    "composition": "Leading lines from flame; foreground/background layering; rule of thirds with figure off-center",
+    "performance": "Calm, watchful stance; restrained reaction under threat",
+    "camera_angle": "Eye-level, static framing",
+    "color_palette": "Warm flames; cool ambient tones; desaturated overall",
+    "production_design": "Gothic interior, ornate furniture, period costume, authentic props"
+   },
+   "description": "The image appears to be a frame from a film narrative: a dim interior hall with ornate decor, a partially shadowed figure standing near a doorway, and a blazing fire in the foreground that bleaches part of the frame. The composition suggests a controlled moment of tension, with the character\u2019s still, observant stance contrasting the dynamic, consuming flame. The wardrobe, props, and architecture imply a period setting, consistent with Dark Shadows\u2019 Gothic milieu. The exposure links the dark, textured interior to the bright, dangerous foreground, suggesting a confrontation or inciting event around a protected interior space. The scene\u2019s mood blends suspense and awe, as the fire threatens to breach the hall while a lone figure remains poised for action. The image feels cinematic rather than a casual photograph or promo still since it captures a narrative beat and environmental storytelling within a single frame.",
+   "content_type": "image/jpeg",
+   "local_filename": "image_01834.jpg"
+  },
+  "status": "indexed",
+  "similarity": 0.484933520016877,
+  "reranker_score": 0.6620057821273804,
+  "diversity_score": 0.6222854351997376
+ },
+ {
+  "id": "e5c1dc85-05aa-4c23-9956-26feaf5185f9",
+  "film_id": "8e257637-440a-432b-8040-3537cec8b98b",
+  "type": "scene_still",
+  "media_url": "https://cdn.flick.art/films/tt9764362/images/20260221_164944_f8be7672.jpg",
+  "metadata": {
+   "r2_key": "films/tt9764362/images/20260221_164944_f8be7672.jpg",
+   "file_size": 35702,
+   "film_info": "The Menu\n (2022) Directed By: Mark Mylod. Description: A young couple travels to a remote island to eat at an exclusive restaurant where the chef has prepared a lavish menu, with some shocking surprises.. Stars: Ralph Fiennes, Anya Taylor-Joy, Nicholas Hoult. Writers: Seth Reiss, Will Tracy.",
+   "created_at": "2026-02-21T16:49:44.996820+00:00",
+   "source_url": "https://m.media-amazon.com/images/M/MV5BZWVmYWU4ZDAtZmZhNi00YjEyLWFjNGItNDZhMWJiZDkxNmQwXkEyXkFqcGc@._V1_.jpg",
+   "techniques": {
+    "lens": "standard lens; shallow depth of field",
+    "mood": "tension, claustrophobic, ritualistic",
+    "lighting": "low-key, warm candlelight; practicals with cool background contrast",
+    "shot_type": "medium",
+    "composition": "rule of thirds; foreground table, mid-shot on faces; balanced symmetry around candlelight",
+    "performance": "measured, tense dialogue; restrained hands; subtle power play",
+    "camera_angle": "eye-level, medium shot",
+    "color_palette": "warm candle tones; cool blue-gray background",
+    "production_design": "intimate dining room; candles, simple tableware, notebooks; understated, premium decor"
+   },
+   "description": "The image shows an intimate, dimly lit dining scene on a remote-island restaurant set. An older man in a suit sits across from a woman, holding a small object (perhaps a flashlight or utility item) toward the woman as candles softly illuminate the table. The composition centers the two characters across a round table with a notebook, glass, and plate, suggesting a pause in conversation within a tense, controlled environment. The lighting is warm from the candles, contrasting with a cool, shadowed background, creating a claustrophobic, suspenseful mood. The framing is a medium shot from eye level, highlighting facial expressions and subtle power dynamics. The environment hints at a meticulously designed interior\u2014dark walls, sparse props, and deliberate tableware\u2014contributing to a claustrophobic, ritualistic atmosphere typical of a confrontational or secretive moment in a high-stakes dinner sequence.",
+   "content_type": "image/jpeg",
+   "local_filename": "image_00264.jpg"
+  },
+  "status": "indexed",
+  "similarity": 0.522435002022488,
+  "reranker_score": 0.6337709426879883,
+  "diversity_score": 0.6147578144073487
+ }
+]

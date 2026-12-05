@@ -1,0 +1,374 @@
+[
+ {
+  "id": "ef4a514f-df00-4c7e-9835-8f9bf150e954",
+  "film_id": "623da42a-859d-4f6f-9aab-7022df9b2329",
+  "type": "scene_still",
+  "media_url": "https://cdn.flick.art/films/tt0056983/images/20260222_124252_8258bb39.jpg",
+  "metadata": {
+   "r2_key": "films/tt0056983/images/20260222_124252_8258bb39.jpg",
+   "file_size": 116387,
+   "film_info": "Dementia 13\n (1963) Directed By: Francis Ford Coppola. Description: Ax murders follow a heart attack at an Irish castle full of mourners.. Stars: William Campbell, Luana Anders, Bart Patton. Writers: Francis Ford Coppola, Jack Hill, Al Locatelli.",
+   "created_at": "2026-02-22T12:42:52.456607+00:00",
+   "source_url": "https://m.media-amazon.com/images/M/MV5BZWE3MzZmZmYtNWQwYy00ODFmLTg3NGEtMGZjMjRjMDc3OWVhXkEyXkFqcGc@._V1_.jpg",
+   "techniques": {
+    "lens": "Standard to slight telephoto; flat perspective preserves readability of text while isolating subject.",
+    "mood": "Grim, somber, foreboding; clinical yet theatrical with stark lighting.",
+    "lighting": "High-contrast, low-key; hard light accentuates textures of rock and shroud, stark shadows.",
+    "shot_type": "Medium shot framed to include foreground rock and corpse under text.",
+    "composition": "Rule of thirds; subject anchored by corpse near lower left; text overlays centered, creating depth and cross-reference.",
+    "performance": "Not applicable; a still image of a body; non-acting presentation conveys finality.",
+    "camera_angle": "Eye-level to slightly elevated; stable frame that emphasizes a documentary-like, detached view.",
+    "color_palette": "Black-and-white; high contrast monochrome with pronounced grays.",
+    "production_design": "Period-appropriate corpse shroud; rugged natural setting; practical makeup suggests recent death; text overlay indicates cinema-era credits."
+   },
+   "description": "The frame shows a sharp, high-contrast black-and-white shot of a corpse covered with a sheet in a rugged, rocky setting. Overlaid white credits read Director of Photography Charles Hanawalt, mid-frame, suggesting the end of a scene or a title/credit montage. The surrounding environment is stark, with textured rock surfaces and a stark, somber mood implied by the corpse and the silent composition. The image reads as a transitional moment rather than a direct narrative beat, hinting at the film\u2019s macabre atmosphere and gothic castle milieu. The lighting emphasizes rough textures and deep shadows, reinforcing a sense of foreboding and mystery.",
+   "content_type": "image/jpeg",
+   "local_filename": "image_00435.jpg"
+  },
+  "status": "indexed",
+  "similarity": 0.455268831155808,
+  "reranker_score": 0.6104428768157959,
+  "diversity_score": 0.6104428768157959
+ },
+ {
+  "id": "2e9ecee7-59a3-4c99-a4ab-6b284b2f4702",
+  "film_id": "8e9672ba-0515-4db4-a018-e81c020d1d3f",
+  "type": "scene_still",
+  "media_url": "https://cdn.flick.art/films/tt0109592/images/20260221_213546_be17de36.jpg",
+  "metadata": {
+   "r2_key": "films/tt0109592/images/20260221_213546_be17de36.jpg",
+   "file_size": 91662,
+   "film_info": "Cemetery Man\n (1994) Directed By: Michele Soavi. Description: A cemetery man must kill the dead a second time when they become zombies.. Stars: Rupert Everett, Fran\u00e7ois Hadji-Lazaro, Anna Falchi. Writers: Tiziano Sclavi, Gianni Romoli.",
+   "created_at": "2026-02-21T21:35:47.194071+00:00",
+   "source_url": "https://m.media-amazon.com/images/M/MV5BYzc5NTU0YTEtOTU3My00MjFjLWEzODItZTQ3ZGE3NjdhNWM3XkEyXkFqcGc@._V1_.jpg",
+   "techniques": {
+    "lens": "normal to short-telephoto; shallow depth of field",
+    "mood": "gritty, claustrophobic, macabre humor",
+    "lighting": "low-key, warm desaturated; practical warm key",
+    "shot_type": "close-up",
+    "composition": "frontal close-up; implied depth through folds and cloth layering",
+    "performance": "non-specific; props-driven hauntingness; implied life/death tension",
+    "camera_angle": "eye-level, intimate framing",
+    "color_palette": "desaturated warm tones; earth colors",
+    "production_design": "prosthetic corpse; linen shroud; realistic decay textures; cemetery atmosphere"
+   },
+   "description": "This frame appears to be a true scene still from Cemetery Man (1994), depicting a shrouded, corpse-like form in a gritty, dim environment. The cloth texture and contorted folds indicate a practical effect or makeup-heavy prop, typical of the film\u2019s undead sequences. The close cropping emphasizes tactile details of the burial-wrapping and suggests a moment of discovery or threat within a stone- or earth-toned set. The image conveys the film\u2019s macabre humor and tactile, corporeal horror, aligning with its mix of comedy and necro-dramatic violence. Lighting is subdued, with warm, desaturated tones underscoring decay. The composition concentrates on the figure\u2019s draped form, inviting curiosity about its origin and the cemetery\u2019s eerie stillness.",
+   "content_type": "image/jpeg",
+   "local_filename": "image_00694.jpg"
+  },
+  "status": "indexed",
+  "similarity": 0.60824152959102,
+  "reranker_score": 0.5978891849517822,
+  "diversity_score": 0.5978891849517822
+ },
+ {
+  "id": "40f8c042-4fda-4509-95cf-718798630c36",
+  "film_id": "623da42a-859d-4f6f-9aab-7022df9b2329",
+  "type": "scene_still",
+  "media_url": "https://cdn.flick.art/films/tt0056983/images/20260222_123841_e906b504.jpg",
+  "metadata": {
+   "r2_key": "films/tt0056983/images/20260222_123841_e906b504.jpg",
+   "file_size": 86825,
+   "film_info": "Dementia 13\n (1963) Directed By: Francis Ford Coppola. Description: Ax murders follow a heart attack at an Irish castle full of mourners.. Stars: William Campbell, Luana Anders, Bart Patton. Writers: Francis Ford Coppola, Jack Hill, Al Locatelli.",
+   "created_at": "2026-02-22T12:38:41.427916+00:00",
+   "source_url": "https://m.media-amazon.com/images/M/MV5BMmYwODQ1NzQtYTY1OC00MmMyLWIwMzYtZTUxY2MwYmIxN2UzXkEyXkFqcGc@._V1_.jpg",
+   "techniques": {
+    "lens": "normal to shallow depth; mild bokeh on foreground",
+    "mood": "tension; claustrophobia; melancholy",
+    "lighting": "low-key; chiaroscuro; high contrast; practical lighting",
+    "shot_type": "medium to full; within a room",
+    "composition": "leading lines from foreground debris to background mirror; layered depth",
+    "performance": "stoic, restrained; implied mourning; blocking suggests social ritual",
+    "camera_angle": "eye-level; static framing",
+    "color_palette": "monochromatic; grayscale; desaturated",
+    "production_design": "period-accurate props; cluttered dressing; dressed gowns; mirror motif"
+   },
+   "description": "This image reads as a true scene still from Dementia 13. It presents a staged interior of a dimly lit room (likely a castle set) with props scattered in foreground and a clerical dressing area in background. The composition centers on a reflective surface or mirror with a figure facing away, while other mournful items and clothing hang around, hinting at the ongoing gathering of characters and the ritualized atmosphere following a death. The stark lighting enhances shadow play, giving a claustrophobic, ritualistic tone typical of the film\u2019s mood. The mise-en-sc\u00e8ne suggests a narrative moment between performances during a funeral/vestibule sequence, with foreground debris serving as a tactile reminder of violence and memory. The image\u2019s black-and-white palette, period props, and the arrangement of furniture and costumes help anchor its time and place within the psychiatric castle setting, reinforcing a sense of impending danger beneath domestic surfaces.",
+   "content_type": "image/jpeg",
+   "local_filename": "image_00233.jpg"
+  },
+  "status": "indexed",
+  "similarity": 0.439229449873452,
+  "reranker_score": 0.5976259708404541,
+  "diversity_score": 0.5796971917152405
+ },
+ {
+  "id": "b71ecd26-8548-41cc-8cc9-9a132879f1a5",
+  "film_id": "4ccaddf0-04d6-4b60-b661-c78f1601c3b4",
+  "type": "scene_still",
+  "media_url": "https://cdn.flick.art/films/tt0795368/images/20260222_063034_14e0bff0.jpg",
+  "metadata": {
+   "r2_key": "films/tt0795368/images/20260222_063034_14e0bff0.jpg",
+   "file_size": 299710,
+   "film_info": "Death at a Funeral\n (2007) Directed By: Frank Oz. Description: Chaos ensues when a man tries to expose a dark secret regarding a recently deceased patriarch of a dysfunctional British family.. Stars: Matthew Macfadyen, Peter Dinklage, Ewen Bremner. Writers: Dean Craig.",
+   "created_at": "2026-02-22T06:30:34.721400+00:00",
+   "source_url": "https://m.media-amazon.com/images/M/MV5BMjY0YzYxMDYtMmMzNi00OTUzLTkyZDMtOGQyNDQ2YzI4ZDZjXkEyXkFqcGc@._V1_.jpg",
+   "techniques": {
+    "lens": "normal to short-telephoto; shallow focus",
+    "mood": "somber, restrained; quiet tension",
+    "lighting": "soft, diffused; low-key shadows; naturalistic indoor light",
+    "shot_type": "close-up / medium close-up",
+    "composition": "centered subject; coffin framing; shallow depth for isolation",
+    "performance": "stoic stillness; hands folded; closed eyes imply repose",
+    "camera_angle": "eye-level; close framing",
+    "color_palette": "desaturated cool tones; pale coffin lining",
+    "production_design": "formal funeral attire; coffin interior; ritualized setting"
+   },
+   "description": "The image is a true scene still from Death at a Funeral (2007). It depicts a deceased patriarch laid in a coffin, with a solemn, almost serene expression, hands resting on chest in a formal suit and tie. The frame focuses tightly on the corpse, capturing a quiet, intimate moment amid the surrounding coffin interior and pale lining. The lighting is soft and diffuse, with gentle shadows across the face, suggesting an indoor, controlled set. The composition centers the body within the coffin\u2019s confines, emphasizing confinement and ritual around death. This still conveys the film\u2019s tonal blend of dark comedy and funeral realism, highlighting the clash between solemn ceremony and underlying chaos in the family interactions. The image acts as a narrative anchor for themes of memory, mortality, and the veneer of propriety in the face of family secrets. The subdued color palette and formal attire reinforce a ceremonial atmosphere while the closed hands imply a moment of stillness before upheaval. Overall, the frame serves as a quiet counterpoint to the film\u2019s eruptive scenes, capturing the understated, cinematic language of a wake with restrained emotional weight.",
+   "content_type": "image/jpeg",
+   "local_filename": "image_00201.jpg"
+  },
+  "status": "indexed",
+  "similarity": 0.591693151406613,
+  "reranker_score": 0.5738049149513245,
+  "diversity_score": 0.5738049149513245
+ },
+ {
+  "id": "2bea72d4-4e55-4044-ac9d-bd31f929cbad",
+  "film_id": "623da42a-859d-4f6f-9aab-7022df9b2329",
+  "type": "scene_still",
+  "media_url": "https://cdn.flick.art/films/tt0056983/images/20260222_124229_5b7b3609.jpg",
+  "metadata": {
+   "r2_key": "films/tt0056983/images/20260222_124229_5b7b3609.jpg",
+   "file_size": 133818,
+   "film_info": "Dementia 13\n (1963) Directed By: Francis Ford Coppola. Description: Ax murders follow a heart attack at an Irish castle full of mourners.. Stars: William Campbell, Luana Anders, Bart Patton. Writers: Francis Ford Coppola, Jack Hill, Al Locatelli.",
+   "created_at": "2026-02-22T12:42:29.566221+00:00",
+   "source_url": "https://m.media-amazon.com/images/M/MV5BMzcyNWI0OGMtYjcxOS00MGY2LThjNWQtMjJhMWZlZjE1MDVlXkEyXkFqcGc@._V1_.jpg",
+   "techniques": {
+    "lens": "standard/normal lens; shallow depth of field from frame-edge contrast",
+    "mood": "gravescape, somber, ominous",
+    "lighting": "high-contrast, hard light; chiaroscuro shadows",
+    "shot_type": "medium-wide; establishing-like with credits overlay",
+    "composition": "rule of thirds; dead body as focal point; foreground rocks add depth",
+    "performance": "inactive, stillness; silent aftermath impact",
+    "camera_angle": "eye-level, static frame",
+    "color_palette": "monochromatic black-and-white",
+    "production_design": "period-appropriate set dressing; draped corpse; rocky set; practical effects visible"
+   },
+   "description": "The image is a true scene still from Dementia 13, captured as the film\u2019s end credits overlay on a black-and-white, high-contrast bunched composition. A motionless body lies on its side, wrapped in white cloth or sheet, with tangled shadows and a rocky, cave-like backdrop. The typography of the credits sits over the corpse, suggesting a transitional moment where narrative and aftereffects bleed into the closing sequence. The frame conveys a hush after violent action, with stark lighting emphasizing the pallor of the body and the rough texture of the surrounding stones. The composition isolates the dead figure within a dark setting, creating a claustrophobic, grave mood while still functioning as a catalog of credits. The overall tone is macabre and documentary-like, pushing the viewer to confront mortality amid a castle-bound mournful milieu. The physicality of the body, the stark monochrome palette, and the superimposed text echo the film\u2019s low-budget but deliberate approach to tension and shock, where ambient silence is punctured by a fleeting, clinical reveal of death.",
+   "content_type": "image/jpeg",
+   "local_filename": "image_00414.jpg"
+  },
+  "status": "indexed",
+  "similarity": 0.443234249420463,
+  "reranker_score": 0.5938706994056702,
+  "diversity_score": 0.5582384574413299
+ },
+ {
+  "id": "171a046d-c125-4729-bb87-9b7d93fb15b0",
+  "film_id": "623da42a-859d-4f6f-9aab-7022df9b2329",
+  "type": "scene_still",
+  "media_url": "https://cdn.flick.art/films/tt0056983/images/20260222_123934_9cd6021c.jpg",
+  "metadata": {
+   "r2_key": "films/tt0056983/images/20260222_123934_9cd6021c.jpg",
+   "file_size": 113076,
+   "film_info": "Dementia 13\n (1963) Directed By: Francis Ford Coppola. Description: Ax murders follow a heart attack at an Irish castle full of mourners.. Stars: William Campbell, Luana Anders, Bart Patton. Writers: Francis Ford Coppola, Jack Hill, Al Locatelli.",
+   "created_at": "2026-02-22T12:39:34.131019+00:00",
+   "source_url": "https://m.media-amazon.com/images/M/MV5BMTFiOWFhMDgtYTdiYS00ZDJmLWExYmEtYjQxZTRhZDYzNjg3XkEyXkFqcGc@._V1_.jpg",
+   "techniques": {
+    "lens": "standard/normal lens; shallow depth via limited light",
+    "mood": "grim, ominous, investigative",
+    "lighting": "high-contrast, low-key; hard light on cloth textures",
+    "shot_type": "full to medium; scene-setting",
+    "composition": "framed off-center body; foreground rocks create depth; text across midline",
+    "performance": "n/a (still image of body); implied stillness and still-body presence",
+    "camera_angle": "eye-level or slightly low; static framing",
+    "color_palette": "black-and-white; desaturated grayscale",
+    "production_design": "period-appropriate costume/coverings; rugged set; morgue-like setting"
+   },
+   "description": "The image appears to be a true scene still from Dementia 13 (1963). It shows a corpse wrapped in cloth lying among rocky terrain, with the film\u2019s technical credits overlaid in the foreground. The composition centers the body within a rugged, shadowy setting, conveying a grim, forensic moment typical of the aftermath of a murder in a castle milieu. The grain and contrast imply archival or production-era film stock, reinforcing its function as a narrative frame rather than a promotional still. The rough, high-contrast lighting emphasizes the textures of rock and fabric, while the title text reads across the middle, suggesting a transition shot or end-frame credit sequence. Overall, the frame communicates dread and discovery, aligning with the film\u2019s murder mystery atmosphere and the late-1960s aesthetic of low-light, high-contrast B-movie horror.",
+   "content_type": "image/jpeg",
+   "local_filename": "image_00278.jpg"
+  },
+  "status": "indexed",
+  "similarity": 0.449692680873169,
+  "reranker_score": 0.5938372611999512,
+  "diversity_score": 0.5403919076919556
+ },
+ {
+  "id": "9c95204f-9bfe-4797-8b4f-fe858a0ffe5f",
+  "film_id": "e41d790a-c4c5-48b6-bcc9-daa0b0f53c84",
+  "type": "scene_still",
+  "media_url": "https://cdn.flick.art/films/tt0069341/images/20260221_102134_43fd0b47.jpg",
+  "metadata": {
+   "r2_key": "films/tt0069341/images/20260221_102134_43fd0b47.jpg",
+   "file_size": 84523,
+   "film_info": "Tales from the Crypt\n (1972) Directed By: Freddie Francis. Description: Five strangers get lost in a crypt and, after meeting the mysterious Crypt Keeper, receive visions of how they will die.. Stars: Joan Collins, Peter Cushing, Ralph Richardson. Writers: Milton Subotsky, Al Feldstein, Johnny Craig.",
+   "created_at": "2026-02-21T10:21:34.188575+00:00",
+   "source_url": "https://m.media-amazon.com/images/M/MV5BODcxZjQzZTctYThmMS00OGU2LWJmYTctMzJkNzgwMDYwMjU1XkEyXkFqcGc@._V1_.jpg",
+   "techniques": {
+    "lens": "normal to short-telephoto, shallow depth from lighting",
+    "mood": "isolation, dread, hush",
+    "lighting": "low-key, cool, directional rim light highlighting face",
+    "shot_type": "full shot",
+    "composition": "centered subject, natural framing by cave walls, depth via foreground/background layers",
+    "performance": "stoic, ceremonial posture, steady gaze",
+    "camera_angle": "eye-level, static framing",
+    "color_palette": "cool desaturated tones, gothic contrast",
+    "production_design": "monastic robes, rough stone crypt, rope belt, period-appropriate costume"
+   },
+   "description": "A solitary figure in a dark hooded robe sits within a rocky crypt. The character\u2019s pale face is lit by cold, moonlike light, creating a stark contrast with surrounding shadows. The setting reads as a cavernous, ancient burial space; rough stone walls enclose the figure, who gazes outward with a calm, ominous demeanor. The costume\u2014a deep brown monastic habit with a light gray apron and rope belt\u2014reads as ritual garb, suggesting a crypt-keeper or hermit archetype. The image conveys a ritual hush, as if the Crypt Keeper is delivering a vision or warning. The mood is somber, claustrophobic, and eerie, hinting at the story\u2019s fatal fates. This frame emphasizes texture (stone, fabric), controlled lighting, and a gravity-laden stillness that aligns with the film\u2019s macabre tone. The composition centers the figure, with the rock wall forming a natural frame and negative space creating a sense of depth and isolation. Overall, it functions as a scene still, capturing character, setting, and mood integral to the narrative moment.",
+   "content_type": "image/jpeg",
+   "local_filename": "image_00684.jpg"
+  },
+  "status": "indexed",
+  "similarity": 0.460031407764839,
+  "reranker_score": 0.5321021676063538,
+  "diversity_score": 0.5321021676063538
+ },
+ {
+  "id": "3c63071f-306c-4fb1-86cd-ac3906f8c71e",
+  "film_id": "4ccaddf0-04d6-4b60-b661-c78f1601c3b4",
+  "type": "scene_still",
+  "media_url": "https://cdn.flick.art/films/tt0795368/images/20260222_063104_2d84a7a5.jpg",
+  "metadata": {
+   "r2_key": "films/tt0795368/images/20260222_063104_2d84a7a5.jpg",
+   "file_size": 259060,
+   "film_info": "Death at a Funeral\n (2007) Directed By: Frank Oz. Description: Chaos ensues when a man tries to expose a dark secret regarding a recently deceased patriarch of a dysfunctional British family.. Stars: Matthew Macfadyen, Peter Dinklage, Ewen Bremner. Writers: Dean Craig.",
+   "created_at": "2026-02-22T06:31:05.156518+00:00",
+   "source_url": "https://m.media-amazon.com/images/M/MV5BYWQ5YWE0MjYtY2EyNi00Mjg2LTliODAtN2I2NWQ5Y2YyMzgxXkEyXkFqcGc@._V1_.jpg",
+   "techniques": {
+    "lens": "standard lens; shallow depth of field to isolate subjects",
+    "mood": "tension, discomfort, anticipation",
+    "lighting": "soft, naturalistic; low-contrast, practical feel",
+    "shot_type": "medium shot; two-person dialogue",
+    "composition": "rule of thirds; foreground couple framed by background attendees",
+    "performance": "subtle, restrained dialogue; tense eye contact; controlled blocking",
+    "camera_angle": "eye-level; close interaction emphasis",
+    "color_palette": "cool, desaturated blacks and grays",
+    "production_design": "modern funeral formalwear; restrained set dressing; period-appropriate styling"
+   },
+   "description": "The image appears to be a true scene still from Death at a Funeral (2007): a tense, candid moment at a formal gathering. A blonde man in a dark suit and a woman with a tied-back hairline a close conversation; both wear black attire appropriate for a funeral. The background shows suited attendants, suggesting a wake or ceremony environment. The framing centers the two characters in profile, maritime of dialogue and implied conflict. The lighting is subdued, with soft, even illumination and naturalistic skin tones, supporting a realistic, contemporary British tone. The composition uses depth with figures behind, creating a sense of crowdedness and social pressure. The emotional dynamic hints at hidden secrets surfacing, consistent with the film\u2019s premise of exposure and chaos at a patriarch\u2019s funeral. The wardrobe\u2014black suits, modest jewelry, subdued makeup\u2014further anchors the scene in a formal family gathering. Overall, the still captures a micro-drama moment\u2014confrontation, restrained tension, and underlying chaos characteristic of the film\u2019s tone.",
+   "content_type": "image/jpeg",
+   "local_filename": "image_00223.jpg"
+  },
+  "status": "indexed",
+  "similarity": 0.581387597838649,
+  "reranker_score": 0.5439541935920715,
+  "diversity_score": 0.5276355677843094
+ },
+ {
+  "id": "22ef8b26-f6f8-4792-9052-f3ac795f6541",
+  "film_id": "623da42a-859d-4f6f-9aab-7022df9b2329",
+  "type": "scene_still",
+  "media_url": "https://cdn.flick.art/films/tt0056983/images/20260222_123839_ebd9c702.jpg",
+  "metadata": {
+   "r2_key": "films/tt0056983/images/20260222_123839_ebd9c702.jpg",
+   "file_size": 92551,
+   "film_info": "Dementia 13\n (1963) Directed By: Francis Ford Coppola. Description: Ax murders follow a heart attack at an Irish castle full of mourners.. Stars: William Campbell, Luana Anders, Bart Patton. Writers: Francis Ford Coppola, Jack Hill, Al Locatelli.",
+   "created_at": "2026-02-22T12:38:39.758585+00:00",
+   "source_url": "https://m.media-amazon.com/images/M/MV5BNTg5NDUzMmUtZGNkMS00ODE5LWEyZWItNWZkNDEyYjJhYjE3XkEyXkFqcGc@._V1_.jpg",
+   "techniques": {
+    "lens": "likely standard/normal lens; shallow depth from foreground to mid-ground",
+    "mood": "grandeur of tragedy; claustrophobic dread",
+    "lighting": "high-contrast, hard light; deep shadows; black-and-white palette",
+    "shot_type": "full to establishing; wide view of scene",
+    "composition": "leading lines from fountain to crowd; foreground anchor; diagonal clutter creates tension",
+    "performance": "stiff, formal posture; mourners' wary gaze; restrained blocking",
+    "camera_angle": "eye-level, slight low-angle feel on crowd; static framing",
+    "color_palette": "monochromatic; desaturated grayscale",
+    "production_design": "period-appropriate attire; ruined fountain; grave marker; stark courtyard decor"
+   },
+   "description": "The image shows a night exterior at a grave or courtyard with mourners in period clothing. A toppled sculpture and a broken grave marker dominate the left foreground, while a group of figures stands at mid-ground facing toward the disturbance. The stark lighting creates deep shadows and a high-contrast, eerie mood, typical of mid-century horror pacing. The composition centers the broken stone as a visual anchor, with the crowd arranged along a leading line that travels from the fountain to the background, suggesting an event just occurred or about to unfold. The monochrome palette and fogless, hard lighting emphasize textures\u2014stone, fabric, and dirt\u2014enhancing the macabre atmosphere. The scene implies a ritual or discovery within a castle grounds, aligning with Dementia 13\u2019s macabre murder-set pieces and eerie funeral logistics. The actors\u2019 costumes and the setting in a dramatic night shot reinforce a Gothic tone, with a sense of collective unease and impending danger around a tragedy that has just disrupted the mourners\u2019 procession.",
+   "content_type": "image/jpeg",
+   "local_filename": "image_00232.jpg"
+  },
+  "status": "indexed",
+  "similarity": 0.444737304297381,
+  "reranker_score": 0.5853888392448425,
+  "diversity_score": 0.5151421785354614
+ },
+ {
+  "id": "c5deb88a-dc5e-4e15-834c-461636651160",
+  "film_id": "a349063e-a655-4c43-ba09-6f53852ce9aa",
+  "type": "scene_still",
+  "media_url": "https://cdn.flick.art/films/tt1321509/images/20260223_041255_211f3961.jpg",
+  "metadata": {
+   "r2_key": "films/tt1321509/images/20260223_041255_211f3961.jpg",
+   "file_size": 122184,
+   "film_info": "Death at a Funeral\n (2010) Directed By: Neil LaBute. Description: A funeral ceremony turns into a debacle of exposed family secrets and misplaced bodies.. Stars: Chris Rock, Martin Lawrence, Keith David. Writers: Dean Craig.",
+   "created_at": "2026-02-23T04:12:55.641997+00:00",
+   "source_url": "https://m.media-amazon.com/images/M/MV5BMTMyZTRmNDItMjg2MC00NWEwLTk4NWEtNTNjMzgwOTYyODQzXkEyXkFqcGc@._V1_.jpg",
+   "techniques": {
+    "lens": "standard to short-telephoto; shallow depth",
+    "mood": "somber, restrained, ominous undercurrent",
+    "lighting": "soft, directional; low-key with gentle fill",
+    "shot_type": "medium close-up to full shot interior of coffin",
+    "composition": "rule of thirds; foreground coffin edge; depth via diagonals",
+    "performance": "expressionless, staged repose; quiet tension",
+    "camera_angle": "eye-level to slightly high; restrained",
+    "color_palette": "cool neutrals; black, white, muted wood tones",
+    "production_design": "coffin interior white quilted; ornate coffin exterior; formal attire"
+   },
+   "description": "The image shows a man lying in an open casket, eyes closed, dressed in dark clothing. The framing centers the deceased head and upper torso, with the white interior of the coffin providing contrast. There is a sense of stillness and finality, but the moment is loaded with underlying tension as a funeral setting may imply untold consequences. Subtle reflections and the coffin\u2019s materials suggest a deliberate, controlled composition typical of a narrative scene rather than a posed stock photo. The lighting is soft and directional, highlighting contours of the face and the satin lining while keeping the background understated, reinforcing the solemn mood. The image implies a cinematic moment of revelation or irony tied to the funeral ceremony, rather than a generic portrait or product shot. The overall tone combines somberness with undercurrents of dark humor, aligned with the film\u2019s themes of family secrets and disruption at a funeral.",
+   "content_type": "image/jpeg",
+   "local_filename": "image_00425.jpg"
+  },
+  "status": "indexed",
+  "similarity": 0.55709713527364,
+  "reranker_score": 0.5108180642127991,
+  "diversity_score": 0.5108180642127991
+ },
+ {
+  "id": "6d693190-73db-4b47-8bf7-2b90e6a40806",
+  "film_id": "8e9672ba-0515-4db4-a018-e81c020d1d3f",
+  "type": "scene_still",
+  "media_url": "https://cdn.flick.art/films/tt0109592/images/20260221_213719_ab818464.jpg",
+  "metadata": {
+   "r2_key": "films/tt0109592/images/20260221_213719_ab818464.jpg",
+   "file_size": 140099,
+   "film_info": "Cemetery Man\n (1994) Directed By: Michele Soavi. Description: A cemetery man must kill the dead a second time when they become zombies.. Stars: Rupert Everett, Fran\u00e7ois Hadji-Lazaro, Anna Falchi. Writers: Tiziano Sclavi, Gianni Romoli.",
+   "created_at": "2026-02-21T21:37:19.688501+00:00",
+   "source_url": "https://m.media-amazon.com/images/M/MV5BOTZkOTkzYzYtYzNiMC00MTgyLThlZWUtMDA1MGZmY2RkNTZiXkEyXkFqcGc@._V1_.jpg",
+   "techniques": {
+    "lens": "standard, shallow depth for subject isolation",
+    "mood": "isolation, tension, macabre humor",
+    "lighting": "low-key, green-teal tint, practical light accents",
+    "shot_type": "full to medium, room-scale",
+    "composition": "central figures, foreground depth, mirrored element for depth",
+    "performance": "staged undead stance, wary, restrained menace",
+    "camera_angle": "eye-level, slightly wide framing",
+    "color_palette": "cool, desaturated with teal/cyan bias",
+    "production_design": "dilapidated interior, ragged costumes, corpse makeup, weathered props"
+   },
+   "description": "This image appears to be a true scene still from Cemetery Man (1994). It shows two undead men in a dim interior, one slightly forward, with ghastly makeup and ragged clothing, suggesting a moment in-between actions within a tomb-like setting. The composition centers the figures in a shallow room, with a third figure reflected in a mirror/door to the right, adding depth and a sense of claustrophobic space. The lighting is low-key, with greenish teal tones and scattered practical light sources, creating eerie silhouettes and textured surfaces. The worn, damp environment\u2014peeling paint, rough walls, and creaky furniture\u2014supports the film\u2019s macabre humor and gothic mood. The actors\u2019 posture communicates a tentative, uneasy stance, suitable to the film\u2019s undead milieu and repetitive mortality motif. Overall, the frame captures the film\u2019s ritual of reawakening the dead and the uneasy balance between ritual and horror, characteristic of the cemetery caretaker\u2019s grim tasks.",
+   "content_type": "image/jpeg",
+   "local_filename": "image_00768.jpg"
+  },
+  "status": "indexed",
+  "similarity": 0.583331178814371,
+  "reranker_score": 0.5255717039108276,
+  "diversity_score": 0.5098045527935028
+ },
+ {
+  "id": "c891a72b-3387-44e5-a2a5-4e02b3d9bdee",
+  "film_id": "4ccaddf0-04d6-4b60-b661-c78f1601c3b4",
+  "type": "scene_still",
+  "media_url": "https://cdn.flick.art/films/tt0795368/images/20260222_063248_fca9508f.jpg",
+  "metadata": {
+   "r2_key": "films/tt0795368/images/20260222_063248_fca9508f.jpg",
+   "file_size": 372317,
+   "film_info": "Death at a Funeral\n (2007) Directed By: Frank Oz. Description: Chaos ensues when a man tries to expose a dark secret regarding a recently deceased patriarch of a dysfunctional British family.. Stars: Matthew Macfadyen, Peter Dinklage, Ewen Bremner. Writers: Dean Craig.",
+   "created_at": "2026-02-22T06:32:48.530786+00:00",
+   "source_url": "https://m.media-amazon.com/images/M/MV5BNDY4MTNkNWUtYjNjZC00MDNlLTk5NGYtMmFmYWY4ZGQzOTlmXkEyXkFqcGc@._V1_.jpg",
+   "techniques": {
+    "lens": "Standard zoom; natural perspective, shallow depth",
+    "mood": "Tension, ambivalence, impending disclosure",
+    "lighting": "Soft, naturalistic; even fill with slight high-key balance",
+    "shot_type": "Medium close-up; two-character focal point with crowd",
+    "composition": "Rule of thirds; foreground duo anchored, crowded background amplifies tension",
+    "performance": "Expressive inclinations; palpable panic; restrained dialogue; blocking close",
+    "camera_angle": "Eye-level; intimate, restrained perspective",
+    "color_palette": "Cool neutrals; desaturated tones; subtle contrast",
+    "production_design": "Contemporary formalwear; understated props; ceremony-set environment"
+   },
+   "description": "The image depicts a tense moment inside a formal gathering, likely a funeral or wake. A blond man in a dark suit sits center-right, mouth agape, eyes wide, suggesting shock or panic. A woman to his left turns toward him, speaking with a concerned expression. In the background, several men in suits loom with stern postures, contributing to a claustrophobic, ceremonial atmosphere. The scene reads as a narrative frame, capturing a crucial beat of revelation and interpersonal strain within a dysfunctional family. The tight framing concentrates power on the surprised man while background figures heighten social pressure and secrecy surrounding the event. The lighting is soft but sufficient to reveal facial expressions and subtle costumes, underscoring a modern British ensemble comedy-drama tone rather than a stylized thriller. The wardrobe\u2014dark, tailored suits with ties, modest makeup\u2014cements a formal, somber mood typical of a funeral context. The dynamic between the two foreground characters signals hidden tensions and potential secrets ready to surface, aligning with the film\u2019s premise of chaos around a patriarch\u2019s death.",
+   "content_type": "image/jpeg",
+   "local_filename": "image_00285.jpg"
+  },
+  "status": "indexed",
+  "similarity": 0.566359592471965,
+  "reranker_score": 0.5384454727172852,
+  "diversity_score": 0.506138744354248
+ }
+]

@@ -1,0 +1,43 @@
+{
+ "ok": false,
+ "fails": 6,
+ "reports": 0,
+ "issues": [
+  {
+   "level": "FAIL",
+   "code": "JOIN",
+   "where": "c9p11",
+   "detail": "surviving 行未被任何片段的 source_chunks 引用"
+  },
+  {
+   "level": "FAIL",
+   "code": "JOIN",
+   "where": "c9p21",
+   "detail": "surviving 行未被任何片段的 source_chunks 引用"
+  },
+  {
+   "level": "FAIL",
+   "code": "JOIN",
+   "where": "c9p23",
+   "detail": "surviving 行未被任何片段的 source_chunks 引用"
+  },
+  {
+   "level": "FAIL",
+   "code": "JOIN",
+   "where": "c9p25",
+   "detail": "surviving 行未被任何片段的 source_chunks 引用"
+  },
+  {
+   "level": "FAIL",
+   "code": "JOIN",
+   "where": "c9p26",
+   "detail": "surviving 行未被任何片段的 source_chunks 引用"
+  },
+  {
+   "level": "FAIL",
+   "code": "JOIN",
+   "where": "c9p41",
+   "detail": "surviving 行未被任何片段的 source_chunks 引用"
+  }
+ ]
+}

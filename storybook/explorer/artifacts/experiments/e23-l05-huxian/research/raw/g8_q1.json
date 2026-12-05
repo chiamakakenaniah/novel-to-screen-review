@@ -1,0 +1,30 @@
+{
+  "success": true,
+  "query": "90年代中国北方农村村庄街道白天老照片",
+  "count": 3,
+  "ranked": true,
+  "captioned_count": 3,
+  "results": [
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/6f018f90f956.jpeg",
+      "caption": "航拍山村全景，红瓦民居依山而建，田野果园环绕。",
+      "source": "搜狐",
+      "original_width": "1080px",
+      "original_height": "809px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/e9baaea8c131.jpg",
+      "caption": "老式红砖居民楼弄堂口，停放电动车，含文字“1-22号”“南路”“honor V9”（有水印）。",
+      "source": "minjian-danganguan.org",
+      "original_width": "1600px",
+      "original_height": "1200px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/1cd76e74abe0.jpeg",
+      "caption": "阴天下的乡村小路，两侧为砖瓦房，树木枯枝。",
+      "source": "搜狐",
+      "original_width": "4624px",
+      "original_height": "3468px"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+ "ok": false,
+ "fails": 3,
+ "reports": 2,
+ "issues": [
+  {
+   "level": "REPORT",
+   "code": "LOSS_REPORT",
+   "where": "c7p1",
+   "detail": "ack lost ≠ none: “之后我救了刘婆子一命”的远期预告点（作者掐断的后话，无细节可拍）"
+  },
+  {
+   "level": "REPORT",
+   "code": "SHAPE_XCH",
+   "where": "c7p1",
+   "detail": "covered_by 「c6p42」为跨章 screen_so_far 引用（合法）"
+  },
+  {
+   "level": "FAIL",
+   "code": "JOIN",
+   "where": "c7p13",
+   "detail": "skip 行出现在某片段的 source_chunks"
+  },
+  {
+   "level": "FAIL",
+   "code": "JOIN",
+   "where": "c7p25",
+   "detail": "skip 行出现在某片段的 source_chunks"
+  },
+  {
+   "level": "FAIL",
+   "code": "JOIN",
+   "where": "c7p41",
+   "detail": "surviving 行未被任何片段的 source_chunks 引用"
+  }
+ ]
+}

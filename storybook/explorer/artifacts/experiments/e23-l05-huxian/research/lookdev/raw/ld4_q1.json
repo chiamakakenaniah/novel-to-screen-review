@@ -1,0 +1,354 @@
+[
+ {
+  "id": "ec24afaa-2242-4d0e-8056-242504cdc081",
+  "film_id": "2db98e4a-c6a8-4ffa-8839-0a1ef2263dad",
+  "type": "scene_still",
+  "media_url": "https://cdn.flick.art/films/tt28066777/images/20260221_104804_919f4100.jpg",
+  "metadata": {
+   "r2_key": "films/tt28066777/images/20260221_104804_919f4100.jpg",
+   "file_size": 255631,
+   "film_info": "Orion and the Dark\n (2024) Directed By: Sean Charmatz. Description: A boy with an active imagination faces his fears on an unforgettable journey through the night with his new friend: a giant, smiling creature named Dark.. Stars: Jacob Tremblay, Paul Walter Hauser, Colin Hanks. Writers: Charlie Kaufman, Emma Yarlett, Lloyd Taylor.",
+   "created_at": "2026-02-21T10:48:04.206099+00:00",
+   "source_url": "https://m.media-amazon.com/images/M/MV5BMzU3NTQ2ZmUtNjBlZi00Y2NiLWEzZTgtNTA5ZjhkNTlhOWFkXkEyXkFqcGc@._V1_.jpg",
+   "techniques": {
+    "lens": "wide-angle for expansive scope",
+    "mood": "grand, ominous, awe-inspiring",
+    "lighting": "soft, cool, low-key; diffused moonlight",
+    "shot_type": "establishing",
+    "composition": "aerial view; layered planes; leading line to central chasm",
+    "performance": "not applicable (frame-only scene)",
+    "camera_angle": "high/overhead establishing",
+    "color_palette": "cool, desaturated; blue-gray tones",
+    "production_design": "stylized village set; synthetic fog; painted rooftops; imagined geography"
+   },
+   "description": "This image appears to be a scene still from the narrative, depicting a sprawling hillside town seen from above with a dramatic dark river or chasm carving through the center, framed by low-hanging clouds and mist. The composition emphasizes scale and foreboding atmosphere, suggesting a moment of danger or awe as the boy and the Dark encounter the landscape\u2019s vertiginous reach. The stylized lighting has a cool, desaturated palette with soft diffusion, implying nighttime or twilight. The fog adds depth and a sense of mystery, while the arrangement of rooftops and trees creates layered planes that guide the eye toward the central fissure, hinting at an impending encounter or journey. The image conveys a transition between safety and the unknown, aligning with the film\u2019s theme of facing fears through imagination and companionship.",
+   "content_type": "image/jpeg",
+   "local_filename": "image_00126.jpg"
+  },
+  "status": "indexed",
+  "similarity": 0.463326230160068,
+  "reranker_score": 0.5440261960029602,
+  "diversity_score": 0.5440261960029602
+ },
+ {
+  "id": "7072d2b6-2ba5-4b1b-be04-3feba7024141",
+  "film_id": "dc57be8f-0c64-4413-82a4-59625d840330",
+  "type": "scene_still",
+  "media_url": "https://pub-af51a02c20b54138b1fc89c4dac0950b.r2.dev/films/tt9426210/images/20251001_174418_89dbaadb.jpg",
+  "metadata": {
+   "r2_key": "films/tt9426210/images/20251001_174418_89dbaadb.jpg",
+   "file_size": 603100,
+   "film_info": "Weathering with You\n (2019) Directed By: Makoto Shinkai. Description: Set during a period of exceptionally rainy weather, high-school boy Hodaka Morishima runs away from his troubled rural home to Tokyo and befriends an orphan girl who can manipulate the weather.. Stars: Kotaro Daigo, Nana Mori, Tsubasa Honda. Writers: Makoto Shinkai.",
+   "created_at": "2025-10-01T17:44:18.950905+00:00",
+   "source_url": "https://m.media-amazon.com/images/M/MV5BYTE1MGU2MzMtMzgxMS00ZThmLWE4NzYtNTQzZTE2ZDZmNTRmXkEyXkFqcGc@._V1_.jpg",
+   "techniques": {
+    "lens": "Medium focal length; moderate depth",
+    "mood": "Serenity interlaced with anticipation and urban loneliness",
+    "lighting": "Warm sunset tones with cool ambient city lights; soft, diffused",
+    "shot_type": "Wide to medium establishing his location and city context",
+    "composition": "Leading lines from railing and bridge guide gaze to horizon",
+    "performance": "Contained posture, leaning on railing; subtle gaze toward city",
+    "camera_angle": "Eye-level, slightly off-center to place Hodaka against skyline",
+    "color_palette": "Cool blues and teals with warm amber highlights; complementary",
+    "production_design": "Rooftop set with weathered deck, railing, and distant skyline; period-appropriate urban detail"
+   },
+   "description": "This image appears to be a genuine scene still from Weathering with You. It shows Hodaka Morishima on a rooftop observation deck of a ferry/ship, overlooking Tokyo with a suspended cityscape and a bridge in the distance. The lighting suggests a sunset or twilight, with warm sky hues reflecting on wet surfaces, and the city lights beginning to glow, conveying a transient moment of quiet before or after a storm. The composition centers Hodaka along the railing, framed by the railing and bridge lines that guide the eye toward the glowing skyline, capturing the film\u2019s recurring motifs: urban vastness, weather as a character, and the protagonist\u2019s solitary navigation through rain-soaked environments. The scene conveys both isolation and a glimmer of connection to the city, underscoring themes of longing and agency amidst inclement weather.",
+   "content_type": "image/jpeg",
+   "local_filename": "image_00595.jpg"
+  },
+  "status": "indexed",
+  "similarity": 0.438314582729724,
+  "reranker_score": 0.5214908719062805,
+  "diversity_score": 0.5214908719062805
+ },
+ {
+  "id": "eefc0126-d3dc-4778-b35b-ba514debc487",
+  "film_id": "dc57be8f-0c64-4413-82a4-59625d840330",
+  "type": "scene_still",
+  "media_url": "https://pub-af51a02c20b54138b1fc89c4dac0950b.r2.dev/films/tt9426210/images/20251001_174110_1dbde2e5.jpg",
+  "metadata": {
+   "r2_key": "films/tt9426210/images/20251001_174110_1dbde2e5.jpg",
+   "file_size": 949504,
+   "film_info": "Weathering with You\n (2019) Directed By: Makoto Shinkai. Description: Set during a period of exceptionally rainy weather, high-school boy Hodaka Morishima runs away from his troubled rural home to Tokyo and befriends an orphan girl who can manipulate the weather.. Stars: Kotaro Daigo, Nana Mori, Tsubasa Honda. Writers: Makoto Shinkai.",
+   "created_at": "2025-10-01T17:41:11.030610+00:00",
+   "source_url": "https://m.media-amazon.com/images/M/MV5BMmUyMzlhY2UtMTYyMy00YmYxLWFlNDctOTZlYmYwYWRmYjBjXkEyXkFqcGc@._V1_.jpg",
+   "techniques": {
+    "lens": "Mid to long focal length; shallow depth of field on foreground",
+    "mood": "Awe, hope, impending change",
+    "lighting": "Soft, diffused daylight; backlit edges; luminous rain highlights",
+    "shot_type": "Full shot with establishing city",
+    "composition": "Rule of thirds; characters in lower third; diagonal rain lines create movement",
+    "performance": "Playful, determined blocking; characters interact with environment",
+    "camera_angle": "Eye-level; slight low angle to emphasize sky",
+    "color_palette": "Vivid cools with saturated blues; warm skin tones",
+    "production_design": "Futuristic cityscape; rain-soaked concrete; modern athletic costume; stylized fencing"
+   },
+   "description": "A vivid, rain-soaked urban rooftop scene featuring a boy and a girl looking upward with awe as vivid rain shafts slash diagonally across a bright, stormy sky. The girl stands with one arm raised, suggesting a moment of weather manipulation or proclamation, while the boy sits on the ground with a hopeful smile. The cityscape behind shows tall buildings, a fenced walkway, and a torii-like shape in the distance, all bathed in saturated blues and purples. The composition places the characters in the lower third, with the dramatic sky occupying the frame, creating a sense of scale and wonder. The art style is signature to Makoto Shinkai\u2019s Weathering with You, blending painterly gradients, luminous reflections, and stylized weather effects that communicate magical realism within a contemporary Tokyo setting. The lighting reads as bright afternoon rain, with specular highlights on rain droplets and soft, directional fill from the sky, producing a cinematic, aspirational mood. The characters\u2019 expressions convey excitement and determination, aligning with themes of agency and discovery amid a volatile climate.",
+   "content_type": "image/jpeg",
+   "local_filename": "image_00397.jpg"
+  },
+  "status": "indexed",
+  "similarity": 0.436663558765264,
+  "reranker_score": 0.5094685554504395,
+  "diversity_score": 0.4941844987869263
+ },
+ {
+  "id": "d11880ff-aba6-4b76-a98a-7ff284ec6dbe",
+  "film_id": "4ad65bef-0571-4eba-966e-cf891425fa92",
+  "type": "scene_still",
+  "media_url": "https://pub-af51a02c20b54138b1fc89c4dac0950b.r2.dev/films/tt1345836/images/20250928_205210_580ee722.jpg",
+  "metadata": {
+   "film_info": "The Dark Knight Rises\n (2012) Directed By: Christopher Nolan. Description: Bane, an imposing terrorist, attacks Gotham City and disrupts its eight-year-long period of peace. This forces Bruce Wayne to come out of hiding and don the cape and cowl of Batman again.. Stars: Christian Bale, Tom Hardy, Anne Hathaway. Writers: Jonathan Nolan, Christopher Nolan, David S. Goyer.",
+   "techniques": {
+    "lens": "Standard to short-telephoto, shallow depth of field to isolate subject",
+    "mood": "Grandiose yet solitary; controlled suspense",
+    "lighting": "Low-key, artificial street/top lighting; cool color temperature with subtle rim light",
+    "shot_type": "Medium shot",
+    "composition": "Rule of thirds; central figure framed by railing lines and vertical posts; foreground railings create depth",
+    "performance": "Calm, composed stance; confident gaze; controlled, deliberate presence",
+    "camera_angle": "Eye-level to slightly below, steady framing for hero stature",
+    "color_palette": "Desaturated cool tones with black costume; minimal warm accents",
+    "production_design": "Gotham-inspired rooftop; sleek black suit; masked identity; urban radiance in background"
+   },
+   "description": "The image depicts a costumed female character standing on a rooftop ledge at night with an urban skyline behind. She wears a black Batman-inspired suit, mask, and cat-eared headpiece, gloves, and a utility belt. The setting suggests a posed, cinematic moment rather than candid activity, with dramatic night lighting and a sense of vigilante solitude. The composition centers the character in the mid-ground, framed by railings and structural elements that lead the eye toward her, while distant city lights create depth and mood. The image reads as a promotional or fan-posed scene still rather than a direct \u043a\u0430\u0434\u0440 from narrative dialogue, but it could be repurposed as a still from a film fashion shoot or extended universe marketing still. The tone is glossy, controlled, and stylized, aligning with superhero aesthetics and Gotham ambience.",
+   "scene_description": "In this scene from 'The Dark Knight Rises', we see Selina Kyle, portrayed by Anne Hathaway, standing on a rooftop overlooking Gotham City. The night sky is illuminated by the city lights, creating a stark contrast between the darkened foreground and the vibrant urban backdrop. Selina's sleek, form-fitting costume emphasizes her agility and stealth, while her mask adds an air of mystery. The framing of the shot places her slightly off-center, drawing the viewer's eye to her poised stance and the cityscape behind her. The use of low-key lighting enhances the dramatic tension, casting shadows that accentuate her features and the contours of her outfit. This composition not only highlights her character's duality as both a thief and a potential ally to Batman but also sets the tone for the film's exploration of morality and identity. The depth of field is shallow, focusing on Selina while softly blurring the background, which emphasizes her significance in the narrative. The overall atmosphere is charged with anticipation, hinting at the complexities of her character and the unfolding story.",
+   "filmmaking_technique": "The scene employs low-key lighting to create a moody atmosphere, enhancing the tension and drama. The use of a shallow depth of field focuses attention on Selina Kyle, while the blurred cityscape in the background provides context without distracting from her presence. The composition is carefully balanced, with Selina positioned off-center to create visual interest and draw the viewer's eye. The choice of a rooftop setting not only establishes a sense of height and danger but also symbolizes her character's agility and independence. The color palette is dominated by dark tones, punctuated by the bright city lights, reinforcing the film's themes of duality and moral ambiguity."
+  },
+  "status": "indexed",
+  "similarity": 0.413213558751603,
+  "reranker_score": 0.49303939938545227,
+  "diversity_score": 0.49303939938545227
+ },
+ {
+  "id": "cd8db8de-50b2-408c-b8f1-2c979b78751c",
+  "film_id": "dc57be8f-0c64-4413-82a4-59625d840330",
+  "type": "scene_still",
+  "media_url": "https://pub-af51a02c20b54138b1fc89c4dac0950b.r2.dev/films/tt9426210/images/20251001_174426_c8a2e016.jpg",
+  "metadata": {
+   "r2_key": "films/tt9426210/images/20251001_174426_c8a2e016.jpg",
+   "file_size": 660977,
+   "film_info": "Weathering with You\n (2019) Directed By: Makoto Shinkai. Description: Set during a period of exceptionally rainy weather, high-school boy Hodaka Morishima runs away from his troubled rural home to Tokyo and befriends an orphan girl who can manipulate the weather.. Stars: Kotaro Daigo, Nana Mori, Tsubasa Honda. Writers: Makoto Shinkai.",
+   "created_at": "2025-10-01T17:44:26.925261+00:00",
+   "source_url": "https://m.media-amazon.com/images/M/MV5BZjU1ZWVjNzYtMjNiZi00ODE2LWI3ODUtZWRiZDBiZWEzNWQ0XkEyXkFqcGc@._V1_.jpg",
+   "techniques": {
+    "lens": "standard to short-telephoto; shallow depth of field focuses on figure",
+    "mood": "isolation, melancholy, tentative hope",
+    "lighting": "soft, diffused daylight; wet reflections boost texture",
+    "shot_type": "establishing with close-up of character",
+    "composition": "leading lines from railing; central figure; foreground frame adds depth",
+    "performance": "stance poised, quiet resolve; solitary movement",
+    "camera_angle": "eye-level; slightly off-center to emphasize distance",
+    "color_palette": "cool blues and grays; muted, desaturated with warm highlights",
+    "production_design": "overgrown rooftop; weathered railing; transparent umbrella; sparse playground equipment"
+   },
+   "description": "Scene still of Hodaka Morishima on a rooftop in rainy Tokyo, holding a transparent umbrella, looking toward a desolate, overgrown rooftop with distant cityscape. The barbed rails frame the weathered concrete and scattered playground gear, conveying a sense of isolation amid urban ruin. Light streams through a cloudy sky, highlighting wet surfaces and small patches of greenery. The composition centers Hodaka as a solitary figure, with the umbrella acting as a fragile barrier between him and the vast, unsettled city beyond. The image captures the film\u2019s recurring themes of weather as spectacle and refuge, and the tension between adolescent escape and an unknown future. The atmosphere blends melancholy with a hint of wonder as the weather\u2019s power begins to reveal itself on an ordinary rooftop.",
+   "content_type": "image/jpeg",
+   "local_filename": "image_00603.jpg"
+  },
+  "status": "indexed",
+  "similarity": 0.442412410995739,
+  "reranker_score": 0.4902472496032715,
+  "diversity_score": 0.4608324146270752
+ },
+ {
+  "id": "bdf0ebf1-1f22-4ac6-9852-6823746f7c43",
+  "film_id": "2acbb045-c320-40ce-a59c-af0442152227",
+  "type": "scene_still",
+  "media_url": "https://pub-af51a02c20b54138b1fc89c4dac0950b.r2.dev/films/tt0468569/images/20250930_024342_c4de2c1d.jpg",
+  "metadata": {
+   "film_info": "The Dark Knight\n (2008) Directed By: Christopher Nolan. Description: When a menace known as the Joker wreaks havoc and chaos on the people of Gotham, Batman, James Gordon and Harvey Dent must work together to put an end to the madness.. Stars: Christian Bale, Heath Ledger, Aaron Eckhart. Writers: Jonathan Nolan, Christopher Nolan, David S. Goyer.",
+   "techniques": {
+    "lens": "telephoto/dolly compression; deep focus",
+    "mood": "grandiose tension; foreboding; claustrophobic scale",
+    "lighting": "naturalistic daylight; cool color temperature with subtle warmth; practical highlights",
+    "shot_type": "establishing",
+    "composition": "leading lines from rooftops; vertical symmetry; deep depth of field; layered foreground/background",
+    "performance": "N/A (scene still) - relies on crowd presence and implied movement",
+    "camera_angle": "high angle; establishing shot; tracking across rooftops",
+    "color_palette": "cool desaturated; touches of warm amber",
+    "production_design": "urban grid; rooftop HVACs; concrete fa\u00e7ades; period-consistent Gotham look"
+   },
+   "description": "Scene confirms a frame from The Dark Knight (2008): an aerial shot over Gotham rooftops and tall buildings, revealing a crowd in the streets below as Batman\u2019s city is under siege by the Joker\u2019s chaos. The composition emphasizes vertiginous height, with a stark diagonal created by the building edges and a dense human herd far below, signaling scale, tension, and impending confrontation. The image conveys urban claustrophobia and the looming moral clash between order and anarchy. The texture of brick and concrete, along with rooftop equipment, anchors realism to a stylized crime epic. The color palette leans cool with muted browns and grays, punctuated by the slight orange of lighting, suggesting late afternoon or transitional light. This frame would sit at a turning point where Batman\u2019s presence becomes a catalyzing force for the narrative crescendo. The shot\u2019s engineering demonstrates Christopher Nolan\u2019s penchant for scale, geometry, and procedural suspense, using height to externalize internal conflict and to frame the Joker\u2019s disruptiveness against Gotham\u2019s institutional fa\u00e7ades.",
+   "scene_description": "This image captures an aerial view of a bustling urban environment, showcasing the intricate architecture of Gotham City. The buildings are tightly packed, emphasizing the claustrophobic atmosphere that often permeates the film. The rooftops are detailed, with visible air conditioning units and other urban elements, contributing to the realism of the setting. The composition leads the viewer's eye down the narrow street, hinting at the chaos that often unfolds in the narrative. The use of natural lighting enhances the gritty aesthetic, while the muted color palette reflects the film's darker themes. This scene effectively sets the stage for the tension and conflict that arise throughout the story, encapsulating the essence of Gotham as a character in its own right.",
+   "filmmaking_technique": "The shot employs an aerial perspective, which is a technique used to establish the setting and context of the narrative. This viewpoint allows for a comprehensive view of the urban landscape, creating a sense of scale and density that mirrors the film's themes of chaos and confinement. The cinematography likely utilizes a drone or helicopter for the aerial shot, providing a dynamic angle that enhances the visual storytelling. The color grading is subdued, with a focus on browns and grays, reinforcing the film's somber tone. Additionally, the framing of the buildings creates leading lines that draw the viewer's attention toward the street below, suggesting the impending action and conflict that is characteristic of the film."
+  },
+  "status": "indexed",
+  "similarity": 0.416046955261155,
+  "reranker_score": 0.4548063278198242,
+  "diversity_score": 0.4548063278198242
+ },
+ {
+  "id": "b630fe31-d2d0-44cd-81e4-c9ba2170f183",
+  "film_id": "4ad65bef-0571-4eba-966e-cf891425fa92",
+  "type": "scene_still",
+  "media_url": "https://pub-af51a02c20b54138b1fc89c4dac0950b.r2.dev/films/tt1345836/images/20251001_010447_97cf8965.jpg",
+  "metadata": {
+   "film_info": "The Dark Knight Rises\n (2012) Directed By: Christopher Nolan. Description: Bane, an imposing terrorist, attacks Gotham City and disrupts its eight-year-long period of peace. This forces Bruce Wayne to come out of hiding and don the cape and cowl of Batman again.. Stars: Christian Bale, Tom Hardy, Anne Hathaway. Writers: Jonathan Nolan, Christopher Nolan, David S. Goyer.",
+   "techniques": {
+    "lens": "Standard to short telephoto; moderate depth of field",
+    "mood": "Tension, foreboding aftermath, isolation within urban space",
+    "lighting": "Low-key, cool balance; practical rooftop lights and blue accents create mood",
+    "shot_type": "Establishing / medium",
+    "composition": "Rule of thirds; grouped figures offset by wreckage; foreground railing frames the lower edge",
+    "performance": "Crowd observing debris; staged blocking suggesting incident aftermath",
+    "camera_angle": "High-angle overview; survey shot range",
+    "color_palette": "Cool, desaturated; blue/gray dominate with warm skin tones",
+    "production_design": "Rooftop set with heavy metallic debris; scaffolding; city backdrop; night shoot aesthetics"
+   },
+   "description": "The image depicts a nighttime rooftop set on a tall building, with a collapsed metallic structure at center and a group of people gathered around, likely a crew or onlookers. The backdrop features a grid of lit windows, suggesting an urban Gotham skyline. The scene conveys a moment of aftermath or inspection, with practical set pieces and ominous terrain on a high ledge. The lighting is cool-toned with scattered artificial fixtures, highlighting the wreckage and silhouettes, while the surrounding city lights provide ambient depth. This appears to be a staged production still rather than a candid location shot, capturing a key visual of improvised destruction and the aftermath of action.",
+   "scene_description": "This image captures a behind-the-scenes moment from 'The Dark Knight Rises,' showcasing the Batwing on a rooftop set. The scene is illuminated by artificial lighting, creating a dramatic contrast against the darkened cityscape. The Batwing, a pivotal vehicle in the film, is prominently displayed, emphasizing its sleek, menacing design. Crew members are visible, indicating the collaborative effort behind the film's production. The surrounding architecture features a modern aesthetic, with geometric patterns that reflect Gotham's urban environment. This setting hints at the film's themes of isolation and vigilance, as the Batwing stands ready for action amidst the bustling city. The use of high-angle shots in the film often enhances the sense of scale and the looming threat posed by Bane, which is subtly echoed in this image. The overall composition suggests a blend of realism and cinematic artistry, characteristic of Christopher Nolan's directorial style, where every detail contributes to the narrative's tension and atmosphere.",
+   "filmmaking_technique": "The image employs a high-angle perspective, which is effective in establishing the scale of the Batwing against the urban backdrop. The lighting is strategically placed to create depth and highlight the vehicle's contours, enhancing its imposing presence. The use of practical effects and real sets, as opposed to CGI, adds authenticity to the scene, allowing for a more immersive experience. The arrangement of crew members around the Batwing suggests a dynamic environment, indicative of the collaborative nature of filmmaking. This behind-the-scenes glimpse also reflects the meticulous planning and execution that goes into creating the film's visual narrative."
+  },
+  "status": "indexed",
+  "similarity": 0.443674555788882,
+  "reranker_score": 0.45844388008117676,
+  "diversity_score": 0.44469056367874144
+ },
+ {
+  "id": "23644a47-f4b3-432a-acee-16b5d33dc026",
+  "film_id": "dc57be8f-0c64-4413-82a4-59625d840330",
+  "type": "scene_still",
+  "media_url": "https://pub-af51a02c20b54138b1fc89c4dac0950b.r2.dev/films/tt9426210/images/20251001_174231_eb3f4210.jpg",
+  "metadata": {
+   "r2_key": "films/tt9426210/images/20251001_174231_eb3f4210.jpg",
+   "file_size": 168114,
+   "film_info": "Weathering with You\n (2019) Directed By: Makoto Shinkai. Description: Set during a period of exceptionally rainy weather, high-school boy Hodaka Morishima runs away from his troubled rural home to Tokyo and befriends an orphan girl who can manipulate the weather.. Stars: Kotaro Daigo, Nana Mori, Tsubasa Honda. Writers: Makoto Shinkai.",
+   "created_at": "2025-10-01T17:42:31.505998+00:00",
+   "source_url": "https://m.media-amazon.com/images/M/MV5BNDM2YzY1NTItNzA3My00Zjg4LWIxZTktYjM5NWY1ZWFiNmE0XkEyXkFqcGc@._V1_.jpg",
+   "techniques": {
+    "lens": "standard to mild telephoto; shallow depth to separate sky from structure",
+    "mood": "serenity with a hint of awe; expansive scale",
+    "lighting": "natural daylight; high-key, warm tint; rim light on edges",
+    "shot_type": "establishing / medium",
+    "composition": "rule of thirds; strong horizon line; foreground rooftop edge frames sky",
+    "performance": "not applicable (no visible actors); ambience through composition",
+    "camera_angle": "eye-level; slightly low to emphasize height",
+    "color_palette": "desaturated cool blues with warm sunlit highlights",
+    "production_design": "utility rooftop; weathered concrete; rusted rails; overgrown plants; urban weather motif"
+   },
+   "description": "This image appears to be a frame from Weathering with You, capturing a rooftop set against a bright, clear sky with a single, dramatic cloud formation. The weathered concrete structures, exposed piping, and plant growth suggest a lived-in urban rooftop environment consistent with the film\u2019s Tokyo setting during a rain-ruled period. The composition centers the rooftop silhouette against a vivid blue, with strong backlighting enhancing the metallic textures and weathered surfaces. The mood implies a moment of quiet spectacle or a character's presence off-frame, possibly during a transition or discovery, and aligns with the film\u2019s blend of intimate human scale and surreal weather elements. The color balance leans saturated and warm, typical of the film\u2019s sunlit rooftop sequences that juxtapose rainstorm motifs with moments of clarity and hope. Overall, the image reads as a true scene still: a framed moment taken from the narrative rather than a promotional or benign unrelated image.",
+   "content_type": "image/jpeg",
+   "local_filename": "image_00481.jpg"
+  },
+  "status": "indexed",
+  "similarity": 0.470899200434621,
+  "reranker_score": 0.48329660296440125,
+  "diversity_score": 0.43979990869760516
+ },
+ {
+  "id": "4a18eb70-e926-466a-b906-da3b49142d8a",
+  "film_id": "4ad65bef-0571-4eba-966e-cf891425fa92",
+  "type": "scene_still",
+  "media_url": "https://pub-af51a02c20b54138b1fc89c4dac0950b.r2.dev/films/tt1345836/images/20251001_010013_6e178a9c.jpg",
+  "metadata": {
+   "film_info": "The Dark Knight Rises\n (2012) Directed By: Christopher Nolan. Description: Bane, an imposing terrorist, attacks Gotham City and disrupts its eight-year-long period of peace. This forces Bruce Wayne to come out of hiding and don the cape and cowl of Batman again.. Stars: Christian Bale, Tom Hardy, Anne Hathaway. Writers: Jonathan Nolan, Christopher Nolan, David S. Goyer.",
+   "techniques": {
+    "lens": "telephoto-like compression; shallow depth of field accentuates armor details",
+    "mood": "grandeur with tension; isolation within a storm",
+    "lighting": "low-key with hard highlights; high contrast; rim light defines helmet silhouette",
+    "shot_type": "close-up",
+    "composition": "centered subject; strong vertical axis; rain creates diagonal texture, foreground emphasis on armor contours",
+    "performance": "stoic, resolved expression; restrained jaw tension; hero posture",
+    "camera_angle": "slightly low angle; intimate close-up that enlarges presence",
+    "color_palette": "desaturated cool tones; monochromatic with subtle metallic highlights",
+    "production_design": "detailed armored suit; rain-soaked texture; gritty Gotham aesthetic; practical effects on rain"
+   },
+   "description": "This is a promotional scene still from The Dark Knight Rises featuring Batman emerging in a dramatic, rain-soaked close-up. The armored batsuit dominates the frame, with rain and debris splashing against the suit, suggesting a moment of arrival or confrontation. The composition centers Batman\u2019s head and chest, using the rain as a motion texture that heightens intensity. The weathered suit shows intricate armor lines and a slight reflective surface, while the mask frames a determined mouth, hinting at resolve under pressure. The dark, stormy backdrop reinforces the vigilante\u2019s solitary stance in Gotham\u2019s turmoil. This frame conveys grandeur, menace, and resilience, aligned with the film\u2019s themes of endurance against overwhelming threat. The image functions as a high-impact promotional still, intended to crystallize Batman\u2019s re-emergence and the film\u2019s looming conflict.",
+   "scene_description": "This image captures a pivotal moment in 'The Dark Knight Rises,' showcasing Batman in a dramatic pose amidst a stormy backdrop. The character is depicted in a powerful stance, with rain cascading down, enhancing the sense of urgency and tension. The dark color palette, dominated by blacks and grays, reflects the film's themes of despair and resilience. The use of low-key lighting accentuates the contours of Batman's suit, emphasizing his muscular build and the intricate details of the costume design. The background features debris and particles, suggesting chaos and destruction, which aligns with the film's narrative of Gotham City under siege. This moment encapsulates the essence of the character's struggle and determination to rise against overwhelming odds, making it a quintessential representation of the film's tone and visual style.",
+   "filmmaking_technique": "The filmmakers employed several techniques to create this impactful image. The use of chiaroscuro lighting highlights Batman's figure against the dark background, creating a stark contrast that draws the viewer's eye. The rain effect not only adds a layer of texture but also serves to heighten the emotional stakes of the scene. The composition is carefully balanced, with Batman positioned centrally, symbolizing his role as the protector of Gotham. The camera angle is slightly low, which enhances the character's imposing presence and authority. Additionally, the use of practical effects for the rain and debris contributes to the realism of the scene, immersing the audience in the chaotic environment."
+  },
+  "status": "indexed",
+  "similarity": 0.436018141701069,
+  "reranker_score": 0.45712682604789734,
+  "diversity_score": 0.42969921648502346
+ },
+ {
+  "id": "884c50c6-c767-49c6-bb85-16d446c11743",
+  "film_id": "dc57be8f-0c64-4413-82a4-59625d840330",
+  "type": "scene_still",
+  "media_url": "https://pub-af51a02c20b54138b1fc89c4dac0950b.r2.dev/films/tt9426210/images/20251001_173906_abd6134c.jpg",
+  "metadata": {
+   "r2_key": "films/tt9426210/images/20251001_173906_abd6134c.jpg",
+   "file_size": 142792,
+   "film_info": "Weathering with You\n (2019) Directed By: Makoto Shinkai. Description: Set during a period of exceptionally rainy weather, high-school boy Hodaka Morishima runs away from his troubled rural home to Tokyo and befriends an orphan girl who can manipulate the weather.. Stars: Kotaro Daigo, Nana Mori, Tsubasa Honda. Writers: Makoto Shinkai.",
+   "created_at": "2025-10-01T17:39:06.698818+00:00",
+   "source_url": "https://m.media-amazon.com/images/M/MV5BYjE2ZDM0NjgtZmIzOC00ZTQ5LWE2MzctODNiZjA2MzViZDE0XkEyXkFqcGc@._V1_.jpg",
+   "techniques": {
+    "lens": "wide-angle; deep focus; expansive depth of field",
+    "mood": "awe; grandeur; serenity with undercurrent of isolation",
+    "lighting": "natural sunset; strong backlight; warm color temperature; lens flare",
+    "shot_type": "establishing; wide",
+    "composition": "rule of thirds; central sun flare; leading lines from rooftop framework toward horizon",
+    "performance": "N/A (stills frame; implied anticipation via stance and gaze)",
+    "camera_angle": "eye-level; slight low-angle tilt to elevate cityscape",
+    "color_palette": "warm desaturated oranges-pinks; cool city shadows; high contrast",
+    "production_design": "futuristic rooftop set; scaffolding; distant skyline; subtle weather-tech cues"
+   },
+   "description": "The image depicts a frame from Weathering with You showing Hodaka on a high rooftop structure above a sprawling city as a vivid sunburst explodes at the horizon. The composition emphasizes vertical city lines converging toward a bright central flare, with warm sunset tones washing over the skyline and atmospheric haze. The character appears small against the epic urban panorama, suggesting a moment of discovery or awe. While the shot has the film\u2019s signature neon-lit realism, the intensity of the sunburst and lens flares may be slightly heightened for a promotional or stylized mood, yet it remains anchored in the film\u2019s weather-soaked Tokyo world. The scene would align with the film\u2019s recurring motifs of scale, weather manipulation, and the tension between human fragility and vast urban environments. The rooftop platform functions as a narrative microcosm: a liminal space where the protagonist confronts the city, weather\u2019s power, and his own purpose within the sprawling metropolis.",
+   "content_type": "image/jpeg",
+   "local_filename": "image_00282.jpg"
+  },
+  "status": "indexed",
+  "similarity": 0.450481983192467,
+  "reranker_score": 0.48316121101379395,
+  "diversity_score": 0.42518186569213867
+ },
+ {
+  "id": "eebd4756-ce2a-437f-9d42-9a1ffd086e35",
+  "film_id": "dc57be8f-0c64-4413-82a4-59625d840330",
+  "type": "scene_still",
+  "media_url": "https://pub-af51a02c20b54138b1fc89c4dac0950b.r2.dev/films/tt9426210/images/20251001_174123_26740d96.jpg",
+  "metadata": {
+   "r2_key": "films/tt9426210/images/20251001_174123_26740d96.jpg",
+   "file_size": 305813,
+   "film_info": "Weathering with You\n (2019) Directed By: Makoto Shinkai. Description: Set during a period of exceptionally rainy weather, high-school boy Hodaka Morishima runs away from his troubled rural home to Tokyo and befriends an orphan girl who can manipulate the weather.. Stars: Kotaro Daigo, Nana Mori, Tsubasa Honda. Writers: Makoto Shinkai.",
+   "created_at": "2025-10-01T17:41:23.771037+00:00",
+   "source_url": "https://m.media-amazon.com/images/M/MV5BZTUzNmU1MzItYmYxYi00OWM1LThiNGEtYTk4YTgyZGY4NmJiXkEyXkFqcGc@._V1_.jpg",
+   "techniques": {
+    "lens": "telephoto-like compression; shallow depth implied by layered focus",
+    "mood": "serene yet cinematic; urban scale with impending weather motif",
+    "lighting": "soft, diffused daylight with warm highlights; subtle contrast lift",
+    "shot_type": "establishing/scene-wide",
+    "composition": "high-angle view; layered city blocks; leading lines of roads and tracks draw eye inward",
+    "performance": "N/A (image is a landscape/environmental frame, not focused on actors)",
+    "camera_angle": "high angle, aerial, slightly tilted for dynamic perspective",
+    "color_palette": "cool desaturated blues with warm sunlit accents",
+    "production_design": "detailed cityscape; rain-soaked atmosphere; rooftop geometry; transportation infrastructure"
+   },
+   "description": "This image appears to be a stylized, high-angle still of Tokyo\u2019s dense urban landscape with rain-tinged lighting and soft lens flare. The composition surveys multiple rooftops and elevated transportation lines, suggesting a moment of perspective rather than a direct narrative beat. Its luminous color grading and painterly detail imply a crafted promotional or concept image rather than a raw frame from a single scene. However, the image\u2019s depth of field and atmospheric haze align with Weathering with You\u2019s visual language, hinting at a moment inside the film\u2019s city-scale weather world rather than a staged stand-alone poster. The framing, perspective, and stylization are characteristic of anime production stills used to convey mood and setting.",
+   "content_type": "image/jpeg",
+   "local_filename": "image_00412.jpg"
+  },
+  "status": "indexed",
+  "similarity": 0.446860228086716,
+  "reranker_score": 0.4794965386390686,
+  "diversity_score": 0.4075720578432083
+ },
+ {
+  "id": "875675ad-8ab2-4953-8368-2103a9a1c57e",
+  "film_id": "4ad65bef-0571-4eba-966e-cf891425fa92",
+  "type": "scene_still",
+  "media_url": "https://pub-af51a02c20b54138b1fc89c4dac0950b.r2.dev/films/tt1345836/images/20251001_005955_51b39f00.jpg",
+  "metadata": {
+   "film_info": "The Dark Knight Rises\n (2012) Directed By: Christopher Nolan. Description: Bane, an imposing terrorist, attacks Gotham City and disrupts its eight-year-long period of peace. This forces Bruce Wayne to come out of hiding and don the cape and cowl of Batman again.. Stars: Christian Bale, Tom Hardy, Anne Hathaway. Writers: Jonathan Nolan, Christopher Nolan, David S. Goyer.",
+   "techniques": {
+    "lens": "standard/short-telephoto; shallow to moderate depth of field for subject isolation",
+    "mood": "grandeur mixed with vigilance and isolation",
+    "lighting": "low-key; directional key light creates rim and sculpted armor highlights",
+    "shot_type": "full to medium; torso and head framed for presence",
+    "composition": "rule of thirds; Batman centered slightly off; railing lines advance gaze toward face",
+    "performance": "stoic, measured posture; controlled breath; minimal facial expression visible",
+    "camera_angle": "eye-level to slightly up; emphasizes hero status without distortion",
+    "color_palette": "cool desaturated tones with warm background contrast",
+    "production_design": "highly detailed Batman suit; practical effects; brick rooftop setting"
+   },
+   "description": "Scene still featuring Batman in a dramatic, weighted moment on a rooftop ledge. The suit\u2019s sculpted chest plate and cape catch light against a warm brick background, suggesting nighttime urban grit. Batman\u2019s head tilts slightly, eyes focused beyond the frame, hinting at stealth and vigilance. The image emphasizes physical presence over dialogue, capturing mood, costume texture, and a sense of solitary vigil amid Gotham\u2019s shadows. The photogenic contrast between armor gloss and fabric matte enhances the character\u2019s mythic silhouette. The framing centers Batman, with leading lines from railing and brickwork guiding the eye to his face, conveying resolve and readiness for confrontation. Subtle specks of dust or rain might be implied by lighting, reinforcing a tactile realism. Overall, the frame communicates Batman\u2019s isolation, burden, and unwavering commitment to protect the city, even at night.",
+   "scene_description": "In this scene from 'The Dark Knight Rises', Batman is depicted in a moment of contemplation, perched on a ledge. The dimly lit environment creates a tense atmosphere, emphasizing the character's isolation and the weight of his responsibilities. The brick wall in the background adds texture and depth, contrasting with the sleek, dark design of Batman's suit. The lighting is strategically placed to highlight the contours of his muscular physique and the iconic cowl, casting shadows that enhance the dramatic effect. This moment captures the essence of Batman as a brooding hero, torn between his duty and personal struggles, reflecting the film's themes of sacrifice and redemption.",
+   "filmmaking_technique": "The cinematography employs low-key lighting to create a moody atmosphere, enhancing the psychological depth of the character. The use of a shallow depth of field focuses the viewer's attention on Batman, while the blurred background suggests a world that is chaotic and out of focus. The framing of the shot, with Batman positioned slightly off-center, creates a sense of imbalance, mirroring his internal conflict. Additionally, the choice of a high angle shot emphasizes his vulnerability despite his imposing presence, reinforcing the film's exploration of heroism and the burdens it carries."
+  },
+  "status": "indexed",
+  "similarity": 0.413170438642596,
+  "reranker_score": 0.4477817118167877,
+  "diversity_score": 0.4074813577532768
+ }
+]

@@ -1,0 +1,44 @@
+{
+  "success": true,
+  "query": "农村土坯房老照片",
+  "count": 5,
+  "ranked": true,
+  "captioned_count": 4,
+  "results": [
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/9c6c9ceeb707.jpg",
+      "caption": "山村中老旧夯土民居，木瓦屋顶，墙爬绿藤，旁有岩石峭壁。图中文字：知乎 @Dada派（有水印）",
+      "source": "知乎专栏",
+      "original_width": "1440px",
+      "original_height": "1920px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/86f4b3280a66.jpg",
+      "caption": "青山脚下的乡村建筑，文字：欢迎潘家湾。",
+      "source": "news.hubeidaily.net",
+      "original_width": "1200px",
+      "original_height": "801px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/dedf36035d1f.jpg",
+      "caption": "老人身穿黑色棉衣站在白墙平房前，屋顶铺蓝灰瓦片。",
+      "source": "新华网",
+      "original_width": "1280px",
+      "original_height": "1104px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/9c8e287b6ed5.jpg",
+      "caption": "",
+      "source": "求是",
+      "original_width": "800px",
+      "original_height": "996px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/dd24ec9c6acb.jpg",
+      "caption": "三名工人在屋顶安装玻璃阳光房。",
+      "source": "佰策地产文库",
+      "original_width": "1080px",
+      "original_height": "1099px"
+    }
+  ]
+}

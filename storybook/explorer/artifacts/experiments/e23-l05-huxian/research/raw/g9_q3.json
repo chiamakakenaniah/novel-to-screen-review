@@ -1,0 +1,51 @@
+{
+  "success": true,
+  "query": "90年代农村卧室木格窗纸窗户老照片",
+  "count": 6,
+  "ranked": true,
+  "captioned_count": 6,
+  "results": [
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/03c7f85dc932.jpg",
+      "caption": "《罗生门》书籍封面，黑白雨景版画风格，含文字：罗生门、芥川龙之介小说集、文洁若译、现代平方馆、中国出版集团、现代出版社。",
+      "source": "Scribd",
+      "original_width": "768px",
+      "original_height": "1024px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/fd52ebcf6063.jpg",
+      "caption": "文档页面，文字显示为方块乱码，可见\"Ø\"和\"1\"，文字内容无法识别。",
+      "source": "Scribd",
+      "original_width": "768px",
+      "original_height": "1024px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/64345997852f.jpg",
+      "caption": "莫言长篇代表作全7册书籍套装，包含文字：莫言长篇代表作、全7册、生死疲劳、丰乳肥臀、蛙、红高粱家族、酒国、檀香刑、天堂蒜薹之歌、莫言著、熊猫君激发个人成长。",
+      "source": "Scribd",
+      "original_width": "768px",
+      "original_height": "1024px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/e3a2df8c6161.jpg",
+      "caption": "鲁迅侧面画像，《鲁迅全集 第二卷》，人民文学出版社。",
+      "source": "Scribd",
+      "original_width": "768px",
+      "original_height": "1024px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/58a9afa2f7b6.jpg",
+      "caption": "电子图书《黄土高原的民俗与旅游》封面，含“BOOK”logo，文字：学校的理想装备、电子图书·学校专集、校园网上的最佳资源。",
+      "source": "Scribd",
+      "original_width": "768px",
+      "original_height": "1024px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/a4af73d78daf.jpg",
+      "caption": "《人间滋味》汪曾祺散文精选封面，含书籍介绍文字：汪曾祺、文汇出版社、读者经典文库。",
+      "source": "Scribd",
+      "original_width": "768px",
+      "original_height": "1024px"
+    }
+  ]
+}

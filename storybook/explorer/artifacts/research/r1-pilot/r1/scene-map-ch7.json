@@ -1,0 +1,41 @@
+{
+ "chapter": 7,
+ "scenes": [
+  {
+   "setting": "九山村“我”家（日：问渊源+备器；夜一：落空守夜；夜二：头七前夜布阵）",
+   "time": "请刘婆子次日白天 → 当夜（落空）→ 又一夜 → 次日（头七倒计日，夜半十一点后）",
+   "ids": ["c7p1", "c7p2", "c7p3", "c7p4", "c7p5", "c7p6", "c7p7", "c7p8", "c7p9", "c7p10", "c7p11", "c7p12", "c7p13", "c7p14", "c7p15", "c7p16", "c7p17", "c7p18", "c7p19", "c7p20", "c7p21", "c7p22", "c7p23", "c7p24", "c7p25", "c7p26", "c7p27", "c7p28", "c7p29", "c7p30", "c7p31", "c7p32", "c7p33", "c7p34", "c7p35", "c7p36", "c7p37", "c7p38", "c7p39", "c7p40", "c7p41", "c7p42", "c7p43", "c7p44", "c7p45", "c7p46", "c7p47", "c7p48", "c7p49"],
+   "premise_ids": ["c7p2", "c7p6", "c7p7", "c7p14"],
+   "turn_at": "c7p19"
+  }
+ ],
+ "spine_refs": [
+  "刘婆子揭因果：兽群报复马老三媳妇（欺负“我”=欺负仙家）",
+  "尸鬼之说：怨气+黄大仙狐仙咬伤之尸头七化尸鬼，魂魄与尸体合二为一",
+  "灭鬼方案：头七前灭尸或散魂，否则全家死",
+  "备器三样：纯黑大黑狗/三年大公鸡三只/“我”的订做寿衣",
+  "守夜两晚落空，头七前夜布阵（杀生刃坐镇、黑狗待牵）",
+  "夜半十一点后：黑旋风、全村狗吠、沉重脚步+腐臭——尸鬼来了"
+ ],
+ "plants": [
+  {"plant_ref": "“我”体内神魂苏醒将救刘婆子一命（后话预告）", "state": "planted_open", "chunk": "c7p1"},
+  {"plant_ref": "寿衣保命（订做，明日赶制出来）", "state": "planted", "chunk": "c7p14"},
+  {"plant_ref": "杀生刃（杀过人/小日本的刀可对付尸鬼）", "state": "planted", "chunk": "c7p40"},
+  {"plant_ref": "头七尸鬼降临（今晚=她来了）", "state": "payoff_same_chapter", "chunk": "c7p49"},
+  {"plant_ref": "c5p26 盗尸误判 → 实为尸自己破棺而出（回扣）", "state": "payoff_cross_chapter", "chunk": "c7p8"},
+  {"plant_ref": "c3p27 绿眼注视与c4p22 兽咬之伤 → 兽群报复之因（回扣）", "state": "payoff_cross_chapter", "chunk": "c7p4"}
+ ],
+ "episode_hook": {
+  "ends_on_hook": true,
+  "internal_hooks": [
+   "尸鬼已到门口，今晚能镇住吗？（c7p49 章末定格）",
+   "寿衣明日才能做好，今晚“我”怎么办？（c7p16 危机空窗）",
+   "神魂救刘婆子一命是什么时候？（c7p1 远期伏笔）"
+  ]
+ },
+ "source_defects": [
+  {"chunk": "c7p29", "defect": "“不光是他”——前文主语是刘婆子（她），代词性别错位"}
+ ],
+ "confidence": "high",
+ "flags": ["prep_and_siege_chapter", "two_empty_nights", "cliffhanger_ending"]
+}

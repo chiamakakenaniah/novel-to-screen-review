@@ -1,0 +1,51 @@
+{
+  "success": true,
+  "query": "八十年代农村孩子的老照片",
+  "count": 6,
+  "ranked": true,
+  "captioned_count": 5,
+  "results": [
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/b713094867c3.jpeg",
+      "caption": "三个男孩蹲在石板地上玩弹珠，画面怀旧模糊。",
+      "source": "搜狐",
+      "original_width": "1000px",
+      "original_height": "1384px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/503d4df78263.jpeg",
+      "caption": "老照片：少先队员列队行进，举红旗，前景有虚化男孩。",
+      "source": "搜狐",
+      "original_width": "2904px",
+      "original_height": "2065px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/36e74de0e776.jpg",
+      "caption": "黑白照片，一家人围坐在一起吃简朴的饭菜。",
+      "source": "澳洲看新闻",
+      "original_width": "1024px",
+      "original_height": "768px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/d90857909c7f.jpg",
+      "caption": "黑白老照片：雪中人群聚集观看，衣着厚实，右下角有“中国摄影家协会 WWW.CPANET.ORG.CN”水印。",
+      "source": "中国摄影家协会",
+      "original_width": "1181px",
+      "original_height": "768px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/662ea4fbd156.jpg",
+      "caption": "",
+      "source": "潮新闻",
+      "original_width": "2304px",
+      "original_height": "1728px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/1b6a491ed412.jpg",
+      "caption": "几张身穿蓝色裙子、头戴红蝴蝶结、手持纸花的女孩，照片较模糊。",
+      "source": "user.guancha.cn",
+      "original_width": "1080px",
+      "original_height": "1076px"
+    }
+  ]
+}

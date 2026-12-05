@@ -1,0 +1,644 @@
+{
+ "fragments": [
+  {
+   "fid": "f1",
+   "chapter": 2,
+   "scene": "S1 堂屋·接话（承 ch1 诊断）",
+   "source_chunks": [
+    "c2p2"
+   ],
+   "covered_chunks": [
+    "c2p2"
+   ],
+   "beats": [
+    {
+     "text": "承接上一章堂屋，吴半仙继续交代。",
+     "source": "c2p2.1",
+     "role": "connective",
+     "est_sec": 3.25
+    }
+   ],
+   "dialogue": [
+    {
+     "speaker": "吴半仙",
+     "addressee": "全家",
+     "line": "就算是跟他修行玄门之术，也很难渡过三劫之难，也就是说我九岁的时候，遇到的劫难是最厉害的，这劫渡不过去就死，要是过去了，便会出现很大的转机。",
+     "source": "c2p2.1"
+    }
+   ],
+   "sound": [],
+   "inventions": [],
+   "est_sec": 20.5
+  },
+  {
+   "fid": "f2",
+   "chapter": 2,
+   "scene": "S2 堂屋→村口·抱走",
+   "source_chunks": [
+    "c2p3",
+    "c2p4"
+   ],
+   "covered_chunks": [
+    "c2p3",
+    "c2p4"
+   ],
+   "beats": [
+    {
+     "text": "旁白：爷爷和父亲商量了一下，觉得活着总比死了强，起码还有个念想，就答应了下来。",
+     "source": "c2p3.1",
+     "role": "story",
+     "est_sec": 3.25
+    },
+    {
+     "text": "吴半仙直接把“我”从家里抱走，走得十分匆忙，生怕家里人反悔似的。",
+     "source": "c2p4.1",
+     "role": "story",
+     "punctuates": "匆忙离村",
+     "est_sec": 3.25
+    }
+   ],
+   "dialogue": [],
+   "sound": [
+    "脚步急促"
+   ],
+   "inventions": [],
+   "est_sec": 6.5
+  },
+  {
+   "fid": "f3",
+   "chapter": 2,
+   "scene": "S3 村外路上·暴毙现场",
+   "source_chunks": [
+    "c2p5",
+    "c2p6"
+   ],
+   "covered_chunks": [
+    "c2p5",
+    "c2p6"
+   ],
+   "beats": [
+    {
+     "text": "刚走出村没多久，有人发现了吴半仙的尸体：死状十分恐怖，七窍流血，瞪大的双眼，满脸惊恐，像被活活吓死。",
+     "source": "c2p5.1",
+     "role": "spine",
+     "punctuates": "尸体特写",
+     "est_sec": 3.25
+    },
+    {
+     "text": "“我”却好端端躺在尸体旁边，不哭也不闹。",
+     "source": "c2p6.1",
+     "role": "reaction",
+     "est_sec": 3.25
+    }
+   ],
+   "dialogue": [],
+   "sound": [
+    "骤起的惊呼",
+    "死寂"
+   ],
+   "inventions": [],
+   "est_sec": 6.5
+  },
+  {
+   "fid": "f4",
+   "chapter": 2,
+   "scene": "S4 家中·风波与后话",
+   "source_chunks": [
+    "c2p7",
+    "c2p8"
+   ],
+   "covered_chunks": [
+    "c2p7",
+    "c2p8",
+    "c2p9"
+   ],
+   "beats": [
+    {
+     "text": "旁白：父母只好把“我”抱回来；吴半仙的家人找上门大闹一场。本来这事儿怪不得我们家，他是自己死在路上，但家里还是赔了一笔钱——本就贫困，雪上加霜。",
+     "source": "c2p7.1",
+     "role": "story",
+     "merge_group": "g1",
+     "est_sec": 3.25
+    },
+    {
+     "text": "旁白（后话）：后来听师父说，吴半仙之死是因为他心术不正——当初抱“我”走，是贪图“我”身上的一样东西，而且还想要“我”的命。这些只是后话，暂且不表。",
+     "source": "c2p8.1",
+     "role": "expansion",
+     "merge_group": "g1",
+     "inventions": [],
+     "est_sec": 3.25
+    },
+    {
+     "text": "旁白：且说“我”被父亲抱回家之后，家里人又开始犯愁。",
+     "source": "c2p10.1",
+     "role": "connective",
+     "est_sec": 3.25
+    }
+   ],
+   "dialogue": [],
+   "sound": [],
+   "inventions": [],
+   "est_sec": 9.75
+  },
+  {
+   "fid": "f5",
+   "chapter": 2,
+   "scene": "S5 堂屋·犯愁",
+   "source_chunks": [
+    "c2p10",
+    "c2p11",
+    "c2p12",
+    "c2p13",
+    "c2p14",
+    "c2p15"
+   ],
+   "covered_chunks": [
+    "c2p10",
+    "c2p11",
+    "c2p12",
+    "c2p13",
+    "c2p14",
+    "c2p15"
+   ],
+   "beats": [
+    {
+     "text": "吴半仙横死让家里人看“我”的眼神又多了几分忌惮；村里人都说“我”是个丧门星，一出生就害死了一个无辜之人。",
+     "source": "c2p11.1",
+     "role": "story",
+     "merge_group": "g2",
+     "est_sec": 3.25
+    },
+    {
+     "text": "口粮成了问题：不喝奶，只喝血，生下来到现在一口东西没吃，饿得哇哇大哭。",
+     "source": "c2p13.1",
+     "role": "story",
+     "merge_group": "g2",
+     "est_sec": 3.25
+    },
+    {
+     "text": "爷爷和父亲愁得茶不思饭不想，母亲一个人默默流泪。",
+     "source": "c2p15.1",
+     "role": "reaction",
+     "merge_group": "g2",
+     "est_sec": 3.25
+    }
+   ],
+   "dialogue": [
+    {
+     "speaker": "村民（嘈杂人群）",
+     "addressee": "彼此",
+     "line": "这家的小子是个丧门星，一出生就害死了一个无辜之人。",
+     "source": "c2p12.1"
+    }
+   ],
+   "sound": [
+    "婴儿啼哭",
+    "人群嘈杂"
+   ],
+   "inventions": [
+    {
+     "kind": "reported_speech_to_dialogue",
+     "support": "c2p12 转述骂名台词化上屏",
+     "plot_relevant": false
+    }
+   ],
+   "est_sec": 16.0
+  },
+  {
+   "fid": "f6",
+   "chapter": 2,
+   "scene": "S6 半夜院子·兽影",
+   "source_chunks": [
+    "c2p16",
+    "c2p17",
+    "c2p18"
+   ],
+   "covered_chunks": [
+    "c2p16",
+    "c2p17",
+    "c2p18"
+   ],
+   "beats": [
+    {
+     "text": "父亲半夜出去上茅房，忽然听见院里一阵悉悉索索的声响，顺着声音看去——几只白毛狐狸出现在院子里，身后还跟着几只黄皮子。",
+     "source": "c2p16.1",
+     "role": "spine",
+     "est_sec": 3.25
+    },
+    {
+     "text": "黑夜中，那几只畜生的眼睛闪闪发亮，走动起来鬼鬼祟祟；其中一只个头很大的白毛狐狸趴上窗台，偷偷朝屋里看。",
+     "source": "c2p17.1",
+     "role": "spine",
+     "punctuates": "窗台狐影",
+     "est_sec": 3.25
+    }
+   ],
+   "dialogue": [],
+   "sound": [
+    "悉索爪声",
+    "夜风"
+   ],
+   "inventions": [],
+   "est_sec": 6.5
+  },
+  {
+   "fid": "f7",
+   "chapter": 2,
+   "scene": "S6 半夜院子·掷砖",
+   "source_chunks": [
+    "c2p19",
+    "c2p20"
+   ],
+   "covered_chunks": [
+    "c2p19",
+    "c2p20"
+   ],
+   "beats": [
+    {
+     "text": "父亲先是恐惧，转而愤怒——生了个怪胎已经够糟心，这些畜生还来捣乱。他抄起一块砖头朝窗台上的白毛狐狸砸过去。",
+     "source": "c2p19.2",
+     "role": "story",
+     "merge_group": "g3",
+     "est_sec": 3.25
+    },
+    {
+     "text": "砖头正砸在白毛狐狸身上，一声惨叫在寂静的夜里格外凄厉；它恶狠狠回头看了父亲一眼，龇出锋利的獠牙，父亲当场吓得不敢动了。",
+     "source": "c2p20.1",
+     "role": "story",
+     "merge_group": "g3",
+     "punctuates": "獠牙对视",
+     "est_sec": 3.25
+    }
+   ],
+   "dialogue": [],
+   "sound": [
+    "砖头破空",
+    "凄厉狐啸"
+   ],
+   "inventions": [],
+   "est_sec": 6.5
+  },
+  {
+   "fid": "f8",
+   "chapter": 2,
+   "scene": "S6 半夜院子·大砍刀",
+   "source_chunks": [
+    "c2p21",
+    "c2p22"
+   ],
+   "covered_chunks": [
+    "c2p21",
+    "c2p22"
+   ],
+   "beats": [
+    {
+     "text": "屋门突然打开，爷爷提着一把大砍刀冲了出来。",
+     "source": "c2p21.1",
+     "role": "story",
+     "est_sec": 3.25
+    },
+    {
+     "text": "旁白一句：老爷子年轻时候当过兵、打过鬼子，还是大刀队的小队长，快七十了身子骨依旧硬朗。",
+     "source": "c2p21.3",
+     "role": "texture",
+     "est_sec": 3.25
+    },
+    {
+     "text": "眼睛一瞪杀气十足，手中刀闪闪发亮；那些畜生一看到他，顿时吓得灰溜溜逃出院子。",
+     "source": "c2p22.1",
+     "role": "story",
+     "punctuates": "挥刀驱兽",
+     "est_sec": 3.25
+    }
+   ],
+   "dialogue": [],
+   "sound": [
+    "刀出鞘",
+    "群兽逃散"
+   ],
+   "inventions": [],
+   "est_sec": 9.75
+  },
+  {
+   "fid": "f9",
+   "chapter": 2,
+   "scene": "S6 半夜院子·问答",
+   "source_chunks": [
+    "c2p23",
+    "c2p24"
+   ],
+   "covered_chunks": [
+    "c2p23",
+    "c2p24"
+   ],
+   "beats": [
+    {
+     "text": "父子在院中对话。",
+     "source": "c2p23.1",
+     "role": "connective",
+     "est_sec": 3.25
+    }
+   ],
+   "dialogue": [
+    {
+     "speaker": "爷爷",
+     "addressee": "父亲",
+     "line": "怎么回事儿？",
+     "source": "c2p23.1"
+    },
+    {
+     "speaker": "父亲",
+     "addressee": "爷爷",
+     "line": "我看到这些畜生在院子里溜达，还有一只白毛狐狸趴在了窗口上往屋子里瞧。",
+     "source": "c2p24.1"
+    }
+   ],
+   "sound": [],
+   "inventions": [],
+   "est_sec": 13.25
+  },
+  {
+   "fid": "f10",
+   "chapter": 2,
+   "scene": "S6 屋门口·野兔",
+   "source_chunks": [
+    "c2p25",
+    "c2p26",
+    "c2p27",
+    "c2p28",
+    "c2p29"
+   ],
+   "covered_chunks": [
+    "c2p25",
+    "c2p26",
+    "c2p27",
+    "c2p28",
+    "c2p29"
+   ],
+   "beats": [
+    {
+     "text": "爷爷叹了口气。",
+     "source": "c2p25.1",
+     "role": "reaction",
+     "merge_group": "g4",
+     "est_sec": 3.25
+    },
+    {
+     "text": "说话间他脑袋一转，突然看到屋门口有一团黑乎乎的东西，好像还在动。",
+     "source": "c2p26.1",
+     "role": "story",
+     "merge_group": "g4",
+     "est_sec": 3.25
+    },
+    {
+     "text": "蹲下来一瞧，顿时纳闷起来。父亲也凑过去，愣了一下——屋门口一侧竟有几只胖乎乎的野兔，已经奄奄一息。",
+     "source": "c2p28.1",
+     "role": "spine",
+     "punctuates": "野兔现身",
+     "est_sec": 3.25
+    },
+    {
+     "text": "把野兔拿起来，脖颈上还有几个带血的血洞，像是被什么野兽咬出来的。",
+     "source": "c2p29.1",
+     "role": "spine",
+     "est_sec": 3.25
+    }
+   ],
+   "dialogue": [
+    {
+     "speaker": "爷爷",
+     "addressee": "父亲",
+     "line": "真是祸不单行啊，我老吴头一辈子积德行善，保家卫国，从来没做过孽，老了老了，怎么会摊上这么一档子事儿。",
+     "source": "c2p25.1"
+    },
+    {
+     "speaker": "爷爷",
+     "addressee": "父亲",
+     "line": "这些东西哪里来的？",
+     "source": "c2p27.1"
+    }
+   ],
+   "sound": [],
+   "inventions": [],
+   "est_sec": 27.75
+  },
+  {
+   "fid": "f11",
+   "chapter": 2,
+   "scene": "S6 屋门口·点破与收下",
+   "source_chunks": [
+    "c2p30",
+    "c2p31"
+   ],
+   "covered_chunks": [
+    "c2p30",
+    "c2p31"
+   ],
+   "beats": [
+    {
+     "text": "父亲匪夷所思地发问；爷爷沉着脸点了点头，拍板。",
+     "source": "c2p31.1",
+     "role": "spine",
+     "punctuates": "拍板",
+     "est_sec": 3.25
+    }
+   ],
+   "dialogue": [
+    {
+     "speaker": "父亲",
+     "addressee": "爷爷",
+     "line": "爹，这几只野兔不会是那些狐狸和黄皮子送过来的吧？",
+     "source": "c2p30.1"
+    },
+    {
+     "speaker": "爷爷",
+     "addressee": "父亲",
+     "line": "很有可能是它们，白天的时候，几百只黄皮子和狐狸对着咱们家跪拜，也不知道咱们家孩子跟这些畜生有什么渊源，既然送来了，咱们就留着，把血放了留给孩子，咱们吃肉。",
+     "source": "c2p31.1"
+    }
+   ],
+   "sound": [],
+   "inventions": [],
+   "est_sec": 28.5
+  },
+  {
+   "fid": "f12",
+   "chapter": 2,
+   "scene": "S7 岁月·口粮来了",
+   "source_chunks": [
+    "c2p32",
+    "c2p33"
+   ],
+   "covered_chunks": [
+    "c2p32",
+    "c2p33"
+   ],
+   "beats": [
+    {
+     "text": "有了这兔子血，总算喂饱了“我”，沉沉睡去；家里也跟着开了一顿荤。",
+     "source": "c2p32.1",
+     "role": "spine",
+     "est_sec": 3.25
+    },
+    {
+     "text": "旁白：谁也没想到，这些狐狸和黄皮子并非只送这一次——从此几乎天天晚上来家转悠，每次总会留下点什么：有时野鸡野兔，有时还有两条鱼，甚至一天送两顿。",
+     "source": "c2p33.1",
+     "role": "spine",
+     "punctuates": "夜复一夜的送粮蒙太奇",
+     "est_sec": 3.25
+    }
+   ],
+   "dialogue": [],
+   "sound": [
+    "碗沿轻响",
+    "夜虫"
+   ],
+   "inventions": [],
+   "est_sec": 6.5
+  },
+  {
+   "fid": "f13",
+   "chapter": 2,
+   "scene": "S7 岁月·三年蒙太奇",
+   "source_chunks": [
+    "c2p34",
+    "c2p35",
+    "c2p36"
+   ],
+   "covered_chunks": [
+    "c2p34",
+    "c2p35",
+    "c2p36"
+   ],
+   "beats": [
+    {
+     "text": "旁白：我家天天开荤，那年月里这生活水平比其余人家好太多——一般人家逢年过节才吃顿肉，我家天天吃，吃不完父亲还拿到集市上去卖，村里人流下了羡慕的口水。",
+     "source": "c2p34.1",
+     "role": "texture",
+     "merge_group": "g5",
+     "est_sec": 3.25
+    },
+    {
+     "text": "父亲再在院里看到这些黄皮子和狐狸，再没了赶走的意思，看见也当没看见；兽叼着野味从他身边一晃而过，放下就走，头也不回，十分潇洒。",
+     "source": "c2p35.1",
+     "role": "texture",
+     "merge_group": "g5",
+     "est_sec": 3.25
+    },
+    {
+     "text": "就这样转眼过了三年：家里人吃肉，“我”喝血。",
+     "source": "c2p36.1",
+     "role": "connective",
+     "punctuates": "字幕式跳年份",
+     "est_sec": 3.25
+    }
+   ],
+   "dialogue": [],
+   "sound": [
+    "集市喧闹（隐）"
+   ],
+   "inventions": [],
+   "est_sec": 9.75
+  },
+  {
+   "fid": "f14",
+   "chapter": 2,
+   "scene": "S8 长成·褪去妖相",
+   "source_chunks": [
+    "c2p38",
+    "c2p39",
+    "c2p40"
+   ],
+   "covered_chunks": [
+    "c2p38",
+    "c2p39",
+    "c2p40"
+   ],
+   "beats": [
+    {
+     "text": "旁白：渐渐的，“我”长大了，除了喝血这个毛病，其余的跟正常孩子没有什么两样；家里人也试过喂别的食物，每次都吐出来，根本咽不下。",
+     "source": "c2p38.1",
+     "role": "story",
+     "merge_group": "g6",
+     "est_sec": 3.25
+    },
+    {
+     "text": "刚生下来时一身白毛、狐狸脸；随着一天天长大，白毛褪去，那张脸也逐渐变正常，而且越长越秀气。",
+     "source": "c2p40.1",
+     "role": "spine",
+     "punctuates": "白毛褪尽的脸部特写",
+     "est_sec": 3.25
+    }
+   ],
+   "dialogue": [],
+   "sound": [],
+   "inventions": [],
+   "est_sec": 6.5
+  },
+  {
+   "fid": "f15",
+   "chapter": 2,
+   "scene": "S9 三岁生日·应劫",
+   "source_chunks": [
+    "c2p41",
+    "c2p42"
+   ],
+   "covered_chunks": [
+    "c2p41",
+    "c2p42"
+   ],
+   "beats": [
+    {
+     "text": "旁白：等“我”长到三岁，爷爷和父亲又担心起来——他们还记得吴半仙的话：天生应劫之人，每三年一劫，如今正好三岁，不知道会遇到什么劫难。",
+     "source": "c2p41.1",
+     "role": "spine",
+     "est_sec": 3.25
+    },
+    {
+     "text": "三岁生日那一天，果真应了劫：村子里死了一个人。",
+     "source": "c2p42.1",
+     "role": "spine",
+     "punctuates": "死亡消息炸开",
+     "est_sec": 3.25
+    },
+    {
+     "text": "村子里的人都说，是我害死的。",
+     "source": "c2p42.1",
+     "role": "punctuation",
+     "punctuates": "众口一词的指向",
+     "est_sec": 3.25
+    }
+   ],
+   "dialogue": [
+    {
+     "speaker": "村民（嘈杂人群）",
+     "addressee": "彼此",
+     "line": "就是他家那小子害死的！",
+     "source": "c2p42.1"
+    }
+   ],
+   "sound": [
+    "丧钟/哭声（隐）"
+   ],
+   "inventions": [
+    {
+     "kind": "crowd_line",
+     "support": "c2p42 村人归咎转述台词化（众口一词），将“村子里的人都说是我害死的”压缩为一句人群喊话",
+     "plot_relevant": false
+    }
+   ],
+   "est_sec": 12.5
+  }
+ ],
+ "meta": {
+  "reader": "r1",
+  "chapter": 2,
+  "scene_count": 1,
+  "conventions": {
+   "dialogue_verbatim": true,
+   "quotes": "full-width “” only",
+   "notes": "c2p1/c2p9/c2p37 skipped: retold / transition / low-calorie side color"
+  }
+ },
+ "chapter_est_sec": 186.75
+}

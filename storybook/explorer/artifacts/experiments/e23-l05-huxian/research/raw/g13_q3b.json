@@ -1,0 +1,51 @@
+{
+  "success": true,
+  "query": "大公鸡红冠羽毛特写照片",
+  "count": 6,
+  "ranked": true,
+  "captioned_count": 6,
+  "results": [
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/1c7e606a712b.jpg",
+      "caption": "公鸡正面特写，红冠橙羽怒目圆睁，有dreamstime水印，文字：dreamstime.com、ID 429230065 © Leoraduga。",
+      "source": "Dreamstime",
+      "original_width": "897px",
+      "original_height": "1690px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/9494886a14b1.jpg",
+      "caption": "草丛中的红原鸡，羽毛色彩艳丽，右下角有“鸟网birdnet.cn”水印。",
+      "source": "太阳鸟生态旅行SunbirdDiscovery -",
+      "original_width": "1800px",
+      "original_height": "1200px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/aca7d1ac58f9.jpg",
+      "caption": "一只橙红色公鸡低头在泥地觅食，画面清晰。",
+      "source": "淘宝好物网- Taobao",
+      "original_width": "1440px",
+      "original_height": "1440px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/94af09d4ffea.png",
+      "caption": "卡通风格彩色公鸡站在草地上，旁有花朵点缀。",
+      "source": "在线设计",
+      "original_width": "1721px",
+      "original_height": "1834px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/e9abbbeddef3.jpeg",
+      "caption": "林间原鸡，羽色艳丽，右下角有水印“搜狐号@爱美食的小柚柚”。",
+      "source": "搜狐",
+      "original_width": "2048px",
+      "original_height": "1363px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/717f5bd370a1.jpg",
+      "caption": "一只爪哇蓝带翡翠鸟站在苔藓岩石上，画面清晰，左下角有水印文字：Javan Blue-banded Kingfisher、爪哇蓝带翠鸟、©liewwk、www.liewwkphoto.com。",
+      "source": "liewwk Nature",
+      "original_width": "2000px",
+      "original_height": "1200px"
+    }
+  ]
+}

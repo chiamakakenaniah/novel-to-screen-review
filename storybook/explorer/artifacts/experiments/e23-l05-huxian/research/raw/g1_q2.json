@@ -1,0 +1,51 @@
+{
+  "success": true,
+  "query": "中式恐怖片里阴森诡异的小孩形象，昏暗油灯下的恐怖氛围",
+  "count": 6,
+  "ranked": true,
+  "captioned_count": 6,
+  "results": [
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/f5d58c175e6e.jpg",
+      "caption": "书籍《中国古代异闻录2》封面，含大量文字。",
+      "source": "Scribd",
+      "original_width": "768px",
+      "original_height": "1024px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/ff36daf91d88.jpg",
+      "caption": "书中页面，大量文字，含“引子”和“第一章 赶荒”内容。",
+      "source": "Scribd",
+      "original_width": "768px",
+      "original_height": "1024px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/621977476f2c.jpg",
+      "caption": "书籍《远路去中国》封面，作者祝勇，含古画场景。",
+      "source": "Scribd",
+      "original_width": "768px",
+      "original_height": "1024px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/09dc732880d6.jpg",
+      "caption": "书《十六个汉字里的日本》封面，姜建强著，新星出版社出版。",
+      "source": "Scribd",
+      "original_width": "768px",
+      "original_height": "1024px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/4b31522d291c.jpg",
+      "caption": "古装男子持网摆姿于松树湖畔，右上角有“WaveSpeed”水印logo。",
+      "source": "Shoty",
+      "original_width": "675px",
+      "original_height": "1200px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/51b0a94a395d.jpg",
+      "caption": "图片为一段文字截图，多为乱码方块字符，包含少量文字：txt、24、CP、s1s。图中有大量文字信息但多数无法正常显示。",
+      "source": "Scribd",
+      "original_width": "768px",
+      "original_height": "1024px"
+    }
+  ]
+}

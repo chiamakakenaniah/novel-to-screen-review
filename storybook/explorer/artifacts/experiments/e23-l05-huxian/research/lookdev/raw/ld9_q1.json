@@ -1,0 +1,374 @@
+[
+ {
+  "id": "b81c5d8a-6925-4786-b163-9cbc314cd560",
+  "film_id": "32361b40-5716-46e7-8905-fa7e34b2cc19",
+  "type": "scene_still",
+  "media_url": "https://cdn.flick.art/films/tt0082242/images/20260222_032440_26050a53.jpg",
+  "metadata": {
+   "r2_key": "films/tt0082242/images/20260222_032440_26050a53.jpg",
+   "file_size": 102934,
+   "film_info": "Dead & Buried\n (1981) Directed By: Gary Sherman. Description: Sheriff Dan Gillis investigates eerie deaths in a sleepy coastal town.. Stars: James Farentino, Melody Anderson, Jack Albertson. Writers: Jeff Millar, Alex Stern, Ronald Shusett.",
+   "created_at": "2026-02-22T03:24:42.057859+00:00",
+   "source_url": "https://m.media-amazon.com/images/M/MV5BYWUxYTVlZDYtZTg5Mi00MzdhLWJiZjgtZWUwN2IxY2FkNGY3XkEyXkFqcGc@._V1_.jpg",
+   "techniques": {
+    "lens": "standard to short-telephoto; shallow depth of field",
+    "mood": "tension, claustrophobic in graveyard context",
+    "lighting": "natural overcast; soft, diffuse; practical set lighting",
+    "shot_type": "medium; mid-action capture",
+    "composition": "foreground action with secondary figure; depth via background gravestones and trees",
+    "performance": "gritty, hurried body language; restrained facial expressions",
+    "camera_angle": "eye-level with slight tilt for urgency",
+    "color_palette": "desaturated earth tones; cool greens and grays",
+    "production_design": "weathered gravestones, rope apparatus, dirt; period-accurate props"
+   },
+   "description": "This image reads as a genuine scene still from the film, capturing a moment of action in a cemetery setup. Two men work near gravestones and a rough wooden structure, suggesting a tense, covert operation or a grave-site confrontation. The palette is muted, with overcast lighting and practical set dressing\u2014earthy tones and weathered textures that align with Dead & Buried\u2019s rural coastal town mood. The composition centers on the foreground figure swinging a tool, with the second man in the mid-ground reacting, creating a dynamic diagonal rhythm. The background trees and soft sky add depth, while the improvised digging area and cemetery markers establish place, time, and stakes. This is not a posed studio photo or promotional still; the capture preserves narrative immediacy and rough, documentary-like realism characteristic of low-budget 1980s horror. The scene hints at themes of desecration, vigilante action, and community secrets, with practical effects implied in digging and tension in body language. Overall, it functions as a narrative frame, advancing plot and mood rather than a standalone promotional image.",
+   "content_type": "image/jpeg",
+   "local_filename": "image_00465.jpg"
+  },
+  "status": "indexed",
+  "similarity": 0.531033233895029,
+  "reranker_score": 0.7481774687767029,
+  "diversity_score": 0.7481774687767029
+ },
+ {
+  "id": "8083adc0-a98c-4c17-82f2-ec4dc0bcb8fc",
+  "film_id": "7bc2cb2e-dff0-466c-a14e-b2d8e94e3370",
+  "type": "scene_still",
+  "media_url": "https://cdn.flick.art/films/tt13560574/images/20260221_091855_25bf7b6f.jpg",
+  "metadata": {
+   "r2_key": "films/tt13560574/images/20260221_091855_25bf7b6f.jpg",
+   "file_size": 38636,
+   "film_info": "X - A Marca da Morte\n (2022) Directed By: Ti West. Description: In 1979, a group of young filmmakers set out to make an adult film in a rural Texas farm, but when their reclusive, elderly hosts catch them in the act, the crew find themselves fighting for their lives.. Stars: Mia Goth, Jenna Ortega, Brittany Snow. Writers: Ti West.",
+   "created_at": "2026-02-21T09:18:55.606464+00:00",
+   "source_url": "https://m.media-amazon.com/images/M/MV5BMjI3ZmU2ZmUtMDJjYy00OWEwLWFhNGYtNTdiNDg2YjAyN2QzXkEyXkFqcGc@._V1_.jpg",
+   "techniques": {
+    "lens": "Standard/unloaded focal length, shallow depth via low light",
+    "mood": "Tension, isolation, impending danger",
+    "lighting": "Low-key, minimal practical light, night ambience",
+    "shot_type": "Full shot, environmental",
+    "composition": "Rule of thirds; foreground body, midground ground, background vehicle",
+    "performance": "Non-active, implied motionless victim, ambiguous state",
+    "camera_angle": "Eye-level, static shot",
+    "color_palette": "Cool, desaturated, slight blue hint",
+    "production_design": "Period-appropriate rural setting, vintage SUV, night debris"
+   },
+   "description": "Scene still: a desolate night exterior on a rural road. An unconscious or lifeless figure lies on the dirt, wrapped in a pale cloth, while a dark SUV sits nearby with its headlights dimly visible. The composition centers the body in the foreground with the vehicle receding into the background, creating a sense of danger, isolation, and imminent threat. The low-key lighting emphasizes negative space and the figure\u2019s silhouette, suggesting aftermath and tension. The image conveys a moment of crisis within the film\u2019s rural-horror premise, implying a confrontation between the filmmakers and the hosts that just occurred or is about to unfold. The mood is grave, with quiet menace and a curse of nocturnal secrecy that pervades the scene. Textural detail is sparse, focusing on the figure\u2019s clothing, the rough ground, and the vehicle\u2019s faint glow, reinforcing a documentary-like realism amid menace.",
+   "content_type": "image/jpeg",
+   "local_filename": "image_02246.jpg"
+  },
+  "status": "indexed",
+  "similarity": 0.579315532676709,
+  "reranker_score": 0.7294245362281799,
+  "diversity_score": 0.7294245362281799
+ },
+ {
+  "id": "818ee335-2293-456b-aa45-d96c75ac864c",
+  "film_id": "fc09079b-be1e-4e8e-bcc1-637af281ff80",
+  "type": "scene_still",
+  "media_url": "https://cdn.flick.art/films/tt0837563/images/20260222_161753_6c2904fc.jpg",
+  "metadata": {
+   "r2_key": "films/tt0837563/images/20260222_161753_6c2904fc.jpg",
+   "file_size": 333399,
+   "film_info": "Pet Sematary\n (2019) Directed By: Kevin K\u00f6lsch, Dennis Widmyer. Description: Dr. Louis Creed and his wife, Rachel, relocate from Boston to rural Maine with their two young children. The couple soon discover a mysterious burial ground hidden deep in the woods near their new home.. Stars: Jason Clarke, Amy Seimetz, John Lithgow. Writers: Stephen King, Matt Greenberg, Jeff Buhler.",
+   "created_at": "2026-02-22T16:18:01.537499+00:00",
+   "source_url": "https://m.media-amazon.com/images/M/MV5BZDIwNjcyMzktMTkwYy00MzY0LWIyMzAtYmUzMjU3NmU0YWZkXkEyXkFqcGc@._V1_.jpg",
+   "techniques": {
+    "lens": "normal to short-telephoto, shallow depth of field",
+    "mood": "tension, claustrophobia",
+    "lighting": "low-key, soft, subterranean / overcast feel",
+    "shot_type": "close-up",
+    "composition": "ground-level, foreground hands, central focal point, depth from soil to hands",
+    "performance": "silent, physical effort, restrained expression via posture",
+    "camera_angle": "low angle, eye-to-ground perspective",
+    "color_palette": "cool, desaturated with earthy browns and greens",
+    "production_design": "mud, soil, decay, grimy textures, implied burial ground"
+   },
+   "description": "This image appears to be a scene still from a film, showing a close, ground-level view of hands pressing into soil over a gruesome, exposed corpse. The framing emphasizes tactile detail and direct contact with the earth, implying a moment of discovery or recovery. The dark, muted palette and muddy textures suggest night or low light, heightening the sense of danger and unease. The visible movie poster text at the bottom indicates it is a promotional still rather than a random image; however, the composition and focus are consistent with a film\u2019s narrative moment, not a posed or studio portrait. Overall, it reads as a narrative frame where a character is reaching into the ground, tethering the audience to the material consequences of the burial ground theme central to the story. The image\u2019s grain and contrast mimic print-film aesthetics, reinforcing its function as a scene capture rather than a still life or behind-the-scenes still.",
+   "content_type": "image/jpeg",
+   "local_filename": "image_00474.jpg"
+  },
+  "status": "indexed",
+  "similarity": 0.569554720116713,
+  "reranker_score": 0.7257521748542786,
+  "diversity_score": 0.7257521748542786
+ },
+ {
+  "id": "7d96be36-4a4c-4296-911d-26a125b631b9",
+  "film_id": "e62c195a-45a5-48b2-b592-79791cd1f073",
+  "type": "scene_still",
+  "media_url": "https://cdn.flick.art/films/tt0902290/images/20260221_100430_e385fecc.jpg",
+  "metadata": {
+   "r2_key": "films/tt0902290/images/20260221_100430_e385fecc.jpg",
+   "file_size": 112917,
+   "film_info": "I Sell the Dead\n (2008) Directed By: Glenn McQuaid. Description: A grave robber reflects on his life of crime.. Stars: Dominic Monaghan, Ron Perlman, Larry Fessenden. Writers: Glenn McQuaid.",
+   "created_at": "2026-02-21T10:04:30.339974+00:00",
+   "source_url": "https://m.media-amazon.com/images/M/MV5BZDdjZjBkNjAtM2ZhYi00ZWY1LWJiMWUtZjNiMGQxN2E2Y2EyXkEyXkFqcGc@._V1_.jpg",
+   "techniques": {
+    "lens": "standard/normal lens; shallow focus; selective focus on faces",
+    "mood": "tension; menace; claustrophobic intuition",
+    "lighting": "low-key; blue night ambience; practical light hints; high contrast shadows",
+    "shot_type": "close-up; medium close-up",
+    "composition": "rule of thirds; foreground chaos; shallow depth of field; framing around hands and faces",
+    "performance": "intense; restrained horror; forced grip; distressed expression",
+    "camera_angle": "eye-level; close-up; slight dutch tilt implied by off-kilter framing",
+    "color_palette": "cool blue; desaturated; subtle desaturated skin tones",
+    "production_design": "period-appropriate costume; masked figure; gloves; nighttime outdoor setting; grimy textures"
+   },
+   "description": "The image appears to be a true scene still from I Sell the Dead (2008). It shows a masked figure grabbing a screaming man\u2019s head in a close, tense moment that reads as a narrative beat rather than a promotional or behind-the-scenes shot. The lighting is moody and low-key, with blue-tinted night ambience suggesting outdoors at dusk or night. The masked character\u2019s mask and the man\u2019s anguished expression imply danger and psychological menace, aligning with the film\u2019s grave-robbing, gothic-horror vibe. The composition centers the face-off, using a shallow depth of field to keep the interaction legible while letting the background fade, emphasizing confrontation and fear. The frame feels imminent, as if the viewer is witnessing a pivotal threat or confession moment. Overall, it encapsulates the film\u2019s grim, macabre tone and the narrator\u2019s creeping guilt within a single, emotionally charged gesture.",
+   "content_type": "image/jpeg",
+   "local_filename": "image_00175.jpg"
+  },
+  "status": "indexed",
+  "similarity": 0.520742429618164,
+  "reranker_score": 0.6777238845825195,
+  "diversity_score": 0.6777238845825195
+ },
+ {
+  "id": "b083f17f-aadc-421c-b199-9f94fac5fdcc",
+  "film_id": "e59a99ec-0871-4c6e-a4b6-e9e401096d73",
+  "type": "scene_still",
+  "media_url": "https://cdn.flick.art/films/tt14145436/images/20260222_001451_4c2cbd56.jpg",
+  "metadata": {
+   "r2_key": "films/tt14145436/images/20260222_001451_4c2cbd56.jpg",
+   "file_size": 137771,
+   "film_info": "Cemit\u00e9rio Maldito: A Origem\n (2023) Directed By: Lindsey Anderson Beer. Description: In 1969 a young Jud Crandall and his childhood friends band together to confront an ancient evil that has gripped their hometown of Ludlow.. Stars: Jackson White, Natalie Alyn Lind, Forrest Goodluck. Writers: Lindsey Anderson Beer, Jeff Buhler, Stephen King.",
+   "created_at": "2026-02-22T00:14:51.809058+00:00",
+   "source_url": "https://m.media-amazon.com/images/M/MV5BMGFhNTUwOWEtY2I5OC00OTUwLTk3MDUtMzljOTc0M2I0YWRhXkEyXkFqcGc@._V1_.jpg",
+   "techniques": {
+    "lens": "Medium focal length; shallow depth of field",
+    "mood": "Tension with a somber, resilient mood",
+    "lighting": "Natural daylight; soft, warm; subtle fill from side",
+    "shot_type": "Medium full shot",
+    "composition": "Rule of thirds; subject off-center; foreground shovel adds diagonal leading line",
+    "performance": "Stoic resolve; cautious stance; weight bearing through body",
+    "camera_angle": "Eye-level, slightly low to empower silhouette",
+    "color_palette": "Warm earth tones; desaturated greens and browns",
+    "production_design": "Plaid shirt, worn jeans, weathered shovel; period-accurate rural setting; rustic building in background"
+   },
+   "description": "The image appears to be a frame from the film\u2019s narrative content. It shows a rugged man with a beard and flannel shirt, holding a shovel over his shoulder in an outdoor rural setting. The background hints at a small town or farm, with a wooden building and distant hills. The lighting is natural daylight, with soft shadows and warm tones suggesting late afternoon. The character\u2019s expression is wary and weary, suggesting a moment of tension or preparation before action. The composition centers the figure against a shallow depth of field, aligning with a hero-shot or pivotal moment. This looks like a genuine scene still rather than a posed or promotional photo, capturing a moment of character-driven drama within the horror-inflected western vibe of the film. The framing emphasizes the physical burden and readiness to face a looming threat, consistent with the film\u2019s period setting (late 1960s) and rural Ludlow atmosphere.",
+   "content_type": "image/jpeg",
+   "local_filename": "image_00592.jpg"
+  },
+  "status": "indexed",
+  "similarity": 0.579852015899393,
+  "reranker_score": 0.6589695811271667,
+  "diversity_score": 0.6589695811271667
+ },
+ {
+  "id": "ceddf2d2-5fe6-4bd5-86b2-7222fb788a35",
+  "film_id": "e7bbbaf1-1a6e-4f1c-8c78-cc7c4073ec3f",
+  "type": "scene_still",
+  "media_url": "https://cdn.flick.art/films/tt0111149/images/20260222_073736_6b3bc2bd.jpg",
+  "metadata": {
+   "r2_key": "films/tt0111149/images/20260222_073736_6b3bc2bd.jpg",
+   "file_size": 912793,
+   "film_info": "Shallow Grave\n (1994) Directed By: Danny Boyle. Description: Three friends discover their new flatmate dead but loaded with cash.. Stars: Kerry Fox, Christopher Eccleston, Ewan McGregor. Writers: John Hodge.",
+   "created_at": "2026-02-22T07:37:36.833663+00:00",
+   "source_url": "https://m.media-amazon.com/images/M/MV5BM2EzZWFiN2QtZDIxYy00ZTgxLWEyYjgtZGQ5YzhlMWU5MzE1XkEyXkFqcGc@._V1_.jpg",
+   "techniques": {
+    "lens": "standard/normal lens; minimal depth-of-field",
+    "mood": "mysterious, ominous, tense",
+    "lighting": "rim/backlit; cool blue tonality; high contrast",
+    "shot_type": "establishing-like poster frame; can read as a symbolic close-up",
+    "composition": "central vertical element; foreground darkness; negative space frames mound",
+    "performance": "none (no characters); implied action through object symbolism",
+    "camera_angle": "eye-level (though implied by poster composition); static shot",
+    "color_palette": "cool, desaturated; blue highlight with red title",
+    "production_design": "earth mound, shovel; practical prop; period-ambiguous rural setting"
+   },
+   "description": "The image presents a stark, vertical shovel propped in a mound of earth, backlit by a cool, almost theatrical beam. The composition emphasizes isolation and the unknown, with the shovel acting as a vertical protagonist against a dark, unresolved foreground. The lower foreground shows disturbed soil, hinting at recent digging, while the title treatment sits at the bottom, anchoring the poster\u2019s narrative lure. The lighting isolates the tool in an almost ceremonial spotlight, suggesting danger, secrets, and the film\u2019s noir-ish tone. This frame reads as a poster image rather than a direct narrative moment; its symbolic fidelity to the film\u2019s premise\u2014death, buried secrets, and sudden fortune\u2014shifts it toward a conceptual scene-still or a stylized promotional still. Without visible characters or explicit action, it leans into mood and motive rather than scene-specific dialogue or movement.",
+   "content_type": "image/jpeg",
+   "local_filename": "image_00772.jpg"
+  },
+  "status": "indexed",
+  "similarity": 0.516447542781953,
+  "reranker_score": 0.6584839820861816,
+  "diversity_score": 0.6584839820861816
+ },
+ {
+  "id": "6ca8bf18-8ffc-40cd-9621-264b5f268fe2",
+  "film_id": "7bc2cb2e-dff0-466c-a14e-b2d8e94e3370",
+  "type": "scene_still",
+  "media_url": "https://cdn.flick.art/films/tt13560574/images/20260221_092019_f77bfd88.jpg",
+  "metadata": {
+   "r2_key": "films/tt13560574/images/20260221_092019_f77bfd88.jpg",
+   "file_size": 112735,
+   "film_info": "X - A Marca da Morte\n (2022) Directed By: Ti West. Description: In 1979, a group of young filmmakers set out to make an adult film in a rural Texas farm, but when their reclusive, elderly hosts catch them in the act, the crew find themselves fighting for their lives.. Stars: Mia Goth, Jenna Ortega, Brittany Snow. Writers: Ti West.",
+   "created_at": "2026-02-21T09:20:20.075733+00:00",
+   "source_url": "https://m.media-amazon.com/images/M/MV5BZmUzOWViZTUtY2E1MC00NjFkLWEwYjktOTE5NjdmZmFiNzhkXkEyXkFqcGc@._V1_.jpg",
+   "techniques": {
+    "lens": "Standard to shallow depth; close/medium framing",
+    "mood": "Tension, dread, aftermath ambiguity",
+    "lighting": "Low-key, practical lights, cool tones, high contrast",
+    "shot_type": "Medium/establishing of aftermath",
+    "composition": "Low-angle foreground, body-centered off-center, foreground character partial crop",
+    "performance": "Non-expressive silence; implied aftermath and reactive stance",
+    "camera_angle": "Eye-level to slightly high, restrained, handheld feel",
+    "color_palette": "Cool desaturated with blue-gray accents",
+    "production_design": "Gravel ground, rural setting cues, period-neutral gear, blood realism"
+   },
+   "description": "Scene still: A dark outdoor frame at night shows a motionless, partially visible body lying on a gravel surface, bloodstains around the head, and a close, partially cropped person in the foreground (likely a character holding or facing a vehicle). The composition centers on the body\u2019s silhouette against the rough ground, with minimal lighting creating a foreboding pause in action. The shot implies aftermath and consequence, likely from a confrontation in the 1979 rural setting, aligning with the film\u2019s survival-fright premise. The mood is wounding, unsettling, and investigative, suggesting a pivotal turn in the crew\u2019s perilous encounter with their hosts.",
+   "content_type": "image/jpeg",
+   "local_filename": "image_02305.jpg"
+  },
+  "status": "indexed",
+  "similarity": 0.574588869212762,
+  "reranker_score": 0.657019317150116,
+  "diversity_score": 0.6373087376356125
+ },
+ {
+  "id": "4f97dffe-f63c-4fd3-9f89-c6b82a95c5ed",
+  "film_id": "e62c195a-45a5-48b2-b592-79791cd1f073",
+  "type": "scene_still",
+  "media_url": "https://cdn.flick.art/films/tt0902290/images/20260221_100412_c16e116a.jpg",
+  "metadata": {
+   "r2_key": "films/tt0902290/images/20260221_100412_c16e116a.jpg",
+   "file_size": 96575,
+   "film_info": "I Sell the Dead\n (2008) Directed By: Glenn McQuaid. Description: A grave robber reflects on his life of crime.. Stars: Dominic Monaghan, Ron Perlman, Larry Fessenden. Writers: Glenn McQuaid.",
+   "created_at": "2026-02-21T10:04:12.479692+00:00",
+   "source_url": "https://m.media-amazon.com/images/M/MV5BNTQxYzMxOTctOWM1Ni00YTMyLTlkZTUtNjJlYjMzMDA5NWZkXkEyXkFqcGc@._V1_.jpg",
+   "techniques": {
+    "lens": "standard/normal lens; shallow focus; subtle bokeh",
+    "mood": "tension; secrecy; somber; eerie",
+    "lighting": "low-key; practical/haze glow; cool blue rim light; controlled falloff",
+    "shot_type": "medium; full-body; over entire scene",
+    "composition": "rule of thirds; foreground figures anchor left/right; shallow depth; foreground massing around subject",
+    "performance": "stoic, tense; cautious proximity; restrained facial expressions; careful, deliberate movements",
+    "camera_angle": "eye-level; slight downward tilt on subjects; intimate perspective",
+    "color_palette": "desaturated earth tones with blue-grey accents; muted contrast",
+    "production_design": "period-appropriate clothing; makeup; prosthetics; muddy ground; smoky ambience; dim set dressing"
+   },
+   "description": "This image appears to be a true scene still from the film, capturing a moment of grave-robberly activity: two men in dark coats kneel over a woman lying on the ground, with a foggy, moody exterior set and a dim, cinematic lighting that suggests a narrative beat rather than a posed stock photo. The composition centers the woman on the ground, framed by the two figures leaning in with a sense of urgency or ritual, while the background features a wooden structure and barren landscape under bluish ambient lighting. The shallow depth of field keeps the primary action in focus and blurs the ominous background, enhancing the sense of a clandestine nocturnal act. The color palette leans toward desaturated earth tones with blue accents, creating a somber, eerie atmosphere. The performers\u2019 costumes and makeup signal period-appropriate attire, while their body language conveys tension and intent. Overall, the shot reads as a deliberate narrative moment designed to convey danger, moral ambiguity, and the film\u2019s macabre tone.",
+   "content_type": "image/jpeg",
+   "local_filename": "image_00161.jpg"
+  },
+  "status": "indexed",
+  "similarity": 0.532251426577356,
+  "reranker_score": 0.6456089615821838,
+  "diversity_score": 0.6262406927347183
+ },
+ {
+  "id": "e3878e56-9eec-407b-99d6-b18535f78a45",
+  "film_id": "f137aa6e-ed4f-4d7a-84ad-e4c073213b08",
+  "type": "scene_still",
+  "media_url": "https://cdn.flick.art/films/tt2071550/images/20260221_195837_6f6cc467.jpg",
+  "metadata": {
+   "r2_key": "films/tt2071550/images/20260221_195837_6f6cc467.jpg",
+   "file_size": 1040731,
+   "film_info": "Open Grave\n (2013) Directed By: Gonzalo L\u00f3pez-Gallego. Description: A man wakes up with no memory in a pit full of dead bodies in the wilderness and must determine if the murderer is one of the strangers who rescued him, or if he himself is the killer.. Stars: Sharlto Copley, Thomas Kretschmann, Josie Ho. Writers: Eddie Borey, Chris Borey.",
+   "created_at": "2026-02-21T19:58:37.611929+00:00",
+   "source_url": "https://m.media-amazon.com/images/M/MV5BMTQxNDI4MjAyOF5BMl5BanBnXkFtZTgwMjgzNzc4MDE@._V1_.jpg",
+   "techniques": {
+    "lens": "Telephoto-like compression; shallow depth of field to isolate subject",
+    "mood": "Tension, isolation, menace",
+    "lighting": "Low-key with practical car headlights; warm spill contrasts cool forest edge; selective highlights on face",
+    "shot_type": "Medium shot",
+    "composition": "Rule of thirds; protagonist off-center; vehicle as secondary anchor; foreground dust particles add depth",
+    "performance": "Relaxed but alert; tense grip on shotgun; wary gaze; slight shoulder lean",
+    "camera_angle": "Eye-level to slightly low; intimate, confrontational stance",
+    "color_palette": "Desaturated earth tones; warm headlights; blood-stain accent",
+    "production_design": "Forest set; dirt road; bloodied shirt; rugged jacket; old pickup; smoky atmosphere"
+   },
+   "description": "The image shows a rugged man with a blood-stained shirt and a shotgun standing in front of a dimly lit red pickup in a forest at night. Headlights pierce the darkness, casting a harsh frontal glow and long shadows across the dirt road. A sense of isolation and danger pervades as the character\u2019s posture\u2014slightly hunched, gripping the weapon, eyes cast downward\u2014suggests he is either preparing for a confrontation or recovering from a violent act. The frame places the protagonist off-center to the right, with the vehicle forming a secondary axis of tension. The composition, lighting, and practical environment imply a pivotal moment in the narrative where memory, guilt, and threat converge. The scene\u2019s tactile details\u2014bloodstain, dirt, smoke\u2014enhance realism and imply recent struggle. The overall mood is gritty, tense, and claustrophobic despite the open forest suggesting vastness, aligning with the film\u2019s premise of blurred identity and moral ambiguity.",
+   "content_type": "image/jpeg",
+   "local_filename": "image_00032.jpg"
+  },
+  "status": "indexed",
+  "similarity": 0.561270006463182,
+  "reranker_score": 0.6261385679244995,
+  "diversity_score": 0.6261385679244995
+ },
+ {
+  "id": "066c1a30-5887-4f23-bd55-1faef05c8290",
+  "film_id": "32361b40-5716-46e7-8905-fa7e34b2cc19",
+  "type": "scene_still",
+  "media_url": "https://cdn.flick.art/films/tt0082242/images/20260222_032237_65b204e0.jpg",
+  "metadata": {
+   "r2_key": "films/tt0082242/images/20260222_032237_65b204e0.jpg",
+   "file_size": 5471296,
+   "film_info": "Dead & Buried\n (1981) Directed By: Gary Sherman. Description: Sheriff Dan Gillis investigates eerie deaths in a sleepy coastal town.. Stars: James Farentino, Melody Anderson, Jack Albertson. Writers: Jeff Millar, Alex Stern, Ronald Shusett.",
+   "created_at": "2026-02-22T03:22:39.891305+00:00",
+   "source_url": "https://m.media-amazon.com/images/M/MV5BNDU5MzEyODkyNV5BMl5BanBnXkFtZTgwODI4NzIwMjE@._V1_.jpg",
+   "techniques": {
+    "lens": "standard/normal lens; moderate depth of field",
+    "mood": "tension; impending revelation; claustrophobic outdoor setting",
+    "lighting": "naturalistic high-contrast; hard shadows; low-key mood",
+    "shot_type": "medium; two-figure interaction with foreground object",
+    "composition": "rule of thirds; figures anchored right; foreground grave apparatus; background trees provide depth",
+    "performance": "lived-in, wary blocking; tense body language; mutual focus on the object",
+    "camera_angle": "eye-level; slightly angled to emphasize action",
+    "color_palette": "monochromatic grayscale; desaturated",
+    "production_design": "period-accurate 1980s clothing; cemetery props; makeshift equipment; weathered set"
+   },
+   "description": "The image appears to be a black-and-white production still from Dead & Buried (1981). It shows two male characters on a windswept cemetery set, a headstone reading George LeMoi and a crude grave-service scene in the background. One man sits with a bottle, the other stands beside him, both looking toward a tilted, flat surface that resembles a grave or a makeshift work platform. The mood hints at a tense investigation or mounting discovery, with practical effects props visible (rope, grave markers) and a rural coastal terrain behind. The composition centers the two figures in the right foreground, with the grave marker and equipment drawing the eye toward the foreground action while the background trees provide vertical depth. The grainy texture and high-contrast lighting are characteristic of late 70s/early 80s horror aesthetics, emphasizing menace through shadow and materiality of the set. This is likely a direct scene still used to convey character dynamics and the discovery of evidence rather than a promotional image or behind-the-scenes shot.",
+   "content_type": "image/jpeg",
+   "local_filename": "image_00380.jpg"
+  },
+  "status": "indexed",
+  "similarity": 0.485749311758715,
+  "reranker_score": 0.6402185559272766,
+  "diversity_score": 0.6210119992494583
+ },
+ {
+  "id": "d0e8b50c-9d5f-4656-8901-297be7a7e268",
+  "film_id": "fc09079b-be1e-4e8e-bcc1-637af281ff80",
+  "type": "scene_still",
+  "media_url": "https://cdn.flick.art/films/tt0837563/images/20260222_161832_ae33e93c.jpg",
+  "metadata": {
+   "r2_key": "films/tt0837563/images/20260222_161832_ae33e93c.jpg",
+   "file_size": 768160,
+   "film_info": "Pet Sematary\n (2019) Directed By: Kevin K\u00f6lsch, Dennis Widmyer. Description: Dr. Louis Creed and his wife, Rachel, relocate from Boston to rural Maine with their two young children. The couple soon discover a mysterious burial ground hidden deep in the woods near their new home.. Stars: Jason Clarke, Amy Seimetz, John Lithgow. Writers: Stephen King, Matt Greenberg, Jeff Buhler.",
+   "created_at": "2026-02-22T16:18:34.720876+00:00",
+   "source_url": "https://m.media-amazon.com/images/M/MV5BYzNjYWQ0YzAtN2Y4MC00MzE1LTliMGItYThhOTUxNDVjZDU4XkEyXkFqcGc@._V1_.jpg",
+   "techniques": {
+    "lens": "Medium telephoto for compressed depth and clear silhouettes.",
+    "mood": "Tension, eerie foreboding, ritualistic unease.",
+    "lighting": "Low-key, cool, backlit silhouettes; fog diffuses edges for mystery.",
+    "shot_type": "Establishing with foreground silhouettes and distant background.",
+    "composition": "Leading lines of trees frame figures; verticals create a procession-like rhythm.",
+    "performance": "Static, ritualized posing; deliberate spacing suggests narrative sequence.",
+    "camera_angle": "Eye-level to slightly elevated, following the line of figures.",
+    "color_palette": "Cool blues with stark white title; red accents for danger.",
+    "production_design": "Forest cemetery set; period-agnostic, ambiguous era; props include crosses and wheelbarrow."
+   },
+   "description": "The image appears to be a poster for a horror film, featuring a dark, misty forest backdrop with silhouetted figures in a cemetery-like setting. Red Cyrillic text at the top contrasts with a pale blue, foggy ground and a row of crosses, while a line of child-like figures with tools and a wheelbarrow stands in a hushed, ritual pose along a ridgeline. The composition emphasizes vertical trees, a shallow mid-ground of figures, and a stark title treatment in bold white typography. The mood is eerie, ceremonial, and foreboding, implying a supernatural or macabre narrative about graveyards and children. The lighting is low-key and atmospheric, with cool color temperature and backlit silhouettes that enhance mystery and menace. This is likely a scene still from a contemporary horror film, not a standalone poster or generic promo image, given the detailed characters and environment suggesting a moment of action or procession within the film\u2019s world.",
+   "content_type": "image/jpeg",
+   "local_filename": "image_00487.jpg"
+  },
+  "status": "indexed",
+  "similarity": 0.570016257643541,
+  "reranker_score": 0.640143096446991,
+  "diversity_score": 0.6209388035535812
+ },
+ {
+  "id": "0932f3a6-05a9-4710-967d-80798fc34358",
+  "film_id": "f137aa6e-ed4f-4d7a-84ad-e4c073213b08",
+  "type": "scene_still",
+  "media_url": "https://cdn.flick.art/films/tt2071550/images/20260221_195800_024f670d.jpg",
+  "metadata": {
+   "r2_key": "films/tt2071550/images/20260221_195800_024f670d.jpg",
+   "file_size": 858123,
+   "film_info": "Open Grave\n (2013) Directed By: Gonzalo L\u00f3pez-Gallego. Description: A man wakes up with no memory in a pit full of dead bodies in the wilderness and must determine if the murderer is one of the strangers who rescued him, or if he himself is the killer.. Stars: Sharlto Copley, Thomas Kretschmann, Josie Ho. Writers: Eddie Borey, Chris Borey.",
+   "created_at": "2026-02-21T19:58:00.987956+00:00",
+   "source_url": "https://m.media-amazon.com/images/M/MV5BMTk4NzcxOTM3OF5BMl5BanBnXkFtZTgwODgzNzc4MDE@._V1_.jpg",
+   "techniques": {
+    "lens": "Standard to medium telephoto; shallow depth of field",
+    "mood": "Tension, danger, imminent violence",
+    "lighting": "Low-key, practical light; high contrast with warm spotlight on blood",
+    "shot_type": "Medium close-up to waist-up with weapon",
+    "composition": "Rule of thirds; weapon as vertical anchor; foreground emphasis with partial torso",
+    "performance": "Stoic stance; hand grips weapon firmly; implied threat",
+    "camera_angle": "Eye-level, slightly cropped to create intimacy",
+    "color_palette": "Desaturated earth tones; strong red blood highlight",
+    "production_design": "Worn khaki pants, rugged jacket; bloodied forearm; utilitarian shotgun; nighttime outdoor setting"
+   },
+   "description": "The image depicts a character standing at night, cut off at the waist, holding a shotgun with a bloody forearm visible. The scene centers on the weapon as a focal point, with a dark background and a blue vehicle blurred in the distance. The lighting is harsh, likely from a single practical or street-source, creating strong contrast and a vignette that emphasizes the bloodied arm and the metallic shine of the shotgun. The framing suggests a confrontation or aftermath moment, where the protagonist is revealed in a moment of tension and danger. The color palette is muted earth tones with a stark red accent from the blood, contributing to a survival-horror mood. This appears to be a real scene from the film, not a poster or composite still, given the naturalistic lighting, depth of field, and the character\u2019s partially visible silhouette and garment. The composition focuses on danger and the weapon\u2019s presence, implying a possible turning point in a tense chase or standoff sequence.",
+   "content_type": "image/jpeg",
+   "local_filename": "image_00005.jpg"
+  },
+  "status": "indexed",
+  "similarity": 0.562755256673979,
+  "reranker_score": 0.62480229139328,
+  "diversity_score": 0.6060582226514816
+ }
+]

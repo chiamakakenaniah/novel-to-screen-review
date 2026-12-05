@@ -1,0 +1,3749 @@
+{
+  "threads": [
+    {
+      "id": "th_mw3e8tmy_kxlukq",
+      "number": 1,
+      "storyId": "reframe-studio-diagnostics--pipeline-diagnostic",
+      "status": "resolved",
+      "createdAt": "2026-11-05T10:19:29.674Z",
+      "updatedAt": "2026-11-13T01:26:46.999Z",
+      "author": "reviewer",
+      "story": {
+        "storyId": "reframe-studio-diagnostics--pipeline-diagnostic",
+        "title": "Reframe Studio/Diagnostics",
+        "name": "Pipeline Diagnostic",
+        "url": "https://preview-chat-f946455f-0316-421f-8767-0630fbb81b90.space-z.ai/novel-to-screen-review/storybook/?path=/story/reframe-studio-diagnostics--pipeline-diagnostic",
+        "importPath": "./src/stories/PipelineDiagnostic.stories.tsx"
+      },
+      "component": {
+        "name": "E",
+        "chain": [
+          "K",
+          "E"
+        ]
+      },
+      "target": {
+        "kind": "pin",
+        "selector": {
+          "cssSelector": ".pdv-code",
+          "textQuote": {
+            "exact": "【角色设定】",
+            "prefix": "template",
+            "suffix": "你是一个ai短视频编剧高手。请从用户提供的简短…",
+            "occurrenceIndex": 0
+          },
+          "fragment": {
+            "x": 292,
+            "y": 116.4,
+            "w": 658.1,
+            "h": 33565.1
+          }
+        },
+        "fingerprint": {
+          "tag": "pre",
+          "attrs": [],
+          "ownText": "【角色设定】 你是一个ai短视频编剧高手。请从用户提供的简短创意构思出发，扩写剧情并直接输出一份简化版的纯文本片段脚本…"
+        },
+        "context": {
+          "tag": "pre",
+          "text": "【角色设定】\n你是一个AI短视频编剧高手。请从用户提供的简短创意构思出发，扩写剧情并直接输出一份简化版的纯文本片段脚本。\n\n【核心约束】\n1. 目标片段数：请严格拆分出大约 18 个连续的剧情片段。注意：每个片段应包含一定的剧情容量，以便…",
+          "classes": "pdv-code",
+          "outerHTML": "<pre class=\"pdv-code\"><span> </span><span><span class=\"pdv-ln-h\">【角色设定】</span> </span><span>你是一个AI短视频编剧高手。请从用户提供的简短创意构思出发，扩写剧情并直接输出一份简化版的纯文本片段脚本。 </span><span> </span><span><span class=\"pdv-ln-h\">【核心…"
+        },
+        "bbox": {
+          "x": 292,
+          "y": 116.4,
+          "w": 658.1,
+          "h": 33565.1
+        },
+        "captureViewportWidth": 1294
+      },
+      "comments": [
+        {
+          "id": "c_mw3e8tmy_vfm8p0",
+          "author": "reviewer",
+          "body": "scroll! your page height is infinitely long right now",
+          "createdAt": "2026-11-05T10:19:29.674Z",
+          "ghId": "issue-body"
+        },
+        {
+          "id": "c_gh_za737r6n",
+          "author": "chiamakakenaniah",
+          "body": "**Fixed in the height-bug fix commit** (preview-head.html forces html/body/#storybook-root height:100%).\n\nRoot cause: the storybook preview iframe's <body> defaulted to height:auto, so the viewer's .pdv-root{height:100%} resolved to auto → unbounded → infinite scroll. The fix adds .storybook/preview-head.html with  so the flex-column layout fills the viewport.\n\nBrowser-verified post-fix: docH=bodyH=winH=577 (all equal, no infinite scroll). Re-baked with the fix; reload the storybook to confirm.",
+          "createdAt": "2026-11-05T11:11:32Z",
+          "ghId": "6656512486",
+          "source": "github"
+        },
+        {
+          "id": "c_gh_53f73qgk",
+          "author": "chiamakakenaniah",
+          "body": "FIXED (session 5, 2026-11-06): the story mount was missing a height constraint — `.pdv-root` is `height:100%` but the SB canvas body had no bounded height, so the page grew to content height (66 true shots × prompt bodies ≈ infinitely long). Added a story decorator pinning the mount to `height:100vh; overflow:hidden` (src/stories/PipelineDiagnostic.stories.tsx). Browser-verified on the live bake: `documentElement.scrollHeight == iframe innerHeight == 560px` — page is viewport-bounded; scrolling now happens inside the panes (by design). Re-baked + synced.",
+          "createdAt": "2026-11-05T18:45:28Z",
+          "ghId": "6666295059",
+          "source": "github"
+        }
+      ],
+      "gh": {
+        "issue": 2,
+        "url": "https://github.com/vladseema/novel-to-screenstory/issues/2",
+        "repo": "vladseema/novel-to-screenstory",
+        "state": "closed",
+        "syncedAt": "2026-11-13T01:26:46Z"
+      },
+      "resolvedAt": "2026-11-13T01:26:45.425Z"
+    },
+    {
+      "id": "th_mwela2dn_hilq1d",
+      "number": 1,
+      "storyId": "reframe-studio-diagnostics--pipeline-explorer",
+      "status": "open",
+      "createdAt": "2026-11-13T06:21:52.907Z",
+      "updatedAt": "2026-11-16T04:01:23.997Z",
+      "author": "reviewer",
+      "story": {
+        "storyId": "reframe-studio-diagnostics--pipeline-explorer",
+        "title": "Reframe Studio/Diagnostics",
+        "name": "Pipeline Explorer (e2e chain)",
+        "url": "https://preview-chat-f946455f-0316-421f-8767-0630fbb81b90.space-z.ai/novel-to-screen-review/storybook/?path=/story/reframe-studio-diagnostics--pipeline-explorer",
+        "importPath": "./src/stories/explorer/PipelineExplorer.stories.tsx"
+      },
+      "component": {
+        "name": "O",
+        "chain": [
+          "O"
+        ]
+      },
+      "target": {
+        "kind": "pin",
+        "selector": {
+          "cssSelector": ".pex-map",
+          "textQuote": {
+            "exact": "1",
+            "prefix": "35→38→46→58→69 keys",
+            "suffix": "小说语料",
+            "occurrenceIndex": 4
+          },
+          "fragment": {
+            "x": 0,
+            "y": 60.4,
+            "w": 1145.6,
+            "h": 124
+          }
+        },
+        "fingerprint": {
+          "tag": "div",
+          "attrs": [],
+          "neighborText": "e20 · 真千金有情绪系统 ch7-10 · 四章 warm 生产轮真千金有情绪系统（都市氪金修仙）· fanqie…",
+          "ownText": "1小说语料2stage-13stage-24l15审计-16l27审计-28l39fix-e1110章间缝合11sta…"
+        },
+        "context": {
+          "tag": "div",
+          "text": "1\n小说语料\n2\nStage-1\n3\nStage-2\n4\nL1\n5\n审计-1\n6\nL2\n7\n审计-2\n8\nL3\n9\nfix-e11\n10\n章间缝合\n11\nStage-B\n12\n镜头生成提示词\n13\n汇编与验证\n14\nN+1 包\n15\nNR…",
+          "classes": "pex-map",
+          "nth": 2,
+          "outerHTML": "<div class=\"pex-map\"><div class=\"pex-mapnode active\" title=\"1. 小说语料 · 片段图 — GREEN\"><div class=\"pex-mapnum\">1</div><div class=\"pex-mapname\">小说语料</div><div class=\"pex-mapdot\" style=\"background: rgb(16,…"
+        },
+        "bbox": {
+          "x": 0,
+          "y": 60.4,
+          "w": 1145.6,
+          "h": 124
+        },
+        "captureViewportWidth": 1146
+      },
+      "comments": [
+        {
+          "id": "c_mwela2dn_p4txde",
+          "author": "reviewer",
+          "body": "this feels redundant to the left panel, just keep one, if you use the top tile for e2e process, then use the side panel for some other slice",
+          "createdAt": "2026-11-13T06:21:52.907Z",
+          "ghId": "issue-body"
+        },
+        {
+          "id": "c_gh_wiyskngd",
+          "author": "chiamakakenaniah",
+          "body": "**Fixed — the two panels are now different slices (commit 9366892).**\n\nThe top strip keeps the e2e process role (16 nodes, click-to-jump, status dots, now with › connectors). The left panel no longer mirrors it — it is now a *cross-chapter slice*:\n- **\"<step name> · per chapter\"** — the SELECTED step across all four chapters (status dot, artifact count, retry count, per-chapter status label); clicking a row switches chapter\n- **\"recent artifacts · any step (largest)\"** — the 18 biggest non-scratch artifacts across the whole lap with role chip + chapter + step, one-click open\n\nTop = the process; left = the chapter/recent slice. Reload the story and compare the two areas.\n\nDiff: `PipelineExplorer.tsx` — `.pex-list` rewritten from a step-list clone to `.pex-slice` + `.pex-recent` rows (source: `src/stories/explorer/PipelineExplorer.tsx`, manifest `chapters[].steps[].{status,artifacts,exec}`).\n\n*Shipped in commit 9366892 (`main`, both remotes); the bake at `/novel-to-screen-review/storybook/` is rebuilt and synced — reload the story to verify. Marking this thread addressed; please confirm in the panel (✓) or reject with a note.*",
+          "createdAt": "2026-11-13T07:11:28Z",
+          "ghId": "6846644300",
+          "source": "github"
+        },
+        {
+          "id": "c_gh_df8k5jpn",
+          "author": "chiamakakenaniah",
+          "body": "**Fixed (round 4) — one nav surface only.** Your later thread #20 resolved this thread's open question: the side panel is now GONE entirely; the top chain strip is the single e2e process nav. The one useful core of the old side panel (the selected step's per-chapter status) moved into the top-bar chapter buttons as colored status dots — no panel, no duplication. Commit e139fab (`src/stories/explorer/PipelineExplorer.tsx`). Rebuilt bake is live at your URL.",
+          "createdAt": "2026-11-16T03:09:46Z",
+          "ghId": "6906194416",
+          "source": "github"
+        }
+      ],
+      "gh": {
+        "issue": 9,
+        "url": "https://github.com/vladseema/novel-to-screenstory/issues/9",
+        "repo": "vladseema/novel-to-screenstory",
+        "state": "open",
+        "syncedAt": "2026-11-16T03:09:46Z"
+      }
+    },
+    {
+      "id": "th_mw3e8zwo_ui2mmh",
+      "number": 2,
+      "storyId": "reframe-studio-diagnostics--pipeline-diagnostic",
+      "status": "resolved",
+      "createdAt": "2026-11-05T10:19:37.800Z",
+      "updatedAt": "2026-11-13T01:26:15.327Z",
+      "author": "reviewer",
+      "story": {
+        "storyId": "reframe-studio-diagnostics--pipeline-diagnostic",
+        "title": "Reframe Studio/Diagnostics",
+        "name": "Pipeline Diagnostic",
+        "url": "https://preview-chat-f946455f-0316-421f-8767-0630fbb81b90.space-z.ai/novel-to-screen-review/storybook/?path=/story/reframe-studio-diagnostics--pipeline-diagnostic",
+        "importPath": "./src/stories/PipelineDiagnostic.stories.tsx"
+      },
+      "component": {
+        "name": "story render (Storybook wrapper)",
+        "chain": [
+          "K"
+        ]
+      },
+      "target": {
+        "kind": "pin",
+        "selector": {
+          "cssSelector": ".pdv-tree",
+          "textQuote": {
+            "exact": "▾",
+            "prefix": "第3章 道歉可以，先定损",
+            "suffix": "s1",
+            "occurrenceIndex": 0
+          },
+          "fragment": {
+            "x": 0,
+            "y": 149.1,
+            "w": 288,
+            "h": 607.9
+          }
+        },
+        "fingerprint": {
+          "tag": "div",
+          "attrs": [],
+          "neighborText": "chapters (3) · batchch1第1章 体谅她，是有偿服务吗ch2第2章 眼泪不能折现ch3第3章 道歉…",
+          "ownText": "▾s1剧情扩写premiset=0.51✓17.5k→11.6kbatch-stage1✓17.5k→11.6k▾s2…"
+        },
+        "context": {
+          "tag": "div",
+          "role": "tree",
+          "text": "▾\nS1\n剧情扩写\npremise\nt=0.5\n1\n✓\n17.5k→11.6k\nbatch-stage1\n✓\n17.5k→11.6k\n▾\nS2\n格式化\nformatter\nt=0.5\n1\n✓\n12.0k→9.1k\nbatch-stage2…",
+          "classes": "pdv-tree",
+          "nth": 2,
+          "outerHTML": "<div class=\"pdv-tree\" role=\"tree\"><div class=\"pdv-trow\" title=\"Raw text → premise expansion. Plaintext with 6 sections (剧情脉络梳理/章节标题/剧情摘要/出场角色设定/核心场景设定/剧情片段脚本). INGESTS RAW TEXT — the only stage that …"
+        },
+        "bbox": {
+          "x": 0,
+          "y": 149.1,
+          "w": 288,
+          "h": 607.9
+        },
+        "captureViewportWidth": 1294
+      },
+      "comments": [
+        {
+          "id": "c_mw3e8zwo_abxzlv",
+          "author": "reviewer",
+          "body": "same here - scroll! your page height is infinitely long right now",
+          "createdAt": "2026-11-05T10:19:37.800Z",
+          "ghId": "issue-body"
+        },
+        {
+          "id": "c_gh_0pel7v91",
+          "author": "chiamakakenaniah",
+          "body": "**Fixed in the height-bug fix commit** (preview-head.html forces html/body/#storybook-root height:100%).\n\nRoot cause: the storybook preview iframe's <body> defaulted to height:auto, so the viewer's .pdv-root{height:100%} resolved to auto → unbounded → infinite scroll. The fix adds .storybook/preview-head.html with  so the flex-column layout fills the viewport.\n\nBrowser-verified post-fix: docH=bodyH=winH=577 (all equal, no infinite scroll). Re-baked with the fix; reload the storybook to confirm.",
+          "createdAt": "2026-11-05T11:11:33Z",
+          "ghId": "6656512822",
+          "source": "github"
+        },
+        {
+          "id": "c_gh_sqbg9oap",
+          "author": "chiamakakenaniah",
+          "body": "FIXED (session 5, 2026-11-06): the story mount was missing a height constraint — `.pdv-root` is `height:100%` but the SB canvas body had no bounded height, so the page grew to content height (66 true shots × prompt bodies ≈ infinitely long). Added a story decorator pinning the mount to `height:100vh; overflow:hidden` (src/stories/PipelineDiagnostic.stories.tsx). Browser-verified on the live bake: `documentElement.scrollHeight == iframe innerHeight == 560px` — page is viewport-bounded; scrolling now happens inside the panes (by design). Re-baked + synced.",
+          "createdAt": "2026-11-05T18:45:29Z",
+          "ghId": "6666295406",
+          "source": "github"
+        }
+      ],
+      "gh": {
+        "issue": 3,
+        "url": "https://github.com/vladseema/novel-to-screenstory/issues/3",
+        "repo": "vladseema/novel-to-screenstory",
+        "state": "closed",
+        "syncedAt": "2026-11-13T01:26:14Z"
+      },
+      "resolvedAt": "2026-11-13T01:26:13.542Z"
+    },
+    {
+      "id": "th_mwelae0q_w0votq",
+      "number": 2,
+      "storyId": "reframe-studio-diagnostics--pipeline-explorer",
+      "status": "open",
+      "createdAt": "2026-11-13T06:22:07.994Z",
+      "updatedAt": "2026-11-13T07:12:58.060Z",
+      "author": "reviewer",
+      "story": {
+        "storyId": "reframe-studio-diagnostics--pipeline-explorer",
+        "title": "Reframe Studio/Diagnostics",
+        "name": "Pipeline Explorer (e2e chain)",
+        "url": "https://preview-chat-f946455f-0316-421f-8767-0630fbb81b90.space-z.ai/novel-to-screen-review/storybook/?path=/story/reframe-studio-diagnostics--pipeline-explorer",
+        "importPath": "./src/stories/explorer/PipelineExplorer.stories.tsx"
+      },
+      "component": {
+        "name": "O",
+        "chain": [
+          "O"
+        ]
+      },
+      "target": {
+        "kind": "pin",
+        "selector": {
+          "cssSelector": ".pex-vhead",
+          "textQuote": {
+            "exact": "ch7/batch-text-ch7.txt",
+            "prefix": "6.4 kb",
+            "suffix": "美化",
+            "occurrenceIndex": 0
+          },
+          "fragment": {
+            "x": 642.3,
+            "y": 184.4,
+            "w": 503.3,
+            "h": 36.9
+          }
+        },
+        "fingerprint": {
+          "tag": "div",
+          "attrs": [],
+          "neighborText": "第1章 第7章 圆满 随着境界提升到炼气一层天，林阳体内的经脉扩大了不少。 丹田之中，一道灵气旋涡也在缓缓转动。 每转…",
+          "ownText": "ch7/batch-text-ch7.txt美化复制"
+        },
+        "context": {
+          "tag": "div",
+          "text": "ch7/batch-text-ch7.txt\n美化\n复制",
+          "classes": "pex-vhead",
+          "nth": 1,
+          "outerHTML": "<div class=\"pex-vhead\"><span class=\"lb\">ch7/batch-text-ch7.txt</span><button class=\"pex-vbtn\">美化</button><button class=\"pex-vbtn\">复制</button></div>"
+        },
+        "bbox": {
+          "x": 642.3,
+          "y": 184.4,
+          "w": 503.3,
+          "h": 36.9
+        },
+        "captureViewportWidth": 1146
+      },
+      "comments": [
+        {
+          "id": "c_mwelae0q_5glr4c",
+          "author": "reviewer",
+          "body": "for each artifact you should provide meta explanation too",
+          "createdAt": "2026-11-13T06:22:07.994Z",
+          "ghId": "issue-body"
+        },
+        {
+          "id": "c_gh_rhbxmwfv",
+          "author": "chiamakakenaniah",
+          "body": "**Fixed — every artifact now carries a meta explanation (commit 9366892).**\n\n- The generator ships a one-line English explanation for **every** artifact pattern (`META_PATTERNS` table in `scripts/build-explorer-artifacts.py`): what the file is, what produced it, what to look at. Coverage: **799/799 artifact refs** (verified programmatically).\n- The **viewer header** shows a dedicated `meta` line under the file path whenever an artifact is open (e.g. opening `ch7/batch-text-ch7.txt` shows \"The healed chapter text from the upstream corpus track (~30 fragments) — the byte-identity base…\").\n- **Artifact cards** carry the same meta in their tooltip (hover any card).\n\nDiff: `META_PATTERNS` + `meta` field on every ref in the generator; `.pex-vmeta` line in the viewer (`PipelineExplorer.tsx`).\n\n*Shipped in commit 9366892 (`main`, both remotes); the bake at `/novel-to-screen-review/storybook/` is rebuilt and synced — reload the story to verify. Marking this thread addressed; please confirm in the panel (✓) or reject with a note.*",
+          "createdAt": "2026-11-13T07:11:29Z",
+          "ghId": "6846644615",
+          "source": "github"
+        }
+      ],
+      "gh": {
+        "issue": 10,
+        "url": "https://github.com/vladseema/novel-to-screenstory/issues/10",
+        "repo": "vladseema/novel-to-screenstory",
+        "state": "open",
+        "syncedAt": "2026-11-13T07:11:29Z"
+      }
+    },
+    {
+      "id": "th_mw3eo3l6_3dwngk",
+      "number": 3,
+      "storyId": "reframe-studio-diagnostics--pipeline-diagnostic",
+      "status": "resolved",
+      "createdAt": "2026-11-05T10:31:22.410Z",
+      "updatedAt": "2026-11-13T01:26:41.239Z",
+      "author": "reviewer",
+      "story": {
+        "storyId": "reframe-studio-diagnostics--pipeline-diagnostic",
+        "title": "Reframe Studio/Diagnostics",
+        "name": "Pipeline Diagnostic",
+        "url": "https://preview-chat-f946455f-0316-421f-8767-0630fbb81b90.space-z.ai/novel-to-screen-review/storybook/?path=/story/reframe-studio-diagnostics--pipeline-diagnostic",
+        "importPath": "./src/stories/PipelineDiagnostic.stories.tsx"
+      },
+      "component": {
+        "name": "E",
+        "chain": [
+          "K",
+          "E"
+        ],
+        "props": {
+          "json": "true"
+        }
+      },
+      "target": {
+        "kind": "pin",
+        "selector": {
+          "cssSelector": ".pdv-code",
+          "textQuote": {
+            "exact": "{",
+            "prefix": "template",
+            "suffix": "\"storyboard_list\"",
+            "occurrenceIndex": 0
+          },
+          "fragment": {
+            "x": 292,
+            "y": 116.4,
+            "w": 658.1,
+            "h": 4393.4
+          }
+        },
+        "fingerprint": {
+          "tag": "pre",
+          "attrs": [],
+          "ownText": "{ \"storyboard_list\": [ { \"shot_number\": 1, \"shot_name\": \"换一…"
+        },
+        "context": {
+          "tag": "pre",
+          "text": "{\n    \"storyboard_list\": [\n        {\n            \"shot_number\": 1,\n            \"shot_name\": \"换一次性拖鞋进沈家\",\n            \"c…",
+          "classes": "pdv-code",
+          "outerHTML": "<pre class=\"pdv-code\"><span>{ </span><span> <span class=\"pdv-json-key\">\"storyboard_list\"</span>: [ </span><span> { </span><span> <span class=\"pdv-json-key\">\"shot_number\"</span>: <span class=\"pdv-json…"
+        },
+        "bbox": {
+          "x": 292,
+          "y": 116.4,
+          "w": 658.1,
+          "h": 4393.4
+        },
+        "captureViewportWidth": 1294
+      },
+      "comments": [
+        {
+          "id": "c_mw3eo3l6_3mxr8v",
+          "author": "reviewer",
+          "body": "all these are still the old format / process, i am not sure if this is just because these are produced earlier or more work is planned to address these. check the context docs for requirement; to be clear the goal is not to keep these existing schema / data shape intact, you should not be afraid to expand as much as needed, or add analysis / transformation stages, as the current process and format is very ametuer, and now we need to push for a professional cinematography planning process that should be drastically more robust than the current which require significant process + format upgrades, just want to make sure as i am seeing the old format still",
+          "createdAt": "2026-11-05T10:31:22.410Z",
+          "ghId": "issue-body"
+        },
+        {
+          "id": "c_gh_cfwc4bqc",
+          "author": "chiamakakenaniah",
+          "body": "**Acknowledged — this is the Phase 1.3 critical-path item.**\n\nYou're right: the displayed data is the pre-Phase-1.3 schema (the 5-stage pipeline's original format). The 'old format' is exactly what Phase 1.3 (screenplay-equivalent / true-shot decomposition) is upgrading — the audit round 1 flagged the shot=sequence mismatch as the #1 structural defect, and the E13 design (post-critique, READY-WITH-FIXES) is the replacement.\n\nThe Phase 1.3 build (next session) will:\n- Replace the 5-stage format with the new screenplay-equivalent intermediate + true-shot decomposition\n- Adopt the director + DP intent (.agents/kb/director-dp-intent.md) + coverage/alternatives (.agents/kb/coverage-and-alternatives.md)\n- Re-bake the storybook with the new format so this story shows the upgraded output\n\nThe goal is NOT to keep the existing schema intact — you're right, the current process is amateur and needs the drastic upgrade. Phase 1.3 is that upgrade. Watch this story after the next session's build + re-bake.",
+          "createdAt": "2026-11-05T11:11:34Z",
+          "ghId": "6656513161",
+          "source": "github"
+        },
+        {
+          "id": "c_gh_jnhnkwk9",
+          "author": "chiamakakenaniah",
+          "body": "FIXED (session 5, 2026-11-06): the default dataset IS now the E13 true-shots run — `zhenqianjin-true-shots-standard.json` (22 scenes / 66 true shots, stage-A screenplay + stage-B director plans + validators + true_shots[] deliverable), re-assembled after the session-5 fix pass (0 FAILs, panel-text wording fixed on all 10 flagged shots, AR 264/264, negative_prompt added). The viewer tree opens on it (`zhenqianjin-true-shots-standard.json › S1 剧情扩写 › screenplay-ch1`); switch to the E1 baseline (zhenqianjin-batch) or dadao in the status bar to compare formats. If the old format is still what you see, hard-refresh — the bake was replaced. NOTE: the earlier bake on this URL was lost to a sandbox disk rollback; the platform Next.js host was re-initialized from the runbook, so the preview is live again.",
+          "createdAt": "2026-11-05T18:45:36Z",
+          "ghId": "6666297944",
+          "source": "github"
+        },
+        {
+          "id": "c_gh_30axqf5w",
+          "author": "chiamakakenaniah",
+          "body": "Re-baked 2026-11-06: the story now defaults to the NEW-format batch-2 chain dataset (zhenqianjin-batch2-chain.json — 40 true shots, ch4-5, E13-style true_shots[] with size/ar/movement/reason/alternatives + per-shot t2i/t2v/i2v/edit prompts). The E13 batch-1 dataset remains switchable in the status bar. If any pane still renders old-format data on your side, hard-refresh (static bundle cache). Leaving open for your confirmation per protocol.",
+          "createdAt": "2026-11-05T22:25:34Z",
+          "ghId": "6671140728",
+          "source": "github"
+        },
+        {
+          "id": "c_gh_napwt5eh",
+          "author": "chiamakakenaniah",
+          "body": "Batch-3 chain round evidence (session 7):\n\n- New default dataset `zhenqianjin-batch3-chain` baked into the storybook (80 true shots, ch7-9 陆家寿宴, 3-chapter chain). Re-bake + sync done this round; GH publishing re-armed after a sandbox rollback ate the .env.\n- #2/#3 (scroll/height): the 100vh decorator pin remains deliberately in place (documented decision — static-mode viewer is height-locked by design); no regression introduced this round.\n- #4 (old-format datasets): all four legacy datasets (batch2-chain / true-shots / batch / dadao) still switchable in the status bar; the new default is the same current-format schema (assemble13 output, validators 0 FAIL across screenplay/shotplan/shotgen).\n\nLeaving all three threads open for reviewer confirmation per the standing rule (closing = reviewer confirmed).",
+          "createdAt": "2026-11-06T04:34:28Z",
+          "ghId": "6676983235",
+          "source": "github"
+        },
+        {
+          "id": "c_gh_oh4m1n1s",
+          "author": "chiamakakenaniah",
+          "body": "E3 rotation round evidence (session 8 — first diverse-novel run):\n\n- New default dataset `taijianshen-rotation` baked into the storybook (太古剑神 ch1-3, xianxia cultivation — FIRST non-romance run, cold start, 41 true shots, 0 FAILs on all four validators, audit-5 8.5/10 PRODUCTION-READY, genre-overfit test PASSED). Re-bake + sync done this round; the platform scaffold was restored after a rollback and both hosting files rewritten per runbook.\n- audit-5's three P2 fixes are live in this bake: AR-injection guard no longer false-positives on the bare word 画幅 (real 41/41 AR coverage now), the 天界云海战场 static scene asset is state-invariant (pillar moved to the per-shot entity), and a new PERSISTENT_PROP_DROP lint guards chapter-final prop ledgers.\n- #2/#3 (scroll/height): the 100vh decorator pin remains deliberately in place (documented decision); no regression this round.\n- All five prior datasets remain switchable in the status bar. Leaving open for your confirmation per protocol.",
+          "createdAt": "2026-11-06T08:31:44Z",
+          "ghId": "6680676426",
+          "source": "github"
+        },
+        {
+          "id": "c_gh_3rtx0te3",
+          "author": "chiamakakenaniah",
+          "body": "**Round 9 evidence — new-format data shipped as default** (the concern in #4 was that the review surface showed old-format/process output):\n\n- New default dataset `taijianshen-chain` (E3b warm chain): 太古剑神 ch4-6, xianxia, FIRST accumulated-context chain on a non-zhenqianjin genre — 40 true shots / 11 scenes / 44 calls, 0 FAILs on all four validators, AR 40/40, negative 40/40, non-exempt 【】=0.\n- Every shot is now a complete production quintuple (sceneAnalysis → t2i → t2v → i2v → edit) with per-shot prop ledger + wardrobe continuity — the true-shot format, not the old 6-shot chapter format.\n- Fresh adversarial audit-6: **9/10 PRODUCTION-READY** (kb/audit-round-6.md): 0 P1, 1 P2 fixed same-session (speaker attribution), prompt layer byte-identical to model output (0 assembler surgery).\n- Storybook re-baked + synced; `taijianshen-chain` is DATASETS[0] / initialDatasetId; the older datasets (incl. dadao + E1 batch baseline) remain switchable in the status bar for comparison.\n\nPrevious rounds on this thread: scroll issue (#1/#2) fixed by the 100vh decorator + pane-based rewrite (Phase 0.5); format/process concerns addressed by the true-shots pipeline (E13+) shipped rounds 5-9.",
+          "createdAt": "2026-11-06T11:22:57Z",
+          "ghId": "6683676249",
+          "source": "github"
+        },
+        {
+          "id": "c_gh_arh6gtez",
+          "author": "chiamakakenaniah",
+          "body": "**Round 10 evidence — E4 rotation leg 3 (suspense) shipped as default**:\n\n- New default dataset `beipai-batch` baked into the storybook: 北派盗墓笔记 ch1-3 (book 6985246250434038815, suspense/tomb-raiding memoir — the THIRD genre), cold start, **41 true shots / 22 scenes / 17 locations, 0 FAILs on all validators** (recomputed at assemble13).\n- The viewer now shows the full true-shot pipeline output: per-shot 4-group prompts (t2i/t2v/i2v/edit), prop ledgers with location-qualified seam states (17-key chapter-final world-state), beat_ledger with shot-anchored drop proposals, movement/size histograms.\n- This is the same NEW FORMAT the concern tracked — the reviewer sees final shot definitions + production elements, not process output.\n- Audit-7 (fresh adversarial, suspense lens): 8.5/10 PRODUCTION-READY (kb/audit-round-7.md); the P2 (hero-sign text) + 3 P3s fixed and re-baked this round.\n- Re-bake + sync done; GH publishing armed.",
+          "createdAt": "2026-11-06T14:13:49Z",
+          "ghId": "6686880163",
+          "source": "github"
+        },
+        {
+          "id": "c_gh_kf1938ck",
+          "author": "chiamakakenaniah",
+          "body": "**Round-11 evidence (E4b warm chain)**: `beipai-batch-chain` wired as the DEFAULT dataset (9 datasets total) — 北派盗墓笔记 ch4-6 warm chain, 85 true shots, 0 FAILs on all validators, seeded from the E4 cold leg's 17-key complete-world-state seam (crossed byte-identical 17/17). Audit-8 8.5/10 PRODUCTION-READY (kb/audit-round-8.md); the one P2 (batch-final ledger dropping the two tool packs) fixed same-session, deliverable re-assembled GREEN. RESULTS: experiments/e4b-beipai-warm/RESULTS.md. The viewer scroll issues (#2/#3) remain open for reviewer confirmation as before.",
+          "createdAt": "2026-11-06T20:12:45Z",
+          "ghId": "6694428845",
+          "source": "github"
+        },
+        {
+          "id": "c_gh_3tuztsuh",
+          "author": "chiamakakenaniah",
+          "body": "**Session-41 re-bake evidence (2026-11-12)** — new default dataset `e20-shangcheng-ch7-10`:\n\n- The full e20 production lap (shangcheng ch7-10, 4 chapters WARM chain): **201 true shots**, per-chapter gates 0-FAIL post-bounded-fix, within-lap L3→L3 seam chain 4 links zero-drop (35→38→46→58→69 keys).\n- Lap tail shipped through assemble13: **all suites 0 FAIL** (screenplay 22W / shotplan 51W / shotgen 80W — all known WARN classes) + export_contracts ok:true (201/201 ×4, preserve_locks 533) + sound 201/201.\n- The multi-layer chain (L1 screenplay → L2 shooting-script → L3 shot definitions, per-scene audits + bounded fixes) is the producing path — this is the newest format/process, not the pre-Phase-1.3 schema the issue was opened against.\n- Platform scaffold restored after sandbox rollback (next.config.ts /storybook rewrite + deep-link redirect), bake rebuilt (`build:review` + `sync:review`, 42M, GH publishing armed), `/` and `/novel-to-screen-review/storybook/` verified serving 200.\n- Also this round: e21 rule absorption (84 audit findings → 13 recurring classes → 9+5 prompt rules) + proactive per-scene audit-2 (death-class fix) + queued validator generalizations; A/B verify run in flight. See `.agents/kb/e21-rule-absorption.md`.",
+          "createdAt": "2026-11-12T03:56:49Z",
+          "ghId": "6813984101",
+          "source": "github"
+        }
+      ],
+      "gh": {
+        "issue": 4,
+        "url": "https://github.com/vladseema/novel-to-screenstory/issues/4",
+        "repo": "vladseema/novel-to-screenstory",
+        "state": "closed",
+        "syncedAt": "2026-11-13T01:26:40Z"
+      },
+      "resolvedAt": "2026-11-13T01:26:39.258Z"
+    },
+    {
+      "id": "th_mwelbbnv_wuossh",
+      "number": 3,
+      "storyId": "reframe-studio-diagnostics--pipeline-explorer",
+      "status": "open",
+      "createdAt": "2026-11-13T06:22:51.595Z",
+      "updatedAt": "2026-11-13T07:12:58.388Z",
+      "author": "reviewer",
+      "story": {
+        "storyId": "reframe-studio-diagnostics--pipeline-explorer",
+        "title": "Reframe Studio/Diagnostics",
+        "name": "Pipeline Explorer (e2e chain)",
+        "url": "https://preview-chat-f946455f-0316-421f-8767-0630fbb81b90.space-z.ai/novel-to-screen-review/storybook/?path=/story/reframe-studio-diagnostics--pipeline-explorer",
+        "importPath": "./src/stories/explorer/PipelineExplorer.stories.tsx"
+      },
+      "component": {
+        "name": "O",
+        "chain": [
+          "O"
+        ]
+      },
+      "target": {
+        "kind": "pin",
+        "selector": {
+          "cssSelector": ".pex-detail",
+          "textQuote": {
+            "exact": "1",
+            "prefix": "1件",
+            "suffix": ".",
+            "occurrenceIndex": 32
+          },
+          "fragment": {
+            "x": 252,
+            "y": 184.4,
+            "w": 389.5,
+            "h": 393.5
+          }
+        },
+        "fingerprint": {
+          "tag": "div",
+          "attrs": [],
+          "neighborText": "1小说语料 · 片段图11件2stage-1 · 前提提炼2件3stage-2 · 格式化2件4l1 · 章剧本3件5…",
+          "ownText": "1. 小说语料 · 片段图执行者：mechanical · 第7章 · 状态 green流水线的起点：上游治愈后的小说…"
+        },
+        "context": {
+          "tag": "div",
+          "text": "1. 小说语料 · 片段图\n执行者：mechanical · 第7章 · 状态 GREEN\n流水线的起点：上游治愈后的小说章节文本（每章 ~30 个片段），加上内容法切片的「片段→章节」映射与 sha256 溯源。语料字节身份是所有下游质…",
+          "classes": "pex-detail",
+          "nth": 2,
+          "outerHTML": "<div class=\"pex-detail\"><h2 class=\"pex-h2\">1. 小说语料 · 片段图</h2><div class=\"pex-actor\">执行者：mechanical · 第7章 · 状态 GREEN</div><div class=\"pex-expl\">流水线的起点：上游治愈后的小说章节文本（每章 ~30 个片段），加上内容法切片的「片段→章节」映射与 sha25…"
+        },
+        "bbox": {
+          "x": 252,
+          "y": 184.4,
+          "w": 389.5,
+          "h": 393.5
+        },
+        "captureViewportWidth": 1146
+      },
+      "comments": [
+        {
+          "id": "c_mwelbbnv_kppy0k",
+          "author": "reviewer",
+          "body": "for things easier to explain in english stick to english unless it is a chinese webnovel / culture specific term then you can use chinese. i can do both but your technical chinese is a struggle for me to read",
+          "createdAt": "2026-11-13T06:22:51.595Z",
+          "ghId": "issue-body"
+        },
+        {
+          "id": "c_gh_k24re983",
+          "author": "chiamakakenaniah",
+          "body": "**Fixed — technical UI is now all English (commit 9366892).**\n\nChinese is kept ONLY where it is webnovel/culture content: the lap title (e20 · 真千金有情绪系统 ch7-10 — the novel's name), the novel line, artifact *bodies* (the actual prompts/outputs/screenplay), and finding text quoted from the novel. Everything technical is English now:\n- 16 step names: \"Corpus · Fragment Map\", \"Stage-1 · Premise Extraction\", \"Audit-1 · Screenplay Adversarial Audit\", \"Cross-chapter Seam · State Chain\", \"N+1 Package · Next-chapter Handoff\"…\n- Actors, statuses (GREEN/WARN/FAIL), role chips (Input/Output/Audit/Validation/Fix-note/Metadata/Scratch), buttons (raw/structured, expand all/fold all, outline, copy, fold/expand), skip reasons (\"Not consumed yet (in flight) — …\"), the status bar, chips (\"audit findings 2\", \"validator·screenplay ok(0F/22W)\"), exec box rows.\n- Chapter buttons: 第7章 → **ch7**.\n\nVerified live in the browser: zero Chinese in any step name / actor line / status bar / button (regex sweep over all 16 map nodes + chrome text).\n\n*Shipped in commit 9366892 (`main`, both remotes); the bake at `/novel-to-screen-review/storybook/` is rebuilt and synced — reload the story to verify. Marking this thread addressed; please confirm in the panel (✓) or reject with a note.*",
+          "createdAt": "2026-11-13T07:11:29Z",
+          "ghId": "6846644871",
+          "source": "github"
+        }
+      ],
+      "gh": {
+        "issue": 11,
+        "url": "https://github.com/vladseema/novel-to-screenstory/issues/11",
+        "repo": "vladseema/novel-to-screenstory",
+        "state": "open",
+        "syncedAt": "2026-11-13T07:11:30Z"
+      }
+    },
+    {
+      "id": "th_mwelcf4d_j98z38",
+      "number": 4,
+      "storyId": "reframe-studio-diagnostics--pipeline-explorer",
+      "status": "open",
+      "createdAt": "2026-11-13T06:23:42.733Z",
+      "updatedAt": "2026-11-13T07:12:58.669Z",
+      "author": "reviewer",
+      "story": {
+        "storyId": "reframe-studio-diagnostics--pipeline-explorer",
+        "title": "Reframe Studio/Diagnostics",
+        "name": "Pipeline Explorer (e2e chain)",
+        "url": "https://preview-chat-f946455f-0316-421f-8767-0630fbb81b90.space-z.ai/novel-to-screen-review/storybook/?path=/story/reframe-studio-diagnostics--pipeline-explorer",
+        "importPath": "./src/stories/explorer/PipelineExplorer.stories.tsx"
+      },
+      "component": {
+        "name": "O",
+        "chain": [
+          "O"
+        ]
+      },
+      "target": {
+        "kind": "pin",
+        "selector": {
+          "cssSelector": ".pex-vbody",
+          "textQuote": {
+            "exact": "meta: chapter: 7 dialogue_budget: 60 scenes: - scene_id: c7s1 location: 丙字十七号院修炼",
+            "prefix": "复制",
+            "suffix": "← 上一步",
+            "occurrenceIndex": 0
+          },
+          "fragment": {
+            "x": 642.3,
+            "y": 221.3,
+            "w": 503.3,
+            "h": 356.6
+          }
+        },
+        "fingerprint": {
+          "tag": "div",
+          "attrs": [],
+          "neighborText": "ch7/l1-output-ch7.yaml原文复制",
+          "ownText": "meta: chapter: 7 dialogue_budget: 60 scenes: - scene_id: c7…"
+        },
+        "context": {
+          "tag": "div",
+          "text": "meta:\n  chapter: 7\n  dialogue_budget: 60\nscenes:\n  - scene_id: C7S1\n    location: 丙字十七号院修炼静室\n    time_of_day: 白天\n    se…",
+          "classes": "pex-vbody raw",
+          "nth": 2,
+          "outerHTML": "<div class=\"pex-vbody raw\">meta: chapter: 7 dialogue_budget: 60 scenes: - scene_id: C7S1 location: 丙字十七号院修炼静室 time_of_day: 白天 setting_slug: 丙字十七号院修炼静室-白天 interior: true chapter: 7 source_fragments: […"
+        },
+        "bbox": {
+          "x": 642.3,
+          "y": 221.3,
+          "w": 503.3,
+          "h": 356.6
+        },
+        "captureViewportWidth": 1146
+      },
+      "comments": [
+        {
+          "id": "c_mwelcf4d_i0f6jy",
+          "author": "reviewer",
+          "body": "for yaml and json can we do structured viewer like tree etc. ",
+          "createdAt": "2026-11-13T06:23:42.733Z",
+          "ghId": "issue-body"
+        },
+        {
+          "id": "c_gh_a6tmakne",
+          "author": "chiamakakenaniah",
+          "body": "**Fixed — structured tree viewer for json/yaml/ndjson (commit 9366892).**\n\n- **json/yaml**: parsed (js-yaml for yaml) and rendered as a **collapsible tree** — every object/array node is a foldable branch (`▾/▸` toggle, child count in `{3}` / `[4]` form), nested keys color-coded, long string values truncated with a hover-for-all tooltip. **expand all / fold all** buttons in the viewer header.\n- **ndjson**: parsed per-record and grouped under a `records` node with a record count (`{6} record(s)` on the L3 outputs), each record individually foldable.\n- Falls back to the raw/pretty view automatically when a body doesn't parse; a **raw** button always shows the source text.\n\nVerified live: `l1-output-ch7.yaml` opens as `root {3}` → `meta {2}` / `scenes [4]` / `beat_ledger [0]`, scenes expands to 4 scene objects each with 12 keys; shotgen outputs open as `root` → `scene_analysis` / `t2i_prompt` / `t2v_prompt` / `i2v_prompt` / `edit_prompt`.\n\n*Shipped in commit 9366892 (`main`, both remotes); the bake at `/novel-to-screen-review/storybook/` is rebuilt and synced — reload the story to verify. Marking this thread addressed; please confirm in the panel (✓) or reject with a note.*",
+          "createdAt": "2026-11-13T07:11:30Z",
+          "ghId": "6846645130",
+          "source": "github"
+        }
+      ],
+      "gh": {
+        "issue": 12,
+        "url": "https://github.com/vladseema/novel-to-screenstory/issues/12",
+        "repo": "vladseema/novel-to-screenstory",
+        "state": "open",
+        "syncedAt": "2026-11-13T07:11:30Z"
+      }
+    },
+    {
+      "id": "th_mweld2oq_ac9mgd",
+      "number": 5,
+      "storyId": "reframe-studio-diagnostics--pipeline-explorer",
+      "status": "open",
+      "createdAt": "2026-11-13T06:24:13.274Z",
+      "updatedAt": "2026-11-13T07:12:59.004Z",
+      "author": "reviewer",
+      "story": {
+        "storyId": "reframe-studio-diagnostics--pipeline-explorer",
+        "title": "Reframe Studio/Diagnostics",
+        "name": "Pipeline Explorer (e2e chain)",
+        "url": "https://preview-chat-f946455f-0316-421f-8767-0630fbb81b90.space-z.ai/novel-to-screen-review/storybook/?path=/story/reframe-studio-diagnostics--pipeline-explorer",
+        "importPath": "./src/stories/explorer/PipelineExplorer.stories.tsx"
+      },
+      "component": {
+        "name": "O",
+        "chain": [
+          "O"
+        ]
+      },
+      "target": {
+        "kind": "pin",
+        "selector": {
+          "cssSelector": ".pex-vbody",
+          "textQuote": {
+            "exact": "【任务说明】 你是编剧兼导演（剧本层）。把下面给定的本章节选片段改编为「章节剧本」——场景结构、节拍、台词、服装、视觉设计意图。这一层只回答：发生什么、谁在场、",
+            "prefix": "复制",
+            "suffix": "← 上一步",
+            "occurrenceIndex": 0
+          },
+          "fragment": {
+            "x": 642.3,
+            "y": 221.3,
+            "w": 503.3,
+            "h": 356.6
+          }
+        },
+        "fingerprint": {
+          "tag": "div",
+          "attrs": [],
+          "neighborText": "ch7/l1-prompt-ch7.txt原文复制",
+          "ownText": "【任务说明】 你是编剧兼导演（剧本层）。把下面给定的本章节选片段改编为「章节剧本」——场景结构、节拍、台词、服装、视觉…"
+        },
+        "context": {
+          "tag": "div",
+          "text": "【任务说明】\n你是编剧兼导演（剧本层）。把下面给定的本章节选片段改编为「章节剧本」——场景结构、节拍、台词、服装、视觉设计意图。这一层只回答：发生什么、谁在场、说什么、这场戏为什么存在、视觉上如何设计。禁止任何镜头语言（景别/运镜/机位/…",
+          "classes": "pex-vbody raw",
+          "nth": 2,
+          "outerHTML": "<div class=\"pex-vbody raw\">【任务说明】 你是编剧兼导演（剧本层）。把下面给定的本章节选片段改编为「章节剧本」——场景结构、节拍、台词、服装、视觉设计意图。这一层只回答：发生什么、谁在场、说什么、这场戏为什么存在、视觉上如何设计。禁止任何镜头语言（景别/运镜/机位/构图等摄影术语不得出现在你的输出中）、禁止道具台账、禁止镜头切分——那是下游摄影指导与镜头层的工作。 【风…"
+        },
+        "bbox": {
+          "x": 642.3,
+          "y": 221.3,
+          "w": 503.3,
+          "h": 356.6
+        },
+        "captureViewportWidth": 1146
+      },
+      "comments": [
+        {
+          "id": "c_mweld2oq_j1qxa6",
+          "author": "reviewer",
+          "body": "for plain text with predictable format can we use better structured reader that has doc tree for folding / unfolding / navigation outlines",
+          "createdAt": "2026-11-13T06:24:13.274Z",
+          "ghId": "issue-body"
+        },
+        {
+          "id": "c_gh_zryk7gp3",
+          "author": "chiamakakenaniah",
+          "body": "**Fixed — outline reader for predictable-format plain text (commit 9366892).**\n\nTexts with a predictable section structure (the 【…】-headed prompts/reports, `#`-headed markdown) now open in an **outline reader**:\n- A left **outline nav** lists every section head (【任务说明】, 【片段1】…; count in the header, e.g. 58 sections on the corpus text, 17 on a shotgen prompt)\n- **Click a section → jumps to it** (verified: scroll position moves)\n- Section heads are highlighted inline as clickable\n- The **outline** button toggles the nav; **raw** still shows the flat text\n\nAuto-detected: bodies with ≥3 section markers get the outline; others (e.g. free prose) keep the plain view. JSON/YAML/NDJSON go to the tree viewer instead (see #12).\n\n*Shipped in commit 9366892 (`main`, both remotes); the bake at `/novel-to-screen-review/storybook/` is rebuilt and synced — reload the story to verify. Marking this thread addressed; please confirm in the panel (✓) or reject with a note.*",
+          "createdAt": "2026-11-13T07:11:31Z",
+          "ghId": "6846645439",
+          "source": "github"
+        }
+      ],
+      "gh": {
+        "issue": 13,
+        "url": "https://github.com/vladseema/novel-to-screenstory/issues/13",
+        "repo": "vladseema/novel-to-screenstory",
+        "state": "open",
+        "syncedAt": "2026-11-13T07:11:31Z"
+      }
+    },
+    {
+      "id": "th_mweldf24_l44g61",
+      "number": 6,
+      "storyId": "reframe-studio-diagnostics--pipeline-explorer",
+      "status": "open",
+      "createdAt": "2026-11-13T06:24:29.308Z",
+      "updatedAt": "2026-11-13T07:12:59.293Z",
+      "author": "reviewer",
+      "story": {
+        "storyId": "reframe-studio-diagnostics--pipeline-explorer",
+        "title": "Reframe Studio/Diagnostics",
+        "name": "Pipeline Explorer (e2e chain)",
+        "url": "https://preview-chat-f946455f-0316-421f-8767-0630fbb81b90.space-z.ai/novel-to-screen-review/storybook/?path=/story/reframe-studio-diagnostics--pipeline-explorer",
+        "importPath": "./src/stories/explorer/PipelineExplorer.stories.tsx"
+      },
+      "component": {
+        "name": "O",
+        "chain": [
+          "O"
+        ]
+      },
+      "target": {
+        "kind": "pin",
+        "selector": {
+          "cssSelector": ".active > span:nth-of-type(3)",
+          "textQuote": {
+            "exact": "审计-1 · 剧本对抗审计",
+            "prefix": "5",
+            "suffix": "3件",
+            "occurrenceIndex": 0
+          },
+          "fragment": {
+            "x": 51,
+            "y": 280.8,
+            "w": 158,
+            "h": 18
+          }
+        },
+        "fingerprint": {
+          "tag": "span",
+          "attrs": [],
+          "neighborText": "5",
+          "ownText": "审计-1 · 剧本对抗审计"
+        },
+        "context": {
+          "tag": "span",
+          "text": "审计-1 · 剧本对抗审计",
+          "classes": "nm",
+          "nth": 3,
+          "outerHTML": "<span class=\"nm\">审计-1 · 剧本对抗审计</span>"
+        },
+        "bbox": {
+          "x": 51,
+          "y": 280.8,
+          "w": 158,
+          "h": 18
+        },
+        "captureViewportWidth": 1146
+      },
+      "comments": [
+        {
+          "id": "c_mweldf24_ijvyvd",
+          "author": "reviewer",
+          "body": "don't mix chinese and english for stage names etc. ",
+          "createdAt": "2026-11-13T06:24:29.308Z",
+          "ghId": "issue-body"
+        },
+        {
+          "id": "c_gh_7al76kfq",
+          "author": "chiamakakenaniah",
+          "body": "**Fixed — no more mixed-language stage names (commit 9366892).**\n\nAll 16 step names are now single-language English (the mini-map sweep found zero CJK in any step name): \"Corpus · Fragment Map\", \"Stage-1 · Premise Extraction\", \"Stage-2 · Storyboard Format\", \"L1 · Chapter Screenplay\", \"Audit-1 · Screenplay Adversarial Audit\", \"L2 · Shooting Script\", \"Audit-2 · Production Audit\", \"L3 · Shot Definitions\", \"fix-e11 · Prop Ledger Completion\", \"Cross-chapter Seam · State Chain\", \"Stage-B · DP Shot Plan\", \"Shotgen · Generation Prompts\", \"Assemble & Validation\", \"N+1 Package · Next-chapter Handoff\", \"NR · Cross-repo Seam Consumption\", \"Plan · Downstream Schedule\". Same for actors, roles, buttons, statuses, skip reasons (see #11). Chinese remains only for webnovel content.\n\n*Shipped in commit 9366892 (`main`, both remotes); the bake at `/novel-to-screen-review/storybook/` is rebuilt and synced — reload the story to verify. Marking this thread addressed; please confirm in the panel (✓) or reject with a note.*",
+          "createdAt": "2026-11-13T07:11:32Z",
+          "ghId": "6846645688",
+          "source": "github"
+        }
+      ],
+      "gh": {
+        "issue": 14,
+        "url": "https://github.com/vladseema/novel-to-screenstory/issues/14",
+        "repo": "vladseema/novel-to-screenstory",
+        "state": "open",
+        "syncedAt": "2026-11-13T07:11:32Z"
+      }
+    },
+    {
+      "id": "th_mwele5io_wyyhfn",
+      "number": 7,
+      "storyId": "reframe-studio-diagnostics--pipeline-explorer",
+      "status": "open",
+      "createdAt": "2026-11-13T06:25:03.600Z",
+      "updatedAt": "2026-11-13T07:12:59.585Z",
+      "author": "reviewer",
+      "story": {
+        "storyId": "reframe-studio-diagnostics--pipeline-explorer",
+        "title": "Reframe Studio/Diagnostics",
+        "name": "Pipeline Explorer (e2e chain)",
+        "url": "https://preview-chat-f946455f-0316-421f-8767-0630fbb81b90.space-z.ai/novel-to-screen-review/storybook/?path=/story/reframe-studio-diagnostics--pipeline-explorer",
+        "importPath": "./src/stories/explorer/PipelineExplorer.stories.tsx"
+      },
+      "component": {
+        "name": "O",
+        "chain": [
+          "O"
+        ]
+      },
+      "target": {
+        "kind": "pin",
+        "selector": {
+          "cssSelector": ".pex-detail",
+          "textQuote": {
+            "exact": "4",
+            "prefix": "1件",
+            "suffix": ".",
+            "occurrenceIndex": 8
+          },
+          "fragment": {
+            "x": 252,
+            "y": 184.4,
+            "w": 389.5,
+            "h": 393.5
+          }
+        },
+        "fingerprint": {
+          "tag": "div",
+          "attrs": [],
+          "neighborText": "1小说语料 · 片段图11件2stage-1 · 前提提炼2件3stage-2 · 格式化2件4l1 · 章剧本3件5…",
+          "ownText": "4. l1 · 章剧本执行者：llm 子代理 · 第7章 · 状态 green编剧层（e13 采编链第一层）：场景切分…"
+        },
+        "context": {
+          "tag": "div",
+          "text": "4. L1 · 章剧本\n执行者：LLM 子代理 · 第7章 · 状态 GREEN\n编剧层（E13 采编链第一层）：场景切分 + 节拍（beats）+ 台词逐字搬运 + vo 归属 + 面板文字（visual_text）+ beat_led…",
+          "classes": "pex-detail",
+          "nth": 2,
+          "outerHTML": "<div class=\"pex-detail\"><h2 class=\"pex-h2\">4. L1 · 章剧本</h2><div class=\"pex-actor\">执行者：LLM 子代理 · 第7章 · 状态 GREEN</div><div class=\"pex-expl\">编剧层（E13 采编链第一层）：场景切分 + 节拍（beats）+ 台词逐字搬运 + vo 归属 + 面板文字（visua…"
+        },
+        "bbox": {
+          "x": 252,
+          "y": 184.4,
+          "w": 389.5,
+          "h": 393.5
+        },
+        "captureViewportWidth": 1146
+      },
+      "comments": [
+        {
+          "id": "c_mwele5io_4ro1gp",
+          "author": "reviewer",
+          "body": "is that one agent step output? or several agent? make it clear ",
+          "createdAt": "2026-11-13T06:25:03.600Z",
+          "ghId": "issue-body"
+        },
+        {
+          "id": "c_gh_wslxvw0x",
+          "author": "chiamakakenaniah",
+          "body": "**Fixed — one agent step vs several is now explicit per step (commit 9366892).**\n\nEvery step now has an **EXECUTION box** with an \"agent rounds\" row that states the count and the shape for the selected chapter:\n- L1/L2/Stage-1/Stage-2/Audit-1: \"**1** for ch7\"\n- Audit-2: \"**1** for ch7\" / \"**2** for ch9 (sequential split-half A→B)\"\n- L3: \"**1** for ch7\" / \"**2** for ch10\"\n- Stage-B: \"**15** (one per slice, 3 parallel bundles)\"\n- Shotgen: \"**34** for ch7\" (48/58/61 on the other chapters)\n- Script steps (corpus/fix-e11/seam/assemble/N+1): \"**0** (none — deterministic)\"\n- NR/Plan: \"sp2p's own sessions (see that repo)\"\n\nCounts are data in the manifest (`exec.rounds`, per chapter where it varies), not prose. Verified live across chapters — e.g. switching to ch9 changes Audit-2 to 2 rounds.\n\n*Shipped in commit 9366892 (`main`, both remotes); the bake at `/novel-to-screen-review/storybook/` is rebuilt and synced — reload the story to verify. Marking this thread addressed; please confirm in the panel (✓) or reject with a note.*",
+          "createdAt": "2026-11-13T07:11:33Z",
+          "ghId": "6846645965",
+          "source": "github"
+        }
+      ],
+      "gh": {
+        "issue": 15,
+        "url": "https://github.com/vladseema/novel-to-screenstory/issues/15",
+        "repo": "vladseema/novel-to-screenstory",
+        "state": "open",
+        "syncedAt": "2026-11-13T07:11:33Z"
+      }
+    },
+    {
+      "id": "th_mwelehe5_eqbrmt",
+      "number": 8,
+      "storyId": "reframe-studio-diagnostics--pipeline-explorer",
+      "status": "open",
+      "createdAt": "2026-11-13T06:25:18.989Z",
+      "updatedAt": "2026-11-13T07:12:59.882Z",
+      "author": "reviewer",
+      "story": {
+        "storyId": "reframe-studio-diagnostics--pipeline-explorer",
+        "title": "Reframe Studio/Diagnostics",
+        "name": "Pipeline Explorer (e2e chain)",
+        "url": "https://preview-chat-f946455f-0316-421f-8767-0630fbb81b90.space-z.ai/novel-to-screen-review/storybook/?path=/story/reframe-studio-diagnostics--pipeline-explorer",
+        "importPath": "./src/stories/explorer/PipelineExplorer.stories.tsx"
+      },
+      "component": {
+        "name": "O",
+        "chain": [
+          "O"
+        ]
+      },
+      "target": {
+        "kind": "pin",
+        "selector": {
+          "cssSelector": ".pex-actor",
+          "textQuote": {
+            "exact": "执行者：",
+            "prefix": "l1 · 章剧本",
+            "suffix": "llm 子代理",
+            "occurrenceIndex": 0
+          },
+          "fragment": {
+            "x": 268,
+            "y": 204.1,
+            "w": 349.5,
+            "h": 16.5
+          }
+        },
+        "fingerprint": {
+          "tag": "div",
+          "attrs": [],
+          "neighborText": "4. l1 · 章剧本",
+          "ownText": "执行者：llm 子代理 · 第7章 · 状态 green"
+        },
+        "context": {
+          "tag": "div",
+          "text": "执行者：LLM 子代理 · 第7章 · 状态 GREEN",
+          "classes": "pex-actor",
+          "nth": 1,
+          "outerHTML": "<div class=\"pex-actor\">执行者：LLM 子代理 · 第7章 · 状态 GREEN</div>"
+        },
+        "bbox": {
+          "x": 268,
+          "y": 204.1,
+          "w": 349.5,
+          "h": 16.5
+        },
+        "captureViewportWidth": 1146
+      },
+      "comments": [
+        {
+          "id": "c_mwelehe5_jwaobz",
+          "author": "reviewer",
+          "body": "llm call and agent round is different don't mix these",
+          "createdAt": "2026-11-13T06:25:18.989Z",
+          "ghId": "issue-body"
+        },
+        {
+          "id": "c_gh_yfjb441k",
+          "author": "chiamakakenaniah",
+          "body": "**Fixed — LLM calls and agent rounds are now separate concepts, shown separately (commit 9366892).**\n\nThe EXECUTION box has **two distinct rows** (never mixed):\n- **agent rounds** = seeded sessions (e.g. \"1 for ch7\", \"15\" for Stage-B slices, \"34\" for ch7 shotgen)\n- **LLM calls** = what one round costs in completions, e.g. \"1 main completion per round (+ in-round grep/read tool round-trips, untracked)\" (L1), \"1 main completion per shot (stateless)\" (shotgen), \"1 main completion per half\" (ch9/ch10 L3), \"0\" implicit for script steps\n\nA legend in every box header pins the definitions: \"LLM call = one prompt→completion dispatch. Agent round = one seeded session (may contain tool round-trips and a retry loop). They are counted separately in every Execution box.\" Retries get their own row with the count + source (see #19).\n\n*Shipped in commit 9366892 (`main`, both remotes); the bake at `/novel-to-screen-review/storybook/` is rebuilt and synced — reload the story to verify. Marking this thread addressed; please confirm in the panel (✓) or reject with a note.*",
+          "createdAt": "2026-11-13T07:11:34Z",
+          "ghId": "6846646216",
+          "source": "github"
+        }
+      ],
+      "gh": {
+        "issue": 16,
+        "url": "https://github.com/vladseema/novel-to-screenstory/issues/16",
+        "repo": "vladseema/novel-to-screenstory",
+        "state": "open",
+        "syncedAt": "2026-11-13T07:11:34Z"
+      }
+    },
+    {
+      "id": "th_mweley7l_b1hua6",
+      "number": 9,
+      "storyId": "reframe-studio-diagnostics--pipeline-explorer",
+      "status": "open",
+      "createdAt": "2026-11-13T06:25:40.785Z",
+      "updatedAt": "2026-11-13T07:13:00.181Z",
+      "author": "reviewer",
+      "story": {
+        "storyId": "reframe-studio-diagnostics--pipeline-explorer",
+        "title": "Reframe Studio/Diagnostics",
+        "name": "Pipeline Explorer (e2e chain)",
+        "url": "https://preview-chat-f946455f-0316-421f-8767-0630fbb81b90.space-z.ai/novel-to-screen-review/storybook/?path=/story/reframe-studio-diagnostics--pipeline-explorer",
+        "importPath": "./src/stories/explorer/PipelineExplorer.stories.tsx"
+      },
+      "component": {
+        "name": "O",
+        "chain": [
+          "O"
+        ]
+      },
+      "target": {
+        "kind": "pin",
+        "selector": {
+          "cssSelector": ".pex-detail > .active",
+          "textQuote": {
+            "exact": "元数据",
+            "prefix": "19.8 kb",
+            "suffix": "history-acc-ch7.json",
+            "occurrenceIndex": 0
+          },
+          "fragment": {
+            "x": 268,
+            "y": 527.2,
+            "w": 349.5,
+            "h": 31.6
+          }
+        },
+        "fingerprint": {
+          "tag": "div",
+          "attrs": [
+            {
+              "name": "title",
+              "value": "3/3 · history-acc-ch7.json · 15.9 KB（Tab 可达，Enter 打开）"
+            }
+          ],
+          "neighborText": "输出l1-output-ch7.yaml19.8 kb",
+          "ownText": "元数据history-acc-ch7.json15.9 kb"
+        },
+        "context": {
+          "tag": "div",
+          "role": "button",
+          "text": "元数据\nhistory-acc-ch7.json\n15.9 KB",
+          "classes": "pex-acard active",
+          "nth": 7,
+          "outerHTML": "<div role=\"button\" tabindex=\"0\" class=\"pex-acard active\" title=\"3/3 · history-acc-ch7.json · 15.9 KB（Tab 可达，Enter 打开）\"><span class=\"role\" style=\"background: rgb(100, 116, 139);\">元数据</span><span class…"
+        },
+        "bbox": {
+          "x": 268,
+          "y": 527.2,
+          "w": 349.5,
+          "h": 31.6
+        },
+        "captureViewportWidth": 1146
+      },
+      "comments": [
+        {
+          "id": "c_mweley7l_801kdy",
+          "author": "reviewer",
+          "body": "is this produced by agent or programmatic tools? for the output make it clear which case",
+          "createdAt": "2026-11-13T06:25:40.785Z",
+          "ghId": "issue-body"
+        },
+        {
+          "id": "c_gh_9mkirj46",
+          "author": "chiamakakenaniah",
+          "body": "**Fixed — producer is stated per artifact: agent / programmatic / external (commit 9366892).**\n\nEvery one of the 799 artifact refs carries a `producer` field (**llm | script | external**, 799/799 verified), and the UI shows it two places:\n- A **producer badge on every artifact card** (next to the role chip): purple `LLM`, sky `script`, orange `external`\n- The **viewer header** shows the same badge next to the open file path\n\nMapping is honest, per role: LLM outputs/audits → `LLM`; inputs/validation/fix-notes/meta/scratch → `script` (prompts are script-assembled; validators and fix-notes are mechanical); the NR/plan/findings mirrors → `external` (\"external repo (screenplay-to-prompt)\"). The EXECUTION box adds the step-level produced-by (\"LLM agent\", \"Script (deterministic)\", \"External repo (screenplay-to-prompt)\").\n\n*Shipped in commit 9366892 (`main`, both remotes); the bake at `/novel-to-screen-review/storybook/` is rebuilt and synced — reload the story to verify. Marking this thread addressed; please confirm in the panel (✓) or reject with a note.*",
+          "createdAt": "2026-11-13T07:11:35Z",
+          "ghId": "6846646467",
+          "source": "github"
+        }
+      ],
+      "gh": {
+        "issue": 17,
+        "url": "https://github.com/vladseema/novel-to-screenstory/issues/17",
+        "repo": "vladseema/novel-to-screenstory",
+        "state": "open",
+        "syncedAt": "2026-11-13T07:11:35Z"
+      }
+    },
+    {
+      "id": "th_mwelh8m8_0e73yk",
+      "number": 10,
+      "storyId": "reframe-studio-diagnostics--pipeline-explorer",
+      "status": "open",
+      "createdAt": "2026-11-13T06:27:27.584Z",
+      "updatedAt": "2026-11-13T07:13:00.521Z",
+      "author": "reviewer",
+      "story": {
+        "storyId": "reframe-studio-diagnostics--pipeline-explorer",
+        "title": "Reframe Studio/Diagnostics",
+        "name": "Pipeline Explorer (e2e chain)",
+        "url": "https://preview-chat-f946455f-0316-421f-8767-0630fbb81b90.space-z.ai/novel-to-screen-review/storybook/?path=/story/reframe-studio-diagnostics--pipeline-explorer",
+        "importPath": "./src/stories/explorer/PipelineExplorer.stories.tsx"
+      },
+      "component": {
+        "name": "O",
+        "chain": [
+          "O"
+        ]
+      },
+      "target": {
+        "kind": "pin",
+        "selector": {
+          "cssSelector": ".pex-detail",
+          "textQuote": {
+            "exact": "12",
+            "prefix": "生成计划 · 下游排程",
+            "suffix": ".",
+            "occurrenceIndex": 3
+          },
+          "fragment": {
+            "x": 252,
+            "y": 184.4,
+            "w": 389.5,
+            "h": 393.5
+          }
+        },
+        "fingerprint": {
+          "tag": "div",
+          "attrs": [],
+          "neighborText": "1小说语料 · 片段图11件2stage-1 · 前提提炼2件3stage-2 · 格式化2件4l1 · 章剧本2件5…",
+          "ownText": "12. 镜头生成提示词执行者：llm 子代理（7 镜/束） · 第10章 · 状态 green每镜头 4-group …"
+        },
+        "context": {
+          "tag": "div",
+          "text": "12. 镜头生成提示词\n执行者：LLM 子代理（7 镜/束） · 第10章 · 状态 GREEN\n每镜头 4-group 生成提示词（scene_analysis + t2i + t2v + i2v + edit），无状态可并行。输入是每…",
+          "classes": "pex-detail",
+          "nth": 2,
+          "outerHTML": "<div class=\"pex-detail\"><h2 class=\"pex-h2\">12. 镜头生成提示词</h2><div class=\"pex-actor\">执行者：LLM 子代理（7 镜/束） · 第10章 · 状态 GREEN</div><div class=\"pex-expl\">每镜头 4-group 生成提示词（scene_analysis + t2i + t2v + i2v + …"
+        },
+        "bbox": {
+          "x": 252,
+          "y": 184.4,
+          "w": 389.5,
+          "h": 393.5
+        },
+        "captureViewportWidth": 1146
+      },
+      "comments": [
+        {
+          "id": "c_mwelh8m8_bt3yvy",
+          "author": "reviewer",
+          "body": "shotgen is all crammed into step 12 here? so first of all screenplay-to-prompt is now separate correct? and these are from the other workstream (the separate one)? and why you have output but no input etc. here? hence why i say you 'cram' all in here. ",
+          "createdAt": "2026-11-13T06:27:27.584Z",
+          "ghId": "issue-body"
+        },
+        {
+          "id": "c_gh_kk3q31zb",
+          "author": "chiamakakenaniah",
+          "body": "**Fixed — shotgen is de-crammed: workstream truth, real inputs, prompt⇄output pairing (commit 9366892).**\n\n1. **Workstream separation is explicit.** The step header shows \"workstream: this repo · lap tail\" (vs NR/Plan: \"screenplay-to-prompt (external repo)\"). The EXECUTION box narrative states it directly: shotgen runs in THIS repo's lap tail — it is NOT the screenplay-to-prompt repo's workstream.\n2. **Real upstream inputs are listed.** The step now carries input cards with `← from_step` arrows: `l3-output-ch7.ndjson ← L3`, `shotplan-output.txt ← Stage-B`, `slug-table.json ← slug merge (chapter tail)` (each with a meta line explaining it). The upstream box names them too. Nothing is silently implied.\n3. **Prompt⇄output pairing.** Every shot output card is labeled with its real shot code (`C7S1-01 · shot 1`, …) and opens its JSON in the tree viewer with a **⇄ pair** button that flips to its dispatch prompt (and back — verified both directions). Prompt cards flip to their outputs the same way.\n4. Output-only feeling fixed: inputs and outputs are distinct cards (Input/Output role chips + producer badges — prompts are `script`, outputs are `LLM`).\n\nSee #15/#16 for the rounds/calls breakdown (34 stateless calls for ch7, 6 bundles).\n\n*Shipped in commit 9366892 (`main`, both remotes); the bake at `/novel-to-screen-review/storybook/` is rebuilt and synced — reload the story to verify. Marking this thread addressed; please confirm in the panel (✓) or reject with a note.*",
+          "createdAt": "2026-11-13T07:11:36Z",
+          "ghId": "6846646746",
+          "source": "github"
+        }
+      ],
+      "gh": {
+        "issue": 18,
+        "url": "https://github.com/vladseema/novel-to-screenstory/issues/18",
+        "repo": "vladseema/novel-to-screenstory",
+        "state": "open",
+        "syncedAt": "2026-11-13T07:11:36Z"
+      }
+    },
+    {
+      "id": "th_mwelioj1_i9xmb3",
+      "number": 11,
+      "storyId": "reframe-studio-diagnostics--pipeline-explorer",
+      "status": "open",
+      "createdAt": "2026-11-13T06:28:34.861Z",
+      "updatedAt": "2026-11-13T07:13:00.828Z",
+      "author": "reviewer",
+      "story": {
+        "storyId": "reframe-studio-diagnostics--pipeline-explorer",
+        "title": "Reframe Studio/Diagnostics",
+        "name": "Pipeline Explorer (e2e chain)",
+        "url": "https://preview-chat-f946455f-0316-421f-8767-0630fbb81b90.space-z.ai/novel-to-screen-review/storybook/?path=/story/reframe-studio-diagnostics--pipeline-explorer",
+        "importPath": "./src/stories/explorer/PipelineExplorer.stories.tsx"
+      },
+      "component": {
+        "name": "O",
+        "chain": [
+          "O"
+        ]
+      },
+      "target": {
+        "kind": "pin",
+        "selector": {
+          "cssSelector": ".pex-detail",
+          "textQuote": {
+            "exact": "11",
+            "prefix": "生成计划 · 下游排程",
+            "suffix": ".",
+            "occurrenceIndex": 5
+          },
+          "fragment": {
+            "x": 252,
+            "y": 184.4,
+            "w": 389.5,
+            "h": 393.5
+          }
+        },
+        "fingerprint": {
+          "tag": "div",
+          "attrs": [],
+          "neighborText": "1小说语料 · 片段图11件2stage-1 · 前提提炼2件3stage-2 · 格式化2件4l1 · 章剧本2件5…",
+          "ownText": "11. stage-b · dp 镜头计划执行者：llm 子代理（分片） · 第10章 · 状态 greendp 层：…"
+        },
+        "context": {
+          "tag": "div",
+          "text": "11. Stage-B · DP 镜头计划\n执行者：LLM 子代理（分片） · 第10章 · 状态 GREEN\nDP 层：每镜头的时长/景别/角度/运动/声音设计，机械分片（每片 ~14 镜）派发再合并。时长与台词量的可行性约束在此检查（…",
+          "classes": "pex-detail",
+          "nth": 2,
+          "outerHTML": "<div class=\"pex-detail\"><h2 class=\"pex-h2\">11. Stage-B · DP 镜头计划</h2><div class=\"pex-actor\">执行者：LLM 子代理（分片） · 第10章 · 状态 GREEN</div><div class=\"pex-expl\">DP 层：每镜头的时长/景别/角度/运动/声音设计，机械分片（每片 ~14 镜）派发再合并。…"
+        },
+        "bbox": {
+          "x": 252,
+          "y": 184.4,
+          "w": 389.5,
+          "h": 393.5
+        },
+        "captureViewportWidth": 1146
+      },
+      "comments": [
+        {
+          "id": "c_mwelioj1_7sw2q7",
+          "author": "reviewer",
+          "body": "are these by one agent or in batch processing? here comes a really important part, the execution flow should be surfaced too. one agent round? sequential iteration of ALL? parallel iteration of all? ",
+          "createdAt": "2026-11-13T06:28:34.861Z",
+          "ghId": "issue-body"
+        },
+        {
+          "id": "c_gh_670c5fhl",
+          "author": "chiamakakenaniah",
+          "body": "**Fixed — execution flow is surfaced on every step (commit 9366892).**\n\nThe EXECUTION box (present on all 16 steps × 4 chapters = 64 entries) has dedicated rows:\n- **flow** — the sequential/parallel truth: L1/L2/L3 \"chapters sequential (history-acc dependency…)\"; audit-2/L3 on ch9/ch10 \"halves WITHIN a chapter sequential (A audited GREEN, then B)\"; Stage-B \"3 PARALLEL dispatch bundles over the 15 slices\"; shotgen \"6 dispatch bundles over 201 stateless calls + 2 gap re-dispatches + 1 redo pair\"; corpus/seam/assemble \"sequential scripts, zero LLM\"; NR/plan \"external repo's own scheduling\"\n- **agent rounds** / **LLM calls** — the one-vs-several and per-call shape (#15/#16)\n- **retries** — death counts parsed from `run/deaths.jsonl` per (step, chapter): e.g. audit-2 ch9 = 4, L3 ch10 = 3, L1 ch8 = 1; shotgen = 3 (sourced from RESULTS-E20.md dispatch economics — 2 infra context-timeouts + 1 empty redo — with the source named, because deaths.jsonl only captured the rollback + redo-GREEN records)\n- **narrative** — 2-3 sentences on how the step actually ran (fresh-context protocol, split-half, safe-write, bundles)\n\nSo for any step you can now read: who produced it (agent/script/external), how many rounds, how many LLM calls per round, sequential or parallel, and how many retries it took — verified live on all chapter/step combos.\n\n*Shipped in commit 9366892 (`main`, both remotes); the bake at `/novel-to-screen-review/storybook/` is rebuilt and synced — reload the story to verify. Marking this thread addressed; please confirm in the panel (✓) or reject with a note.*",
+          "createdAt": "2026-11-13T07:11:37Z",
+          "ghId": "6846647024",
+          "source": "github"
+        }
+      ],
+      "gh": {
+        "issue": 19,
+        "url": "https://github.com/vladseema/novel-to-screenstory/issues/19",
+        "repo": "vladseema/novel-to-screenstory",
+        "state": "open",
+        "syncedAt": "2026-11-13T07:11:37Z"
+      }
+    },
+    {
+      "id": "th_mwen9ar8_jqr1c3",
+      "number": 12,
+      "storyId": "reframe-studio-diagnostics--pipeline-explorer",
+      "status": "open",
+      "createdAt": "2026-11-13T07:17:16.340Z",
+      "updatedAt": "2026-11-16T04:01:24.284Z",
+      "author": "reviewer",
+      "story": {
+        "storyId": "reframe-studio-diagnostics--pipeline-explorer",
+        "title": "Reframe Studio/Diagnostics",
+        "name": "Pipeline Explorer (e2e chain)",
+        "url": "https://preview-chat-f946455f-0316-421f-8767-0630fbb81b90.space-z.ai/novel-to-screen-review/storybook/?path=/story/reframe-studio-diagnostics--pipeline-explorer",
+        "importPath": "./src/stories/explorer/PipelineExplorer.stories.tsx"
+      },
+      "component": {
+        "name": "Ae",
+        "chain": [
+          "Ae"
+        ]
+      },
+      "target": {
+        "kind": "pin",
+        "selector": {
+          "cssSelector": ".pex-list",
+          "textQuote": {
+            "exact": "corpus · fragment map",
+            "prefix": "plan",
+            "suffix": "· per chapter",
+            "occurrenceIndex": 0
+          },
+          "fragment": {
+            "x": 0,
+            "y": 168,
+            "w": 252,
+            "h": 572.5
+          }
+        },
+        "fingerprint": {
+          "tag": "div",
+          "attrs": [],
+          "neighborText": "1. corpus · fragment mapactor: script (deterministic) · ch7…",
+          "ownText": "corpus · fragment map · per chapterch711 artifactsgreench81…"
+        },
+        "context": {
+          "tag": "div",
+          "text": "CORPUS · FRAGMENT MAP · PER CHAPTER\nch7\n11 artifacts\nGREEN\nch8\n11 artifacts\nGREEN\nch9\n11 artifacts\nGREEN\nch10\n11 artifa…",
+          "classes": "pex-list",
+          "nth": 1,
+          "outerHTML": "<div class=\"pex-list\"><div class=\"pex-lsec\">Corpus · Fragment Map · per chapter</div><div class=\"pex-slice cur\" title=\"ch7 — GREEN · 0 round(s) · sequential scripts, zero LLM\"><span class=\"pex-dot\" s…"
+        },
+        "bbox": {
+          "x": 0,
+          "y": 168,
+          "w": 252,
+          "h": 572.5
+        },
+        "captureViewportWidth": 1432
+      },
+      "comments": [
+        {
+          "id": "c_mwen9ar7_eeha6d",
+          "author": "reviewer",
+          "body": "frankly this side panel is not very useful - if you don't have a meaningful use of a side panel just remove it ",
+          "createdAt": "2026-11-13T07:17:16.340Z",
+          "ghId": "issue-body"
+        },
+        {
+          "id": "c_2xps6at284",
+          "author": "reviewer",
+          "body": "one potential good use of this is to surface any other metadata on agent runs, like what was run, for how long, spent how much token, what raw files were generated, and other metadata, etc. etc. ",
+          "createdAt": "2026-11-13T07:18:35.335Z",
+          "ghId": "6846764228"
+        },
+        {
+          "id": "c_gh_xwwpy3ns",
+          "author": "chiamakakenaniah",
+          "body": "**Fixed — the side panel is removed entirely.** No replacement slice: `PipelineExplorer.tsx` now renders only top-bar (lap/chapter nav) → single-lane chain strip → step detail + artifact viewer. The only salvage: per-step status dots inside the chapter buttons (top bar), which cost zero panels. The layout is now: detail pane takes the full width under the chain strip, artifact viewer on the right. Commit e139fab. Live at your URL (same story).",
+          "createdAt": "2026-11-16T03:09:49Z",
+          "ghId": "6906195083",
+          "source": "github"
+        }
+      ],
+      "gh": {
+        "issue": 20,
+        "url": "https://github.com/vladseema/novel-to-screenstory/issues/20",
+        "repo": "vladseema/novel-to-screenstory",
+        "state": "open",
+        "syncedAt": "2026-11-16T03:09:49Z"
+      }
+    },
+    {
+      "id": "th_mwimb7jc_rdgkyf",
+      "number": 13,
+      "storyId": "reframe-studio-diagnostics--pipeline-explorer",
+      "status": "open",
+      "createdAt": "2026-11-16T02:01:50.568Z",
+      "updatedAt": "2026-11-16T04:01:24.572Z",
+      "author": "reviewer",
+      "story": {
+        "storyId": "reframe-studio-diagnostics--pipeline-explorer",
+        "title": "Reframe Studio/Diagnostics",
+        "name": "Pipeline Explorer (e2e chain)",
+        "url": "https://preview-chat-f946455f-0316-421f-8767-0630fbb81b90.space-z.ai/novel-to-screen-review/storybook/?path=/story/reframe-studio-diagnostics--pipeline-explorer",
+        "importPath": "./src/stories/explorer/PipelineExplorer.stories.tsx"
+      },
+      "component": {
+        "name": "Be",
+        "chain": [
+          "Be"
+        ]
+      },
+      "target": {
+        "kind": "pin",
+        "selector": {
+          "cssSelector": ".pex-map > div:nth-of-type(17)",
+          "textQuote": {
+            "exact": "17",
+            "prefix": "nr",
+            "suffix": "plan",
+            "occurrenceIndex": 0
+          },
+          "fragment": {
+            "x": 14,
+            "y": 218.5,
+            "w": 1117.6,
+            "h": 51.6
+          }
+        },
+        "fingerprint": {
+          "tag": "div",
+          "attrs": [
+            {
+              "name": "title",
+              "value": "17. Plan · Downstream Schedule — — · External repo (screenplay-to-prompt)"
+            }
+          ],
+          "neighborText": "›16nr",
+          "ownText": "17plan"
+        },
+        "context": {
+          "tag": "div",
+          "text": "17\nPlan",
+          "classes": "pex-mapnode",
+          "nth": 17,
+          "outerHTML": "<div class=\"pex-mapnode\" title=\"17. Plan · Downstream Schedule — — · External repo (screenplay-to-prompt)\"><div class=\"pex-mapnum\">17</div><div class=\"pex-mapname\">Plan</div><div class=\"pex-mapdot\" s…"
+        },
+        "bbox": {
+          "x": 14,
+          "y": 218.5,
+          "w": 1117.6,
+          "h": 51.6
+        },
+        "captureViewportWidth": 1146
+      },
+      "comments": [
+        {
+          "id": "c_mwimb7jc_dkxcch",
+          "author": "reviewer",
+          "body": "don't make this a new row",
+          "createdAt": "2026-11-16T02:01:50.568Z",
+          "ghId": "issue-body"
+        },
+        {
+          "id": "c_gh_gn8mosoo",
+          "author": "chiamakakenaniah",
+          "body": "**Fixed — no more wrapped rows.** The chain strip is now `flex-wrap: nowrap` + horizontal scroll (`.pex-map` in `PipelineExplorer.tsx`): all 17 nodes sit in ONE lane; nothing ever starts a second row, whatever the lap's step count or window width. Scroll the lane horizontally to reach later steps (or use ←→ walk / click the lane and drag). Commit e139fab. Live at your URL.",
+          "createdAt": "2026-11-16T03:09:52Z",
+          "ghId": "6906195763",
+          "source": "github"
+        }
+      ],
+      "gh": {
+        "issue": 28,
+        "url": "https://github.com/vladseema/novel-to-screenstory/issues/28",
+        "repo": "vladseema/novel-to-screenstory",
+        "state": "open",
+        "syncedAt": "2026-11-16T03:09:52Z"
+      }
+    },
+    {
+      "id": "th_mwimbml9_6zju3u",
+      "number": 14,
+      "storyId": "reframe-studio-diagnostics--pipeline-explorer",
+      "status": "open",
+      "createdAt": "2026-11-16T02:02:10.077Z",
+      "updatedAt": "2026-11-16T04:01:24.852Z",
+      "author": "reviewer",
+      "story": {
+        "storyId": "reframe-studio-diagnostics--pipeline-explorer",
+        "title": "Reframe Studio/Diagnostics",
+        "name": "Pipeline Explorer (e2e chain)",
+        "url": "https://preview-chat-f946455f-0316-421f-8767-0630fbb81b90.space-z.ai/novel-to-screen-review/storybook/?path=/story/reframe-studio-diagnostics--pipeline-explorer",
+        "importPath": "./src/stories/explorer/PipelineExplorer.stories.tsx"
+      },
+      "component": {
+        "name": "Be",
+        "chain": [
+          "Be"
+        ]
+      },
+      "target": {
+        "kind": "pin",
+        "selector": {
+          "cssSelector": ".pex-map",
+          "textQuote": {
+            "exact": "›",
+            "prefix": "l0.5 ledger 15ch/8loc/5…",
+            "suffix": "1",
+            "occurrenceIndex": 0
+          },
+          "fragment": {
+            "x": 0,
+            "y": 99.4,
+            "w": 1301.8,
+            "h": 180.3
+          }
+        },
+        "fingerprint": {
+          "tag": "div",
+          "attrs": [],
+          "neighborText": "e23 · 我以狐仙镇百鬼 ch1-10 · l0.5 story-distillation lap (rules v…",
+          "ownText": "›1corpus›2l0.5›3stage-1›4stage-2›5l1›6audit-1›7l2›8audit-2›…"
+        },
+        "context": {
+          "tag": "div",
+          "text": "›\n1\nCorpus\n›\n2\nL0.5\n›\n3\nStage-1\n›\n4\nStage-2\n›\n5\nL1\n›\n6\nAudit-1\n›\n7\nL2\n›\n8\nAudit-2\n›\n9\nL3\n›\n10\nfix-e11\n›\n11\nCross-chapte…",
+          "classes": "pex-map",
+          "nth": 2,
+          "outerHTML": "<div class=\"pex-map\"><div class=\"pex-mapnode active\" title=\"1. Corpus · Fragment Map — GREEN · Script (deterministic)\"><span class=\"pex-arrow\">›</span><div class=\"pex-mapnum\">1</div><div class=\"pex-m…"
+        },
+        "bbox": {
+          "x": 0,
+          "y": 99.4,
+          "w": 1301.8,
+          "h": 180.3
+        },
+        "captureViewportWidth": 1302
+      },
+      "comments": [
+        {
+          "id": "c_mwimbml8_has64v",
+          "author": "reviewer",
+          "body": "we should probably just let these tiles scroll horizontally in single row / lane",
+          "createdAt": "2026-11-16T02:02:10.077Z",
+          "ghId": "issue-body"
+        },
+        {
+          "id": "c_gh_yvyl5qot",
+          "author": "chiamakakenaniah",
+          "body": "**Fixed — single row / lane with horizontal scroll.** Same change as #28: `.pex-map { flex-wrap: nowrap; overflow-x: auto }`, each node `flex: none; min-width: 92px`, arrows preserved between nodes. The lane scrolls horizontally (thin scrollbar), so the e2e flow reads left→right as one process line. Commit e139fab (`src/stories/explorer/PipelineExplorer.tsx`). Live at your URL.",
+          "createdAt": "2026-11-16T03:09:54Z",
+          "ghId": "6906196376",
+          "source": "github"
+        }
+      ],
+      "gh": {
+        "issue": 29,
+        "url": "https://github.com/vladseema/novel-to-screenstory/issues/29",
+        "repo": "vladseema/novel-to-screenstory",
+        "state": "open",
+        "syncedAt": "2026-11-16T03:09:55Z"
+      }
+    },
+    {
+      "id": "th_mwn25jd7_a22655",
+      "number": 15,
+      "storyId": "reframe-studio-diagnostics--pipeline-explorer",
+      "status": "open",
+      "createdAt": "2026-11-19T04:36:24.524Z",
+      "updatedAt": "2026-11-19T04:36:25.291Z",
+      "author": "reviewer",
+      "story": {
+        "storyId": "reframe-studio-diagnostics--pipeline-explorer",
+        "title": "Reframe Studio/Diagnostics",
+        "name": "Pipeline Explorer (e2e chain)",
+        "url": "https://preview-chat-f946455f-0316-421f-8767-0630fbb81b90.space-z.ai/novel-to-screen-review/storybook/?path=/story/reframe-studio-diagnostics--pipeline-explorer",
+        "importPath": "./src/stories/explorer/PipelineExplorer.stories.tsx"
+      },
+      "component": {
+        "name": "Ae",
+        "chain": [
+          "Ae"
+        ]
+      },
+      "target": {
+        "kind": "pin",
+        "selector": {
+          "cssSelector": ".pex-status",
+          "textQuote": {
+            "exact": "← prev step",
+            "prefix": "← select an artifact on…",
+            "suffix": "next step →",
+            "occurrenceIndex": 0
+          },
+          "fragment": {
+            "x": 0,
+            "y": 633.6,
+            "w": 1301.8,
+            "h": 68.2
+          }
+        },
+        "fingerprint": {
+          "tag": "div",
+          "attrs": [],
+          "neighborText": "1. corpus · fragment mapactor: script (deterministic) · ch1…",
+          "ownText": "← prev stepnext step →ch 1/10 · step 1/17↑↓ step · ←→ walk …"
+        },
+        "context": {
+          "tag": "div",
+          "text": "← prev step\nnext step →\nch 1/10 · step 1/17\n↑↓ step · ←→ walk chain · [ ] chapter · Enter open first · Tab artifact car…",
+          "classes": "pex-status",
+          "nth": 4,
+          "outerHTML": "<div class=\"pex-status\"><button disabled=\"\">← prev step</button><button>next step →</button><span>ch 1/10 · step 1/17</span><span class=\"sp\"></span><span>↑↓ step · ←→ walk chain · [ ] chapter · Enter…"
+        },
+        "bbox": {
+          "x": 0,
+          "y": 633.6,
+          "w": 1301.8,
+          "h": 68.2
+        },
+        "captureViewportWidth": 1302
+      },
+      "comments": [
+        {
+          "id": "c_mwn25jd7_vf9fsq",
+          "author": "reviewer",
+          "body": "this takes too much space some can hide and we may not need these detail at all",
+          "createdAt": "2026-11-19T04:36:24.523Z",
+          "ghId": "issue-body"
+        }
+      ],
+      "gh": {
+        "issue": 31,
+        "url": "https://github.com/vladseema/novel-to-screenstory/issues/31",
+        "repo": "vladseema/novel-to-screenstory",
+        "state": "open",
+        "syncedAt": "2026-11-19T04:36:25Z"
+      }
+    },
+    {
+      "id": "th_mwim36xe_10yz5t",
+      "number": 1,
+      "storyId": "reframe-studio-l0-5-distillate--l-05-distillate",
+      "status": "open",
+      "createdAt": "2026-11-16T01:55:36.530Z",
+      "updatedAt": "2026-11-16T04:01:25.267Z",
+      "author": "reviewer",
+      "story": {
+        "storyId": "reframe-studio-l0-5-distillate--l-05-distillate",
+        "title": "Reframe Studio/L0.5 Distillate",
+        "name": "L 05 Distillate",
+        "url": "https://preview-chat-f946455f-0316-421f-8767-0630fbb81b90.space-z.ai/novel-to-screen-review/storybook/?path=/story/reframe-studio-l0-5-distillate--l-05-distillate",
+        "importPath": "./src/stories/explorer/L05Distillate.stories.tsx"
+      },
+      "component": {
+        "name": "story render (Storybook wrapper)",
+        "chain": []
+      },
+      "target": {
+        "kind": "pin",
+        "selector": {
+          "cssSelector": "div:nth-of-type(1) > button:nth-of-type(1)",
+          "textQuote": {
+            "exact": "characters",
+            "prefix": "per-chunk raw",
+            "suffix": "·",
+            "occurrenceIndex": 0
+          },
+          "fragment": {
+            "x": 20,
+            "y": 201.5,
+            "w": 107.5,
+            "h": 26
+          }
+        },
+        "fingerprint": {
+          "tag": "button",
+          "attrs": [],
+          "neighborText": "locations · 8",
+          "ownText": "characters · 15"
+        },
+        "context": {
+          "tag": "button",
+          "text": "Characters · 15",
+          "nth": 1,
+          "outerHTML": "<button style=\"padding: 3px 10px; border-radius: 999px; font-size: 12px; cursor: pointer; border: 1px solid rgb(55, 65, 81); background: transparent; color: rgb(156, 163, 175);\">Characters · 15</butt…"
+        },
+        "bbox": {
+          "x": 20,
+          "y": 201.5,
+          "w": 107.5,
+          "h": 26
+        },
+        "captureViewportWidth": 1432
+      },
+      "comments": [
+        {
+          "id": "c_mwim36xe_kbag2b",
+          "author": "reviewer",
+          "body": "first-person narrative (quite common in webnovel these days) don't forget 我 as a character entity to extract",
+          "createdAt": "2026-11-16T01:55:36.530Z",
+          "ghId": "issue-body"
+        },
+        {
+          "id": "c_gh_ovzs5it5",
+          "author": "chiamakakenaniah",
+          "body": "**Already handled by the rules, now made explicit + surfaced in the UI.** The narrator IS an extracted entity in this run: `吴劫` (name revealed ch3, re-keyed from the \"我\" placeholder at sweep time; `我` stays in aliases through the re-key). Round 4 changes:\n- **Rules (v3)**: gen-l05-prompt.py rule 5 now states it explicitly — first-person narrators are always character entities, filed under 我 + variants, re-keyed to the real name on reveal (我 stays in aliases). Validator got a `NARRATOR_ABSENT` check (ledger-level WARN).\n- **UI**: the L0.5 Distillate story now badges the narrator row `narrator · 我` so it's visible at a glance (see the Entity ledger tab → 吴劫).\nCommits acabbc3 (rules+validator), f2cdc00 (UI). Live at your URL.",
+          "createdAt": "2026-11-16T03:09:57Z",
+          "ghId": "6906197044",
+          "source": "github"
+        }
+      ],
+      "gh": {
+        "issue": 21,
+        "url": "https://github.com/vladseema/novel-to-screenstory/issues/21",
+        "repo": "vladseema/novel-to-screenstory",
+        "state": "open",
+        "syncedAt": "2026-11-16T03:09:57Z"
+      }
+    },
+    {
+      "id": "th_mwim7p8p_uunpgm",
+      "number": 1,
+      "storyId": "reframe-studio-l0-5-distillate--l-05-distillate-app",
+      "status": "open",
+      "createdAt": "2026-11-16T01:59:06.889Z",
+      "updatedAt": "2026-11-16T04:01:25.544Z",
+      "author": "reviewer",
+      "story": {
+        "storyId": "reframe-studio-l0-5-distillate--l-05-distillate-app",
+        "title": "Reframe Studio/L0.5 Distillate",
+        "name": "L 05 Distillate App",
+        "url": "https://preview-chat-f946455f-0316-421f-8767-0630fbb81b90.space-z.ai/novel-to-screen-review/storybook/?path=/story/reframe-studio-l0-5-distillate--l-05-distillate-app",
+        "importPath": "./src/stories/explorer/L05Distillate.stories.tsx"
+      },
+      "component": {
+        "name": "story render (Storybook wrapper)",
+        "chain": []
+      },
+      "target": {
+        "kind": "pin",
+        "selector": {
+          "cssSelector": "div:nth-of-type(14) > div:nth-of-type(3)",
+          "textQuote": {
+            "exact": "三十里铺的出马仙、出马弟子，自称“晚辈三十里铺出马弟子刘氏”，家中供奉常仙已四十年；据说道行很高、帮人看事儿从来都没有失手的时候，连爷爷见了她也十分客气（唤她“",
+            "prefix": "刘婆婆 · 刘氏 · 大妹子",
+            "suffix": "柳仙",
+            "occurrenceIndex": 0
+          },
+          "fragment": {
+            "x": 35,
+            "y": 47.5,
+            "w": 1356,
+            "h": 450
+          }
+        },
+        "fingerprint": {
+          "tag": "div",
+          "attrs": [],
+          "neighborText": "aka 刘婆婆 · 刘氏 · 大妹子",
+          "ownText": "三十里铺的出马仙、出马弟子，自称“晚辈三十里铺出马弟子刘氏”，家中供奉常仙已四十年；据说道行很高、帮人看事儿从来都没有…"
+        },
+        "context": {
+          "tag": "div",
+          "text": "三十里铺的出马仙、出马弟子，自称“晚辈三十里铺出马弟子刘氏”，家中供奉常仙已四十年；据说道行很高、帮人看事儿从来都没有失手的时候，连爷爷见了她也十分客气（唤她“大妹子”）。六十多岁，裹着小脚、走路迈三寸金莲，手里拿着一杆烟袋锅子，说话总是…",
+          "nth": 3,
+          "outerHTML": "<div style=\"font-size: 12px; color: rgb(209, 213, 219); margin-top: 4px; white-space: pre-wrap;\">三十里铺的出马仙、出马弟子，自称“晚辈三十里铺出马弟子刘氏”，家中供奉常仙已四十年；据说道行很高、帮人看事儿从来都没有失手的时候，连爷爷见了她也十分客气（唤她“大妹子”）。六十多岁，裹着小脚、走路迈三寸金…"
+        },
+        "bbox": {
+          "x": 35,
+          "y": 47.5,
+          "w": 1356,
+          "h": 450
+        },
+        "captureViewportWidth": 1432
+      },
+      "comments": [
+        {
+          "id": "c_mwim7p8p_2va9ge",
+          "author": "reviewer",
+          "body": "we have some major problem in entity summary. this is NOT a summary. this is like verbatim novel passage. someething very wrong on this process! ",
+          "createdAt": "2026-11-16T01:59:06.889Z",
+          "ghId": "issue-body"
+        },
+        {
+          "id": "c_gh_5h1usafb",
+          "author": "chiamakakenaniah",
+          "body": "**You were right — the process itself was wrong, and it's been reworked (v3), not just re-labeled.** What was wrong: entity descriptions accreted scene-by-scene into novel-prose-length chronologies (up to 2,895 chars for one character; 21,586 chars of entity prose total ≈ 10× the forest). The rules said \"traits only\" but had no cap and no enforcement, so every pass extended the description with that chapter's beats.\n**The v3 fix (rules + gates + data)**:\n1. gen-l05-prompt.py v3: the distillate is a comprehension aid for an agent that reads the raw text anyway — compact trait cards (identity/relations/traits/current status), HARD caps character ≤150 / location ≤100 / prop ≤70, scene narration forbidden (rule 0 purpose statement + rule 2).\n2. Validators enforce it: DESC_CAP (soft WARN / hard FAIL) + a narration-connective smell test (acabbc3).\n3. This run re-distilled under v3: **21,586 → 2,150 chars**, every name/alias/the audited forest byte-identical, then a fresh-eyes adversarial audit (D1 9 / D2 9 / D3 9 / D4 8, zero P1) whose 11 findings + 2 forest folds are all applied (69ab8ef).\nThe story now shows the v3 cards with per-card sizes, plus a \"compare: v2.5 verbose shape\" toggle that renders the BEFORE (what you flagged) for direct before/after (f2cdc00). Live at your URL.",
+          "createdAt": "2026-11-16T03:10:07Z",
+          "ghId": "6906199504",
+          "source": "github"
+        }
+      ],
+      "gh": {
+        "issue": 25,
+        "url": "https://github.com/vladseema/novel-to-screenstory/issues/25",
+        "repo": "vladseema/novel-to-screenstory",
+        "state": "open",
+        "syncedAt": "2026-11-16T03:10:07Z"
+      }
+    },
+    {
+      "id": "th_mwim4pqm_45otft",
+      "number": 2,
+      "storyId": "reframe-studio-l0-5-distillate--l-05-distillate",
+      "status": "open",
+      "createdAt": "2026-11-16T01:56:47.566Z",
+      "updatedAt": "2026-11-16T04:01:25.834Z",
+      "author": "reviewer",
+      "story": {
+        "storyId": "reframe-studio-l0-5-distillate--l-05-distillate",
+        "title": "Reframe Studio/L0.5 Distillate",
+        "name": "L 05 Distillate",
+        "url": "https://preview-chat-f946455f-0316-421f-8767-0630fbb81b90.space-z.ai/novel-to-screen-review/storybook/?path=/story/reframe-studio-l0-5-distillate--l-05-distillate",
+        "importPath": "./src/stories/explorer/L05Distillate.stories.tsx"
+      },
+      "component": {
+        "name": "story render (Storybook wrapper)",
+        "chain": []
+      },
+      "target": {
+        "kind": "pin",
+        "selector": {
+          "cssSelector": "div:nth-of-type(4)",
+          "textQuote": {
+            "exact": "故事以第一人称讲述一个在十九道天雷之夜降生的“妖胎”，如何在三年一劫、劫劫索命的宿命下挣扎求存。九山村吴家三代同堂：爷爷当过兵、打过鬼子，是家里的主心骨；那是个",
+            "prefix": "per-chunk raw",
+            "occurrenceIndex": 0
+          },
+          "fragment": {
+            "x": 20,
+            "y": 201.5,
+            "w": 1392,
+            "h": 453.8
+          }
+        },
+        "fingerprint": {
+          "tag": "div",
+          "attrs": [],
+          "neighborText": "entity ledger (15 ch / 8 loc / 5 prop)forest plot (1998 cha…",
+          "ownText": "故事以第一人称讲述一个在十九道天雷之夜降生的“妖胎”，如何在三年一劫、劫劫索命的宿命下挣扎求存。九山村吴家三代同堂：爷…"
+        },
+        "context": {
+          "tag": "div",
+          "text": "故事以第一人称讲述一个在十九道天雷之夜降生的“妖胎”，如何在三年一劫、劫劫索命的宿命下挣扎求存。九山村吴家三代同堂：爷爷当过兵、打过鬼子，是家里的主心骨；那是个不通电的穷村子。“我”出生当夜，十九道天雷围着吴家院落炸了一圈、无一伤人，唯第…",
+          "nth": 4,
+          "outerHTML": "<div style=\"border: 1px solid rgb(31, 41, 55); border-radius: 10px; padding: 16px; font-size: 13px; line-height: 1.7; white-space: pre-wrap;\">故事以第一人称讲述一个在十九道天雷之夜降生的“妖胎”，如何在三年一劫、劫劫索命的宿命下挣扎求存。九山村吴家三代同堂…"
+        },
+        "bbox": {
+          "x": 20,
+          "y": 201.5,
+          "w": 1392,
+          "h": 453.8
+        },
+        "captureViewportWidth": 1432
+      },
+      "comments": [
+        {
+          "id": "c_mwim4pqm_by9qa2",
+          "author": "reviewer",
+          "body": "not sure if already but check and make sure plot and entity summaries dedupe against each other to be more efficient on context usage. figure out a good rule of thumb on what to keep in plot vs. entity ledger as general guiding principles to help work agent produce work that naturally minimize this, but don't be rigid the principle should be universal and generally true across any novel style and genre",
+          "createdAt": "2026-11-16T01:56:47.566Z",
+          "ghId": "issue-body"
+        },
+        {
+          "id": "c_gh_vd8s0j9s",
+          "author": "chiamakakenaniah",
+          "body": "**Fixed — the dedupe principle is now an explicit rule (v3, rule 3), with a mechanical backstop.** The rule of thumb, written to be universal (any novel style/genre):\n- **Events belong to the forest; identity belongs to the ledger.** A sentence narrating WHAT HAPPENED (events, process, causality, sequence) lives in the forest only. A sentence stating WHO/WHAT something IS (identity, relations, stable traits, status) lives in the ledger only. Nothing appears in both.\n- **Comprehension-aid test**: the downstream agent reads each batch's raw text anyway — the distillate only orients. If deleting a ledger sentence loses no WHO/WHAT information (only event memory), it must go.\n- **Mechanical backstop**: validator now flags ledger rows over trait-card caps (character ≤150 / location ≤100 / prop ≤70 chars) and scene-narration connective density, so the split is enforced, not aspirational (commit acabbc3).\n- **Applied to this run**: entity prose 21,586 → 2,150 chars with names/aliases/forest byte-identical, then adversarially re-audited (0 P1; audit-adversarial-v3.md). The story's ledger tab has a \"compare: v2.5 verbose shape\" toggle showing the before/after (commit 312489e + f2cdc00).",
+          "createdAt": "2026-11-16T03:09:59Z",
+          "ghId": "6906197594",
+          "source": "github"
+        }
+      ],
+      "gh": {
+        "issue": 22,
+        "url": "https://github.com/vladseema/novel-to-screenstory/issues/22",
+        "repo": "vladseema/novel-to-screenstory",
+        "state": "open",
+        "syncedAt": "2026-11-16T03:10:00Z"
+      }
+    },
+    {
+      "id": "th_mwim94cz_cifp6e",
+      "number": 2,
+      "storyId": "reframe-studio-l0-5-distillate--l-05-distillate-app",
+      "status": "open",
+      "createdAt": "2026-11-16T02:00:13.139Z",
+      "updatedAt": "2026-11-16T04:01:26.216Z",
+      "author": "reviewer",
+      "story": {
+        "storyId": "reframe-studio-l0-5-distillate--l-05-distillate-app",
+        "title": "Reframe Studio/L0.5 Distillate",
+        "name": "L 05 Distillate App",
+        "url": "https://preview-chat-f946455f-0316-421f-8767-0630fbb81b90.space-z.ai/novel-to-screen-review/storybook/?path=/story/reframe-studio-l0-5-distillate--l-05-distillate-app",
+        "importPath": "./src/stories/explorer/L05Distillate.stories.tsx"
+      },
+      "component": {
+        "name": "story render (Storybook wrapper)",
+        "chain": []
+      },
+      "target": {
+        "kind": "pin",
+        "selector": {
+          "cssSelector": "div:nth-of-type(4) > div:nth-of-type(4) > div:nth-of-type(3)",
+          "textQuote": {
+            "exact": "吴家的主心骨，自称老吴头，刘婆子唤他“吴老哥”；老伴（“我”奶奶）去世得早，家中大事由他拿主意，儿子对他言听计从。年近七十身体依旧十分硬朗：年轻时当过兵、打过鬼",
+            "prefix": "吴老哥 · 老吴头 · 老爷子",
+            "suffix": "我爸",
+            "occurrenceIndex": 0
+          },
+          "fragment": {
+            "x": 34.8,
+            "y": 63,
+            "w": 1070,
+            "h": 486
+          }
+        },
+        "fingerprint": {
+          "tag": "div",
+          "attrs": [],
+          "neighborText": "aka 吴老哥 · 老吴头 · 老爷子",
+          "ownText": "吴家的主心骨，自称老吴头，刘婆子唤他“吴老哥”；老伴（“我”奶奶）去世得早，家中大事由他拿主意，儿子对他言听计从。年近…"
+        },
+        "context": {
+          "tag": "div",
+          "text": "吴家的主心骨，自称老吴头，刘婆子唤他“吴老哥”；老伴（“我”奶奶）去世得早，家中大事由他拿主意，儿子对他言听计从。年近七十身体依旧十分硬朗：年轻时当过兵、打过鬼子，曾是大刀队的小队长，动起怒来眼睛一瞪、杀气十足，手里那把大砍刀一亮，寻常畜…",
+          "nth": 3,
+          "outerHTML": "<div style=\"font-size: 12px; color: rgb(209, 213, 219); margin-top: 4px; white-space: pre-wrap;\">吴家的主心骨，自称老吴头，刘婆子唤他“吴老哥”；老伴（“我”奶奶）去世得早，家中大事由他拿主意，儿子对他言听计从。年近七十身体依旧十分硬朗：年轻时当过兵、打过鬼子，曾是大刀队的小队长，动起怒来眼睛一瞪、杀…"
+        },
+        "bbox": {
+          "x": 34.8,
+          "y": 63,
+          "w": 1070,
+          "h": 486
+        },
+        "captureViewportWidth": 1146
+      },
+      "comments": [
+        {
+          "id": "c_mwim94cz_lqwnj9",
+          "author": "reviewer",
+          "body": "same here too much scene level moment to moment details. entity summary should be at forest level. ",
+          "createdAt": "2026-11-16T02:00:13.139Z",
+          "ghId": "issue-body"
+        },
+        {
+          "id": "c_gh_ywstwo7d",
+          "author": "chiamakakenaniah",
+          "body": "**Fixed — cards are now forest-level; the scene detail is gone.** Same v3 rework as #25/#27: every entity row is a 1-3 sentence trait card (identity, relations, temperament, appearance distinctives, speech habits, ≤1-clause current status) under hard caps; the moment-to-moment beats were dropped to the forest (which already carried them as the event memory). Example — 刘婆子 went from a battle-by-battle chronicle to: identity (三十里铺出马仙, 常仙 40 years, scarred/blind current state) + role. The fresh-eyes audit specifically verified each drop was RIGHT vs a loss (D3 9/10; the two genuine losses it found — 奶奶早逝, 乱葬岗 — were restored, and two unique-source events were folded into the forest). Full drop-by-drop rationale in `experiments/e23-l05-huxian/run/l05-redisitll-v3-notes.md`; verdict in `audit-adversarial-v3.md`. Commits 312489e + 69ab8ef. Live at your URL.",
+          "createdAt": "2026-11-16T03:10:10Z",
+          "ghId": "6906200064",
+          "source": "github"
+        }
+      ],
+      "gh": {
+        "issue": 26,
+        "url": "https://github.com/vladseema/novel-to-screenstory/issues/26",
+        "repo": "vladseema/novel-to-screenstory",
+        "state": "open",
+        "syncedAt": "2026-11-16T03:10:10Z"
+      }
+    },
+    {
+      "id": "th_mwim66nf_e1ryw9",
+      "number": 3,
+      "storyId": "reframe-studio-l0-5-distillate--l-05-distillate",
+      "status": "open",
+      "createdAt": "2026-11-16T01:57:56.139Z",
+      "updatedAt": "2026-11-16T04:01:26.479Z",
+      "author": "reviewer",
+      "story": {
+        "storyId": "reframe-studio-l0-5-distillate--l-05-distillate",
+        "title": "Reframe Studio/L0.5 Distillate",
+        "name": "L 05 Distillate",
+        "url": "https://preview-chat-f946455f-0316-421f-8767-0630fbb81b90.space-z.ai/novel-to-screen-review/storybook/?path=/story/reframe-studio-l0-5-distillate--l-05-distillate",
+        "importPath": "./src/stories/explorer/L05Distillate.stories.tsx"
+      },
+      "component": {
+        "name": "story render (Storybook wrapper)",
+        "chain": []
+      },
+      "target": {
+        "kind": "pin",
+        "selector": {
+          "cssSelector": "div:nth-of-type(1) > div:nth-of-type(2)",
+          "textQuote": {
+            "exact": "ch",
+            "prefix": "l0.5 v2.5 live (round-1…",
+            "suffix": "1",
+            "occurrenceIndex": 0
+          },
+          "fragment": {
+            "x": 20,
+            "y": 99,
+            "w": 1384,
+            "h": 46
+          }
+        },
+        "fingerprint": {
+          "tag": "div",
+          "attrs": [],
+          "neighborText": "我以狐仙镇百鬼（民俗悬疑灵异/捉鬼/风水秘术）· fanqie 7087872099557051400 · reads…",
+          "ownText": "ch1 ✓ · 11ent · plot 1050ch10 ✓ · 13ent · plot 1993ch2 ✓ · …"
+        },
+        "context": {
+          "tag": "div",
+          "text": "ch1 ✓ · 11ent · plot 1050\nch10 ✓ · 13ent · plot 1993\nch2 ✓ · 9ent · plot 1593\nch3 ✓ · 6ent · plot 1865\nch4 ✓ · 9ent · p…",
+          "nth": 2,
+          "outerHTML": "<div style=\"display: flex; gap: 6px; margin: 10px 0px;\"><button style=\"padding: 4px 10px; border-radius: 8px; border: 1px solid rgb(229, 231, 235); background: rgb(55, 65, 81); color: rgb(229, 231, 2…"
+        },
+        "bbox": {
+          "x": 20,
+          "y": 99,
+          "w": 1384,
+          "h": 46
+        },
+        "captureViewportWidth": 1432
+      },
+      "comments": [
+        {
+          "id": "c_mwim66nf_5j47ew",
+          "author": "reviewer",
+          "body": "can i see per chapter output? below seem to be the latest only? so it is cumulative right? ideally show me a snapshot of earlier round so i can examine further (this will be helpful for audits too see how things evolve from round to round)",
+          "createdAt": "2026-11-16T01:57:56.139Z",
+          "ghId": "issue-body"
+        },
+        {
+          "id": "c_gh_bnazr6ce",
+          "author": "chiamakakenaniah",
+          "body": "**Fixed — per-chapter cumulative snapshots are now in the story.** New \"Per-chapter snapshots\" tab (and clicking any chapter chip jumps to it): for each round it shows the CUMULATIVE ledger state after that chapter merged — entity counts, which entities were NEW that round, re-key events (e.g. ch3: 我→吴劫 rekey; ch9: 母亲→小娟 with the retired row listed), and the full forest text AS OF that round, so you can watch it re-compress round over round. Snapshots are re-derived at build time by replaying every chunk output through the deterministic merge (v4) from an empty ledger — the exact evolution the sweep produced, and yes, audit-friendly. Commits f2cdc00 (`scripts/build-l05-artifacts.py` + `L05Distillate.stories.tsx`). Live at your URL.",
+          "createdAt": "2026-11-16T03:10:02Z",
+          "ghId": "6906198137",
+          "source": "github"
+        }
+      ],
+      "gh": {
+        "issue": 23,
+        "url": "https://github.com/vladseema/novel-to-screenstory/issues/23",
+        "repo": "vladseema/novel-to-screenstory",
+        "state": "open",
+        "syncedAt": "2026-11-16T03:10:02Z"
+      }
+    },
+    {
+      "id": "th_mwima3ua_mzvf60",
+      "number": 3,
+      "storyId": "reframe-studio-l0-5-distillate--l-05-distillate-app",
+      "status": "open",
+      "createdAt": "2026-11-16T02:00:59.122Z",
+      "updatedAt": "2026-11-16T04:01:26.869Z",
+      "author": "reviewer",
+      "story": {
+        "storyId": "reframe-studio-l0-5-distillate--l-05-distillate-app",
+        "title": "Reframe Studio/L0.5 Distillate",
+        "name": "L 05 Distillate App",
+        "url": "https://preview-chat-f946455f-0316-421f-8767-0630fbb81b90.space-z.ai/novel-to-screen-review/storybook/?path=/story/reframe-studio-l0-5-distillate--l-05-distillate-app",
+        "importPath": "./src/stories/explorer/L05Distillate.stories.tsx"
+      },
+      "component": {
+        "name": "story render (Storybook wrapper)",
+        "chain": []
+      },
+      "target": {
+        "kind": "pin",
+        "selector": {
+          "cssSelector": "div:nth-of-type(1) > div:nth-of-type(4)",
+          "textQuote": {
+            "exact": "characters",
+            "prefix": "per-chunk raw",
+            "suffix": "·",
+            "occurrenceIndex": 0
+          },
+          "fragment": {
+            "x": 20,
+            "y": 200.9,
+            "w": 1097.6,
+            "h": 4530.1
+          }
+        },
+        "fingerprint": {
+          "tag": "div",
+          "attrs": [],
+          "neighborText": "entity ledger (15 ch / 8 loc / 5 prop)forest plot (1998 cha…",
+          "ownText": "characters · 15locations · 8props · 5八尾妖狐aka 妖物 · 绝世美女现身于九山…"
+        },
+        "context": {
+          "tag": "div",
+          "text": "Characters · 15\nLocations · 8\nProps · 5\n八尾妖狐\naka 妖物 · 绝世美女\n现身于九山村后山山洞的绝世女子：长着八条尾巴，美得像仙女一样，脸色苍白、奄奄一息；言语带着宿命口吻（“前世欠下的，看来是…",
+          "nth": 4,
+          "outerHTML": "<div><div style=\"display: flex; gap: 6px; margin-bottom: 10px;\"><button style=\"padding: 3px 10px; border-radius: 999px; font-size: 12px; cursor: pointer; border: 1px solid rgb(139, 92, 246); backgrou…"
+        },
+        "bbox": {
+          "x": 20,
+          "y": 200.9,
+          "w": 1097.6,
+          "h": 4530.1
+        },
+        "captureViewportWidth": 1146
+      },
+      "comments": [
+        {
+          "id": "c_mwima3ua_n8z0wb",
+          "author": "reviewer",
+          "body": "we have some big issues with character entity ledger. not only does it include plot, it is at insanely detailed level. completely wrong way",
+          "createdAt": "2026-11-16T02:00:59.122Z",
+          "ghId": "issue-body"
+        },
+        {
+          "id": "c_gh_bkod5awu",
+          "author": "chiamakakenaniah",
+          "body": "**Fixed at the process level — the ledger no longer includes plot, and it's ~10× smaller.** v3 rules + validators (hard caps + narration gates) + a full re-distillation of this run: 21,586 chars of entity prose → **2,150** (15ch/8loc/5prop, forest 2,035 unchanged in content). The events-vs-identity ownership rule (#22's principle) is what keeps plot out of the ledger going forward — enforced mechanically, and the fresh-eyes audit re-checked the compact ledger against the corpus (0 P1; orientation-completeness simulation for a ch11 downstream agent included). The story's ledger tab shows per-card char counts and the before/after compare toggle. Commits acabbc3/312489e/69ab8ef/f2cdc00. Live at your URL.",
+          "createdAt": "2026-11-16T03:10:12Z",
+          "ghId": "6906200722",
+          "source": "github"
+        }
+      ],
+      "gh": {
+        "issue": 27,
+        "url": "https://github.com/vladseema/novel-to-screenstory/issues/27",
+        "repo": "vladseema/novel-to-screenstory",
+        "state": "open",
+        "syncedAt": "2026-11-16T03:10:13Z"
+      }
+    },
+    {
+      "id": "th_mwim6g7w_7unksg",
+      "number": 4,
+      "storyId": "reframe-studio-l0-5-distillate--l-05-distillate",
+      "status": "open",
+      "createdAt": "2026-11-16T01:58:08.540Z",
+      "updatedAt": "2026-11-16T04:01:27.169Z",
+      "author": "reviewer",
+      "story": {
+        "storyId": "reframe-studio-l0-5-distillate--l-05-distillate",
+        "title": "Reframe Studio/L0.5 Distillate",
+        "name": "L 05 Distillate",
+        "url": "https://preview-chat-f946455f-0316-421f-8767-0630fbb81b90.space-z.ai/novel-to-screen-review/storybook/?path=/story/reframe-studio-l0-5-distillate--l-05-distillate",
+        "importPath": "./src/stories/explorer/L05Distillate.stories.tsx"
+      },
+      "component": {
+        "name": "story render (Storybook wrapper)",
+        "chain": []
+      },
+      "target": {
+        "kind": "pin",
+        "selector": {
+          "cssSelector": "div:nth-of-type(2) > button:nth-of-type(2)",
+          "textQuote": {
+            "exact": "ch",
+            "prefix": "1050",
+            "suffix": "10",
+            "occurrenceIndex": 1
+          },
+          "fragment": {
+            "x": 158.2,
+            "y": 99,
+            "w": 140.1,
+            "h": 46
+          }
+        },
+        "fingerprint": {
+          "tag": "button",
+          "attrs": [],
+          "neighborText": "ch1 ✓ · 11ent · plot 1050",
+          "ownText": "ch10 ✓ · 13ent · plot 1993"
+        },
+        "context": {
+          "tag": "button",
+          "text": "ch10 ✓ · 13ent · plot 1993",
+          "nth": 2,
+          "outerHTML": "<button style=\"padding: 4px 10px; border-radius: 8px; border: 1px solid rgb(55, 65, 81); background: transparent; color: rgb(229, 231, 235); cursor: pointer; font-size: 12px;\">ch10 ✓ · 13ent · plot 1…"
+        },
+        "bbox": {
+          "x": 158.2,
+          "y": 99,
+          "w": 140.1,
+          "h": 46
+        },
+        "captureViewportWidth": 1432
+      },
+      "comments": [
+        {
+          "id": "c_mwim6g7v_phzftm",
+          "author": "reviewer",
+          "body": "sorting - ch10 after ch9 etc.",
+          "createdAt": "2026-11-16T01:58:08.539Z",
+          "ghId": "issue-body"
+        },
+        {
+          "id": "c_gh_5nnwhsqi",
+          "author": "chiamakakenaniah",
+          "body": "**Fixed — chapters sort numerically.** Root cause: the manifest builder sorted chapter numbers as strings (`\"1\",\"10\",\"2\"…` → ch10 landed after ch1). Now `key=int` — ch1…ch10 in order, in both the chapter strip and every chapter-derived list. Commit f2cdc00 (`scripts/build-l05-artifacts.py`). Live at your URL.",
+          "createdAt": "2026-11-16T03:10:04Z",
+          "ghId": "6906198807",
+          "source": "github"
+        }
+      ],
+      "gh": {
+        "issue": 24,
+        "url": "https://github.com/vladseema/novel-to-screenstory/issues/24",
+        "repo": "vladseema/novel-to-screenstory",
+        "state": "open",
+        "syncedAt": "2026-11-16T03:10:05Z"
+      }
+    },
+    {
+      "id": "th_mwimeqwq_pzr5nk",
+      "number": 4,
+      "storyId": "reframe-studio-l0-5-distillate--l-05-distillate-app",
+      "status": "open",
+      "createdAt": "2026-11-16T02:04:35.642Z",
+      "updatedAt": "2026-11-16T04:01:27.449Z",
+      "author": "reviewer",
+      "story": {
+        "storyId": "reframe-studio-l0-5-distillate--l-05-distillate-app",
+        "title": "Reframe Studio/L0.5 Distillate",
+        "name": "L 05 Distillate App",
+        "url": "https://preview-chat-f946455f-0316-421f-8767-0630fbb81b90.space-z.ai/novel-to-screen-review/storybook/?path=/story/reframe-studio-l0-5-distillate--l-05-distillate-app",
+        "importPath": "./src/stories/explorer/L05Distillate.stories.tsx"
+      },
+      "component": {
+        "name": "story render (Storybook wrapper)",
+        "chain": []
+      },
+      "target": {
+        "kind": "pin",
+        "selector": {
+          "textQuote": {
+            "exact": "l0.5 story distillate —",
+            "suffix": "e23-l05-huxian",
+            "occurrenceIndex": 0
+          },
+          "fragment": {
+            "x": 0,
+            "y": 0,
+            "w": 1301.8,
+            "h": 701.8
+          }
+        },
+        "fingerprint": {
+          "tag": "div",
+          "attrs": [],
+          "ownText": "l0.5 story distillate — e23-l05-huxianexperiments/e23-l05-h…"
+        },
+        "context": {
+          "tag": "div",
+          "text": "L0.5 Story Distillate — e23-l05-huxian\nexperiments/e23-l05-huxian/run · re-sweep under v2 iterated rules\nPASS ledger\n\n我…",
+          "outerHTML": "<div style=\"height: 100vh; overflow: auto; background: rgb(10, 10, 15); color: rgb(229, 231, 235); padding: 20px; font-family: ui-sans-serif, system-ui;\"><div style=\"display: flex; flex-wrap: wrap; g…"
+        },
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "w": 1301.8,
+          "h": 701.8
+        },
+        "captureViewportWidth": 1302
+      },
+      "comments": [
+        {
+          "id": "c_mwimeqwq_bfhie9",
+          "author": "reviewer",
+          "body": "general directives to ensure you understand the level of detail for these: we don't write / develop stories, all we need is to assist comprehension and to contextualize a per-chapter corpus we feed per batch / round. with that in mind when you examine these you should see how wrong they are, and then back into what is the right way, and iterate as much as needed till they are right.",
+          "createdAt": "2026-11-16T02:04:35.642Z",
+          "ghId": "issue-body"
+        },
+        {
+          "id": "c_gh_iecfp9l6",
+          "author": "chiamakakenaniah",
+          "body": "**Understood, and internalized as the layer's design contract (v3 rule 0).** You're right that this reframes what \"right\" is: we don't write or develop stories — the L0.5 output exists ONLY to assist comprehension and contextualize the per-chapter corpus fed per batch. Working backwards from that:\n1. **Rule 0** now opens the pass rules with exactly this purpose statement, plus the test for every sentence: \"if deleting it loses no WHO/WHAT orientation for the raw text the agent is about to read, it doesn't belong.\"\n2. Entity cards: compact trait cards (caps 150/100/70), scene narration forbidden — events live in the forest only.\n3. This run was redone under that contract (21,586 → 2,150 chars entity prose) and re-audited adversarially from a fresh context with the contract as the rubric — 0 P1, and the audit's orientation simulation (downstream agent prepping ch11 from the brief alone) is part of `audit-adversarial-v3.md` now.\nThe iterate-until-right loop is in place: rules → gates (validator FAILs on shape violations) → fresh-eyes audits → fixes, all re-runnable per lap. Commits acabbc3 → f2cdc00. Live at your URL.",
+          "createdAt": "2026-11-16T03:10:15Z",
+          "ghId": "6906201300",
+          "source": "github"
+        }
+      ],
+      "gh": {
+        "issue": 30,
+        "url": "https://github.com/vladseema/novel-to-screenstory/issues/30",
+        "repo": "vladseema/novel-to-screenstory",
+        "state": "open",
+        "syncedAt": "2026-11-16T03:10:15Z"
+      }
+    },
+    {
+      "id": "th_mx5fye6y_if56mt",
+      "number": 1,
+      "storyId": "reframe-studio-pipeline-explorer--pipeline-explorer",
+      "status": "open",
+      "createdAt": "2026-12-02T01:22:37.019Z",
+      "updatedAt": "2026-12-02T01:22:37.019Z",
+      "author": "reviewer",
+      "story": {
+        "storyId": "reframe-studio-pipeline-explorer--pipeline-explorer",
+        "title": "Reframe Studio/Pipeline Explorer",
+        "name": "Pipeline Explorer",
+        "url": "https://preview-chat-f946455f-0316-421f-8767-0630fbb81b90.space-z.ai/novel-to-screen-review/storybook/?path=/story/reframe-studio-pipeline-explorer--pipeline-explorer",
+        "importPath": "./src/stories/explorer/PipelineExplorer.stories.tsx"
+      },
+      "component": {
+        "name": "Ft",
+        "chain": [
+          "Ft"
+        ]
+      },
+      "target": {
+        "kind": "pin",
+        "selector": {
+          "cssSelector": ".pex-vhead > button:nth-of-type(2)",
+          "textQuote": {
+            "exact": "copy",
+            "prefix": "structured",
+            "suffix": "meta",
+            "occurrenceIndex": 0
+          },
+          "fragment": {
+            "x": 1373.5,
+            "y": 137,
+            "w": 46.5,
+            "h": 22.5
+          }
+        },
+        "fingerprint": {
+          "tag": "button",
+          "attrs": [],
+          "neighborText": "structured",
+          "ownText": "copy"
+        },
+        "context": {
+          "tag": "button",
+          "text": "copy",
+          "classes": "pex-vbtn",
+          "nth": 2,
+          "outerHTML": "<button class=\"pex-vbtn\">copy</button>"
+        },
+        "bbox": {
+          "x": 1373.5,
+          "y": 137,
+          "w": 46.5,
+          "h": 22.5
+        },
+        "captureViewportWidth": 1432
+      },
+      "comments": [
+        {
+          "id": "c_mx5fye6y_oqmpja",
+          "author": "reviewer",
+          "body": "use icon",
+          "createdAt": "2026-12-02T01:22:37.018Z"
+        }
+      ]
+    },
+    {
+      "id": "th_mx5fypu9_3c9dkp",
+      "number": 2,
+      "storyId": "reframe-studio-pipeline-explorer--pipeline-explorer",
+      "status": "open",
+      "createdAt": "2026-12-02T01:22:52.113Z",
+      "updatedAt": "2026-12-02T01:22:52.113Z",
+      "author": "reviewer",
+      "story": {
+        "storyId": "reframe-studio-pipeline-explorer--pipeline-explorer",
+        "title": "Reframe Studio/Pipeline Explorer",
+        "name": "Pipeline Explorer",
+        "url": "https://preview-chat-f946455f-0316-421f-8767-0630fbb81b90.space-z.ai/novel-to-screen-review/storybook/?path=/story/reframe-studio-pipeline-explorer--pipeline-explorer",
+        "importPath": "./src/stories/explorer/PipelineExplorer.stories.tsx"
+      },
+      "component": {
+        "name": "Ft",
+        "chain": [
+          "Ft"
+        ]
+      },
+      "target": {
+        "kind": "pin",
+        "selector": {
+          "cssSelector": ".pex-vhead > button:nth-of-type(1)",
+          "textQuote": {
+            "exact": "raw",
+            "prefix": "script",
+            "suffix": "copy",
+            "occurrenceIndex": 2
+          },
+          "fragment": {
+            "x": 1325.6,
+            "y": 137,
+            "w": 39.9,
+            "h": 22.5
+          }
+        },
+        "fingerprint": {
+          "tag": "button",
+          "attrs": [],
+          "neighborText": "script",
+          "ownText": "raw"
+        },
+        "context": {
+          "tag": "button",
+          "text": "raw",
+          "classes": "pex-vbtn",
+          "nth": 1,
+          "outerHTML": "<button class=\"pex-vbtn\">raw</button>"
+        },
+        "bbox": {
+          "x": 1325.6,
+          "y": 137,
+          "w": 39.9,
+          "h": 22.5
+        },
+        "captureViewportWidth": 1432
+      },
+      "comments": [
+        {
+          "id": "c_mx5fypu9_f68pkx",
+          "author": "reviewer",
+          "body": "if this is toggle and make it so right now it changes the whole ui layout",
+          "createdAt": "2026-12-02T01:22:52.113Z"
+        }
+      ]
+    },
+    {
+      "id": "th_mx5fz3p8_yaxory",
+      "number": 3,
+      "storyId": "reframe-studio-pipeline-explorer--pipeline-explorer",
+      "status": "open",
+      "createdAt": "2026-12-02T01:23:10.076Z",
+      "updatedAt": "2026-12-02T01:23:10.076Z",
+      "author": "reviewer",
+      "story": {
+        "storyId": "reframe-studio-pipeline-explorer--pipeline-explorer",
+        "title": "Reframe Studio/Pipeline Explorer",
+        "name": "Pipeline Explorer",
+        "url": "https://preview-chat-f946455f-0316-421f-8767-0630fbb81b90.space-z.ai/novel-to-screen-review/storybook/?path=/story/reframe-studio-pipeline-explorer--pipeline-explorer",
+        "importPath": "./src/stories/explorer/PipelineExplorer.stories.tsx"
+      },
+      "component": {
+        "name": "Ft",
+        "chain": [
+          "Ft"
+        ]
+      },
+      "target": {
+        "kind": "pin",
+        "selector": {
+          "cssSelector": ".pex-expl",
+          "textQuote": {
+            "exact": "raw healed text for 我以狐仙镇百鬼 ch1-10 (~2.1k chars each; ch8-9 arrived late via pua",
+            "prefix": "· workstream: this repo",
+            "suffix": "the fanqie healed-chapt…",
+            "occurrenceIndex": 0
+          },
+          "fragment": {
+            "x": 16,
+            "y": 195,
+            "w": 741.3,
+            "h": 63.3
+          }
+        },
+        "fingerprint": {
+          "tag": "div",
+          "attrs": [],
+          "neighborText": "actor: script · ch10 · status green · workstream: this repo",
+          "ownText": "raw healed text for 我以狐仙镇百鬼 ch1-10 (~2.1k chars each; ch8-9…"
+        },
+        "context": {
+          "tag": "div",
+          "text": "Raw healed text for 我以狐仙镇百鬼 ch1-10 (~2.1k chars each; ch8-9 arrived late via PUA-deobfuscated healing — ch1-7 byte-iden…",
+          "classes": "pex-expl",
+          "nth": 2,
+          "outerHTML": "<div class=\"pex-expl\">Raw healed text for 我以狐仙镇百鬼 ch1-10 (~2.1k chars each; ch8-9 arrived late via PUA-deobfuscated healing — ch1-7 byte-identical to the sweep basis). The byte-identity base every do…"
+        },
+        "bbox": {
+          "x": 16,
+          "y": 195,
+          "w": 741.3,
+          "h": 63.3
+        },
+        "captureViewportWidth": 1432
+      },
+      "comments": [
+        {
+          "id": "c_mx5fz3p8_ycwe4l",
+          "author": "reviewer",
+          "body": "this explanatory box is impossible to read, and extremely jargon heavy and dense",
+          "createdAt": "2026-12-02T01:23:10.076Z"
+        }
+      ]
+    },
+    {
+      "id": "th_mx5fz9tq_37mru8",
+      "number": 4,
+      "storyId": "reframe-studio-pipeline-explorer--pipeline-explorer",
+      "status": "open",
+      "createdAt": "2026-12-02T01:23:18.014Z",
+      "updatedAt": "2026-12-02T01:23:18.014Z",
+      "author": "reviewer",
+      "story": {
+        "storyId": "reframe-studio-pipeline-explorer--pipeline-explorer",
+        "title": "Reframe Studio/Pipeline Explorer",
+        "name": "Pipeline Explorer",
+        "url": "https://preview-chat-f946455f-0316-421f-8767-0630fbb81b90.space-z.ai/novel-to-screen-review/storybook/?path=/story/reframe-studio-pipeline-explorer--pipeline-explorer",
+        "importPath": "./src/stories/explorer/PipelineExplorer.stories.tsx"
+      },
+      "component": {
+        "name": "Ft",
+        "chain": [
+          "Ft"
+        ]
+      },
+      "target": {
+        "kind": "pin",
+        "selector": {
+          "cssSelector": ".pex-top > span:nth-of-type(3)",
+          "textQuote": {
+            "exact": "778",
+            "prefix": "10",
+            "suffix": "true shots · seam",
+            "occurrenceIndex": 0
+          },
+          "fragment": {
+            "x": 1309.4,
+            "y": 8,
+            "w": 108.6,
+            "h": 115.5
+          }
+        },
+        "fingerprint": {
+          "tag": "span",
+          "attrs": [],
+          "neighborText": "ch10",
+          "ownText": "778 true shots · seam wired l1/l2/l3 ch1-10 (778 shots) + t…"
+        },
+        "context": {
+          "tag": "span",
+          "text": "778 true shots · seam wired L1/L2/L3 ch1-10 (778 shots) + T-pass r1/r2 ledgers ch1-10 + bridge packets",
+          "nth": 3,
+          "outerHTML": "<span style=\"font-size: 11px; color: rgb(139, 147, 167);\">778 true shots · seam wired L1/L2/L3 ch1-10 (778 shots) + T-pass r1/r2 ledgers ch1-10 + bridge packets</span>"
+        },
+        "bbox": {
+          "x": 1309.4,
+          "y": 8,
+          "w": 108.6,
+          "h": 115.5
+        },
+        "captureViewportWidth": 1432
+      },
+      "comments": [
+        {
+          "id": "c_mx5fz9tq_cts461",
+          "author": "reviewer",
+          "body": "delete",
+          "createdAt": "2026-12-02T01:23:18.014Z"
+        }
+      ]
+    },
+    {
+      "id": "th_mx5fzdhp_rknc4x",
+      "number": 5,
+      "storyId": "reframe-studio-pipeline-explorer--pipeline-explorer",
+      "status": "open",
+      "createdAt": "2026-12-02T01:23:22.765Z",
+      "updatedAt": "2026-12-02T01:23:22.765Z",
+      "author": "reviewer",
+      "story": {
+        "storyId": "reframe-studio-pipeline-explorer--pipeline-explorer",
+        "title": "Reframe Studio/Pipeline Explorer",
+        "name": "Pipeline Explorer",
+        "url": "https://preview-chat-f946455f-0316-421f-8767-0630fbb81b90.space-z.ai/novel-to-screen-review/storybook/?path=/story/reframe-studio-pipeline-explorer--pipeline-explorer",
+        "importPath": "./src/stories/explorer/PipelineExplorer.stories.tsx"
+      },
+      "component": {
+        "name": "Ft",
+        "chain": [
+          "Ft"
+        ]
+      },
+      "target": {
+        "kind": "pin",
+        "selector": {
+          "cssSelector": ".pex-status > span:nth-of-type(3)",
+          "textQuote": {
+            "exact": "↑↓ step · ←→ walk chain · [ ] chapter · enter open first · tab artifact cards ·",
+            "prefix": "22",
+            "suffix": "l0.5 15ch/8loc/5prop fo…",
+            "occurrenceIndex": 0
+          },
+          "fragment": {
+            "x": 213.9,
+            "y": 712.3,
+            "w": 1204.1,
+            "h": 49.5
+          }
+        },
+        "fingerprint": {
+          "tag": "span",
+          "attrs": [],
+          "neighborText": "ch 1/10 · step 1/22",
+          "ownText": "↑↓ step · ←→ walk chain · [ ] chapter · enter open first · …"
+        },
+        "context": {
+          "tag": "span",
+          "text": "↑↓ step · ←→ walk chain · [ ] chapter · Enter open first · Tab artifact cards · verdict: L0.5 15ch/8loc/5prop forest 1,…",
+          "nth": 3,
+          "outerHTML": "<span>↑↓ step · ←→ walk chain · [ ] chapter · Enter open first · Tab artifact cards · verdict: L0.5 15ch/8loc/5prop forest 1,998 (0 P1) → L0.6 25 verdicts preserve-all → wired chain 65 scenes/451 bea…"
+        },
+        "bbox": {
+          "x": 213.9,
+          "y": 712.3,
+          "w": 1204.1,
+          "h": 49.5
+        },
+        "captureViewportWidth": 1432
+      },
+      "comments": [
+        {
+          "id": "c_mx5fzdhp_m32o9s",
+          "author": "reviewer",
+          "body": "delete",
+          "createdAt": "2026-12-02T01:23:22.765Z"
+        }
+      ]
+    },
+    {
+      "id": "th_mx5g1ert_4u169u",
+      "number": 6,
+      "storyId": "reframe-studio-pipeline-explorer--pipeline-explorer",
+      "status": "open",
+      "createdAt": "2026-12-02T01:24:57.737Z",
+      "updatedAt": "2026-12-02T01:24:57.737Z",
+      "author": "reviewer",
+      "story": {
+        "storyId": "reframe-studio-pipeline-explorer--pipeline-explorer",
+        "title": "Reframe Studio/Pipeline Explorer",
+        "name": "Pipeline Explorer",
+        "url": "https://preview-chat-f946455f-0316-421f-8767-0630fbb81b90.space-z.ai/novel-to-screen-review/storybook/?path=/story/reframe-studio-pipeline-explorer--pipeline-explorer",
+        "importPath": "./src/stories/explorer/PipelineExplorer.stories.tsx"
+      },
+      "component": {
+        "name": "Ft",
+        "chain": [
+          "Ft"
+        ]
+      },
+      "target": {
+        "kind": "pin",
+        "selector": {
+          "cssSelector": "div:nth-of-type(3) > .pex-mapdot",
+          "fragment": {
+            "x": 248,
+            "y": 178.5,
+            "w": 8,
+            "h": 8
+          }
+        },
+        "fingerprint": {
+          "tag": "div",
+          "attrs": [],
+          "neighborText": "l0.5 audit"
+        },
+        "context": {
+          "tag": "div",
+          "classes": "pex-mapdot",
+          "nth": 3,
+          "outerHTML": "<div class=\"pex-mapdot\" style=\"background: rgb(100, 116, 139);\"></div>"
+        },
+        "bbox": {
+          "x": 248,
+          "y": 178.5,
+          "w": 8,
+          "h": 8
+        },
+        "captureViewportWidth": 1432
+      },
+      "comments": [
+        {
+          "id": "c_mx5g1ert_7x70j8",
+          "author": "reviewer",
+          "body": "the dot state is unclear. i assume you finished running all workflow so no need to track completion status here. separately i asked for agent vs. tool (producing vs. audit) distinction which you can figure out visually how to do it",
+          "createdAt": "2026-12-02T01:24:57.737Z"
+        }
+      ]
+    },
+    {
+      "id": "th_mx5g2jz5_vepkrq",
+      "number": 7,
+      "storyId": "reframe-studio-pipeline-explorer--pipeline-explorer",
+      "status": "open",
+      "createdAt": "2026-12-02T01:25:51.137Z",
+      "updatedAt": "2026-12-02T01:25:51.137Z",
+      "author": "reviewer",
+      "story": {
+        "storyId": "reframe-studio-pipeline-explorer--pipeline-explorer",
+        "title": "Reframe Studio/Pipeline Explorer",
+        "name": "Pipeline Explorer",
+        "url": "https://preview-chat-f946455f-0316-421f-8767-0630fbb81b90.space-z.ai/novel-to-screen-review/storybook/?path=/story/reframe-studio-pipeline-explorer--pipeline-explorer",
+        "importPath": "./src/stories/explorer/PipelineExplorer.stories.tsx"
+      },
+      "component": {
+        "name": "Ft",
+        "chain": [
+          "Ft"
+        ]
+      },
+      "target": {
+        "kind": "pin",
+        "selector": {
+          "cssSelector": ".pex-map",
+          "textQuote": {
+            "exact": "›",
+            "prefix": "wired l1/l2/l3 ch1-10 (…",
+            "suffix": "1",
+            "occurrenceIndex": 0
+          },
+          "fragment": {
+            "x": 0,
+            "y": 132.5,
+            "w": 1432,
+            "h": 69
+          }
+        },
+        "fingerprint": {
+          "tag": "div",
+          "attrs": [],
+          "neighborText": "我以狐仙镇百鬼 ch1-10 · the complete e2e novel→screenplay→shots ch…",
+          "ownText": "›1corpus›2l0.5›3l0.5 audit›4l1 orientation›5l0.6›6visual re…"
+        },
+        "context": {
+          "tag": "div",
+          "text": "›\n1\nCorpus\n›\n2\nL0.5\n›\n3\nL0.5 Audit\n›\n4\nL1 Orientation\n›\n5\nL0.6\n›\n6\nVisual Research\n›\n7\nStage 1\n›\n8\nStage 2\n›\n9\nL1\n›\n10\n…",
+          "classes": "pex-map",
+          "nth": 2,
+          "outerHTML": "<div class=\"pex-map\"><div class=\"pex-mapnode\" title=\"1. Corpus · Healed Chapters — GREEN · Script\"><span class=\"pex-arrow\">›</span><div class=\"pex-mapnum\">1</div><div class=\"pex-mapname\">Corpus</div>…"
+        },
+        "bbox": {
+          "x": 0,
+          "y": 132.5,
+          "w": 1432,
+          "h": 69
+        },
+        "captureViewportWidth": 1432
+      },
+      "comments": [
+        {
+          "id": "c_mx5g2jz5_bp6vui",
+          "author": "reviewer",
+          "body": "note if some steps are not truly sequential we can reflect them as parallel blocks. so this should be a flow chart more so than a linear tile block",
+          "createdAt": "2026-12-02T01:25:51.137Z"
+        }
+      ]
+    },
+    {
+      "id": "th_mx5g3o95_ja71q9",
+      "number": 8,
+      "storyId": "reframe-studio-pipeline-explorer--pipeline-explorer",
+      "status": "open",
+      "createdAt": "2026-12-02T01:26:43.337Z",
+      "updatedAt": "2026-12-02T01:26:43.337Z",
+      "author": "reviewer",
+      "story": {
+        "storyId": "reframe-studio-pipeline-explorer--pipeline-explorer",
+        "title": "Reframe Studio/Pipeline Explorer",
+        "name": "Pipeline Explorer",
+        "url": "https://preview-chat-f946455f-0316-421f-8767-0630fbb81b90.space-z.ai/novel-to-screen-review/storybook/?path=/story/reframe-studio-pipeline-explorer--pipeline-explorer",
+        "importPath": "./src/stories/explorer/PipelineExplorer.stories.tsx"
+      },
+      "component": {
+        "name": "Ft",
+        "chain": [
+          "Ft"
+        ]
+      },
+      "target": {
+        "kind": "pin",
+        "selector": {
+          "cssSelector": ".pex-vhead > button:nth-of-type(2)",
+          "textQuote": {
+            "exact": "expand all",
+            "prefix": "raw",
+            "suffix": "fold all",
+            "occurrenceIndex": 0
+          },
+          "fragment": {
+            "x": 1198.3,
+            "y": 208.5,
+            "w": 86.2,
+            "h": 22.5
+          }
+        },
+        "fingerprint": {
+          "tag": "button",
+          "attrs": [],
+          "neighborText": "raw",
+          "ownText": "expand all"
+        },
+        "context": {
+          "tag": "button",
+          "text": "expand all",
+          "classes": "pex-vbtn",
+          "nth": 2,
+          "outerHTML": "<button class=\"pex-vbtn\">expand all</button>"
+        },
+        "bbox": {
+          "x": 1198.3,
+          "y": 208.5,
+          "w": 86.2,
+          "h": 22.5
+        },
+        "captureViewportWidth": 1432
+      },
+      "comments": [
+        {
+          "id": "c_mx5g3o95_nrweln",
+          "author": "reviewer",
+          "body": "if these are for a given view then keep them separate from shared ui elements to avoid jumping of buttons during toggle",
+          "createdAt": "2026-12-02T01:26:43.337Z"
+        }
+      ]
+    },
+    {
+      "id": "th_mx5gcybr_snpn5s",
+      "number": 9,
+      "storyId": "reframe-studio-pipeline-explorer--pipeline-explorer",
+      "status": "open",
+      "createdAt": "2026-12-02T01:33:56.296Z",
+      "updatedAt": "2026-12-02T01:33:56.296Z",
+      "author": "reviewer",
+      "story": {
+        "storyId": "reframe-studio-pipeline-explorer--pipeline-explorer",
+        "title": "Reframe Studio/Pipeline Explorer",
+        "name": "Pipeline Explorer",
+        "url": "https://preview-chat-f946455f-0316-421f-8767-0630fbb81b90.space-z.ai/novel-to-screen-review/storybook/?path=/story/reframe-studio-pipeline-explorer--pipeline-explorer",
+        "importPath": "./src/stories/explorer/PipelineExplorer.stories.tsx"
+      },
+      "component": {
+        "name": "Ft",
+        "chain": [
+          "Ft"
+        ]
+      },
+      "target": {
+        "kind": "pin",
+        "selector": {
+          "cssSelector": ".pex-shared-note",
+          "textQuote": {
+            "exact": "campaign-level artifacts (shared across chapters — shown on every chapter):",
+            "prefix": ") · click to open in th…",
+            "suffix": "吴劫（妖胎孩童主角）",
+            "occurrenceIndex": 0
+          },
+          "fragment": {
+            "x": 16,
+            "y": 282.1,
+            "w": 733.3,
+            "h": 16.5
+          }
+        },
+        "fingerprint": {
+          "tag": "div",
+          "attrs": [],
+          "ownText": "campaign-level artifacts (shared across chapters — shown on…"
+        },
+        "context": {
+          "tag": "div",
+          "text": "Campaign-level artifacts (shared across chapters — shown on every chapter):",
+          "classes": "pex-shared-note",
+          "outerHTML": "<div class=\"pex-shared-note\">Campaign-level artifacts (shared across chapters — shown on every chapter):</div>"
+        },
+        "bbox": {
+          "x": 16,
+          "y": 282.1,
+          "w": 733.3,
+          "h": 16.5
+        },
+        "captureViewportWidth": 1432
+      },
+      "comments": [
+        {
+          "id": "c_mx5gcybr_x88a73",
+          "author": "reviewer",
+          "body": "for these artifacts do they have actual artifact format? if so then create this specialized viewer on the RIGHT panel (while allowing to show raw) but otherwise don't inline them but just list the artifact. ",
+          "createdAt": "2026-12-02T01:33:56.295Z"
+        }
+      ]
+    },
+    {
+      "id": "th_mx5gdr5p_rwwzbh",
+      "number": 10,
+      "storyId": "reframe-studio-pipeline-explorer--pipeline-explorer",
+      "status": "open",
+      "createdAt": "2026-12-02T01:34:33.661Z",
+      "updatedAt": "2026-12-02T01:34:33.661Z",
+      "author": "reviewer",
+      "story": {
+        "storyId": "reframe-studio-pipeline-explorer--pipeline-explorer",
+        "title": "Reframe Studio/Pipeline Explorer",
+        "name": "Pipeline Explorer",
+        "url": "https://preview-chat-f946455f-0316-421f-8767-0630fbb81b90.space-z.ai/novel-to-screen-review/storybook/?path=/story/reframe-studio-pipeline-explorer--pipeline-explorer",
+        "importPath": "./src/stories/explorer/PipelineExplorer.stories.tsx"
+      },
+      "component": {
+        "name": "story render (Storybook wrapper)",
+        "chain": [
+          "Ft"
+        ]
+      },
+      "target": {
+        "kind": "pin",
+        "selector": {
+          "cssSelector": ".pex-detail > div > .pex-sec",
+          "textQuote": {
+            "exact": "吴劫（妖胎孩童主角）",
+            "prefix": "campaign-level artifact…",
+            "suffix": "爷爷 + 吴半仙（农村当家人 × 阴阳先生）",
+            "occurrenceIndex": 0
+          },
+          "fragment": {
+            "x": 16,
+            "y": 299.6,
+            "w": 733.3,
+            "h": 108
+          }
+        },
+        "fingerprint": {
+          "tag": "div",
+          "attrs": [],
+          "neighborText": "吴劫（妖胎孩童主角）character · 吴劫 · 29 raw hits · 5 selected1980年代中国…",
+          "ownText": "吴劫（妖胎孩童主角）爷爷 + 吴半仙（农村当家人 × 阴阳先生）刘婆子（六十岁出马弟子，小脚，烟袋锅子）老三媳妇/尸鬼…"
+        },
+        "context": {
+          "tag": "div",
+          "text": "吴劫（妖胎孩童主角）\n爷爷 + 吴半仙（农村当家人 × 阴阳先生）\n刘婆子（六十岁出马弟子，小脚，烟袋锅子）\n老三媳妇/尸鬼（穿寿衣的回尸）\n妖狐眷属 + 八尾妖狐（黄皮子兽群与千年狐仙）\n九山村 + 后山（1980年代东北村庄与深山）\n…",
+          "classes": "pex-sec",
+          "nth": 1,
+          "outerHTML": "<div class=\"pex-sec\" style=\"display: flex; gap: 6px; flex-wrap: wrap;\"><button class=\"pex-vbtn on\">吴劫（妖胎孩童主角）</button><button class=\"pex-vbtn\">爷爷 + 吴半仙（农村当家人 × 阴阳先生）</button><button class=\"pex-vbtn\">…"
+        },
+        "bbox": {
+          "x": 16,
+          "y": 299.6,
+          "w": 733.3,
+          "h": 108
+        },
+        "captureViewportWidth": 1432
+      },
+      "comments": [
+        {
+          "id": "c_mx5gdr5p_4z5lgv",
+          "author": "reviewer",
+          "body": "given the hierachical nature i am okay if you do some tree / hierachical listing on these individual artifact / entry ",
+          "createdAt": "2026-12-02T01:34:33.661Z"
+        }
+      ]
+    },
+    {
+      "id": "th_mx5geq6l_kwswnt",
+      "number": 11,
+      "storyId": "reframe-studio-pipeline-explorer--pipeline-explorer",
+      "status": "open",
+      "createdAt": "2026-12-02T01:35:19.053Z",
+      "updatedAt": "2026-12-02T01:35:19.053Z",
+      "author": "reviewer",
+      "story": {
+        "storyId": "reframe-studio-pipeline-explorer--pipeline-explorer",
+        "title": "Reframe Studio/Pipeline Explorer",
+        "name": "Pipeline Explorer",
+        "url": "https://preview-chat-f946455f-0316-421f-8767-0630fbb81b90.space-z.ai/novel-to-screen-review/storybook/?path=/story/reframe-studio-pipeline-explorer--pipeline-explorer",
+        "importPath": "./src/stories/explorer/PipelineExplorer.stories.tsx"
+      },
+      "component": {
+        "name": "story render (Storybook wrapper)",
+        "chain": [
+          "Ft"
+        ]
+      },
+      "target": {
+        "kind": "pin",
+        "selector": {
+          "cssSelector": "div:nth-child(3) > div:nth-of-type(2) > div > span",
+          "textQuote": {
+            "exact": "lookdev-project",
+            "prefix": "夜色村庄·民俗恐怖氛围",
+            "suffix": "·",
+            "occurrenceIndex": 0
+          },
+          "fragment": {
+            "x": 175.4,
+            "y": 450.6,
+            "w": 172.2,
+            "h": 16.5
+          }
+        },
+        "fingerprint": {
+          "tag": "span",
+          "attrs": [],
+          "neighborText": "夜色村庄·民俗恐怖氛围",
+          "ownText": "lookdev-project · 7 stills"
+        },
+        "context": {
+          "tag": "span",
+          "text": "lookdev-project · 7 stills",
+          "outerHTML": "<span style=\"color: rgb(139, 147, 167); font-size: 11px;\">lookdev-project · 7 stills</span>"
+        },
+        "bbox": {
+          "x": 175.4,
+          "y": 450.6,
+          "w": 172.2,
+          "h": 16.5
+        },
+        "captureViewportWidth": 1432
+      },
+      "comments": [
+        {
+          "id": "c_mx5geq6l_tq5dsa",
+          "author": "reviewer",
+          "body": "same on lookdev-project: for these artifacts do they have actual artifact format? if so then create this specialized viewer on the RIGHT panel (while allowing to show raw) but otherwise don't inline them but just list the artifact. and can be hierachical tree view for embedded elements",
+          "createdAt": "2026-12-02T01:35:19.053Z"
+        }
+      ]
+    },
+    {
+      "id": "th_mx5ggtsc_0qdw2x",
+      "number": 12,
+      "storyId": "reframe-studio-pipeline-explorer--pipeline-explorer",
+      "status": "open",
+      "createdAt": "2026-12-02T01:36:57.036Z",
+      "updatedAt": "2026-12-02T01:36:57.036Z",
+      "author": "reviewer",
+      "story": {
+        "storyId": "reframe-studio-pipeline-explorer--pipeline-explorer",
+        "title": "Reframe Studio/Pipeline Explorer",
+        "name": "Pipeline Explorer",
+        "url": "https://preview-chat-f946455f-0316-421f-8767-0630fbb81b90.space-z.ai/novel-to-screen-review/storybook/?path=/story/reframe-studio-pipeline-explorer--pipeline-explorer",
+        "importPath": "./src/stories/explorer/PipelineExplorer.stories.tsx"
+      },
+      "component": {
+        "name": "Ft",
+        "chain": [
+          "Ft"
+        ]
+      },
+      "target": {
+        "kind": "pin",
+        "selector": {
+          "cssSelector": ".pex-vhead",
+          "textQuote": {
+            "exact": "laps/s73arc/ch1/l1-output-ch1.yaml",
+            "prefix": "28.4 kb",
+            "suffix": "llm",
+            "occurrenceIndex": 0
+          },
+          "fragment": {
+            "x": 774.3,
+            "y": 201.5,
+            "w": 657.7,
+            "h": 37.5
+          }
+        },
+        "fingerprint": {
+          "tag": "div",
+          "attrs": [],
+          "neighborText": "metathe chapter screenplay: scenes → beats → verbatim dialo…",
+          "ownText": "laps/s73arc/ch1/l1-output-ch1.yamlllmrawexpand allfold allc…"
+        },
+        "context": {
+          "tag": "div",
+          "text": "laps/s73arc/ch1/l1-output-ch1.yaml\nLLM\nraw\nexpand all\nfold all\ncopy",
+          "classes": "pex-vhead",
+          "nth": 1,
+          "outerHTML": "<div class=\"pex-vhead\"><span class=\"lb\">laps/s73arc/ch1/l1-output-ch1.yaml</span><span class=\"pex-prod\" style=\"background: rgb(139, 92, 246);\">LLM</span><button class=\"pex-vbtn\">raw</button><button c…"
+        },
+        "bbox": {
+          "x": 774.3,
+          "y": 201.5,
+          "w": 657.7,
+          "h": 37.5
+        },
+        "captureViewportWidth": 1432
+      },
+      "comments": [
+        {
+          "id": "c_mx5ggtsc_wzrxo9",
+          "author": "reviewer",
+          "body": "for screenplay we need a richer ui than just json viewer, to show it in actual screenplay format",
+          "createdAt": "2026-12-02T01:36:57.036Z"
+        }
+      ]
+    },
+    {
+      "id": "th_mx5gheos_p6jxwt",
+      "number": 13,
+      "storyId": "reframe-studio-pipeline-explorer--pipeline-explorer",
+      "status": "open",
+      "createdAt": "2026-12-02T01:37:24.124Z",
+      "updatedAt": "2026-12-02T01:37:24.124Z",
+      "author": "reviewer",
+      "story": {
+        "storyId": "reframe-studio-pipeline-explorer--pipeline-explorer",
+        "title": "Reframe Studio/Pipeline Explorer",
+        "name": "Pipeline Explorer",
+        "url": "https://preview-chat-f946455f-0316-421f-8767-0630fbb81b90.space-z.ai/novel-to-screen-review/storybook/?path=/story/reframe-studio-pipeline-explorer--pipeline-explorer",
+        "importPath": "./src/stories/explorer/PipelineExplorer.stories.tsx"
+      },
+      "component": {
+        "name": "Ft",
+        "chain": [
+          "Ft"
+        ]
+      },
+      "target": {
+        "kind": "pin",
+        "selector": {
+          "cssSelector": ".pex-vmeta",
+          "textQuote": {
+            "exact": "meta",
+            "prefix": "copy",
+            "suffix": "the chapter screenplay:…",
+            "occurrenceIndex": 0
+          },
+          "fragment": {
+            "x": 774.3,
+            "y": 239,
+            "w": 657.7,
+            "h": 30
+          }
+        },
+        "fingerprint": {
+          "tag": "div",
+          "attrs": [],
+          "neighborText": "laps/s73arc/ch1/l1-output-ch1.yamlllmrawexpand allfold allc…",
+          "ownText": "metathe chapter screenplay: scenes → beats → verbatim dialo…"
+        },
+        "context": {
+          "tag": "div",
+          "text": "meta\nThe chapter screenplay: scenes → beats → verbatim dialogue + visual_text + beat_ledger.",
+          "classes": "pex-vmeta",
+          "nth": 2,
+          "outerHTML": "<div class=\"pex-vmeta\"><span style=\"color: rgb(124, 134, 158); flex: 0 0 auto;\">meta</span><span>The chapter screenplay: scenes → beats → verbatim dialogue + visual_text + beat_ledger.</span></div>"
+        },
+        "bbox": {
+          "x": 774.3,
+          "y": 239,
+          "w": 657.7,
+          "h": 30
+        },
+        "captureViewportWidth": 1432
+      },
+      "comments": [
+        {
+          "id": "c_mx5gheos_qfffda",
+          "author": "reviewer",
+          "body": "similarly here we need a shot list view instead of just json viewer ",
+          "createdAt": "2026-12-02T01:37:24.124Z"
+        }
+      ]
+    },
+    {
+      "id": "th_mx5gi75k_xa6o4i",
+      "number": 14,
+      "storyId": "reframe-studio-pipeline-explorer--pipeline-explorer",
+      "status": "open",
+      "createdAt": "2026-12-02T01:38:01.016Z",
+      "updatedAt": "2026-12-02T01:38:01.016Z",
+      "author": "reviewer",
+      "story": {
+        "storyId": "reframe-studio-pipeline-explorer--pipeline-explorer",
+        "title": "Reframe Studio/Pipeline Explorer",
+        "name": "Pipeline Explorer",
+        "url": "https://preview-chat-f946455f-0316-421f-8767-0630fbb81b90.space-z.ai/novel-to-screen-review/storybook/?path=/story/reframe-studio-pipeline-explorer--pipeline-explorer",
+        "importPath": "./src/stories/explorer/PipelineExplorer.stories.tsx"
+      },
+      "component": {
+        "name": "Ft",
+        "chain": [
+          "Ft"
+        ]
+      },
+      "target": {
+        "kind": "pin",
+        "selector": {
+          "cssSelector": ".pex-vmeta",
+          "textQuote": {
+            "exact": "meta",
+            "prefix": "copy",
+            "suffix": "the chapter screenplay:…",
+            "occurrenceIndex": 0
+          },
+          "fragment": {
+            "x": 774.3,
+            "y": 239,
+            "w": 657.7,
+            "h": 30
+          }
+        },
+        "fingerprint": {
+          "tag": "div",
+          "attrs": [],
+          "neighborText": "laps/s73arc/ch1/l1-output-ch1.yamlllmrawexpand allfold allc…",
+          "ownText": "metathe chapter screenplay: scenes → beats → verbatim dialo…"
+        },
+        "context": {
+          "tag": "div",
+          "text": "meta\nThe chapter screenplay: scenes → beats → verbatim dialogue + visual_text + beat_ledger.",
+          "classes": "pex-vmeta",
+          "nth": 2,
+          "outerHTML": "<div class=\"pex-vmeta\"><span style=\"color: rgb(124, 134, 158); flex: 0 0 auto;\">meta</span><span>The chapter screenplay: scenes → beats → verbatim dialogue + visual_text + beat_ledger.</span></div>"
+        },
+        "bbox": {
+          "x": 774.3,
+          "y": 239,
+          "w": 657.7,
+          "h": 30
+        },
+        "captureViewportWidth": 1432
+      },
+      "comments": [
+        {
+          "id": "c_mx5gi75k_6aon15",
+          "author": "reviewer",
+          "body": "this can be the extended shot list view (marking the net-new contribution of this stage vs. L2 while showing the full shot metadata in the list view)",
+          "createdAt": "2026-12-02T01:38:01.016Z"
+        }
+      ]
+    },
+    {
+      "id": "th_mx5gkcap_2znsd5",
+      "number": 15,
+      "storyId": "reframe-studio-pipeline-explorer--pipeline-explorer",
+      "status": "open",
+      "createdAt": "2026-12-02T01:39:40.993Z",
+      "updatedAt": "2026-12-02T01:39:40.993Z",
+      "author": "reviewer",
+      "story": {
+        "storyId": "reframe-studio-pipeline-explorer--pipeline-explorer",
+        "title": "Reframe Studio/Pipeline Explorer",
+        "name": "Pipeline Explorer",
+        "url": "https://preview-chat-f946455f-0316-421f-8767-0630fbb81b90.space-z.ai/novel-to-screen-review/storybook/?path=/story/reframe-studio-pipeline-explorer--pipeline-explorer",
+        "importPath": "./src/stories/explorer/PipelineExplorer.stories.tsx"
+      },
+      "component": {
+        "name": "Ft",
+        "chain": [
+          "Ft"
+        ]
+      },
+      "target": {
+        "kind": "pin",
+        "selector": {
+          "cssSelector": ".pex-map > .active",
+          "textQuote": {
+            "exact": "›",
+            "prefix": "l3 audit",
+            "suffix": "15",
+            "occurrenceIndex": 14
+          },
+          "fragment": {
+            "x": 633.6,
+            "y": 140.5,
+            "w": 92,
+            "h": 52
+          }
+        },
+        "fingerprint": {
+          "tag": "div",
+          "attrs": [
+            {
+              "name": "title",
+              "value": "15. Seam · Slug Table & Handoff — — · Script (deterministic)"
+            }
+          ],
+          "neighborText": "›14l3 audit",
+          "ownText": "›15seam"
+        },
+        "context": {
+          "tag": "div",
+          "text": "›\n15\nSeam",
+          "classes": "pex-mapnode active",
+          "nth": 15,
+          "outerHTML": "<div class=\"pex-mapnode active\" title=\"15. Seam · Slug Table &amp; Handoff — — · Script (deterministic)\"><span class=\"pex-arrow\">›</span><div class=\"pex-mapnum\">15</div><div class=\"pex-mapname\">Seam<…"
+        },
+        "bbox": {
+          "x": 633.6,
+          "y": 140.5,
+          "w": 92,
+          "h": 52
+        },
+        "captureViewportWidth": 1432
+      },
+      "comments": [
+        {
+          "id": "c_mx5gkcap_rs814q",
+          "author": "reviewer",
+          "body": "starting at this step and after it start to be unclear to me whether these make sense at all or we are just mindlessly converting what we see in artifact soup into a step. is this an audit? do we need it as part of standardized process or just some adhoc stuff we did (it may or may not make sense even)",
+          "createdAt": "2026-12-02T01:39:40.993Z"
+        }
+      ]
+    },
+    {
+      "id": "th_mx5glj10_7jd5nd",
+      "number": 16,
+      "storyId": "reframe-studio-pipeline-explorer--pipeline-explorer",
+      "status": "open",
+      "createdAt": "2026-12-02T01:40:36.372Z",
+      "updatedAt": "2026-12-02T01:40:36.372Z",
+      "author": "reviewer",
+      "story": {
+        "storyId": "reframe-studio-pipeline-explorer--pipeline-explorer",
+        "title": "Reframe Studio/Pipeline Explorer",
+        "name": "Pipeline Explorer",
+        "url": "https://preview-chat-f946455f-0316-421f-8767-0630fbb81b90.space-z.ai/novel-to-screen-review/storybook/?path=/story/reframe-studio-pipeline-explorer--pipeline-explorer",
+        "importPath": "./src/stories/explorer/PipelineExplorer.stories.tsx"
+      },
+      "component": {
+        "name": "Ft",
+        "chain": [
+          "Ft"
+        ]
+      },
+      "target": {
+        "kind": "pin",
+        "selector": {
+          "cssSelector": ".pex-map > .active",
+          "textQuote": {
+            "exact": "›",
+            "prefix": "seam",
+            "suffix": "16",
+            "occurrenceIndex": 15
+          },
+          "fragment": {
+            "x": 729.6,
+            "y": 140.5,
+            "w": 96.3,
+            "h": 52
+          }
+        },
+        "fingerprint": {
+          "tag": "div",
+          "attrs": [
+            {
+              "name": "title",
+              "value": "16. Process Audit · Six Facets (A-F) — — · LLM sub-agent (fresh critics)"
+            }
+          ],
+          "neighborText": "›15seam",
+          "ownText": "›16process audit"
+        },
+        "context": {
+          "tag": "div",
+          "text": "›\n16\nProcess Audit",
+          "classes": "pex-mapnode active",
+          "nth": 16,
+          "outerHTML": "<div class=\"pex-mapnode active\" title=\"16. Process Audit · Six Facets (A-F) — — · LLM sub-agent (fresh critics)\"><span class=\"pex-arrow\">›</span><div class=\"pex-mapnum\">16</div><div class=\"pex-mapnam…"
+        },
+        "bbox": {
+          "x": 729.6,
+          "y": 140.5,
+          "w": 96.3,
+          "h": 52
+        },
+        "captureViewportWidth": 1432
+      },
+      "comments": [
+        {
+          "id": "c_mx5glj10_vzd5zu",
+          "author": "reviewer",
+          "body": "same here - any one-off audit i ask you to do as part of the work to produce this, is not the process itself, shouldn't be here. ",
+          "createdAt": "2026-12-02T01:40:36.372Z"
+        }
+      ]
+    },
+    {
+      "id": "th_mx5gm79d_s7j80m",
+      "number": 17,
+      "storyId": "reframe-studio-pipeline-explorer--pipeline-explorer",
+      "status": "open",
+      "createdAt": "2026-12-02T01:41:07.777Z",
+      "updatedAt": "2026-12-02T01:41:07.777Z",
+      "author": "reviewer",
+      "story": {
+        "storyId": "reframe-studio-pipeline-explorer--pipeline-explorer",
+        "title": "Reframe Studio/Pipeline Explorer",
+        "name": "Pipeline Explorer",
+        "url": "https://preview-chat-f946455f-0316-421f-8767-0630fbb81b90.space-z.ai/novel-to-screen-review/storybook/?path=/story/reframe-studio-pipeline-explorer--pipeline-explorer",
+        "importPath": "./src/stories/explorer/PipelineExplorer.stories.tsx"
+      },
+      "component": {
+        "name": "Ft",
+        "chain": [
+          "Ft"
+        ]
+      },
+      "target": {
+        "kind": "pin",
+        "selector": {
+          "cssSelector": ".pex-h2",
+          "textQuote": {
+            "exact": "17",
+            "prefix": "t-pass full run",
+            "suffix": ".",
+            "occurrenceIndex": 1
+          },
+          "fragment": {
+            "x": 16,
+            "y": 215.5,
+            "w": 733.3,
+            "h": 22.5
+          }
+        },
+        "fingerprint": {
+          "tag": "h2",
+          "attrs": [],
+          "neighborText": "actor: llm sub-agent (2 blind raters) · ch1 · status green …",
+          "ownText": "17. allocation · prior art & weights"
+        },
+        "context": {
+          "tag": "h2",
+          "text": "17. Allocation · Prior Art & Weights",
+          "classes": "pex-h2",
+          "outerHTML": "<h2 class=\"pex-h2\">17. Allocation · Prior Art &amp; Weights</h2>"
+        },
+        "bbox": {
+          "x": 16,
+          "y": 215.5,
+          "w": 733.3,
+          "h": 22.5
+        },
+        "captureViewportWidth": 1432
+      },
+      "comments": [
+        {
+          "id": "c_mx5gm79d_zd2bql",
+          "author": "reviewer",
+          "body": "if it is prior art (not current process) then shouldn't be here",
+          "createdAt": "2026-12-02T01:41:07.777Z"
+        }
+      ]
+    },
+    {
+      "id": "th_mx5gnf1j_aclhgt",
+      "number": 18,
+      "storyId": "reframe-studio-pipeline-explorer--pipeline-explorer",
+      "status": "open",
+      "createdAt": "2026-12-02T01:42:04.519Z",
+      "updatedAt": "2026-12-02T01:42:04.519Z",
+      "author": "reviewer",
+      "story": {
+        "storyId": "reframe-studio-pipeline-explorer--pipeline-explorer",
+        "title": "Reframe Studio/Pipeline Explorer",
+        "name": "Pipeline Explorer",
+        "url": "https://preview-chat-f946455f-0316-421f-8767-0630fbb81b90.space-z.ai/novel-to-screen-review/storybook/?path=/story/reframe-studio-pipeline-explorer--pipeline-explorer",
+        "importPath": "./src/stories/explorer/PipelineExplorer.stories.tsx"
+      },
+      "component": {
+        "name": "Ft",
+        "chain": [
+          "Ft"
+        ]
+      },
+      "target": {
+        "kind": "pin",
+        "selector": {
+          "cssSelector": ".pex-h2",
+          "textQuote": {
+            "exact": "18",
+            "prefix": "t-pass full run",
+            "suffix": ".",
+            "occurrenceIndex": 1
+          },
+          "fragment": {
+            "x": 16,
+            "y": 215.5,
+            "w": 733.3,
+            "h": 22.5
+          }
+        },
+        "fingerprint": {
+          "tag": "h2",
+          "attrs": [],
+          "neighborText": "actor: script chunker + 2 blind raters · ch1 · status green…",
+          "ownText": "18. density · chunks & census"
+        },
+        "context": {
+          "tag": "h2",
+          "text": "18. Density · Chunks & Census",
+          "classes": "pex-h2",
+          "outerHTML": "<h2 class=\"pex-h2\">18. Density · Chunks &amp; Census</h2>"
+        },
+        "bbox": {
+          "x": 16,
+          "y": 215.5,
+          "w": 733.3,
+          "h": 22.5
+        },
+        "captureViewportWidth": 1432
+      },
+      "comments": [
+        {
+          "id": "c_mx5gnf1j_kuq5wd",
+          "author": "reviewer",
+          "body": "doesn't make sense to me this is a step",
+          "createdAt": "2026-12-02T01:42:04.519Z"
+        }
+      ]
+    },
+    {
+      "id": "th_mx5go16f_n2kqmx",
+      "number": 19,
+      "storyId": "reframe-studio-pipeline-explorer--pipeline-explorer",
+      "status": "open",
+      "createdAt": "2026-12-02T01:42:33.207Z",
+      "updatedAt": "2026-12-02T01:42:33.207Z",
+      "author": "reviewer",
+      "story": {
+        "storyId": "reframe-studio-pipeline-explorer--pipeline-explorer",
+        "title": "Reframe Studio/Pipeline Explorer",
+        "name": "Pipeline Explorer",
+        "url": "https://preview-chat-f946455f-0316-421f-8767-0630fbb81b90.space-z.ai/novel-to-screen-review/storybook/?path=/story/reframe-studio-pipeline-explorer--pipeline-explorer",
+        "importPath": "./src/stories/explorer/PipelineExplorer.stories.tsx"
+      },
+      "component": {
+        "name": "Ft",
+        "chain": [
+          "Ft"
+        ]
+      },
+      "target": {
+        "kind": "pin",
+        "selector": {
+          "cssSelector": ".pex-h2",
+          "textQuote": {
+            "exact": "19",
+            "prefix": "t-pass full run",
+            "suffix": ".",
+            "occurrenceIndex": 1
+          },
+          "fragment": {
+            "x": 16,
+            "y": 215.5,
+            "w": 741.3,
+            "h": 22.5
+          }
+        },
+        "fingerprint": {
+          "tag": "h2",
+          "attrs": [],
+          "neighborText": "actor: script (deterministic) · ch1 · status green · workst…",
+          "ownText": "19. bridge · render existence proof"
+        },
+        "context": {
+          "tag": "h2",
+          "text": "19. Bridge · Render Existence Proof",
+          "classes": "pex-h2",
+          "outerHTML": "<h2 class=\"pex-h2\">19. Bridge · Render Existence Proof</h2>"
+        },
+        "bbox": {
+          "x": 16,
+          "y": 215.5,
+          "w": 741.3,
+          "h": 22.5
+        },
+        "captureViewportWidth": 1432
+      },
+      "comments": [
+        {
+          "id": "c_mx5go16f_6pgbmo",
+          "author": "reviewer",
+          "body": "same - bridge is not a step it is a check ",
+          "createdAt": "2026-12-02T01:42:33.207Z"
+        }
+      ]
+    },
+    {
+      "id": "th_mx5gob6m_hv1ijb",
+      "number": 20,
+      "storyId": "reframe-studio-pipeline-explorer--pipeline-explorer",
+      "status": "open",
+      "createdAt": "2026-12-02T01:42:46.174Z",
+      "updatedAt": "2026-12-02T01:42:46.174Z",
+      "author": "reviewer",
+      "story": {
+        "storyId": "reframe-studio-pipeline-explorer--pipeline-explorer",
+        "title": "Reframe Studio/Pipeline Explorer",
+        "name": "Pipeline Explorer",
+        "url": "https://preview-chat-f946455f-0316-421f-8767-0630fbb81b90.space-z.ai/novel-to-screen-review/storybook/?path=/story/reframe-studio-pipeline-explorer--pipeline-explorer",
+        "importPath": "./src/stories/explorer/PipelineExplorer.stories.tsx"
+      },
+      "component": {
+        "name": "Ft",
+        "chain": [
+          "Ft"
+        ]
+      },
+      "target": {
+        "kind": "pin",
+        "selector": {
+          "cssSelector": ".pex-h2",
+          "textQuote": {
+            "exact": "20",
+            "prefix": "t-pass full run",
+            "suffix": ".",
+            "occurrenceIndex": 2
+          },
+          "fragment": {
+            "x": 16,
+            "y": 215.5,
+            "w": 741.3,
+            "h": 22.5
+          }
+        },
+        "fingerprint": {
+          "tag": "h2",
+          "attrs": [],
+          "neighborText": "actor: script harness + fresh auditor · ch1 · status green …",
+          "ownText": "20. lint · registry & calibration"
+        },
+        "context": {
+          "tag": "h2",
+          "text": "20. Lint · Registry & Calibration",
+          "classes": "pex-h2",
+          "outerHTML": "<h2 class=\"pex-h2\">20. Lint · Registry &amp; Calibration</h2>"
+        },
+        "bbox": {
+          "x": 16,
+          "y": 215.5,
+          "w": 741.3,
+          "h": 22.5
+        },
+        "captureViewportWidth": 1432
+      },
+      "comments": [
+        {
+          "id": "c_mx5gob6m_ngmufz",
+          "author": "reviewer",
+          "body": "well if we have linter that's great, reflect that in each step it runs.",
+          "createdAt": "2026-12-02T01:42:46.174Z"
+        }
+      ]
+    },
+    {
+      "id": "th_mx5gosd3_1lznbl",
+      "number": 21,
+      "storyId": "reframe-studio-pipeline-explorer--pipeline-explorer",
+      "status": "open",
+      "createdAt": "2026-12-02T01:43:08.439Z",
+      "updatedAt": "2026-12-02T01:43:08.439Z",
+      "author": "reviewer",
+      "story": {
+        "storyId": "reframe-studio-pipeline-explorer--pipeline-explorer",
+        "title": "Reframe Studio/Pipeline Explorer",
+        "name": "Pipeline Explorer",
+        "url": "https://preview-chat-f946455f-0316-421f-8767-0630fbb81b90.space-z.ai/novel-to-screen-review/storybook/?path=/story/reframe-studio-pipeline-explorer--pipeline-explorer",
+        "importPath": "./src/stories/explorer/PipelineExplorer.stories.tsx"
+      },
+      "component": {
+        "name": "Ft",
+        "chain": [
+          "Ft"
+        ]
+      },
+      "target": {
+        "kind": "pin",
+        "selector": {
+          "cssSelector": ".pex-h2",
+          "textQuote": {
+            "exact": "21",
+            "prefix": "t-pass full run",
+            "suffix": ".",
+            "occurrenceIndex": 1
+          },
+          "fragment": {
+            "x": 16,
+            "y": 215.5,
+            "w": 741.3,
+            "h": 22.5
+          }
+        },
+        "fingerprint": {
+          "tag": "h2",
+          "attrs": [],
+          "neighborText": "actor: llm sub-agent (2 blind readers) · ch1 · status green…",
+          "ownText": "21. t-pass pilot · two blind readers (ch1-4)"
+        },
+        "context": {
+          "tag": "h2",
+          "text": "21. T-pass Pilot · Two Blind Readers (ch1-4)",
+          "classes": "pex-h2",
+          "outerHTML": "<h2 class=\"pex-h2\">21. T-pass Pilot · Two Blind Readers (ch1-4)</h2>"
+        },
+        "bbox": {
+          "x": 16,
+          "y": 215.5,
+          "w": 741.3,
+          "h": 22.5
+        },
+        "captureViewportWidth": 1432
+      },
+      "comments": [
+        {
+          "id": "c_mx5gosd3_oo5l6m",
+          "author": "reviewer",
+          "body": "whatever blind read you did i don't care it is not a standardized step",
+          "createdAt": "2026-12-02T01:43:08.439Z"
+        }
+      ]
+    },
+    {
+      "id": "th_mx5gowjx_6ey7dv",
+      "number": 22,
+      "storyId": "reframe-studio-pipeline-explorer--pipeline-explorer",
+      "status": "open",
+      "createdAt": "2026-12-02T01:43:13.869Z",
+      "updatedAt": "2026-12-02T01:43:13.869Z",
+      "author": "reviewer",
+      "story": {
+        "storyId": "reframe-studio-pipeline-explorer--pipeline-explorer",
+        "title": "Reframe Studio/Pipeline Explorer",
+        "name": "Pipeline Explorer",
+        "url": "https://preview-chat-f946455f-0316-421f-8767-0630fbb81b90.space-z.ai/novel-to-screen-review/storybook/?path=/story/reframe-studio-pipeline-explorer--pipeline-explorer",
+        "importPath": "./src/stories/explorer/PipelineExplorer.stories.tsx"
+      },
+      "component": {
+        "name": "Ft",
+        "chain": [
+          "Ft"
+        ]
+      },
+      "target": {
+        "kind": "pin",
+        "selector": {
+          "cssSelector": ".pex-h2",
+          "textQuote": {
+            "exact": "22",
+            "prefix": "t-pass full run",
+            "suffix": ".",
+            "occurrenceIndex": 1
+          },
+          "fragment": {
+            "x": 16,
+            "y": 215.5,
+            "w": 733.3,
+            "h": 22.5
+          }
+        },
+        "fingerprint": {
+          "tag": "h2",
+          "attrs": [],
+          "neighborText": "actor: llm sub-agent (2 blind readers) + scripts · ch1 · st…",
+          "ownText": "22. t-pass full run · ch1-10 + bridge"
+        },
+        "context": {
+          "tag": "h2",
+          "text": "22. T-pass Full Run · ch1-10 + Bridge",
+          "classes": "pex-h2",
+          "outerHTML": "<h2 class=\"pex-h2\">22. T-pass Full Run · ch1-10 + Bridge</h2>"
+        },
+        "bbox": {
+          "x": 16,
+          "y": 215.5,
+          "w": 733.3,
+          "h": 22.5
+        },
+        "captureViewportWidth": 1432
+      },
+      "comments": [
+        {
+          "id": "c_mx5gowjx_mdhya3",
+          "author": "reviewer",
+          "body": "same - whatever blind read you did i don't care it is not a standardized step",
+          "createdAt": "2026-12-02T01:43:13.869Z"
+        }
+      ]
+    }
+  ],
+  "deleted": []
+}

@@ -1,0 +1,618 @@
+{
+ "fragments": [
+  {
+   "fid": "f1",
+   "chapter": 3,
+   "scene": "S1 生日白天·空院",
+   "source_chunks": [
+    "c3p1",
+    "c3p2",
+    "c3p3",
+    "c3p4"
+   ],
+   "covered_chunks": [
+    "c3p1",
+    "c3p2",
+    "c3p3",
+    "c3p4"
+   ],
+   "beats": [
+    {
+     "text": "旁白：三岁那一年正逢大旱，生日当天村里大人基本上全去浇地了，家里人也一样，只留“我”一个人在家，给“我”留了一碗野鸡血。",
+     "source": "c3p1.1",
+     "role": "spine",
+     "est_sec": 3.25
+    },
+    {
+     "text": "旁白：虽然只有三岁，“我”却比一般小孩聪慧，也很听话，一个人在院子里玩。",
+     "source": "c3p3.1",
+     "role": "texture",
+     "merge_group": "g1",
+     "est_sec": 3.25
+    },
+    {
+     "text": "旁白：这几年来一直如此——没有小孩愿意跟“我”玩：大人们说“我”是天生的怪胎，村里人知道“我”从不吃饭只喝血，夜夜还有黄皮子狐狸送东西上门，人人避“我”如蛇蝎。",
+     "source": "c3p4.1",
+     "role": "texture",
+     "merge_group": "g1",
+     "est_sec": 3.25
+    }
+   ],
+   "dialogue": [],
+   "sound": [
+    "空院虫鸣"
+   ],
+   "inventions": [],
+   "est_sec": 9.75
+  },
+  {
+   "fid": "f2",
+   "chapter": 3,
+   "scene": "S1 院中·门缝张望",
+   "source_chunks": [
+    "c3p5",
+    "c3p6",
+    "c3p7",
+    "c3p8"
+   ],
+   "covered_chunks": [
+    "c3p5",
+    "c3p6",
+    "c3p7",
+    "c3p8"
+   ],
+   "beats": [
+    {
+     "text": "正撒尿浇蚂蚁窝的时候，突然听到院子外面有小孩嬉闹的声音，顿时吸引了“我”。",
+     "source": "c3p5.1",
+     "role": "story",
+     "est_sec": 3.25
+    },
+    {
+     "text": "旁白（心声）：三年来“我”很少离开这个院子——村里人都嫌弃；可“我”太希望有个玩伴了，哪怕有个小孩跟“我”说句话也好。",
+     "source": "c3p6.1",
+     "role": "expansion",
+     "merge_group": "g2",
+     "est_sec": 3.25
+    },
+    {
+     "text": "“我”跑到院子门口，从门缝里往外瞧。",
+     "source": "c3p8.1",
+     "role": "story",
+     "punctuates": "门缝视点",
+     "est_sec": 3.25
+    }
+   ],
+   "dialogue": [],
+   "sound": [
+    "门外孩童嬉闹声"
+   ],
+   "inventions": [],
+   "est_sec": 9.75
+  },
+  {
+   "fid": "f3",
+   "chapter": 3,
+   "scene": "S2 门口沙丘·惊逃",
+   "source_chunks": [
+    "c3p9",
+    "c3p10",
+    "c3p11",
+    "c3p12"
+   ],
+   "covered_chunks": [
+    "c3p9",
+    "c3p10",
+    "c3p11",
+    "c3p12"
+   ],
+   "beats": [
+    {
+     "text": "院前有个小沙丘——邻居盖房囤的沙子，四五个小孩正在那儿玩沙子，有说有笑，看得“我”心痒痒。",
+     "source": "c3p9.1",
+     "role": "story",
+     "est_sec": 3.25
+    },
+    {
+     "text": "三岁的“我”没想那么多，直接跑了过去想一起玩；一个大点儿的孩子一看到“我”顿时露出惊恐的表情，指着“我”大喊。",
+     "source": "c3p10.1",
+     "role": "story",
+     "merge_group": "g3",
+     "est_sec": 3.25
+    },
+    {
+     "text": "玩沙子的几个小孩顿时跑得没了踪影，只留下“我”一个人孤零零地站在那里。",
+     "source": "c3p12.1",
+     "role": "reaction",
+     "punctuates": "孤零零定格",
+     "est_sec": 3.25
+    }
+   ],
+   "dialogue": [
+    {
+     "speaker": "大孩子",
+     "addressee": "其他小孩",
+     "line": "怪胎来了，喝血的怪胎来了，谁跟他说话谁就要倒霉。",
+     "source": "c3p11.1"
+    }
+   ],
+   "sound": [
+    "孩童急促脚步"
+   ],
+   "inventions": [],
+   "est_sec": 15.75
+  },
+  {
+   "fid": "f4",
+   "chapter": 3,
+   "scene": "S2 沙丘·小胖子登场",
+   "source_chunks": [
+    "c3p13",
+    "c3p14",
+    "c3p15",
+    "c3p16"
+   ],
+   "covered_chunks": [
+    "c3p13",
+    "c3p14",
+    "c3p15",
+    "c3p16"
+   ],
+   "beats": [
+    {
+     "text": "玩具都留在了沙丘上；他们跑了，“我”自己玩——“我”拿起工具蹲在沙丘上玩了起来。",
+     "source": "c3p13.1",
+     "role": "story",
+     "merge_group": "g4",
+     "est_sec": 3.25
+    },
+    {
+     "text": "就在这时候，沙丘另一侧突然传来一个声音：“我们一起玩沙子吧？”",
+     "source": "c3p14.1",
+     "role": "story",
+     "merge_group": "g4",
+     "punctuates": "画外童声",
+     "est_sec": 3.25
+    },
+    {
+     "text": "抬头一看：一个胖乎乎的小孩儿，跟“我”年纪差不多大，挂着两串大鼻涕，穿的倒是挺干净。",
+     "source": "c3p15.1",
+     "role": "spine",
+     "punctuates": "小胖子亮相",
+     "est_sec": 3.25
+    }
+   ],
+   "dialogue": [
+    {
+     "speaker": "小胖子",
+     "addressee": "“我”（小劫）",
+     "line": "我们一起玩沙子吧？",
+     "source": "c3p14.1"
+    },
+    {
+     "speaker": "“我”（小劫）",
+     "addressee": "小胖子",
+     "line": "好啊，一起玩，我们一起堆个大房子。",
+     "source": "c3p16.1"
+    }
+   ],
+   "sound": [],
+   "inventions": [],
+   "est_sec": 16.25
+  },
+  {
+   "fid": "f5",
+   "chapter": 3,
+   "scene": "S2 沙丘·同玩与糖",
+   "source_chunks": [
+    "c3p18",
+    "c3p19"
+   ],
+   "covered_chunks": [
+    "c3p18",
+    "c3p19"
+   ],
+   "beats": [
+    {
+     "text": "我们俩坐在沙丘上玩得很开心，撅着开裆裤玩沙子。",
+     "source": "c3p18.1",
+     "role": "texture",
+     "est_sec": 3.25
+    },
+    {
+     "text": "过了一会儿，小胖子突然从身上掏出一块糖，递了过来。",
+     "source": "c3p19.1",
+     "role": "story",
+     "punctuates": "递糖",
+     "est_sec": 3.25
+    }
+   ],
+   "dialogue": [
+    {
+     "speaker": "小胖子",
+     "addressee": "“我”（小劫）",
+     "line": "糖，甜……",
+     "source": "c3p19.1"
+    }
+   ],
+   "sound": [],
+   "inventions": [],
+   "est_sec": 7.75
+  },
+  {
+   "fid": "f6",
+   "chapter": 3,
+   "scene": "S2 沙丘→屋内·回赠",
+   "source_chunks": [
+    "c3p20",
+    "c3p21",
+    "c3p22"
+   ],
+   "covered_chunks": [
+    "c3p20",
+    "c3p21",
+    "c3p22"
+   ],
+   "beats": [
+    {
+     "text": "旁白：没吃过糖——除了血什么都没吃过——还是接过来放进嘴里，也没尝出什么滋味。",
+     "source": "c3p20.1",
+     "role": "story",
+     "merge_group": "g5",
+     "est_sec": 3.25
+    },
+    {
+     "text": "旁白：吃了小胖子的糖，觉得他待“我”好，“我”也该对他好——一边吃糖一边许诺。",
+     "source": "c3p21.1",
+     "role": "story",
+     "merge_group": "g5",
+     "est_sec": 3.25
+    },
+    {
+     "text": "说着，“我”屁颠屁颠跑进屋，把爸妈留的那碗野鸡血端了出来。",
+     "source": "c3p22.1",
+     "role": "story",
+     "punctuates": "端碗",
+     "est_sec": 3.25
+    }
+   ],
+   "dialogue": [
+    {
+     "speaker": "“我”（小劫）",
+     "addressee": "小胖子",
+     "line": "我也有好吃的，我给你拿，你等着。",
+     "source": "c3p21.1"
+    }
+   ],
+   "sound": [],
+   "inventions": [],
+   "est_sec": 13.75
+  },
+  {
+   "fid": "f7",
+   "chapter": 3,
+   "scene": "S2 沙丘·一碗血洒了",
+   "source_chunks": [
+    "c3p23",
+    "c3p24",
+    "c3p25"
+   ],
+   "covered_chunks": [
+    "c3p23",
+    "c3p24",
+    "c3p25"
+   ],
+   "beats": [
+    {
+     "text": "小胖子不知道是啥，“我”示范给他喝，一口下去弄得嘴上红彤彤的；小胖子咯咯笑，“我”也跟着笑。他也端起碗来喝，刚喝一口没拿稳，一碗血全洒在了身上。",
+     "source": "c3p23.1",
+     "role": "spine",
+     "punctuates": "血洒满身",
+     "est_sec": 3.25
+    },
+    {
+     "text": "旁白（心声）：这可是“我”的口粮，全洒了心疼得不行；正不知如何是好的时候，身后突然传来一声歇斯底里的哀嚎。",
+     "source": "c3p24.1",
+     "role": "reaction",
+     "merge_group": "g6",
+     "est_sec": 3.25
+    }
+   ],
+   "dialogue": [],
+   "sound": [
+    "瓷碗落地碎裂",
+    "歇斯底里的哀嚎"
+   ],
+   "inventions": [],
+   "est_sec": 6.5
+  },
+  {
+   "fid": "f8",
+   "chapter": 3,
+   "scene": "S3 沙丘旁·施暴",
+   "source_chunks": [
+    "c3p26",
+    "c3p27"
+   ],
+   "covered_chunks": [
+    "c3p26",
+    "c3p27"
+   ],
+   "beats": [
+    {
+     "text": "一个恶婆娘快步跑来，二话不说提溜起“我”的衣领，把“我”甩出老远狠狠砸在地上——“我”疼得趴在地上哇哇大哭。",
+     "source": "c3p26.1",
+     "role": "spine",
+     "punctuates": "甩摔",
+     "est_sec": 3.25
+    },
+    {
+     "text": "哭的时候，“我”突然看见不远处有几双绿油油的眼睛在看着“我”，同时也在盯着那恶婆娘。",
+     "source": "c3p27.1",
+     "role": "spine",
+     "punctuates": "草丛绿眼特写",
+     "est_sec": 3.25
+    }
+   ],
+   "dialogue": [
+    {
+     "speaker": "老三媳妇（恶婆娘）",
+     "addressee": "“我”（小劫）",
+     "line": "你个怪胎，天杀的！竟然敢害我儿子！",
+     "source": "c3p26.1"
+    }
+   ],
+   "sound": [
+    "孩童嚎哭"
+   ],
+   "inventions": [],
+   "est_sec": 10.75
+  },
+  {
+   "fid": "f9",
+   "chapter": 3,
+   "scene": "S3 沙丘旁·误会的火",
+   "source_chunks": [
+    "c3p28",
+    "c3p29",
+    "c3p30"
+   ],
+   "covered_chunks": [
+    "c3p28",
+    "c3p29",
+    "c3p30"
+   ],
+   "beats": [
+    {
+     "text": "恶婆娘一把抱起小胖子心疼地上下查看——并没有受伤，只是血洒在了身上。",
+     "source": "c3p28.1",
+     "role": "story",
+     "est_sec": 3.25
+    },
+    {
+     "text": "可她还是不解气，跑到哇哇大哭的“我”旁边又踢了两脚；三岁的小孩一脚就被踢出去老远，疼得“我”连哭都哭不出来了。",
+     "source": "c3p30.1",
+     "role": "spine",
+     "punctuates": "踢飞定格",
+     "est_sec": 3.25
+    }
+   ],
+   "dialogue": [
+    {
+     "speaker": "老三媳妇（恶婆娘）",
+     "addressee": "“我”（小劫）",
+     "line": "你个天杀的小畜生，竟然敢喂我儿子喝血，看我不打死你。",
+     "source": "c3p29.1"
+    }
+   ],
+   "sound": [
+    "踢闷响"
+   ],
+   "inventions": [],
+   "est_sec": 13.0
+  },
+  {
+   "fid": "f10",
+   "chapter": 3,
+   "scene": "S3 沙丘旁·爷爷赶到",
+   "source_chunks": [
+    "c3p31",
+    "c3p32"
+   ],
+   "covered_chunks": [
+    "c3p31",
+    "c3p32"
+   ],
+   "beats": [
+    {
+     "text": "爷爷扛着锄头回来了，看到恶婆娘还在打“我”，立马冲过去将她推开，怒声质问。恶婆娘叉着腰，怒不可遏地还嘴。",
+     "source": "c3p31.1",
+     "role": "spine",
+     "punctuates": "推开对峙",
+     "est_sec": 3.25
+    }
+   ],
+   "dialogue": [
+    {
+     "speaker": "爷爷",
+     "addressee": "老三媳妇",
+     "line": "老三他媳妇，你打我孙子干啥？",
+     "source": "c3p31.1"
+    },
+    {
+     "speaker": "老三媳妇（恶婆娘）",
+     "addressee": "爷爷",
+     "line": "你还好意思问，你问问这个怪胎都干了啥，他竟然喂我儿子喝血，万一吃出个好歹来，我让你们老吴家抵命！",
+     "source": "c3p32.1"
+    }
+   ],
+   "sound": [],
+   "inventions": [],
+   "est_sec": 18.75
+  },
+  {
+   "fid": "f11",
+   "chapter": 3,
+   "scene": "S3 沙丘旁→家门口·抱回",
+   "source_chunks": [
+    "c3p33",
+    "c3p34",
+    "c3p35",
+    "c3p36",
+    "c3p37"
+   ],
+   "covered_chunks": [
+    "c3p33",
+    "c3p34",
+    "c3p35",
+    "c3p36",
+    "c3p37"
+   ],
+   "beats": [
+    {
+     "text": "爷爷一把将“我”从地上抱起来，看着哭成泪人的“我”一阵心疼；又去看那小胖子，当即吓了一跳——一碗血全洒在身上，血糊糊的十分吓人。",
+     "source": "c3p33.1",
+     "role": "story",
+     "est_sec": 3.25
+    },
+    {
+     "text": "旁白：这血“我”喝了没事，一般的小孩喝了肯定要出问题——爷爷自知理亏，说不得什么，连声道歉之后便抱着“我”回了家。",
+     "source": "c3p35.1",
+     "role": "story",
+     "est_sec": 3.25
+    },
+    {
+     "text": "可那恶婆娘依旧不依不饶，站在“我”家门口破口大骂，引来不少邻居围观。",
+     "source": "c3p36.1",
+     "role": "story",
+     "punctuates": "骂门围观",
+     "est_sec": 3.25
+    },
+    {
+     "text": "“我”被爷爷抱起来的时候，还是能看到一些绿油油的眼睛躲在草丛里盯着“我”——同时也在盯着那恶婆娘。",
+     "source": "c3p37.1",
+     "role": "spine",
+     "punctuates": "草丛绿眼二度特写",
+     "est_sec": 3.25
+    }
+   ],
+   "dialogue": [],
+   "sound": [
+    "骂声不绝"
+   ],
+   "inventions": [],
+   "est_sec": 13.0
+  },
+  {
+   "fid": "f12",
+   "chapter": 3,
+   "scene": "S4 屋内·小劫之名",
+   "source_chunks": [
+    "c3p38",
+    "c3p39",
+    "c3p40",
+    "c3p41"
+   ],
+   "covered_chunks": [
+    "c3p38",
+    "c3p39",
+    "c3p40",
+    "c3p41"
+   ],
+   "beats": [
+    {
+     "text": "回到屋里，爷爷把“我”放下来，问“我”跑出去干什么。",
+     "source": "c3p38.1",
+     "role": "story",
+     "est_sec": 3.25
+    },
+    {
+     "text": "旁白：小劫是“我”的小名，大名叫吴劫——吴半仙说“我”是应劫之人，一辈子有十八劫，爷爷就给取了这个名字。",
+     "source": "c3p39.1",
+     "role": "spine",
+     "est_sec": 3.25
+    },
+    {
+     "text": "“我”抽泣着回答；爷爷听闻，不由得一声长叹，却也是无可奈何。",
+     "source": "c3p41.1",
+     "role": "reaction",
+     "est_sec": 3.25
+    }
+   ],
+   "dialogue": [
+    {
+     "speaker": "爷爷",
+     "addressee": "“我”（小劫）",
+     "line": "小劫，不是让你好好的在家里呆着么，你跑出去干什么？",
+     "source": "c3p38.1"
+    },
+    {
+     "speaker": "“我”（小劫）",
+     "addressee": "爷爷",
+     "line": "玩……我想跟他们玩，他给我糖吃，我给他好吃的……",
+     "source": "c3p40.1"
+    }
+   ],
+   "sound": [],
+   "inventions": [],
+   "est_sec": 22.0
+  },
+  {
+   "fid": "f13",
+   "chapter": 3,
+   "scene": "S5 次日清晨·后山惨死",
+   "source_chunks": [
+    "c3p43",
+    "c3p44",
+    "c3p45",
+    "c3p46"
+   ],
+   "covered_chunks": [
+    "c3p43",
+    "c3p44",
+    "c3p45",
+    "c3p46"
+   ],
+   "beats": [
+    {
+     "text": "旁白：爸妈回来听说了这件事，狠狠教训了“我”一顿，说以后再也不让“我”出门了。家里人都以为这事就这样过去了——其实才刚刚开始。",
+     "source": "c3p43.1",
+     "role": "connective",
+     "est_sec": 3.25
+    },
+    {
+     "text": "第二天早晨，有人在后山发现了老三媳妇的尸体：死状十分惨烈，不知被什么野兽咬的，身上千疮百孔、伤痕累累，浑身上下没有一块好肉——尤其其中一只脚，被啃得只剩下了骨头。",
+     "source": "c3p45.1",
+     "role": "spine",
+     "punctuates": "尸体发现",
+     "est_sec": 3.25
+    },
+    {
+     "text": "旁白：而那只被啃的脚，就是当初踢“我”的那只脚。",
+     "source": "c3p46.1",
+     "role": "punctuation",
+     "punctuates": "断骨特写",
+     "est_sec": 3.25
+    }
+   ],
+   "dialogue": [],
+   "sound": [
+    "晨鸟骤停",
+    "发现者的惊叫（画外）"
+   ],
+   "inventions": [],
+   "est_sec": 9.75
+  }
+ ],
+ "meta": {
+  "reader": "r1",
+  "chapter": 3,
+  "scene_count": 1,
+  "conventions": {
+   "dialogue_verbatim": true,
+   "quotes": "full-width “” only",
+   "notes": "c3p17/c3p42 skipped: narrator restates of visual or already-spoken beats"
+  }
+ },
+ "chapter_est_sec": 166.75
+}

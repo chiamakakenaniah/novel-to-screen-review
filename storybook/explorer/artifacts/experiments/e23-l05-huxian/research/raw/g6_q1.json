@@ -1,0 +1,51 @@
+{
+  "success": true,
+  "query": "1980年代 东北农村 土坯房 泥墙 老院子 老照片",
+  "count": 6,
+  "ranked": true,
+  "captioned_count": 5,
+  "results": [
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/e6bffaae2598.jpg",
+      "caption": "庙宇中供奉的精美神像，右侧红烛上有文字。",
+      "source": "百度百科",
+      "original_width": "3024px",
+      "original_height": "3024px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/6495f66e36af.jpg",
+      "caption": "",
+      "source": "新京报",
+      "original_width": "6000px",
+      "original_height": "4000px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/4e926923e0b1.jpg",
+      "caption": "书籍《湖北纪行》封面，三峡江景，船行峡谷。文字：湖北纪行、路易·艾黎著、赵昌汉译、Hubei Documentary Travel、TEP标志。",
+      "source": "Issuu",
+      "original_width": "1450px",
+      "original_height": "2048px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/486cfb998848.jpg",
+      "caption": "粗糙的树皮纹理特写，适合做背景图。",
+      "source": "新京报",
+      "original_width": "6000px",
+      "original_height": "4000px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/729782843164.jpg",
+      "caption": "复旦经济学院校友刊《经济》封面，夏炎德专文，包含大量文字信息。",
+      "source": "Scribd",
+      "original_width": "768px",
+      "original_height": "1024px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/58f3dc8f375f.jpg",
+      "caption": "监控画面：男子当街脱裤小便，旁人经过。图片模糊，有“杭州电视台”水印及顶部蓝色文字。",
+      "source": "爱奇艺",
+      "original_width": "1280px",
+      "original_height": "720px"
+    }
+  ]
+}

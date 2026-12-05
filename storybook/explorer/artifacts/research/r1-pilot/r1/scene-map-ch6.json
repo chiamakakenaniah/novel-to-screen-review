@@ -1,0 +1,40 @@
+{
+ "chapter": 6,
+ "scenes": [
+  {
+   "setting": "九山村“我”家（晨→日：堂屋/屋内/院子）＋三十里铺（爸当日往返请仙）",
+   "time": "尸访第二夜后的清晨 → 当日白天（请刘婆子到家）→ 当日午后",
+   "ids": ["c6p1", "c6p2", "c6p3", "c6p4", "c6p5", "c6p6", "c6p7", "c6p8", "c6p9", "c6p10", "c6p11", "c6p12", "c6p13", "c6p14", "c6p15", "c6p16", "c6p17", "c6p18", "c6p19", "c6p20", "c6p21", "c6p22", "c6p23", "c6p24", "c6p25", "c6p26", "c6p27", "c6p28", "c6p29", "c6p30", "c6p31", "c6p32", "c6p33", "c6p34", "c6p35", "c6p36", "c6p37", "c6p38", "c6p39", "c6p40", "c6p41", "c6p42", "c6p43", "c6p44", "c6p45"],
+   "premise_ids": ["c6p1", "c6p4", "c6p14", "c6p42"],
+   "turn_at": "c6p14"
+  }
+ ],
+ "spine_refs": [
+  "爷爷决定请三十里铺出马仙刘婆子（尸变倒计时之危）",
+  "刘婆子见“我”一眼即跪拜自称弟子（首见反转）",
+  "探天灵盖揭底：“我”体内藏千年道行仙家神魂（受重创未苏醒）",
+  "刘婆子退钱加倍、拍胸脯豁命保“我”平安",
+  "家人由神魂之说明白出生日兽群叩拜之因"
+ ],
+ "plants": [
+  {"plant_ref": "“我”体内千年道行仙家神魂（受重创、意识未苏醒）", "state": "planted_open", "chunk": "c6p42"},
+  {"plant_ref": "刘婆子豁命保“我”平安的承诺", "state": "planted", "chunk": "c6p44"},
+  {"plant_ref": "c1p38 夺舍妖狐真相（=体内强大仙家神魂）", "state": "payoff_cross_chapter", "chunk": "c6p42"},
+  {"plant_ref": "c1p28 出生日兽群叩拜之因", "state": "payoff_cross_chapter", "chunk": "c6p45"},
+  {"plant_ref": "尸变倒计时（还有三天）交由刘婆子接手", "state": "planted_open", "chunk": "c6p44"}
+ ],
+ "episode_hook": {
+  "ends_on_hook": true,
+  "internal_hooks": [
+   "倒计时归零前，刘婆子能镇住尸变吗？（c6p44 承诺 vs c5p40 倒计时）",
+   "千年神魂何时苏醒？是敌是友？（c6p42 章末开放）",
+   "神魂受的重创从何而来？（与天雷/夺舍旧事相连？）"
+  ]
+ },
+ "source_defects": [
+  {"chunk": "c6p16", "defect": "“整不会了”为网络时代口语，与1980年代前乡村叙述语感不符"},
+  {"chunk": "c6p41", "defect": "同段连排两位说话人的引号挤排（爷爷问与刘婆子答挤在一段）"}
+ ],
+ "confidence": "high",
+ "flags": ["medium_introduction_chapter", "me_first_spoken_line", "heavy_dialogue_chapter"]
+}

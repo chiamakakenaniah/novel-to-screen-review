@@ -1,0 +1,35 @@
+{
+  "chapter": 1,
+  "scenes": [
+    {
+      "setting": "九山村“我”家院内外与屋内（出生当夜至次日）",
+      "time": "我出生当夜→次日清晨→白天连续推进",
+      "ids": ["c1p1", "c1p2", "c1p3", "c1p4", "c1p5", "c1p6", "c1p7", "c1p8", "c1p9", "c1p10", "c1p11", "c1p12", "c1p13", "c1p14", "c1p15", "c1p16", "c1p17", "c1p18", "c1p19", "c1p20", "c1p21", "c1p22", "c1p23", "c1p24", "c1p25", "c1p26", "c1p27", "c1p28", "c1p29", "c1p30", "c1p31", "c1p32", "c1p33", "c1p34", "c1p35", "c1p36", "c1p37", "c1p38", "c1p39", "c1p40", "c1p41", "c1p42", "c1p43"],
+      "premise_ids": ["c1p1", "c1p2"],
+      "turn_at": "c1p43"
+    }
+  ],
+  "spine_refs": ["十九道雷与妖胎出生", "夺舍真相由吴半仙揭出", "吴半仙收徒离村即暴毙（第一应劫之人）"],
+  "plants": [
+    {"plant_ref": "后山山洞八尾绝色美女（奄奄一息→尸体消失）", "state": "planted_open", "chunk": "c1p3"},
+    {"plant_ref": "老榆树被第十九道雷劈中", "state": "planted_open", "chunk": "c1p2"},
+    {"plant_ref": "“前世欠下的，看来是要还了”", "state": "planted_open", "chunk": "c1p5"},
+    {"plant_ref": "只食血、不能吃寻常东西", "state": "planted", "chunk": "c1p11"},
+    {"plant_ref": "命犯五弊三缺、一生十八劫、三年一大劫", "state": "planted", "chunk": "c1p41"},
+    {"plant_ref": "吴半仙=第一个应劫之人（抱“我”出村口即七窍流血暴毙）", "state": "payoff_same_chapter", "chunk": "c1p43"}
+  ],
+  "episode_hook": {
+    "ends_on_hook": true,
+    "internal_hooks": [
+      "山洞女尸为何不见踪影？（c1p7）",
+      "黄皮子狐狸为何叩拜三拜？（c1p28）",
+      "吴半仙为何抱孩子出村口即暴毙？（c1p43）"
+    ]
+  },
+  "source_defects": [
+    {"chunk": "c1p38", "defect": "引号配对错乱：句内多次“ ”交错且结尾闭引号“方向反常，疑为OCR/排版错位"},
+    {"chunk": "c1p33", "defect": "口语连写导致断句歧义（他只食血…养不活…死路一条），无碍内容"}
+  ],
+  "confidence": "high",
+  "flags": ["spine_heavy_chapter", "narrator_retrospective_frame"]
+}

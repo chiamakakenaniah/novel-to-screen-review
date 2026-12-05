@@ -1,0 +1,374 @@
+[
+ {
+  "id": "92a0d1bb-c3a2-4a1b-86eb-bbcf5d37c786",
+  "film_id": "86230491-458d-431d-a80f-ecca11af0c53",
+  "type": "scene_still",
+  "media_url": "https://cdn.flick.art/films/tt4285496/images/20260223_101940_40c20d57.jpg",
+  "metadata": {
+   "r2_key": "films/tt4285496/images/20260223_101940_40c20d57.jpg",
+   "file_size": 186098,
+   "film_info": "O Abra\u00e7o da Serpente\n (2015) Directed By: Ciro Guerra. Description: The story of the relationship between Karamakate, an Amazonian shaman and last survivor of his people, and two scientists who work together over the course of forty years to search the Amazon for a sacred healing plant.. Stars: Nilbio Torres, Jan Bijvoet, Antonio Bol\u00edvar. Writers: Ciro Guerra, Theodor Koch-Gr\u00fcnberg, Richard Evans Schultes.",
+   "created_at": "2026-02-23T10:19:41.197072+00:00",
+   "source_url": "https://m.media-amazon.com/images/M/MV5BZmI3YzU1NWQtYTViMi00MDAwLWI5NmItMDlhNDBhYjYwOTYxXkEyXkFqcGc@._V1_.jpg",
+   "techniques": {
+    "lens": "likely standard to short telephoto; shallow depth of field",
+    "mood": "mystery, reverence, unease",
+    "lighting": "low-key, high-contrast chiaroscuro; stark shadows",
+    "shot_type": "close-up",
+    "composition": "close crop; head-and-shoulders, off-center face; negative space surrounds",
+    "performance": "stoic, restrained expression; ceremonial gravitas",
+    "camera_angle": "eye-level; slight upward tilt implied by framing",
+    "color_palette": "monochromatic black-and-white",
+    "production_design": "traditional shamanic appearance; aged costume and makeup; raw, naturalistic look"
+   },
+   "description": "The frame shows a close, eerie grayscale portrait of an elderly Amazonian shaman-like figure emerging from darkness. The high contrast lighting casts heavy shadows, revealing weathered skin lines while the silhouette hints at a ceremonial presence. The composition isolates the face, creating an intimate yet uncanny focal point that suggests a moment of revelation or awaiting dialogue. This image likely functions as a narrative beat, capturing Karamakate or a similar figure in a reflective or warning stance, with a steady, almost ceremonial stillness that foregrounds his cultural presence and the film\u2019s themes of memory, folklore, and encounter. The tone is meditative and mystery-driven, aligning with the film\u2019s exploration of myth and science across time.",
+   "content_type": "image/jpeg",
+   "local_filename": "image_00912.jpg"
+  },
+  "status": "indexed",
+  "similarity": 0.367055147848017,
+  "reranker_score": 0.5793719291687012,
+  "diversity_score": 0.5793719291687012
+ },
+ {
+  "id": "b1d50df9-4fff-4c1d-a43a-c32ec1583840",
+  "film_id": "86230491-458d-431d-a80f-ecca11af0c53",
+  "type": "scene_still",
+  "media_url": "https://cdn.flick.art/films/tt4285496/images/20260223_101954_74c24c8a.jpg",
+  "metadata": {
+   "r2_key": "films/tt4285496/images/20260223_101954_74c24c8a.jpg",
+   "file_size": 117290,
+   "film_info": "O Abra\u00e7o da Serpente\n (2015) Directed By: Ciro Guerra. Description: The story of the relationship between Karamakate, an Amazonian shaman and last survivor of his people, and two scientists who work together over the course of forty years to search the Amazon for a sacred healing plant.. Stars: Nilbio Torres, Jan Bijvoet, Antonio Bol\u00edvar. Writers: Ciro Guerra, Theodor Koch-Gr\u00fcnberg, Richard Evans Schultes.",
+   "created_at": "2026-02-23T10:19:55.087135+00:00",
+   "source_url": "https://m.media-amazon.com/images/M/MV5BOGUzMzY3MDYtNDE2Yy00Y2ZjLWJhNTItNmNlY2ZkNGNhMjQyXkEyXkFqcGc@._V1_.jpg",
+   "techniques": {
+    "lens": "standard to mild telephoto; shallow depth from foreground silhouettes",
+    "mood": "mysterious; ceremonial; tense",
+    "lighting": "low-key; single flame provides warm key light; high contrast silhouettes",
+    "shot_type": "medium to wide; establishing sense of ritual space",
+    "composition": "central torch as visual anchor; circular group framing; negative space isolates lone figure",
+    "performance": "stoic, restrained posture; ritual distance; stillness in motion",
+    "camera_angle": "eye-level; static framing; broader depth of field across group",
+    "color_palette": "monochromatic grayscale; desaturated with strong tonal range",
+    "production_design": "primitive robes; torch; sparse set; nocturnal ambience; ritualistic props"
+   },
+   "description": "The frame shows a nighttime ritual scene: a group of figures in dark clothing circle around a central figure holding a lit torch, while a solitary figure in light robes stands apart to the right, facing the group. The composition emphasizes contrast between light and shadow, with the torch providing a focal point and subtle silhouettes conveying ritual distance and secrecy. The setting feels ceremonial and precariously intimate, suggesting a moment of collective action or initiation within a remote Amazonian context. The mood is eerie and contemplative, underscored by the stark lighting and sparse environmental cues, reinforcing themes of tradition, otherness, and the tension between science and myth. The image reads as a carefully staged moment rather than a spontaneous, candid capture, aligning with the film\u2019s exploration of trans-cultural encounter and shamanic knowledge as it intersects with exploration.",
+   "content_type": "image/jpeg",
+   "local_filename": "image_00914.jpg"
+  },
+  "status": "indexed",
+  "similarity": 0.385640417713916,
+  "reranker_score": 0.5732192993164062,
+  "diversity_score": 0.556022720336914
+ },
+ {
+  "id": "bb6dab77-06db-4fb6-95a5-3e5fd51d35d4",
+  "film_id": "0d9283ae-3a93-4001-9045-98e40677d9e1",
+  "type": "scene_still",
+  "media_url": "https://cdn.flick.art/films/tt9198364/images/20260222_020539_95232772.jpg",
+  "metadata": {
+   "r2_key": "films/tt9198364/images/20260222_020539_95232772.jpg",
+   "file_size": 8842741,
+   "film_info": "Three Thousand Years of Longing\n (2022) Directed By: George Miller. Description: A lonely scholar, on a trip to Istanbul, discovers a Djinn who offers her three wishes in exchange for his freedom.. Stars: Tilda Swinton, Idris Elba, Erdil Yasaroglu. Writers: George Miller, Augusta Gore, A.S. Byatt.",
+   "created_at": "2026-02-22T02:05:40.174298+00:00",
+   "source_url": "https://m.media-amazon.com/images/M/MV5BZTExMGYzM2ItNDdjMy00M2QwLWFiNjMtOGQ0N2NjZWE5YmViXkEyXkFqcGc@._V1_.jpg",
+   "techniques": {
+    "lens": "standard/normal lens, shallow depth with foreground texture",
+    "mood": "intimacy, discovery, mysticism",
+    "lighting": "warm ambient with a cool beam accent, hazy atmosphere, practical lamps",
+    "shot_type": "medium",
+    "composition": "centered subject, foreground detail, layered depth, leading lines from shelves to figure",
+    "performance": "calm, focused, deliberate handling of object, restrained gesture",
+    "camera_angle": "eye-level, slight side angle to emphasize gesture",
+    "color_palette": "warm reds/oranges with cool blue highlight, desaturated earthy tones",
+    "production_design": "secondhand shop clutter, textiles, beads, brass censer, period-inspired props"
+   },
+   "description": "The image depicts a scene inside a cluttered shop or atelier with warm, saturated colors. A woman in a red coat and scarf stands at the center, examining a piece of jewelry or an ornament over a low, smoke-wreathed brazier or censer. A beam of blue-tinted light pours down from above, cutting through the hazy air and illuminating the wares on the table and shelves. The surrounding space is filled with textiles, lamps, and various knick-knacks, suggesting a rich, cluttered, almost magical marketplace atmosphere. The composition centers the woman as the focal point, her posture and gaze directed toward the item in her hands, while the foreground displays a bowl of colorful stones and beads, hinting at magical or talismanic significance. The lighting contrasts warm ambient tones with the cool highlight, enhancing a sense of discovery, secrecy, and otherworldliness within a terrestrial bazaar. The overall mood hints at an intimate, transformative moment within a larger mythic quest.",
+   "content_type": "image/jpeg",
+   "local_filename": "image_00672.jpg"
+  },
+  "status": "indexed",
+  "similarity": 0.391284025597926,
+  "reranker_score": 0.5477920174598694,
+  "diversity_score": 0.5477920174598694
+ },
+ {
+  "id": "e7b0f381-acdd-4f32-a955-24a2786cfd23",
+  "film_id": "86230491-458d-431d-a80f-ecca11af0c53",
+  "type": "scene_still",
+  "media_url": "https://cdn.flick.art/films/tt4285496/images/20260223_101859_14d9bfb0.jpg",
+  "metadata": {
+   "r2_key": "films/tt4285496/images/20260223_101859_14d9bfb0.jpg",
+   "file_size": 284205,
+   "film_info": "O Abra\u00e7o da Serpente\n (2015) Directed By: Ciro Guerra. Description: The story of the relationship between Karamakate, an Amazonian shaman and last survivor of his people, and two scientists who work together over the course of forty years to search the Amazon for a sacred healing plant.. Stars: Nilbio Torres, Jan Bijvoet, Antonio Bol\u00edvar. Writers: Ciro Guerra, Theodor Koch-Gr\u00fcnberg, Richard Evans Schultes.",
+   "created_at": "2026-02-23T10:19:00.210585+00:00",
+   "source_url": "https://m.media-amazon.com/images/M/MV5BMTA5ZjRmM2MtMWFmMC00YzM1LWEyMjMtYzMxMzk3NGZjNDg3XkEyXkFqcGc@._V1_.jpg",
+   "techniques": {
+    "lens": "normal to medium focal length; shallow depth not emphasized",
+    "mood": "intimate, contemplative, restrained awe",
+    "lighting": "natural light; high-key exposure; soft shadows",
+    "shot_type": "medium; two-shot",
+    "composition": "rule of thirds; foreground plants frame; leading lines from branch to faces",
+    "performance": "calm, focused; restrained dialogue; mutual gaze",
+    "camera_angle": "eye-level; stable framing",
+    "color_palette": "monochromatic grayscale; high contrast textures",
+    "production_design": "minimalist set; tribal adornments; practical props; authentic costume cues"
+   },
+   "description": "The frame shows an elderly Amazonian shaman and a Western scientist in a sparse landscape, engaged in a quiet, intimate moment. The shaman, wearing necklace and traditional adornments, holds a twisting branch or ceremonial object while the scientist leans in, suggesting a transfer of knowledge or a moment of cross-cultural exchange. The monochrome treatment emphasizes texture: bark, skin, and plant life create a tactile, ceremonial mood. The composition places the two figures in the mid-ground, with foreground foliage framing the left and a gnarled branch on the right, guiding the viewer\u2019s eye toward their faces and hands. The scene hints at the film\u2019s themes of connection, distance, and ritual, set against a vast, open environment that underscores the characters\u2019 divergent worlds. The image bears a documentary-like stillness, as if paused during a pivotal, intimate exchange about survival and healing in the Amazon.",
+   "content_type": "image/jpeg",
+   "local_filename": "image_00884.jpg"
+  },
+  "status": "indexed",
+  "similarity": 0.361253999592498,
+  "reranker_score": 0.5661830902099609,
+  "diversity_score": 0.5322121047973633
+ },
+ {
+  "id": "cfc879bb-7a21-43f5-bd39-18599bf0d549",
+  "film_id": "86230491-458d-431d-a80f-ecca11af0c53",
+  "type": "scene_still",
+  "media_url": "https://cdn.flick.art/films/tt4285496/images/20260223_101907_6b197728.jpg",
+  "metadata": {
+   "r2_key": "films/tt4285496/images/20260223_101907_6b197728.jpg",
+   "file_size": 106161,
+   "film_info": "O Abra\u00e7o da Serpente\n (2015) Directed By: Ciro Guerra. Description: The story of the relationship between Karamakate, an Amazonian shaman and last survivor of his people, and two scientists who work together over the course of forty years to search the Amazon for a sacred healing plant.. Stars: Nilbio Torres, Jan Bijvoet, Antonio Bol\u00edvar. Writers: Ciro Guerra, Theodor Koch-Gr\u00fcnberg, Richard Evans Schultes.",
+   "created_at": "2026-02-23T10:19:08.271776+00:00",
+   "source_url": "https://m.media-amazon.com/images/M/MV5BMjNkZWQxYWYtOWU2Ny00Y2JiLThmNDQtMDAwODJkNGRiZGViXkEyXkFqcGc@._V1_.jpg",
+   "techniques": {
+    "lens": "standard/neutral lens; deep focus",
+    "mood": "serenity, ritual gravity, collective attention",
+    "lighting": "low-key grayscale; even, diffuse light",
+    "shot_type": "full from waist up (group), establishing a ceremonial setting",
+    "composition": "symmetrical grouping; leading lines from crowd to center",
+    "performance": "uniform posture; restrained, attentive interaction",
+    "camera_angle": "eye-level",
+    "color_palette": "monochromatic grayscale",
+    "production_design": "simple uniforms; rustic fence backdrop; isolated outdoor space"
+   },
+   "description": "The image shows a black-and-white still of a group of children in long white robes standing in a semicircle, facing a pair of elderly figures at a lower foreground edge. The frame is composed with a shallow horizon line, the crowd forming a uniform texture that contrasts against the darker background wall and bars. The scene conveys ritual or ceremonial gathering in a remote setting, with restrained, almost meditative posture from the children. The composition emphasizes symmetry and repetition, guiding the eye toward the central figures, suggesting a moment of transmission or instruction. The grayscale tonality heightens the formal, documentary mood, while the lack of dynamic action implies a quiet, contemplative beat within a larger narrative about cultural encounter and ritual knowledge. The image functions as a true scene still, capturing a narrative beat rather than a posed production still or behind-the-scenes shot. ",
+   "content_type": "image/jpeg",
+   "local_filename": "image_00892.jpg"
+  },
+  "status": "indexed",
+  "similarity": 0.3688702440687,
+  "reranker_score": 0.5545540452003479,
+  "diversity_score": 0.5046441811323166
+ },
+ {
+  "id": "185a770b-b91f-4870-9ea2-c068328a9d97",
+  "film_id": "4752bd32-8506-42f8-9c99-61f53d7b5592",
+  "type": "scene_still",
+  "media_url": "https://cdn.flick.art/films/tt18926162/images/20260317_212522_6a0b41aa.jpg",
+  "metadata": {
+   "r2_key": "films/tt18926162/images/20260317_212522_6a0b41aa.jpg",
+   "file_size": 52316,
+   "film_info": "Tomorrow\n (2022) Description: Made half-human and half-spirit by accident, a young man is employed by a company of grim reapers in the underworld to carry out special missions.. Stars: Kim Hee-seon, Kim Ro-Woon, Lee Soo-hyuk. Writers: Llama.",
+   "created_at": "2026-03-17T21:25:23.555666+00:00",
+   "source_url": "https://m.media-amazon.com/images/M/MV5BYmFlYzllZmEtZDM0MC00NjNhLThhY2UtNTAxYTc1NzVmMzc2XkEyXkFqcGc@._V1_.jpg",
+   "techniques": {
+    "lens": "Standard/normal lens; shallow depth of field",
+    "mood": "Mystical, formal, somber",
+    "lighting": "Low-key, cool-green ambient with warm backlighting; selective highlights",
+    "shot_type": "Medium shot",
+    "composition": "Center-framed subject; foreground veil acts as frame; depth via blurred background figure",
+    "performance": "Serene, composed expression; restrained, deliberate motion implied",
+    "camera_angle": "Eye-level, gentle distance to emphasize calm resolve",
+    "color_palette": "Cool greens with warm amber accents; desaturated, cinematic",
+    "production_design": "Traditional ceremonial robe; translucent hat with butterfly motif; lantern-lit underworld setting"
+   },
+   "description": "Scene-still: A solemn, veil-draped figure walks forward in a softly lit underworld setting. The woman in the foreground wears an elaborate, translucent hat with butterfly motifs, framed by amber lanterns that glow behind her. A blurred companion lingers in the background, suggesting a pilgrimage or mission. The lighting is moody and confined, with cool greens and warm yellows creating a conflicted atmosphere between mystery and severity. The composition centers the woman, using foreground veil as a framing device that hints at dual identities (human/spirit) while the distant figure deepens the sense of a controlled, dangerous environment. The shot conveys quiet determination and ritual gravitas, consistent with a supernatural-reaper world where choreographed movement and mood anchor the scene.",
+   "content_type": "image/jpeg",
+   "local_filename": "image_01959.jpg"
+  },
+  "status": "indexed",
+  "similarity": 0.339913667131009,
+  "reranker_score": 0.48944318294525146,
+  "diversity_score": 0.48944318294525146
+ },
+ {
+  "id": "88bf92d3-b2b5-4757-acf8-29053416e214",
+  "film_id": "86230491-458d-431d-a80f-ecca11af0c53",
+  "type": "scene_still",
+  "media_url": "https://cdn.flick.art/films/tt4285496/images/20260223_101923_72f3db0e.jpg",
+  "metadata": {
+   "r2_key": "films/tt4285496/images/20260223_101923_72f3db0e.jpg",
+   "file_size": 645311,
+   "film_info": "O Abra\u00e7o da Serpente\n (2015) Directed By: Ciro Guerra. Description: The story of the relationship between Karamakate, an Amazonian shaman and last survivor of his people, and two scientists who work together over the course of forty years to search the Amazon for a sacred healing plant.. Stars: Nilbio Torres, Jan Bijvoet, Antonio Bol\u00edvar. Writers: Ciro Guerra, Theodor Koch-Gr\u00fcnberg, Richard Evans Schultes.",
+   "created_at": "2026-02-23T10:19:23.460308+00:00",
+   "source_url": "https://m.media-amazon.com/images/M/MV5BNmJlY2NiNTYtZDdmZC00ZDNjLWFhMDEtMzkwNDNiODMwOTUxXkEyXkFqcGc@._V1_.jpg",
+   "techniques": {
+    "lens": "standard to short telephoto; shallow focus",
+    "mood": "intimate, ritual, reverent",
+    "lighting": "soft, natural, grayscale emphasis; rim light on arms",
+    "shot_type": "close-up",
+    "composition": "central vertical anchor; three-quarter profile; shallow depth of field",
+    "performance": "controlled, focused, ceremonial breathing/gestures",
+    "camera_angle": "eye-level to slightly low, intimate",
+    "color_palette": "black-and-white; high-contrast grayscale",
+    "production_design": "traditional attire; natural props; forest setting; primal ritual cues"
+   },
+   "description": "The frame shows a close-up of Karamakate in a dense Amazonian setting, cupping a long wooden staff to his mouth as if blowing or ritualistically using it. The shot captures his focused expression, muscular arms, and traditional beadwork, conveying a moment of spiritual or communicative action within the forest. The grayscale tonality emphasizes texture: bark, leaves, skin, and fibers in high contrast, suggesting a documentary-like realism and timeless atmosphere. The composition centers the staff as a vertical anchor, with the shaman\u2019s face in a three-quarter profile and the blurred forest backdrop creating depth and immersion in the jungle environment. This appears to be part of the narrative flow where ritual or invocation is depicted, aligning with Karamakate\u2019s role as a shaman and the film\u2019s exploration of indigenous practice and cosmology.",
+   "content_type": "image/jpeg",
+   "local_filename": "image_00900.jpg"
+  },
+  "status": "indexed",
+  "similarity": 0.389589526035833,
+  "reranker_score": 0.5509371757507324,
+  "diversity_score": 0.48482471466064453
+ },
+ {
+  "id": "cc49a85b-32f2-487a-b1dd-6f56b92f4adf",
+  "film_id": "7ea48f0c-4bda-4de8-9646-b8b7628eb24e",
+  "type": "scene_still",
+  "media_url": "https://cdn.flick.art/films/tt3387542/images/20260222_062512_982b780e.jpg",
+  "metadata": {
+   "r2_key": "films/tt3387542/images/20260222_062512_982b780e.jpg",
+   "file_size": 419127,
+   "film_info": "The Forest\n (2016) Directed By: Jason Zada. Description: A young woman's desperate search for her twin sister brings her to a ghost-filled stretch of wilderness known as the 'Suicide Forest.'. Stars: Natalie Dormer, Eoin Macken, Stephanie Vogt. Writers: Ben Ketai, Sarah Cornwell, Nick Antosca.",
+   "created_at": "2026-02-22T06:25:13.334978+00:00",
+   "source_url": "https://m.media-amazon.com/images/M/MV5BNDZkNjc5ZjctNWM2Ny00YjNhLWJmYTAtYjNjZjUzOGIzZTM2XkEyXkFqcGc@._V1_.jpg",
+   "techniques": {
+    "lens": "normal to short-telephoto, shallow depth",
+    "mood": "isolation, eeriness, somber reverie",
+    "lighting": "low-key, practical firelight, cool color temperature, minimal fill",
+    "shot_type": "medium to full, group portrait within environment",
+    "composition": "central trio, fire as anchor, negative space of dark forest, subtle foreground rim light",
+    "performance": "stilted, ceremonial posture, restrained motion, collective stillness",
+    "camera_angle": "eye-level, static framing",
+    "color_palette": "cool desaturated blues with warm orange fire",
+    "production_design": "white robes, natural forest setting, visible ritual fire, minimal props"
+   },
+   "description": "Scene still from The Forest (2016): three pale figures in white robes stand around a small campfire in a dark, dense forest. The low light pools at their feet, with the flames providing the only warm contrast against the cool blue-green ambience. The central figure is slightly taller, flanked by two others, all facing forward with rigid posture. The atmosphere suggests a ritual or supernatural encounter, with the forest receding into deep shadow behind them. The composition centers on the trio and the fire as a focal point, creating a quiet, eerie tableau that hints at danger or longing. Their robes and the nocturnal setting reinforce the film\u2019s blend of grief, folklore, and spectral intrusion, guiding the viewer to anticipate a confrontation between the living protagonist and the forest\u2019s hauntings.",
+   "content_type": "image/jpeg",
+   "local_filename": "image_00018.jpg"
+  },
+  "status": "indexed",
+  "similarity": 0.415557323362866,
+  "reranker_score": 0.48276400566101074,
+  "diversity_score": 0.48276400566101074
+ },
+ {
+  "id": "0bf77804-f36b-4cfc-b442-efd62d897a0a",
+  "film_id": "a93cfe37-77e6-4017-855e-a60189d81d9e",
+  "type": "scene_still",
+  "media_url": "https://cdn.flick.art/films/tt26743760/images/20260222_084646_db9e28bd.jpg",
+  "metadata": {
+   "r2_key": "films/tt26743760/images/20260222_084646_db9e28bd.jpg",
+   "file_size": 105383,
+   "film_info": "The Apothecary Diaries\n (2023) Description: A young maiden is kidnapped and sold into servitude at the emperor's palace, where she secretly employs her pharmacist skills with the help of the head eunuch to unravel medical mysteries in the inner court.. Stars: Aoi Y\u00fbki, Emi Lo, Takeo Otsuka. Writers: Natsu Hy\u00fbga.",
+   "created_at": "2026-02-22T08:46:46.811523+00:00",
+   "source_url": "https://m.media-amazon.com/images/M/MV5BNGQ0MmU3ODItM2VkMC00NDUxLWE3MDItZDVkZmNlOTkzMDRhXkEyXkFqcGc@._V1_.jpg",
+   "techniques": {
+    "lens": "Standard to short-telephoto; shallow depth of field implied by mist",
+    "mood": "Intimate, tense, secretive within formal setting",
+    "lighting": "Soft, diffuse; low-key with gentle highlights on faces; warm color temperature",
+    "shot_type": "Medium to close-up capturing upper bodies and expressions",
+    "composition": "Centered subject; foreground hand interaction; layered background cabinetry and curtains create depth",
+    "performance": "Subtle, restrained; restrained relief and concern; protective gesture",
+    "camera_angle": "Eye-level to slightly low; intimate, observational",
+    "color_palette": "Warm neutrals with muted blues and greens; desaturated, period-appropriate",
+    "production_design": "Elegant palace interior; period fabrics, carved wood, ceremonial costume, medicinal mist"
+   },
+   "description": "The image depicts a moment inside a richly carved interior, with a pale female character in light robes leaning forward, head bowed, while a green-clad figure gently places a hand atop her head. A hazy mist or steam obscures the lower half of the scene, suggesting a medicinal or ritual context. The setting features ornate wooden furniture and blue drapery, indicating a palace corridor or apothecary alcove. The framing centers on the bowed figure and the head of the other character, conveying vulnerability and subservience within courtly space. The soft color palette and diffuse steam contribute to a restrained, secretive mood, hinting at a medical investigation or covert care within the inner palace. The moment feels narrative-driven, with passive yet active tension between figures and a sense of quiet, regulated danger in a constrained environment.",
+   "content_type": "image/jpeg",
+   "local_filename": "image_00100.jpg"
+  },
+  "status": "indexed",
+  "similarity": 0.396322853278789,
+  "reranker_score": 0.4798172116279602,
+  "diversity_score": 0.4798172116279602
+ },
+ {
+  "id": "174033fa-1bcd-4908-b992-bec35ee782ab",
+  "film_id": "761a60d2-928b-405a-a3f8-c16bf3d4b977",
+  "type": "scene_still",
+  "media_url": "https://pub-af51a02c20b54138b1fc89c4dac0950b.r2.dev/films/tt22248376/images/20251001_204814_02d48eda.jpg",
+  "metadata": {
+   "r2_key": "films/tt22248376/images/20251001_204814_02d48eda.jpg",
+   "file_size": 100178,
+   "film_info": "Frieren: Beyond Journey's End\n (2023) Description: Elf mage Frieren and her fellow adventurers have defeated the Demon King and brought peace to the land. But Frieren will long outlive the rest of her former party. How will she come to understand what life means to the people around her?. Stars: Atsumi Tanezaki, Kana Ichinose, Mallorie Rodak. Writers: Tsukasa Abe, Kanehito Yamada.",
+   "created_at": "2025-10-01T20:48:14.638419+00:00",
+   "source_url": "https://m.media-amazon.com/images/M/MV5BNmM2MzJhMTQtYWYxZS00M2I1LThjMTctYjE0ODU4ZWFkM2U5XkEyXkFqcGc@._V1_.jpg",
+   "techniques": {
+    "lens": "Medium to long lens; compressed perspective; shallow depth of field",
+    "mood": "Majestic, otherworldly, awe-filled",
+    "lighting": "Soft, diffuse, magical glow; high contrast between glow and dark background",
+    "shot_type": "Medium full; background environment visible",
+    "composition": "Central figure; leading lines from energy columns converge on the character",
+    "performance": "Calm, resolute stance; slight forward lean; staff planted firm",
+    "camera_angle": "Low to eye-level; slight upward tilt to emphasize scale",
+    "color_palette": "Cool desaturated with pale blues and whites; subtle warm accent",
+    "production_design": "Elven attire; crystalline energy effects; mist, particles, and ethereal pillars"
+   },
+   "description": "This image appears to be a still from the film's narrative content. It shows a lone character with white hair and a staff standing in a smoky, ethereal environment as luminous, pillar-like shapes rise around them. The composition centers the figure against a dynamic backdrop, suggesting a pivotal magical moment rather than a posed promotional shot. The visual style\u2014soft lighting, translucent effects, and floating particles\u2014reads as in-scene action rather than a non-narrative still. Given the fantasy context of Frieren: Beyond Journey's End, it likely captures a climactic or transformative scene, not a behind-the-scenes or non-fiction image.",
+   "content_type": "image/jpeg",
+   "local_filename": "image_00590.jpg"
+  },
+  "status": "indexed",
+  "similarity": 0.393895135611085,
+  "reranker_score": 0.4794001877307892,
+  "diversity_score": 0.4794001877307892
+ },
+ {
+  "id": "81c4b3b0-de43-4d74-a5fb-1a87fa7435a2",
+  "film_id": "2a430af7-bb1f-446b-b472-8ab4f4ef2fc0",
+  "type": "scene_still",
+  "media_url": "https://cdn.flick.art/films/tt2625810/images/20260221_164235_441811d5.jpg",
+  "metadata": {
+   "r2_key": "films/tt2625810/images/20260221_164235_441811d5.jpg",
+   "file_size": 209096,
+   "film_info": "Into the Forest\n (2015) Directed By: Patricia Rozema. Description: After a massive power outage, two sisters learn to survive on their own in their isolated woodland home.. Stars: Elliot Page, Evan Rachel Wood, Max Minghella. Writers: Patricia Rozema, Jean Hegland.",
+   "created_at": "2026-02-21T16:42:35.416941+00:00",
+   "source_url": "https://m.media-amazon.com/images/M/MV5BNjdjYzZjNWQtZTU3Mi00YzZiLTg3NTgtY2I0MWU1NDE3ODkwXkEyXkFqcGc@._V1_.jpg",
+   "techniques": {
+    "lens": "likely standard or short-telephoto; shallow depth",
+    "mood": "tension; isolation; immediacy",
+    "lighting": "practical flame light; warm, high-contrast; low-key",
+    "shot_type": "medium close-up",
+    "composition": "close-framing; foreground flame creates overlap with subject",
+    "performance": "tensed, cautious posture; focused gaze; restrained facial read",
+    "camera_angle": "eye-level; slight off-center emphasis",
+    "color_palette": "warm (orange/yellow) with cool shadows",
+    "production_design": "survivalist clothing; muted earth tones; rough interior backdrop"
+   },
+   "description": "The image is a frame from a narrative sequence in Into the Forest (2015), showing a woman partially obscured by a bright flame held close to camera. The composition centers her upper torso and face haloed by fire, with a dark, shadowy background suggesting an interior or ruin-like space. The warm firelight contrasts with cool ambient tones, highlighting texture in her hooded jacket and the immediacy of the moment. This is clearly a single, composed moment from the story rather than a publicity shot or behind-the-scenes still. The action\u2014gesturing with a torch near the face\u2014implies risk, survival tension, and intimate personal stakes in a rural, resource-scarce setting.",
+   "content_type": "image/jpeg",
+   "local_filename": "image_00545.jpg"
+  },
+  "status": "indexed",
+  "similarity": 0.41509840740886,
+  "reranker_score": 0.47230324149131775,
+  "diversity_score": 0.47230324149131775
+ },
+ {
+  "id": "dbfec567-dd49-4115-9b6f-df11c8e114d9",
+  "film_id": "fe043f86-9e94-4e4b-8091-6b0df473059f",
+  "type": "scene_still",
+  "media_url": "https://cdn.flick.art/films/tt20859920/images/20260317_221745_22efb85f.jpg",
+  "metadata": {
+   "r2_key": "films/tt20859920/images/20260317_221745_22efb85f.jpg",
+   "file_size": 83952,
+   "film_info": "Alchemy of Souls\n (2022) Description: Set in a fictional country called Daeho, it is about the love and growth of young mages as they overcome their twisted fates due to a forbidden magic spell known as the \"alchemy of souls\", which allows souls to switch bodies.. Stars: Lee Jae-wook, Hwang Min-hyun, Yoo Joon-sang.",
+   "created_at": "2026-03-17T22:17:45.930685+00:00",
+   "source_url": "https://m.media-amazon.com/images/M/MV5BMmI2MjZhNTAtYTk5OS00OWVlLWJmMjgtOWE0ZTcxZDBkZmY2XkEyXkFqcGc@._V1_.jpg",
+   "techniques": {
+    "lens": "Standard or short-telephoto; shallow depth of field.",
+    "mood": "Grandeur, tension, ceremonial calm.",
+    "lighting": "Natural, soft, diffused; even fill; subtle rim on hair.",
+    "shot_type": "Medium; full body framed with background figures.",
+    "composition": "Rule of thirds; central authority figure with background osprey.",
+    "performance": "Controlled, composed posture; dignified gaze; restrained gesture.",
+    "camera_angle": "Eye-level; slightly low to emphasize stature.",
+    "color_palette": "Desaturated warm neutrals; teal and blue accents.",
+    "production_design": "Intricate embroidered robes; carved lattice backdrop; period-accurate props"
+   },
+   "description": "Scene still: A composed, regal elder stands in the foreground, dressed in elaborate traditional robes with a detailed patterned over-robe and a dark teal undergarment. His silver hair is neatly styled, and a trimmed goatee frames a calm, authoritative expression. Behind him, two figures in muted, layered period costumes stand slightly out of focus near a wooden lattice wall, suggesting a tense or ceremonial moment within a palace courtyard or temple setting. The lighting is naturalistic, with soft, diffused daylight that flatters skin tones and brings out the textures of fabric and the intricate embroidery. The frame centers the elder, using shallow depth of field to separate him from the background, implying his leadership or strategic significance in the scene. Subtle color contrast exists between the dark outer robe and the teal inner tones, while the other characters\u2019 blue-purple hues add a cool balance. The image reads as a deliberate, staged capture rather than a candid moment, likely stills from a runtime moment intended to convey authority, ritual, or plot tension within the world of Daeho.",
+   "content_type": "image/jpeg",
+   "local_filename": "image_00567.jpg"
+  },
+  "status": "indexed",
+  "similarity": 0.352003316156161,
+  "reranker_score": 0.4647551476955414,
+  "diversity_score": 0.4647551476955414
+ }
+]

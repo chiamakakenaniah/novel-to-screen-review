@@ -1,0 +1,374 @@
+[
+ {
+  "id": "c4510292-abb6-41ee-a9b5-6a220d9dd54a",
+  "film_id": "04df5f84-c4cc-452f-941d-cc7e3d54a02a",
+  "type": "scene_still",
+  "media_url": "https://pub-af51a02c20b54138b1fc89c4dac0950b.r2.dev/films/tt30217403/images/20251001_231727_0be1cf50.jpg",
+  "metadata": {
+   "r2_key": "films/tt30217403/images/20251001_231727_0be1cf50.jpg",
+   "file_size": 345221,
+   "film_info": "Dandadan\n (2024) Description: When Momo and Okarun's beliefs clash, they're thrown into a world of ghosts, aliens and awakened powers.. Stars: Shion Wakayama, Natsuki Hanae, Abby Trott.",
+   "created_at": "2025-10-01T23:17:27.672518+00:00",
+   "source_url": "https://m.media-amazon.com/images/M/MV5BYzdkZjE1NWQtNjkyOS00OTEwLTk4ZmQtNDhiMGRlMWNhZTk4XkEyXkFqcGc@._V1_.jpg",
+   "techniques": {
+    "lens": "Long focal length; compresses space; keeps both ship and group in frame.",
+    "mood": "Awe-struck, transformative, escalating tension.",
+    "lighting": "High-contrast backlight; warm beam; rim light on characters.",
+    "shot_type": "Wide establishing with foreground silhouettes.",
+    "composition": "Leading lines draw toward beam; silhouettes create depth and scale.",
+    "performance": "Stance shows unity and curiosity; heads tilted upward; bodies relaxed yet attentive.",
+    "camera_angle": "Low-to-eye-level; slight upward tilt to emphasize spaceship size.",
+    "color_palette": "Desaturated cool background with warm cinematic glow from beam.",
+    "production_design": "Futuristic spacecraft; ceremonial or ritual ambiance implied by beam; stylized space setting."
+   },
+   "description": "The image depicts a dramatic, otherworldly moment: a towering, illuminated beam from a massive spaceship hovers above a group of five silhouetted characters who gaze upward, suggesting a pivotal encounter or revelation. The composition centers on the bright beam piercing the dark sky, creating strong backlight and a sense of scale. The characters stand in a line, with varied postures that imply awe or confrontation, while the spaceship occupies the upper portion of the frame, its circular hull and runways bathed in golden light. The environment feels cinematic and narrative-driven, consistent with a climactic or turning-point scene where belief systems collide and extraordinary powers or phenomena emerge. The color palette leans warm with golds and yellows from the beam, contrasting against cooler, shadowed silhouettes, underscoring a moment of transformation. The overall mood combines awe, mystery, and impending consequence, typical of a scene where supernatural elements are revealed to ordinary protagonists. This appears to be a true scene still from a film rather than a promotional poster or a generic character photo.",
+   "content_type": "image/jpeg",
+   "local_filename": "image_01547.jpg"
+  },
+  "status": "indexed",
+  "similarity": 0.419587045568235,
+  "reranker_score": 0.5760778784751892,
+  "diversity_score": 0.5760778784751892
+ },
+ {
+  "id": "719bafe2-2e03-4633-bf63-0666dabe8d8b",
+  "film_id": "e71e539c-da5a-4305-943e-72b0b3d3f839",
+  "type": "scene_still",
+  "media_url": "https://pub-af51a02c20b54138b1fc89c4dac0950b.r2.dev/films/tt15496380/images/20251002_032747_239a3e86.jpg",
+  "metadata": {
+   "r2_key": "films/tt15496380/images/20251002_032747_239a3e86.jpg",
+   "file_size": 46302,
+   "film_info": "Some Mysteries Are Better Left Unsolved\n (2021) Directed By: Pascal Charrue, Arnaud Delord. Description: Idealistic inventor Jayce attempts to harness magic through science --- despite his mentor's warning. Criminal kingpin Silco tests a powerful substance.. Stars: Shohreh Aghdashloo, Kevin Alejandro, Krizia Bajos. Writers: Nick Luddington, Christian Linke, Alex Yee.",
+   "created_at": "2025-10-02T03:27:48.096393+00:00",
+   "source_url": "https://m.media-amazon.com/images/M/MV5BOTBlMmU2NjEtZDVlNC00ODJlLThlOWEtZjM3NTE3OTU3MjQ4XkEyXkFqcGc@._V1_.jpg",
+   "techniques": {
+    "lens": "portrait-oriented; shallow depth of field",
+    "mood": "regal, enigmatic, tense",
+    "lighting": "low-key; warm-gold accents; soft fill",
+    "shot_type": "close-up",
+    "composition": "central framing; subtle depth; low foreground shadowing",
+    "performance": "calm, controlled; poised authority",
+    "camera_angle": "eye-level; intimate proximity",
+    "color_palette": "warm metallics; desaturated environment",
+    "production_design": "ornate jewelry; ceremonial attire; dark, sculpted set pieces"
+   },
+   "description": "The image presents a composed frame of a single character in a dark, stylized setting. The subject, a regal-looking person with ornate jewelry and gold accents, is centered and illuminated to reveal dramatic facial features and makeup. The background is minimal and shadowy, emphasizing the subject\u2019s elevated status and the film\u2019s tonal mood. The character\u2019s gaze is forward and slightly off-camera, suggesting a moment of quiet authority or contemplation. The lighting is controlled, with soft highlights on the face and gold elements, creating a sense of ritual or ceremony. This reads as a narrative moment rather than a posed promotional shot, aligning with the film\u2019s mystic-tech world-building. The overall composition, costume, and props imply a fantasy-inflected crime or power-play context characteristic of the film\u2019s universe.",
+   "content_type": "image/jpeg",
+   "local_filename": "image_00980.jpg"
+  },
+  "status": "indexed",
+  "similarity": 0.512134728751875,
+  "reranker_score": 0.5728163719177246,
+  "diversity_score": 0.5728163719177246
+ },
+ {
+  "id": "2ca5afc5-1df2-4d60-bb00-8d4c35eee6c2",
+  "film_id": "ac135abb-db11-48d4-b3a8-2ea07ee76cd4",
+  "type": "scene_still",
+  "media_url": "https://cdn.flick.art/films/tt29485149/images/20260317_213500_100381b1.jpg",
+  "metadata": {
+   "r2_key": "films/tt29485149/images/20260317_213500_100381b1.jpg",
+   "file_size": 113851,
+   "film_info": "Dragon Ball Daima\n (2024) Description: Due to a conspiracy, Goku and friends are transformed into children. They intend to travel to a mysterious new world to undo this change.. Stars: Masako Nozawa, K\u00f4ki Uchiyama, Yumiko Kobayashi.",
+   "created_at": "2026-03-17T21:35:00.692196+00:00",
+   "source_url": "https://m.media-amazon.com/images/M/MV5BZGM4YTYzNjMtNGE1NS00NGY5LTk5OTktMzU5ZTE3ZDI3ZmY2XkEyXkFqcGc@._V1_.jpg",
+   "techniques": {
+    "lens": "unknown; likely standard or short-tele to compress glow",
+    "mood": "grand, dramatic, climactic",
+    "lighting": "high-key glow; spill dominates foreground; warm color temperature",
+    "shot_type": "full to extreme glow; establishing impact",
+    "composition": "radial glow centers subject; leading light lines toward core",
+    "performance": "non-visible due to overexposure; implied power release",
+    "camera_angle": "eye-level to slightly low; implied push forward",
+    "color_palette": "warm dominant golds; cool blue accents for contrast",
+    "production_design": "fantastical energy form; minimal costume details visible; world-energetic"
+   },
+   "description": "This image appears to be a climactic confrontation frame from Dragon Ball Daima (2024). A central, radiant figure erupts with an intense, overexposed aura, casting luminous golden light across the frame. Framing suggests the character is either ascending or unleashing a transformative power, with jagged light shards refracting to imply immense energy. The edges are blurred by brightness, obscuring facial features and precise costume details, while pale blue shapes peek through the glow, possibly remnants of other characters or motion fragments. The composition emphasizes scale and otherworldly impact, placing the viewer at the epicenter of the blast. Given the stylized saturation and motion-like artifacts, this reads as a deliberate action-beat moment rather than a candid transition shot. The visual language\u2014high-contrast glow, central silhouette, and explosive rim lighting\u2014aligns with narrative peaks where protagonists access a new world or revert to childlike forms through a conspiracy-driven ordeal.",
+   "content_type": "image/jpeg",
+   "local_filename": "image_00946.jpg"
+  },
+  "status": "indexed",
+  "similarity": 0.428812559486083,
+  "reranker_score": 0.5456463098526001,
+  "diversity_score": 0.5456463098526001
+ },
+ {
+  "id": "02f1da4a-bd32-4110-82a7-9903704b91db",
+  "film_id": "46f32f56-62ba-4bc9-acb0-f49fa77ef5d7",
+  "type": "scene_still",
+  "media_url": "https://pub-af51a02c20b54138b1fc89c4dac0950b.r2.dev/films/tt34383698/images/20251002_004951_45492361.jpg",
+  "metadata": {
+   "r2_key": "films/tt34383698/images/20251002_004951_45492361.jpg",
+   "file_size": 530136,
+   "film_info": "Pretend Like It's the First Time\n (2024) Directed By: Pascal Charrue, Arnaud Delord, Bart Maunoury. Description: A moment of darkness, a moment of light - and a vision of what could have been.. Stars: Kevin Alejandro, JB Blanc, Mia Sinclair Jenness. Writers: Christian Linke, Alex Yee, Amanda Overton.",
+   "created_at": "2025-10-02T00:49:51.442180+00:00",
+   "source_url": "https://m.media-amazon.com/images/M/MV5BNWFjZDFkMWMtMTczMy00MWNjLTlmNWEtMzM0ZDNlOWQyOWE2XkEyXkFqcGc@._V1_.jpg",
+   "techniques": {
+    "lens": "Wide-angle to exaggerate landscape scale; shallow foreground depth",
+    "mood": "Awe, possibility, contemplation; otherworldly serenity",
+    "lighting": "Naturalistic rim/soft key; high dynamic range highlights the luminous horizon",
+    "shot_type": "Medium full shot capturing torso to head and surrounding environment",
+    "composition": "Leading lines toward horizon; foreground plant life adds depth; rule of thirds with figure off-center",
+    "performance": "Stilted, purposeful stance; back turned suggests discovery or surrender",
+    "camera_angle": "Eye-level to slightly low, figure framed against vast sky",
+    "color_palette": "Vivid, saturated with cool/neutral sky contrasting warm flora",
+    "production_design": "Futuristic jungle/oceanic terrain; distressed traveler costume; luminous apparition in distance"
+   },
+   "description": "The image appears to be a scene still from a narrative sequence of Pretend Like It's the First Time (2024). A lone figure stands on a surreal, vibrant shoreline of crystalline coral and multicolored flora, facing a distant, luminous, ethereal form at the horizon. The sky is expansive with billowing clouds, suggesting a moment of awe or revelation. The character\u2019s back is to camera, clad in a worn coat with harnesses, implying a rugged, quest-driven journey. The composition centers the figure against a sweeping landscape that folds into the horizon, creating depth and a sense of scale. The color palette is vivid and otherworldly, enhancing the film\u2019s theme of possibility and alternate outcomes. The image feels cinematic and purpose-built to be a turning point or vision rather than a literal travel scene.",
+   "content_type": "image/jpeg",
+   "local_filename": "image_00757.jpg"
+  },
+  "status": "indexed",
+  "similarity": 0.493080699630539,
+  "reranker_score": 0.4857628643512726,
+  "diversity_score": 0.4857628643512726
+ },
+ {
+  "id": "53956c7c-6eb0-4933-a111-e1a6ff6c963a",
+  "film_id": "cdd2a7d2-c25f-4187-8715-8e72ce35aea0",
+  "type": "scene_still",
+  "media_url": "https://cdn.flick.art/films/tt3350724/images/20260316_185226_255c52bf.jpg",
+  "metadata": {
+   "r2_key": "films/tt3350724/images/20260316_185226_255c52bf.jpg",
+   "file_size": 45288,
+   "film_info": "Coda\n (2013) Directed By: Alan Holly. Description: A lost soul stumbles drunken through the city. In a park, Death finds him and shows him many things.. Stars: Joseph Dermody, Orla Fitzgerald, Brian Gleeson. Writers: Rory Byrne, Alan Holly.",
+   "created_at": "2026-03-16T18:52:27.334959+00:00",
+   "source_url": "https://m.media-amazon.com/images/M/MV5BNjI4OGUxZmYtMjhiMi00MTJkLWJkZmUtNzE0NjMzOWU3YmUyXkEyXkFqcGc@._V1_.jpg",
+   "techniques": {
+    "lens": "normal to short-telephoto; shallow depth of field",
+    "mood": "mystical, contemplative, otherworldly",
+    "lighting": "low-key with blue glow; rim light on cloaked figure",
+    "shot_type": "medium",
+    "composition": "central focus; figures anchored to bench; negative space surrounds them",
+    "performance": "calm, still presence; subtle gaze between figures",
+    "camera_angle": "eye-level, static view",
+    "color_palette": "cool tones; blue accents; desaturated surroundings",
+    "production_design": "stylized park; ethereal bench; translucent blue apparition; abstract foliage"
+   },
+   "description": "The image presents a stylized, ethereal encounter in a dark, dreamlike park. A cloaked, hooded figure stands beside a glowing blue holographic-like figure seated on a bench. The surrounding environment is infused with abstract, leaf-like linework and scattered light particles, suggesting a supernatural or metaphysical moment rather than a literal city scene. The composition centers the two figures, with the bench acting as a tangible anchor amid the otherwise surreal ambience. The lighting emphasizes the luminous blue figure, creating a strong contrast against the dark, muted background, reinforcing a sense of otherworldliness and contemplation. This reads as a symbolic, non-naturalistic depiction rather than a straightforward street-shot from the narrative. The scene conveys mood, thematic tension, and a moment of communication between life and death through visual metaphor.",
+   "content_type": "image/jpeg",
+   "local_filename": "image_00003.jpg"
+  },
+  "status": "indexed",
+  "similarity": 0.408608375141988,
+  "reranker_score": 0.4747828543186188,
+  "diversity_score": 0.4747828543186188
+ },
+ {
+  "id": "231f56db-c83f-43d5-8a1f-f67296bd4152",
+  "film_id": "e71e539c-da5a-4305-943e-72b0b3d3f839",
+  "type": "scene_still",
+  "media_url": "https://pub-af51a02c20b54138b1fc89c4dac0950b.r2.dev/films/tt15496380/images/20251002_032734_fd90bfbb.jpg",
+  "metadata": {
+   "r2_key": "films/tt15496380/images/20251002_032734_fd90bfbb.jpg",
+   "file_size": 136068,
+   "film_info": "Some Mysteries Are Better Left Unsolved\n (2021) Directed By: Pascal Charrue, Arnaud Delord. Description: Idealistic inventor Jayce attempts to harness magic through science --- despite his mentor's warning. Criminal kingpin Silco tests a powerful substance.. Stars: Shohreh Aghdashloo, Kevin Alejandro, Krizia Bajos. Writers: Nick Luddington, Christian Linke, Alex Yee.",
+   "created_at": "2025-10-02T03:27:34.745212+00:00",
+   "source_url": "https://m.media-amazon.com/images/M/MV5BZDlmNDYyMzktZDU3Mi00YzA3LTkzNWMtMmIwZDhmY2QzZjg2XkEyXkFqcGc@._V1_.jpg",
+   "techniques": {
+    "lens": "Standard to mild telephoto for compressing space",
+    "mood": "Grand, ceremonial, tense",
+    "lighting": "Warm amber, high-contrast; backlit emblem creates halo",
+    "shot_type": "Establishing / full shot of interior with subject",
+    "composition": "Symmetry with central axis; framed by archways; foreground rubble adds depth",
+    "performance": "Stance of lone figure suggests anticipation, authority, or confrontation",
+    "camera_angle": "Eye-level to slightly low, hero-centered",
+    "color_palette": "Warm, saturated golds and browns; hints of cool grays",
+    "production_design": "Art-deco/mystical hybrid; monumental staircase; glowing symbol; debris implies conflict"
+   },
+   "description": "The image depicts a grand, art-deco inspired interior with a central illuminated emblem and rising stairs flanked by angular glass and metal details. A lone figure stands before a throne-like podium, framed by symmetrical archways and a radiant circular window. Debris and jagged rocks litter the foreground, suggesting a recent disruption or ritual. The lighting glows with warm amber tones, casting long shadows and creating a ceremonial, otherworldly atmosphere. The composition emphasizes symmetry and a vertical axis, drawing the eye to the central motif and the figure\u2019s silhouette, implying a pivotal moment in the narrative where a transfer of power or revelation may occur. The scale and architectural language imply a high-stakes, mystical-tech environment consistent with a confrontation or unveiling in the film\u2019s world-building. Overall, the frame reads as a cinematic set-piece designed to underscore ritual significance, grandeur, and impending action.",
+   "content_type": "image/jpeg",
+   "local_filename": "image_00963.jpg"
+  },
+  "status": "indexed",
+  "similarity": 0.513876415218706,
+  "reranker_score": 0.46828925609588623,
+  "diversity_score": 0.45424057841300963
+ },
+ {
+  "id": "915719fa-36c4-433c-a77b-5b6df1324cbb",
+  "film_id": "ac135abb-db11-48d4-b3a8-2ea07ee76cd4",
+  "type": "scene_still",
+  "media_url": "https://cdn.flick.art/films/tt29485149/images/20260317_215357_90fb70eb.jpg",
+  "metadata": {
+   "r2_key": "films/tt29485149/images/20260317_215357_90fb70eb.jpg",
+   "file_size": 110828,
+   "film_info": "Dragon Ball Daima\n (2024) Description: Due to a conspiracy, Goku and friends are transformed into children. They intend to travel to a mysterious new world to undo this change.. Stars: Masako Nozawa, K\u00f4ki Uchiyama, Yumiko Kobayashi.",
+   "created_at": "2026-03-17T21:53:58.430183+00:00",
+   "source_url": "https://m.media-amazon.com/images/M/MV5BMzMwOWU4NTYtZmQzMC00YjgzLThhMmYtMzZjOTFhYTcyYjc5XkEyXkFqcGc@._V1_.jpg",
+   "techniques": {
+    "lens": "Standard to short-telephoto; compressed motion",
+    "mood": "Tension, urgency, awe",
+    "lighting": "High-key backlit aura; warm; edge glow",
+    "shot_type": "Medium",
+    "composition": "Central action; dynamic diagonal line; foreground energy ring frames figure",
+    "performance": "Character appears determined and concentrated; power-up stance",
+    "camera_angle": "Eye-level with slight upward tilt to emphasize ascent",
+    "color_palette": "Very warm with blue subject; strong complementary contrast",
+    "production_design": "Stylized anime world; vibrant energy effects; practical-looking glow"
+   },
+   "description": "The frame shows a young-looking Goku in blue clothing mid-transformation or powered-up state, surrounded by a radiant golden aura against a red/yellow sky. The energy aura envelops the character, suggesting a climactic or heated moment typical of Dragon Ball battles. The composition centers Goku in motion, with dynamic light and motion blur indicating speed and force, while the background reads as a fiery, otherworldly environment. The scene emphasizes transformation, power, and urgency as the protagonist ascends or activates a new form to undo the childhood reversal plot. The color contrast between the cool blue of the suit and the extreme warm aura heightens the sense of magical energy and stakes. The character\u2019s pose\u2014one arm raised and body arcing\u2014implies an upward, soliciting charge or unleashing a concentrated attack, aligning with the series\u2019 visual language for dramatic power-ups.",
+   "content_type": "image/jpeg",
+   "local_filename": "image_02174.jpg"
+  },
+  "status": "indexed",
+  "similarity": 0.424715069163849,
+  "reranker_score": 0.46738848090171814,
+  "diversity_score": 0.4533668264746666
+ },
+ {
+  "id": "b25cde1d-e497-43bf-bdb2-ef06acbf102a",
+  "film_id": "cdd2a7d2-c25f-4187-8715-8e72ce35aea0",
+  "type": "scene_still",
+  "media_url": "https://cdn.flick.art/films/tt3350724/images/20260316_185239_5e43efbd.jpg",
+  "metadata": {
+   "r2_key": "films/tt3350724/images/20260316_185239_5e43efbd.jpg",
+   "file_size": 46289,
+   "film_info": "Coda\n (2013) Directed By: Alan Holly. Description: A lost soul stumbles drunken through the city. In a park, Death finds him and shows him many things.. Stars: Joseph Dermody, Orla Fitzgerald, Brian Gleeson. Writers: Rory Byrne, Alan Holly.",
+   "created_at": "2026-03-16T18:52:41.060709+00:00",
+   "source_url": "https://m.media-amazon.com/images/M/MV5BYjliOWRlZWYtMzM0Mi00NjVhLWE1YzktYWU0MGQ5OTVjZmJkXkEyXkFqcGc@._V1_.jpg",
+   "techniques": {
+    "lens": "normal to short-telephoto feel; shallow depth via stylized lighting",
+    "mood": "serenity with underlying isolation; existential; contemplative",
+    "lighting": "low-key, high-contrast; flat, stylized illumination; limited practical lights",
+    "shot_type": "establishing with implied action; full figure within light pool",
+    "composition": "rule of thirds; foreground circle as stage for figure; layered city in depth",
+    "performance": "calm, upright posture; minimal facial detail; reserved presence",
+    "camera_angle": "eye-level; static framing; no visible camera movement",
+    "color_palette": "cool blue/purple with warm yellow accents; desaturated; monochromatic mood",
+    "production_design": "minimalist city blocks; geometric shapes; stylized lighting; period-ambiguous"
+   },
+   "description": "The image presents a stylized, minimalist cityscape at night with a single lit figure standing in a circular pool of light in the foreground. The composition emphasizes silhouette and negative space, suggesting a moment of encounter or contemplation as a lone figure confronts an urban distance. The color palette is dominated by deep blues and purples, with pale yellow lights creating punctuated highlights. The scene feels deliberately abstract rather than a direct documentary frame, but its narrative texture aligns with a moment of otherworldly revelation\u2014consistent with a character-led transcendence or Death\u2019s visitation motif. The lighting is high-contrast and flatly lit, reducing textures in favor of shape and mood. The figure\u2019s posture is upright, suggesting a calm or resigned stance, while the circular light pool grounds the character as a focal point within the vast cityscape. Overall, the image functions as a scene-still moment designed to convey thematic resonance rather than a specific, naturalistic snapshot from a continuous action sequence.",
+   "content_type": "image/jpeg",
+   "local_filename": "image_00014.jpg"
+  },
+  "status": "indexed",
+  "similarity": 0.412973196028673,
+  "reranker_score": 0.46376851201057434,
+  "diversity_score": 0.4498554566502571
+ },
+ {
+  "id": "20366b6a-e875-4bb3-b2a5-27cc77f529af",
+  "film_id": "46f32f56-62ba-4bc9-acb0-f49fa77ef5d7",
+  "type": "scene_still",
+  "media_url": "https://pub-af51a02c20b54138b1fc89c4dac0950b.r2.dev/films/tt34383698/images/20251002_004954_a1e5c87a.jpg",
+  "metadata": {
+   "r2_key": "films/tt34383698/images/20251002_004954_a1e5c87a.jpg",
+   "file_size": 677216,
+   "film_info": "Pretend Like It's the First Time\n (2024) Directed By: Pascal Charrue, Arnaud Delord, Bart Maunoury. Description: A moment of darkness, a moment of light - and a vision of what could have been.. Stars: Kevin Alejandro, JB Blanc, Mia Sinclair Jenness. Writers: Christian Linke, Alex Yee, Amanda Overton.",
+   "created_at": "2025-10-02T00:49:54.864123+00:00",
+   "source_url": "https://m.media-amazon.com/images/M/MV5BM2NjMjBhZWQtMDQxOC00NTI4LTkxZTAtMDRiZDY0MTdlM2RkXkEyXkFqcGc@._V1_.jpg",
+   "techniques": {
+    "lens": "wide for expansive space and scale",
+    "mood": "tension and awe; otherworldly grandeur",
+    "lighting": "dramatic, celestial glow; rim light on armor",
+    "shot_type": "medium to full; two-character confrontation",
+    "composition": "diagonal tension; central figures against expansive, otherworldly background",
+    "performance": "stoic stance; focused confrontation; implied dialogue via gaze",
+    "camera_angle": "eye-level to slightly low; cinematic framing",
+    "color_palette": "cool neutrals with neon accents; high saturation",
+    "production_design": "fantastical armor; alien creature design; space-like nebula backdrop"
+   },
+   "description": "The image presents a cinematic, high-fantasy confrontation: a armored man in white and gold armor faces a grotesque, luminescent creature with tendrils and splashes of color. The composition centers the two figures in a dramatic, almost ritual standoff, with a dynamic diagonal between weapon and creature. The background hints at cosmic space and aurora-like lighting, suggesting a pivotal, otherworldly moment\u2014akin to a dream of what could have been. The image reads as a crafted still from a narrative sequence, not a publicity still or behind-the-scenes photo, due to its integrated action and fantastical design that serves the scene\u2019s moment of revelation and conflict.",
+   "content_type": "image/jpeg",
+   "local_filename": "image_00759.jpg"
+  },
+  "status": "indexed",
+  "similarity": 0.479867648960182,
+  "reranker_score": 0.4623525142669678,
+  "diversity_score": 0.4484819388389587
+ },
+ {
+  "id": "d3de5622-4726-47c1-978b-2f8832530107",
+  "film_id": "ac135abb-db11-48d4-b3a8-2ea07ee76cd4",
+  "type": "scene_still",
+  "media_url": "https://cdn.flick.art/films/tt29485149/images/20260222_102648_56278fcf.jpg",
+  "metadata": {
+   "r2_key": "films/tt29485149/images/20260222_102648_56278fcf.jpg",
+   "file_size": 168026,
+   "film_info": "Dragon Ball Daima\n (2024) Description: Due to a conspiracy, Goku and friends are transformed into children. They intend to travel to a mysterious new world to undo this change.. Stars: Masako Nozawa, K\u00f4ki Uchiyama, Yumiko Kobayashi.",
+   "created_at": "2026-02-22T10:26:48.852485+00:00",
+   "source_url": "https://m.media-amazon.com/images/M/MV5BNWNjMTYzNGQtMDVhNy00MDY4LTg2MzgtNTg0OTFjZWUxYmE0XkEyXkFqcGc@._V1_.jpg",
+   "techniques": {
+    "lens": "likely standard or short-telephoto; compressed, vivid colors",
+    "mood": "grandeur; intensity; explosive power",
+    "lighting": "high-key; intense backlight; warm gel-like glow; hard highlights",
+    "shot_type": "full; medium-full; character centered",
+    "composition": "central framing; strong radial glow; foreground dominance by character",
+    "performance": "stoic, focused expression; confident stance; ready-for-battle aura",
+    "camera_angle": "eye-level; straight-on; no visible camera movement",
+    "color_palette": "warm yellow dominance; cool teal contrast; high saturation",
+    "production_design": "broadcast-style transformation visuals; armor/robe glowing; energy particles"
+   },
+   "description": "The image shows a character immersed in intense golden aura, with spiky hair, glowing energy around, and a determined, focused expression. The composition centers the figure, with radiant backlight creating a dramatic silhouette and sense of power. The color palette is dominated by warm yellows and a contrasting teal undershirt, suggesting a high-energy transformation or power-up moment. This appears to be a key narrative beat where the character unleashes or sustains a surge of power. The framing and lighting emphasize heroism, danger, and otherworldly force, consistent with Dragon Ball\u2019s transformation sequences. The image\u2019s flat, saturated lighting and overexposed highlights contribute to a stylized, cinematic moment rather than a naturalistic scene. Given the intensity and central action, it reads as a scene still extracted from a moment of combat or power-display, rather than a posed promotional shot or distant, non-narrative image.",
+   "content_type": "image/jpeg",
+   "local_filename": "image_00238.jpg"
+  },
+  "status": "indexed",
+  "similarity": 0.44140074434292,
+  "reranker_score": 0.45649436116218567,
+  "diversity_score": 0.4291046994924545
+ },
+ {
+  "id": "bedc5f63-91fa-4086-a74d-3adb1e20de88",
+  "film_id": "4a4811b3-9032-4e62-abac-322ddef8b6e4",
+  "type": "scene_still",
+  "media_url": "https://cdn.flick.art/films/tt10098448/images/20260222_034833_7c52664b.jpg",
+  "metadata": {
+   "r2_key": "films/tt10098448/images/20260222_034833_7c52664b.jpg",
+   "file_size": 886888,
+   "film_info": "Movimento de Jesus\n (2023) Directed By: Jon Erwin, Brent Mccorkle. Description: The true story of a national spiritual awakening in the early 1970s and its origins within a community of teenage hippies in Southern California.. Stars: Joel Courtney, Jonathan Roumie, Kimberly Williams-Paisley. Writers: Ellen Vaughn, Greg Laurie, Jon Gunn.",
+   "created_at": "2026-02-22T03:48:34.155269+00:00",
+   "source_url": "https://m.media-amazon.com/images/M/MV5BOGVlNmI1N2QtYzc1Zi00OTZlLWI5NzEtODNkZTMzNTlmZjIxXkEyXkFqcGc@._V1_.jpg",
+   "techniques": {
+    "lens": "moderate telephoto; shallow depth of field",
+    "mood": "intimate, contemplative, slightly enigmatic",
+    "lighting": "soft key, warm skin tones; edge/rim from background; high contrast with shadows",
+    "shot_type": "close to medium close-up",
+    "composition": "rule of thirds; subject off-center; negative space in darkness",
+    "performance": "subtle smile; relaxed posture; direct but gentle gaze",
+    "camera_angle": "eye-level; intimate framing",
+    "color_palette": "warm skin tones; cool ambient shadows; restrained palette",
+    "production_design": "period-ambiguous interior; soft furnishings; understated backdrop"
+   },
+   "description": "The image presents a luminous, smiling woman in a softly lit interior, with dark surroundings creating a spotlight-like focus on her face. The composition suggests a frame from a narrative moment: the subject appears aware of the camera, engaged in a personal or revelatory scene, while the surrounding space recedes into shadow. The color temperature is warm on her skin, contrasted by cooler ambient edges, implying controlled studio lighting. The moment feels intimate and observational, as if the audience peers into a private exchange or memory, typical of a character-driven mid-distance cut within a dramatic sequence. The lighting isolates the character from the void, drawing attention to expression and mood rather than explicit action. This could plausibly be a scene still from a film about a spiritual awakening, where a quiet, character-centric beat is common. However, the frame is extremely cropped with heavy vignetting, which might indicate a promotional still or a behind-the-scenes capture rather than a straightforward narrative shot. Given the balance of naturalism and stylization, the image most likely functions as a true scene still rather than a posed still or non-narrative image.",
+   "content_type": "image/jpeg",
+   "local_filename": "image_00200.jpg"
+  },
+  "status": "indexed",
+  "similarity": 0.383477392875192,
+  "reranker_score": 0.42513322830200195,
+  "diversity_score": 0.42513322830200195
+ },
+ {
+  "id": "cec7b636-2686-49eb-b435-2162c669c934",
+  "film_id": "1b35c321-9d50-4dbb-85d9-7953fb65e004",
+  "type": "scene_still",
+  "media_url": "https://cdn.flick.art/films/tt1751634/images/20260318_033640_8a03f499.jpg",
+  "metadata": {
+   "r2_key": "films/tt1751634/images/20260318_033640_8a03f499.jpg",
+   "file_size": 4361101,
+   "film_info": "The Sandman\n (2022) Description: Upon escaping after decades of imprisonment by a mortal wizard, Dream, the personification of dreams, sets about to reclaim his lost equipment.. Stars: Tom Sturridge, Vivienne Acheampong, Patton Oswalt. Writers: Neil Gaiman, David S. Goyer, Allan Heinberg.",
+   "created_at": "2026-03-18T03:36:41.928051+00:00",
+   "source_url": "https://m.media-amazon.com/images/M/MV5BMzU4MDRiZDMtOTc2ZS00MDlkLTg1NzQtMzQzM2VkZmY3YWJjXkEyXkFqcGc@._V1_.jpg",
+   "techniques": {
+    "lens": "Standard to short-telephoto with slight softness for dreamlike mood",
+    "mood": "Intense, urgent, otherworldly",
+    "lighting": "Warm backlight; hazy, high-contrast with rim light; practical glow on face",
+    "shot_type": "Medium shot",
+    "composition": "Foreground subject framed by open space and backlit edges; leading lines from arms draw attention inward",
+    "performance": "Open-palmed gesture, wide-eyed resolve; forward motion suggesting activation",
+    "camera_angle": "Eye-level to slightly low, dynamic energy without distortion",
+    "color_palette": "Warm amber/gold with cool dark clothing; desaturated overall",
+    "production_design": "Contemporary urban set with metallic scaffolding; practical lighting; wardrobe minimal but modern"
+   },
+   "description": "The image shows a woman (likely Dream\u2019s ally or a protagonist) in a shallow, behind-the-scenes setting with warm, blown-out backlighting. Her arms are extended toward the camera, palms open, a moment of urgent entrapment or release. The frame suggests a destabilizing, dreamlike sequence rather than a posed studio portrait. The lighting is hazy and cinematic, with foreground glow and slight motion blur, implying a sudden, transformative moment within a narrative beat. Given the visible set pieces and the performative posture, this reads as a genuine scene still captured during a moment of action or confrontation within the film\u2019s world, not a standalone promotional image or BTS photo. The texture and costume indicate a contemporary urban fantasy milieu, aligned with The Sandman\u2019s stylistic blend of surreal stakes and human emotion.",
+   "content_type": "image/jpeg",
+   "local_filename": "image_00202.jpg"
+  },
+  "status": "indexed",
+  "similarity": 0.475379258790162,
+  "reranker_score": 0.4239192008972168,
+  "diversity_score": 0.4239192008972168
+ }
+]

@@ -1,0 +1,51 @@
+{
+  "success": true,
+  "query": "中国北方农村集市白天热闹老照片",
+  "count": 6,
+  "ranked": true,
+  "captioned_count": 6,
+  "results": [
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/356936457939.jpg",
+      "caption": "俯拍热闹露天农贸市场，人流密集摊位摆满蔬果，右上角棚布有文字“清真纬”。",
+      "source": "凤凰网",
+      "original_width": "910px",
+      "original_height": "1365px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/b689ae3d1526.jpg",
+      "caption": "夜市挑选电子产品，图中包含大量文字信息。",
+      "source": "川观新闻- 四川在线",
+      "original_width": "1700px",
+      "original_height": "1275px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/baa40d69c05a.jpg",
+      "caption": "夜晚街头热闹的露天集市，人群聚集，背景有教堂式建筑，路边停放车辆。",
+      "source": "川观新闻- 四川在线",
+      "original_width": "1700px",
+      "original_height": "1275px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/fafe174fc353.jpg",
+      "caption": "游客队伍沿林间石阶行走，含文字“苏州名流”。",
+      "source": "淮安城市网",
+      "original_width": "1600px",
+      "original_height": "1066px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/09d7187514eb.jpg",
+      "caption": "书籍《茶的世界》封面，绿色水墨风，包含文字：茶的世界、芳村茶叶市场的兴起和发展、杨春 杨去盈 著、中华书局。",
+      "source": "Scribd",
+      "original_width": "768px",
+      "original_height": "1024px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/3b8e5e4011c1.png",
+      "caption": "民俗活动中男子在火炉旁拨弄燃烧纸钱，烟尘弥漫，地面满地红色鞭炮碎屑，远处人群与红旗，背景有模糊招牌文字。",
+      "source": "界面新闻",
+      "original_width": "1930px",
+      "original_height": "2573px"
+    }
+  ]
+}

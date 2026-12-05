@@ -1,0 +1,252 @@
+meta:
+  chapter: 10
+  dialogue_budget: 60
+  kind: production-design-sidecar
+  split:
+    tool: scripts/l1_split_reader_proddesign.py (R9a, deterministic)
+    source: l1-output-ch10.yaml
+scenes:
+- setting_slug: 吴家宅院-夜
+  source_fragments:
+  - 7
+  wardrobe_note: '同一头七夜连场，接ch9末拍（尸鬼被八尾金光轰出窗外、落回院中）、全程无人换装。刘婆子：靛蓝色粗布斜襟褂、银发挽髻、小脚弓鞋；柳仙附体已退——幽绿眼色与年轻女腔不复见，只余佝偻老态，额至嘴角一道狰狞新疤、一目已盲（皆ch9院外闷哼时所受之伤，本章开场已在脸上），铜锅头乌木长杆大烟锅在手。老三媳妇：全身浮肿腐烂、皮肉青紫，白眼獠牙、青黑利爪，破烂暗紫底金竹纹缎面寿衣残存光泽，面门带着八尾金光轰出的焦黑创伤。
+
+    '
+  narrative_focus: 头七之战的终审一锤定音——刘婆子以悬空而坐的怪异架势一敲离魂、二敲走魄、三敲了冤孽，亲手打散马老三媳妇的魂魄，也耗尽自己最后的力气。
+  dressing_intent: '延续ch9同一片青蓝月夜：冷月当空，院砖泛着冷白，兽血在砖地上洇成发黑的斑块；前景兴趣点是尸鬼伏地处那片暗紫寿衣与铜锅头迸出的火星；纵深自墙根爬起处层层退向豁口的院门与焦痕累累的老榆树，正房窗纸一点油灯暖光远远浮在暗处；三记敲击把月下的死寂一记记敲得更沉，兽群既尽，满院只剩活人的喘息。
+
+    '
+  override_note:
+    changes:
+    - field: 全章角色命名（各场beats[].cast与dialogue[].speaker）
+      from: 尸鬼马老三媳妇、刘婆婆、刘婆婆_包扎伤口、吴父、吴母、男童吴劫、男童吴劫_寿衣、黄皮子狐狸群、背白毛大黄皮子、道具_大烟锅子
+      to: 老三媳妇、刘婆子、父亲、小娟、吴劫、妖狐眷属、背有白毛的大黄皮子（道具不上cast）
+      grounding: 台账为命名权威——名单名多为台账别名或阶段稿名，别名命中台账即用台账名，与ch9同制；柳仙附体已于本章前退去，本章不cast柳仙；名单造型条目刘婆婆_包扎伤口、男童吴劫_寿衣为换装造型，并入各场wardrobe_note承载、不另立实体；道具_大烟锅子为刘婆子手持道具，沿ch9惯例不上cast
+      provenance: 同一指代归一
+    note: null
+  beats:
+  - id: B1
+    visual_text: []
+    filler: false
+  - id: B2
+    visual_text: []
+    filler: false
+  - id: B3
+    visual_text: []
+    filler: false
+  - id: B4
+    visual_text: []
+    filler: false
+  - id: B5
+    visual_text: []
+    filler: false
+  - id: B6
+    visual_text: []
+    filler: false
+  - id: B7
+    visual_text: []
+    filler: false
+- setting_slug: 吴家卧室-夜
+  source_fragments:
+  - 8
+  wardrobe_note: '同夜连场无人换装（接ch9卧室场）：小娟枣红色粗布斜襟褂、乌发散乱；吴劫素白寿衣、双眼紧闭昏睡；爷爷深灰对襟布褂，肋腹带着被踹的痛楚，空手无刀——卷刃大砍刀被尸鬼攥住后下落未叙（台账：此后下落未叙），本章不得回到爷爷手中、亦不上画面。
+
+    '
+  narrative_focus: 外面的动静骤然消失，刚被踹倒的爷爷忍痛起身循声察看——屋内这条线以一个踉跄的背影收束，把全家的心悬在院中那片死寂上。
+  dressing_intent: '延续ch9卧室：油灯芯焰如豆，是唯一的暖色；破开的麻纸窗洞灌着夜风与月色，把灯焰压得伏低；土炕被褥凌乱，素白寿衣的一点白浮在昏黄里，是前景兴趣点；纵深自炕沿退向洞开的门口，门外的院子是更深的青蓝；胜利还是惨败无从分辨，静得只剩下这声喘息与脚步。
+
+    '
+  override_note: null
+  beats:
+  - id: B1
+    visual_text: []
+    filler: false
+- setting_slug: 吴家宅院-夜
+  source_fragments:
+  - 8
+  - 9
+  wardrobe_note: '同夜连场无人换装，诸造型同C10S1；爷爷深灰对襟布褂蹒跚带伤；父亲深蓝色粗布对襟褂、短黑发浓眉方脸，空落的牵狗麻绳挽在手腕上；大黑狗以剖腹伏尸状态入画；刘婆子面上新疤血痕未及处理；背有白毛的大黄皮子遍体血口、余众皆带伤。
+
+    '
+  narrative_focus: 战后的清点与人情的偿还——爷爷检视满院为吴家战死的兽尸与黑狗、遥谢不告而别的黄大仙，又看清刘婆子破相的代价，恩与债在这片狼藉里各自结清。
+  dressing_intent: '同一片月下夜院：碎门残骸与木屑铺满院门内一线，满地兽尸与洇开的血泊构成前景兴趣点，血在月色里发黑；大黑狗乌亮的皮毛浸在血泊中是全场最沉的一块色；纵深自刘婆子瘫坐的院心退向豁开的院门与正房那点油灯暖光；黄大仙一行没入夜色、绿眼微光次第熄灭，院子一点点空下来，最后只剩月色一种颜色。
+
+    '
+  override_note:
+    changes:
+    - field: beats[B7].action
+      from: 刘婆婆疼的深吸了一口冷气
+      to: 刘婆子疼得深吸了一口冷气
+      grounding: 原文作疼的深吸了一口冷气，的为得之讹（补语标记），径改入action并留痕
+      provenance: 源文笔误订正
+    note: null
+  beats:
+  - id: B1
+    visual_text: []
+    filler: false
+  - id: B2
+    visual_text: []
+    filler: false
+  - id: B3
+    visual_text: []
+    filler: false
+  - id: B4
+    visual_text: []
+    filler: false
+  - id: B5
+    visual_text: []
+    filler: false
+  - id: B6
+    visual_text: []
+    filler: false
+  - id: B7
+    visual_text: []
+    filler: false
+  - id: B8
+    visual_text: []
+    filler: false
+  - id: B9
+    visual_text: []
+    filler: false
+  - id: B10
+    visual_text: []
+    filler: false
+  - id: B11
+    visual_text: []
+    filler: false
+  - id: B12
+    visual_text: []
+    filler: false
+- setting_slug: 吴家卧室-夜
+  source_fragments:
+  - 10
+  wardrobe_note: '同夜连场（接C10S3末拍三人进屋）：小娟枣红色粗布斜襟褂、乌发散乱、泪痕未干，搂着怎么都喊不醒的吴劫——吴劫仍是那身素白寿衣、双眼紧闭昏睡；爷爷深灰对襟布褂、肋侧踹伤未愈；父亲深蓝色粗布对襟褂；刘婆子靛蓝色粗布斜襟褂、银发挽髻、小脚弓鞋，额至嘴角新疤血迹未干、一目已盲，拄乌木长杆大烟锅一瘸一拐挪进屋。闪回（随小娟话音）：老三媳妇仍是那身破烂暗紫底金竹纹缎面寿衣、面门焦黑创痕；八尾妖狐以墙面黑影形态现身——拖着八条尾影的巨狐轮廓，不具实体毛色。
+
+    '
+  narrative_focus: 母亲的目击证词补全了卧室里八尾狐影退鬼的真相——刘婆子点破仙家元神出体、一体双魂，全家的惊惶落成少则三天多则七天的等待。
+  dressing_intent: '仍是ch9那间卧室：油灯芯焰如豆的昏黄是唯一暖色，土炕被褥凌乱；前景兴趣点是母亲怀中素白寿衣浮在昏黄里的一点白与她脸上的泪光；小娟话音里墙面浮现的八尾巨狐黑影压暗半面墙，是全场最重的一块黑，闪回退去后墙上只余摇晃的灯影；纵深自炕沿退向破开的麻纸窗洞与虚掩的屋门；从哭诉到定心，灯焰由伏低渐渐回稳。
+
+    '
+  override_note: null
+  beats:
+  - id: B1
+    visual_text: []
+    filler: false
+  - id: B2
+    visual_text: []
+    filler: false
+  - id: B3
+    visual_text: []
+    filler: false
+  - id: B4
+    visual_text: []
+    filler: false
+  - id: B5
+    visual_text: []
+    filler: false
+  - id: B6
+    visual_text: []
+    filler: false
+  - id: B7
+    visual_text: []
+    filler: false
+- setting_slug: 吴家宅院-夜转晨
+  source_fragments:
+  - 11
+  wardrobe_note: '头七夜后半段至天明的连场劳作，无人换装：父亲深蓝色粗布对襟褂，拉地排车运尸；爷爷深灰对襟布褂，忍着肋侧踹伤敛兽挖土；老三媳妇仍是那身破烂暗紫底金竹纹缎面寿衣，作为待运尸身入画；刘婆子靛蓝色粗布斜襟褂、额至嘴角新疤，先在屋内歇息，天光见亮后坐到正房门口，由枣红色粗布斜襟褂、乌发披散的小娟以白布条简单包扎头部——头部缠布条造型自此起、延续到送医路上；吴劫在屋内昏睡，不入本场面画。
+
+    '
+  narrative_focus: 战后一夜的清账——父亲连夜送走尸身免留祸患，爷爷弃皮毛之利葬兽全义，天亮时这一家的亏欠都拢到刘婆子的伤上，套车送医。
+  dressing_intent: '从月夜到天明的连场：开场仍是青蓝月夜，随劳作推进，天色自院门豁口一点点由靛蓝褪成灰白；前景兴趣点先是暗紫寿衣的尸身被抬上地排车，继而是院角越堆越高的兽尸与翻开的新土；血在砖缝里洇成发黑的暗渍；纵深自院角新坑退向豁开的院门，车辙与脚印把满院狼藉织成一张劳作留下的网；末段晨光灰白，落在包扎的白布条与新坟黄土上，夜的颜色褪尽。
+
+    '
+  override_note:
+    changes:
+    - field: beats[B1].action
+      from: 地盘车
+      to: 地排车
+      grounding: 原文作由我爸找来了一辆地盘车——北方农家用平底板车通称地排车，盘为排之音讹，片段亦作地排车，径改入action（wardrobe_note、dressing_intent同）并留痕
+      provenance: 源文笔误订正
+    note: null
+  beats:
+  - id: B1
+    visual_text: []
+    filler: false
+  - id: B2
+    visual_text: []
+    filler: false
+  - id: B3
+    visual_text: []
+    filler: false
+  - id: B4
+    visual_text: []
+    filler: false
+  - id: B5
+    visual_text: []
+    filler: false
+  - id: B6
+    visual_text: []
+    filler: false
+- setting_slug: 赴镇土路-清晨
+  source_fragments:
+  - 12
+  wardrobe_note: '同一清晨启程、接C10S5末拍无人换装：爷爷深灰对襟布褂，忍着肋侧旧伤在前头牵驴赶车；刘婆子靛蓝色粗布斜襟褂、银发挽髻、小脚弓鞋，头部缠着小娟晨间包扎的白布条、仅存一目，坐在驴车上，乌木长杆大烟锅在手。
+
+    '
+  narrative_focus: 送医路上的判词戏——爷爷还不了的情碰上刘婆子不受的报，情义账算到最后只剩一串冷预言：三年一劫、九岁最凶、生日那天千万别让他出门。
+  dressing_intent: '清晨天光灰白微亮，土路两侧的田野浮着旱季的枯黄、远山青灰一线；前景兴趣点是驴车木轮碾出的辙痕、车板上那颗缠白布条的银发头颅，与爷爷牵着缰绳的背影；晨雾贴着路面不散，烟锅吐出的烟圈是光里唯一发白浮起的东西；纵深沿土路伸向雾中，来路方向九山村缩成一小片村影；整场只有一种节奏——车轴吱呀、脚步、一问一答。
+
+    '
+  override_note:
+    changes:
+    - field: beats[B4].dialogue
+      from: 如果抗不过去
+      to: 如果扛不过去
+      grounding: 原文同句前半作如果他能扛过去，扛抗同音形近致讹，片段亦作扛不过去，径改入dialogue并留痕
+      provenance: 源文笔误订正
+    note: null
+  beats:
+  - id: B1
+    visual_text: []
+    filler: false
+  - id: B2
+    visual_text: []
+    filler: false
+  - id: B3
+    visual_text: []
+    filler: false
+  - id: B4
+    visual_text: []
+    filler: false
+  - id: B5
+    visual_text: []
+    filler: false
+  - id: B6
+    visual_text: []
+    filler: false
+  - id: B7
+    visual_text: []
+    filler: false
+- setting_slug: 吴家卧室-日
+  source_fragments:
+  - 12
+  wardrobe_note: '三天时间跳跃（时段由夜转日）：吴劫仍是那身素白寿衣——昏睡三日无人换装，寿衣状态的延续连同窗棂透进的白日天光（油灯已熄）共同充当跳变交代；土炕被褥仍是大战当夜的凌乱；孩子由双眼紧闭转为睫毛轻颤、缓缓睁眼。
+
+    '
+  narrative_focus: 全章的最后一口气——三天悬心以睫毛轻颤一笔落地，少则三天多则七天的判词应在了三天上，一体双魂的两条命都回来了。
+  dressing_intent: '时隔三日的白昼：天光自窗棂透进，屋里头一回没了油灯，冷白光落在土炕凌乱的被褥与那身素白寿衣上，白上叠白；前景兴趣点是孩子睫毛的轻颤与睁开的那一线眼睛；大战当夜的惊惶被三天的安静覆住；纵深自炕沿退向屋门与窗，门外的动静隔着一层静；整章在睁眼的一瞬收束。
+
+    '
+  override_note:
+    changes:
+    - field: time_of_day
+      from: 片段未标时段（仅言三天之后）
+      to: 日
+      grounding: 苏醒段落无时段标记；取日间天光与大战夜的油灯形成收束反差，卧室夜场slug已立、同族铸吴家卧室-日，白日天光沉入dressing_intent
+      provenance: 时段推定
+    note: null
+  beats:
+  - id: B1
+    visual_text: []
+    filler: false
+beat_ledger: []

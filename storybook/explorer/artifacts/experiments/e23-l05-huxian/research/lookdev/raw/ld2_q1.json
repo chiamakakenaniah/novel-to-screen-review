@@ -1,0 +1,374 @@
+[
+ {
+  "id": "bbfd3163-b4d8-43d5-ab19-eb13a576aedf",
+  "film_id": "d5d7e4ab-b565-4bcc-af0f-f7c391bb04a1",
+  "type": "scene_still",
+  "media_url": "https://cdn.flick.art/films/tt4925000/images/20260317_180546_d388bdc8.jpg",
+  "metadata": {
+   "r2_key": "films/tt4925000/images/20260317_180546_d388bdc8.jpg",
+   "file_size": 289840,
+   "film_info": "Descendants of the Sun\n (2016) Description: This drama tells of the love story that develops between a surgeon and a special forces officer.. Stars: Song Joong-ki, Song Hye-kyo, Jin Goo.",
+   "created_at": "2026-03-17T18:05:46.550699+00:00",
+   "source_url": "https://m.media-amazon.com/images/M/MV5BYzM0NjQyNzgtNDA5OC00ZjNjLWI0NjMtNWJmZDgyMTE1MGZiXkEyXkFqcGc@._V1_.jpg",
+   "techniques": {
+    "lens": "Normal to short telephoto; shallow depth of field",
+    "mood": "Intimate, restrained, contemplative",
+    "lighting": "Soft, warm practical lamps; low-key with warm color temperature",
+    "shot_type": "Medium to close-up coverage of both characters",
+    "composition": "Rule of thirds with two characters diagonally opposite; foreground object creates depth",
+    "performance": "Measured, subtle dialogue; restrained body language; gaze exchange",
+    "camera_angle": "Eye-level, stable, intimate framing",
+    "color_palette": "Warm neutrals with pink lamp wash; desaturated overall",
+    "production_design": "Cozy living-room set; modern decor; personal objects; soft textiles"
+   },
+   "description": "Scene still: A quiet, intimate interior shot likely from Evening/Night setting. A man lounges on a sofa holding a stuffed animal or pillow, while a woman sits on the floor opposite, engaging in a subdued exchange. Warm lamp light, sheer curtains behind, soft color palette with pinkish hue from lamp, and a small table with framed photo and a candle suggest domestic, character-focused moment. The framing centers the two characters with depth created by foreground furniture and a partition on the left, implying privacy and emotional tension. The scene conveys tenderness and restraint within a restrained space, characteristic of a late-episode or reflective beat in a romance-with-crisis arc.",
+   "content_type": "image/jpeg",
+   "local_filename": "image_01097.jpg"
+  },
+  "status": "indexed",
+  "similarity": 0.530897567211417,
+  "reranker_score": 0.7864996194839478,
+  "diversity_score": 0.7864996194839478
+ },
+ {
+  "id": "0877ee58-51c5-4884-999c-e98642f2d2bd",
+  "film_id": "e4478922-5ce8-44fd-9440-e51118ed5947",
+  "type": "scene_still",
+  "media_url": "https://cdn.flick.art/films/tt27668559/images/20260317_113003_76234a7a.jpg",
+  "metadata": {
+   "r2_key": "films/tt27668559/images/20260317_113003_76234a7a.jpg",
+   "file_size": 113612,
+   "film_info": "Nunmuleui yeowang\n (2024) Description: A miraculous love story of a married couple overcoming a dizzying crisis.. Stars: Kim Soo-hyun, Kim Ji-won, Park Sung-hoon.",
+   "created_at": "2026-03-17T11:30:03.363752+00:00",
+   "source_url": "https://m.media-amazon.com/images/M/MV5BNjc0ZDNjN2UtMDcwNy00M2Q3LThmZDEtZTg5YjVjZjI0ZGUyXkEyXkFqcGc@._V1_.jpg",
+   "techniques": {
+    "lens": "standard to short-telephoto; shallow focus",
+    "mood": "intimacy, yearning, quiet tension",
+    "lighting": "soft, warm practical light; low-key with gentle falloff",
+    "shot_type": "close-up to medium close-up",
+    "composition": "rule of thirds; foreground lamp frames subject; shallow depth of field isolates face",
+    "performance": "subtle restraint; composed facial micro-expressions; restrained gestures",
+    "camera_angle": "eye-level to slightly below; intimate, conversational",
+    "color_palette": "warm neutrals; desaturated with subtle skin tones",
+    "production_design": "modern interior; muted palette; understated wardrobe; minimal props"
+   },
+   "description": "The image presents a close, intimate portrait of a young man seated indoors at night, lit by a warm table lamp. He leans slightly forward, hands together, eyes cast to his right with a composed, observant expression. The background hints at a domestic, softly lit living space with neutral tones and a blurred sofa. The scene conveys quiet tension and introspection, suggesting a moment of vulnerability or\u91cd\u8981 dialogue in a contemporary drama. The actor\u2019s calm demeanor, combined with the soft lighting and practical lamp, implies a private, converging point in a relationship narrative. The watermark indicates a broadcast source (tvN). The frame feels deliberately composed to highlight inner conflict within a married couple\u2019s crisis without overt action.",
+   "content_type": "image/jpeg",
+   "local_filename": "image_00333.jpg"
+  },
+  "status": "indexed",
+  "similarity": 0.535293478591661,
+  "reranker_score": 0.7820627689361572,
+  "diversity_score": 0.7820627689361572
+ },
+ {
+  "id": "2db5304b-4a2b-49a1-b7d6-284c38d9aafe",
+  "film_id": "e4478922-5ce8-44fd-9440-e51118ed5947",
+  "type": "scene_still",
+  "media_url": "https://cdn.flick.art/films/tt27668559/images/20260317_065751_f62625a7.jpg",
+  "metadata": {
+   "r2_key": "films/tt27668559/images/20260317_065751_f62625a7.jpg",
+   "file_size": 122919,
+   "film_info": "Nunmuleui yeowang\n (2024) Description: A miraculous love story of a married couple overcoming a dizzying crisis.. Stars: Kim Soo-hyun, Kim Ji-won, Park Sung-hoon.",
+   "created_at": "2026-03-17T06:57:52.357796+00:00",
+   "source_url": "https://m.media-amazon.com/images/M/MV5BZDI1YWNmN2YtNmQ0Zi00ODc0LTkwODEtYzFmYzZjNzFjNDU1XkEyXkFqcGc@._V1_.jpg",
+   "techniques": {
+    "lens": "standard/short-tele; shallow depth of field",
+    "mood": "intimacy, introspection, quiet tension",
+    "lighting": "warm, soft key; practical lamp as rim light",
+    "shot_type": "medium; two-shot implied by space, but single subject",
+    "composition": "rule of thirds; character off-center; foreground bed frame frames subject",
+    "performance": "subdued, restrained; inward gaze and posture convey conflict",
+    "camera_angle": "eye-level; intimate framing",
+    "color_palette": "warm, desaturated; muted browns and grays",
+    "production_design": "modest domestic interior; simple wardrobe; soft textures; period-ambiguous"
+   },
+   "description": "The image shows a young woman seated on the edge of a bed in a softly lit room, wearing a gray cardigan and matching outfit. The warm lamp on a bedside table casts gentle light, creating a subtle halo on the fabric of the curtains and the wall, while a window suggests early evening. The subject gazes slightly downward with a contemplative, restrained expression, suggesting internal tension or reflection. The room\u2019s decor is modest and intimate, with a plaid pillow, a wooden frame bed, and a sheer curtain diffusing daylight/lamplight. Her posture\u2014slightly slouched, hands resting on her lap\u2014implies vulnerability or a moment of quiet resolve. The composition centers the character within a shallow space, balancing the lamp and window as secondary anchors, evoking a private, domestic crisis amidst an outward calm. This framing and mood align with a narrative moment rather than a staged promotional shot. The image reads as a true scene still from a film about a married couple navigating a dizzying crisis, capturing a character\u2019s interior state in a domestic setting.",
+   "content_type": "image/jpeg",
+   "local_filename": "image_01101.jpg"
+  },
+  "status": "indexed",
+  "similarity": 0.516223460567468,
+  "reranker_score": 0.7201088070869446,
+  "diversity_score": 0.6985055428743362
+ },
+ {
+  "id": "7d3bd739-ee2a-4a74-8aaf-dbccf5b94dd1",
+  "film_id": "d5d7e4ab-b565-4bcc-af0f-f7c391bb04a1",
+  "type": "scene_still",
+  "media_url": "https://cdn.flick.art/films/tt4925000/images/20260317_180304_a4c87d74.jpg",
+  "metadata": {
+   "r2_key": "films/tt4925000/images/20260317_180304_a4c87d74.jpg",
+   "file_size": 165948,
+   "film_info": "Descendants of the Sun\n (2016) Description: This drama tells of the love story that develops between a surgeon and a special forces officer.. Stars: Song Joong-ki, Song Hye-kyo, Jin Goo.",
+   "created_at": "2026-03-17T18:03:04.430329+00:00",
+   "source_url": "https://m.media-amazon.com/images/M/MV5BODhjNGY0ODAtNzliZC00NTgzLTg5NjgtMzA2MzNlYTNlZGM2XkEyXkFqcGc@._V1_.jpg",
+   "techniques": {
+    "lens": "standard/normal lens, shallow depth of field",
+    "mood": "intimacy, quiet reflection",
+    "lighting": "soft, warm, practical light; candle as key mood source",
+    "shot_type": "medium",
+    "composition": "centered subject, foreground/backdrop layering, warm focal point via candle",
+    "performance": "name not visible; body language suggests introspection and tenderness toward the toy",
+    "camera_angle": "eye-level",
+    "color_palette": "warm, desaturated, brown/gold tones",
+    "production_design": "homely living room; plush sofa, woven basket, stuffed figure, candle, cluttered table"
+   },
+   "description": "A quiet interior scene showing a woman seated on a sofa with her back to the camera, facing a small stuffed figure on the floor next to a woven basket. The room is softly lit by a candle on a nearby table, creating a warm, intimate atmosphere. The shot emphasizes domestic space and a moment of personal reflection, suggesting a private, unseen narrative between the character and the toy figure. Subtle clutter\u2014the blanket, desk items, and a lamp\u2014grounds the moment in everyday life, while the candlelight adds warmth and a hint of fragility. The composition centers the character in the foreground, with the toy and basket as a gentle anchor in the mid-ground, and the room receding into muted background tones. The frame reads as a personal, contemplative interlude within a larger drama, highlighting emotional vulnerability in a moment of stillness.",
+   "content_type": "image/jpeg",
+   "local_filename": "image_00996.jpg"
+  },
+  "status": "indexed",
+  "similarity": 0.522760667775611,
+  "reranker_score": 0.6752239465713501,
+  "diversity_score": 0.6549672281742096
+ },
+ {
+  "id": "a7c14d15-b282-427e-b0bc-ec8f07d25105",
+  "film_id": "86f62e37-a87e-4069-b575-eee4c8549a25",
+  "type": "scene_still",
+  "media_url": "https://cdn.flick.art/films/tt11834592/images/20260317_045318_c49e8237.jpg",
+  "metadata": {
+   "r2_key": "films/tt11834592/images/20260317_045318_c49e8237.jpg",
+   "file_size": 1579594,
+   "film_info": "Gaslit\n (2022) Description: A modern take on the 1970s political Watergate scandal centering on untold stories and forgotten characters of the time.. Stars: Julia Roberts, Sean Penn, Dan Stevens. Writers: Robbie Pickering.",
+   "created_at": "2026-03-17T04:53:18.990349+00:00",
+   "source_url": "https://m.media-amazon.com/images/M/MV5BYzEyYTQ0OGUtZDA5Ni00MjQ2LTg2ZGEtMzQ0YjA0OWEzZjdlXkEyXkFqcGc@._V1_.jpg",
+   "techniques": {
+    "lens": "standard; shallow depth of field around shoulders and book",
+    "mood": "intimate; calm; contemplative",
+    "lighting": "soft, warm practical light; low-key fill; color temperature warm",
+    "shot_type": "medium close-up to full shot (from chest to head and book)",
+    "composition": "centered framing; foreground bed forms lead to subject; depth via bedside table and lamp",
+    "performance": "subdued; gentle focus; quiet reading posture; subtle facial expression of concentration",
+    "camera_angle": "eye-level; static; single-shot staging",
+    "color_palette": "warm neutrals with teal accent; 1970s-80s palette",
+    "production_design": "period-accurate hospital room; floral gown; vintage telephone; wood nightstand; quilted blanket"
+   },
+   "description": "The image shows a young woman with glasses lying in a hospital bed, propped by pillows, wearing a floral nightgown and a teal blanket. She reads a book, with a warm lamp on a bedside table casting soft light across the scene. The composition centers her, conveying quiet introspection within a domestic hospital setting. The period-appropriate furniture and lamp nod to a late-20th-century tone, aligning with a grounded, intimate moment rather than high-tention melodrama. Given the lighting, wardrobe, and set dressing, this appears to be a true scene still excerpted from the narrative rather than a stylized promo image.",
+   "content_type": "image/jpeg",
+   "local_filename": "image_00413.jpg"
+  },
+  "status": "indexed",
+  "similarity": 0.524726219213869,
+  "reranker_score": 0.6492077708244324,
+  "diversity_score": 0.6492077708244324
+ },
+ {
+  "id": "0201d510-5bf1-4dde-afc5-5f7d0e37e020",
+  "film_id": "e4478922-5ce8-44fd-9440-e51118ed5947",
+  "type": "scene_still",
+  "media_url": "https://cdn.flick.art/films/tt27668559/images/20260317_064831_e6305404.jpg",
+  "metadata": {
+   "r2_key": "films/tt27668559/images/20260317_064831_e6305404.jpg",
+   "file_size": 87940,
+   "film_info": "Nunmuleui yeowang\n (2024) Description: A miraculous love story of a married couple overcoming a dizzying crisis.. Stars: Kim Soo-hyun, Kim Ji-won, Park Sung-hoon.",
+   "created_at": "2026-03-17T06:48:32.055710+00:00",
+   "source_url": "https://m.media-amazon.com/images/M/MV5BY2IzMzdhZjUtNmNhOC00MTA0LWI3ZDItMTZhYjFkY2FhMGY0XkEyXkFqcGc@._V1_.jpg",
+   "techniques": {
+    "lens": "standard/50mm, shallow focus",
+    "mood": "intimacy, quiet introspection",
+    "lighting": "soft, warm key light, practical lamp glow",
+    "shot_type": "medium close-up",
+    "composition": "centered framing, shallow depth, foreground pillow edges",
+    "performance": "subdued, relaxed facial expression, gentle gaze",
+    "camera_angle": "eye-level, slight high angle",
+    "color_palette": "warm, desaturated neutrals",
+    "production_design": "neutral bed linens, patterned shirt, bedside lamp, tidy room"
+   },
+   "description": "The image shows a young man lying in bed, propped on pillows, under soft beige sheets. He wears a light patterned shirt and gazes slightly upward with a calm, distant expression. Warm ambient light from a bedside lamp creates a gentle, intimate atmosphere, suggesting a quiet, private moment within a domestic setting. The composition centers the character\u2019s face and upper torso, with the bed and lamp forming a simple, domestic frame. This appears to be a genuine scene still from a narrative sequence, capturing a moment of introspection or vulnerability between character beats in a romantic melodrama. The soft color palette and cozy production design imply an interior sequence focused on emotional nuance rather than action. Subtle textures of fabric and skin tone add realism, while the unobtrusive watermark indicates promotional material for a Korean drama series.",
+   "content_type": "image/jpeg",
+   "local_filename": "image_00745.jpg"
+  },
+  "status": "indexed",
+  "similarity": 0.513154499820122,
+  "reranker_score": 0.689139187335968,
+  "diversity_score": 0.6477908360958099
+ },
+ {
+  "id": "ef90d474-b452-4835-b4bd-23fcbc2383d3",
+  "film_id": "fcd86d95-4ff7-4369-80f1-b98ef1f626f6",
+  "type": "scene_still",
+  "media_url": "https://cdn.flick.art/films/tt0036855/images/20260222_180524_4f6ded01.jpg",
+  "metadata": {
+   "r2_key": "films/tt0036855/images/20260222_180524_4f6ded01.jpg",
+   "file_size": 95660,
+   "film_info": "Gaslicht\n (1944) Directed By: George Cukor. Description: Ten years after her aunt was murdered in their London home, a woman returns from Italy in the 1880s to resume residence with her new husband. His obsessive interest in the house rises from a secret that may require driving his wife insane.. Stars: Charles Boyer, Ingrid Bergman, Joseph Cotten. Writers: John Van Druten, Walter Reisch, John L. Balderston.",
+   "created_at": "2026-02-22T18:05:25.646237+00:00",
+   "source_url": "https://m.media-amazon.com/images/M/MV5BNGY1YzQ0MzMtNjZhYS00ZjNhLWE2ZTktNjQzNGZjYmVmMjBiXkEyXkFqcGc@._V1_.jpg",
+   "techniques": {
+    "lens": "Standard to short-telephoto, shallow depth of field",
+    "mood": "Intimacy, tension, impending manipulation",
+    "lighting": "Low-key, practical lamp light, high contrast shadows",
+    "shot_type": "Close-up",
+    "composition": "Close-up, foreground action, depth through lamp and hand, negative space framing",
+    "performance": "Concentrated, deliberate motion; restrained expression",
+    "camera_angle": "Eye-level, handheld feel with intimate proximity",
+    "color_palette": "Monochromatic grayscale, high contrast",
+    "production_design": "Period-accurate lamp, attire, set texture, attention to interior menace"
+   },
+   "description": "A close-up of a man lighting a lamp, his face partially in shadow as he concentrates on the action. The composition centers the hand and flame, with the lamp\u2019s glass globe providing a soft halo. The scene conveys a claustrophobic interior moment, suggesting a ritual or ignition pivotal to the narrative\u2019s suspense. The black-and-white frame emphasizes texture: the man's focused expression, the lamp\u2019s delicate mechanism, and the surrounding dim background, hinting at a controlled, intimate space within the home. This image likely captures a quiet, domestic detail that precedes or mirrors escalating psychological tension in the film\u2019s plot, where the environment itself becomes a manipulative instrument in the protagonist\u2019s unraveling. The lighting, framing, and prop interaction all contribute to a mood of meticulous, creeping suspense rather than overt action, aligning with Gaslight\u2019s themes of manipulation and perception.",
+   "content_type": "image/jpeg",
+   "local_filename": "image_00590.jpg"
+  },
+  "status": "indexed",
+  "similarity": 0.533095007836989,
+  "reranker_score": 0.6341301202774048,
+  "diversity_score": 0.6341301202774048
+ },
+ {
+  "id": "08ff741c-f544-4091-b79f-4cdc7645a735",
+  "film_id": "86f62e37-a87e-4069-b575-eee4c8549a25",
+  "type": "scene_still",
+  "media_url": "https://cdn.flick.art/films/tt11834592/images/20260317_045215_25ea756d.jpg",
+  "metadata": {
+   "r2_key": "films/tt11834592/images/20260317_045215_25ea756d.jpg",
+   "file_size": 1675124,
+   "film_info": "Gaslit\n (2022) Description: A modern take on the 1970s political Watergate scandal centering on untold stories and forgotten characters of the time.. Stars: Julia Roberts, Sean Penn, Dan Stevens. Writers: Robbie Pickering.",
+   "created_at": "2026-03-17T04:52:16.165357+00:00",
+   "source_url": "https://m.media-amazon.com/images/M/MV5BZDE4NGUwYzYtOTJjNi00MmEzLWI4M2MtMDI1YzUyNGUyYzYyXkEyXkFqcGc@._V1_.jpg",
+   "techniques": {
+    "lens": "Standard to short-telephoto; shallow depth keeps both figures in focus.",
+    "mood": "Tension and restrained confrontation; controlled, worldly calm.",
+    "lighting": "Soft, warm key; practical lamp glow with backlit curtains for atmosphere.",
+    "shot_type": "Medium shot; two-person dialogue with room ambience.",
+    "composition": "Rule of thirds; two subjects framed across a shallow depth, foreground glass as boundary.",
+    "performance": "Measured, composed posture; subtle micro-expressions suggesting hidden motives.",
+    "camera_angle": "Eye-level, static framing to emphasize dialogue and power balance.",
+    "color_palette": "Warm, desaturated with pinks and yellows; period-accurate palette.",
+    "production_design": "Period-accurate d\u00e9cor: tufted sofa, glass coffee table, retro lamp; rich textures."
+   },
+   "description": "A mid-century modern hotel suite interior with two women seated opposite each other in a tense, private conversation. The left figure wears a flowing pink floral dress and sits in a high-backed teal chair, gazing toward the right, exuding composed restraint. The right figure sits on a tufted yellow sofa, dressed in dark professional attire with a pearl necklace, gesturing with hands as if making a point. A large glass coffee table with a sculptural bowl and small glassware sits between them. Warm ambient light filters through sheer curtains, casting soft golden tones across the room. The set emphasizes opulence and control, suggesting power dynamics and withheld information, with careful blocking that maintains eye-line tension while preserving elegant, controlled posture. The period details\u2014lamps, furniture, and upholstery\u2014establish a 1970s-early 80s aesthetic aligned with Gaslit\u2019s political milieu. The scene conveys sotto-voice drama, discreet confrontation, and the underbelly of prestige and secrecy, inviting viewers to read subtext through posture, gaze, and spatial distance.",
+   "content_type": "image/jpeg",
+   "local_filename": "image_00362.jpg"
+  },
+  "status": "indexed",
+  "similarity": 0.542525013412628,
+  "reranker_score": 0.6271506547927856,
+  "diversity_score": 0.6083361351490021
+ },
+ {
+  "id": "30074a16-2c24-4bb3-a7cd-478c74774b35",
+  "film_id": "e4478922-5ce8-44fd-9440-e51118ed5947",
+  "type": "scene_still",
+  "media_url": "https://cdn.flick.art/films/tt27668559/images/20260317_064042_b41a327c.jpg",
+  "metadata": {
+   "r2_key": "films/tt27668559/images/20260317_064042_b41a327c.jpg",
+   "file_size": 115527,
+   "film_info": "Nunmuleui yeowang\n (2024) Description: A miraculous love story of a married couple overcoming a dizzying crisis.. Stars: Kim Soo-hyun, Kim Ji-won, Park Sung-hoon.",
+   "created_at": "2026-03-17T06:40:42.708887+00:00",
+   "source_url": "https://m.media-amazon.com/images/M/MV5BNjY5NGUxNWMtN2ZmOS00YTE1LThjOTktZTM0YTc2ZTk5MmY0XkEyXkFqcGc@._V1_.jpg",
+   "techniques": {
+    "lens": "Standard/50mm; shallow depth of field",
+    "mood": "Intimate tension; quiet reflection",
+    "lighting": "Practical warm light; soft, diffused; ambient light from lamp",
+    "shot_type": "Close-up / medium close-up",
+    "composition": "Rule of thirds; figure off-center; foreground lamp creates depth layers",
+    "performance": "Calm demeanor; restrained body language; tentative gesture",
+    "camera_angle": "Eye-level; intimate, objective perspective",
+    "color_palette": "Warm, neutral tones; desaturated with subtle singles",
+    "production_design": "Minimalist bedroom; modern lamp; understated wardrobe; cozy interior"
+   },
+   "description": "The image presents a contemplative close-up of a man seated on a bed in a softly lit room. He wears a dark shirt, his hands loosely clasped, and he gazes slightly downward with a quiet, interior moment. A round bedside lamp emits a warm glow on the foreground, while a window and light curtains fade into the background, suggesting a domestic, intimate setting. The composition centers the figure, with shallow depth of field separating him from the foreground lamp and the background, creating an inward, reflective mood. The scene implies a private, post-conversation pause or moment of doubt, typical of a relationship crisis or intimate revelation within a married couple\u2019s arc. The lighting is warm and soft, with practical light contributing to a natural, everyday atmosphere. The overall tonal palette is warm-neutral, enhancing emotional warmth and tension beneath calm surface.",
+   "content_type": "image/jpeg",
+   "local_filename": "image_00447.jpg"
+  },
+  "status": "indexed",
+  "similarity": 0.520519025149521,
+  "reranker_score": 0.6647754907608032,
+  "diversity_score": 0.604945696592331
+ },
+ {
+  "id": "928a81e8-8ae6-43a7-a798-1448ae358425",
+  "film_id": "fcd86d95-4ff7-4369-80f1-b98ef1f626f6",
+  "type": "scene_still",
+  "media_url": "https://cdn.flick.art/films/tt0036855/images/20260222_180535_50cd7c2d.jpg",
+  "metadata": {
+   "r2_key": "films/tt0036855/images/20260222_180535_50cd7c2d.jpg",
+   "file_size": 97718,
+   "film_info": "Gaslicht\n (1944) Directed By: George Cukor. Description: Ten years after her aunt was murdered in their London home, a woman returns from Italy in the 1880s to resume residence with her new husband. His obsessive interest in the house rises from a secret that may require driving his wife insane.. Stars: Charles Boyer, Ingrid Bergman, Joseph Cotten. Writers: John Van Druten, Walter Reisch, John L. Balderston.",
+   "created_at": "2026-02-22T18:05:37.367058+00:00",
+   "source_url": "https://m.media-amazon.com/images/M/MV5BODE0MjBmNDQtNjI4ZC00NjExLWFhYWMtZWU2YTdjNTcxYTBlXkEyXkFqcGc@._V1_.jpg",
+   "techniques": {
+    "lens": "Standard/normal lens; shallow depth of field to isolate lamp",
+    "mood": "Claustrophobic, ominous, foreboding",
+    "lighting": "Low-key, moody backlight; high contrast shadows",
+    "shot_type": "Medium close-up of lamp with surrounding silhouette",
+    "composition": "Foreground lamp as central motif; negative space around heightens isolation",
+    "performance": "Non-existent in frame; implied observer watching the lamp",
+    "camera_angle": "Eye-level, slightly upward toward lamp",
+    "color_palette": "Monochromatic grayscale; desaturated tones",
+    "production_design": "Period-accurate lamp, wrought-iron mounting, frosted glass shade; Victorian interior cues"
+   },
+   "description": "This image appears to be a true scene still from Gaslight (1944): a close, moody shot of a decorative lamp against a dark, shadow-filled background, suggesting interior spaces and a moment of intimate tension. The lamp\u2019s design and the soft backlight imply a Victorian/Edwardian setting, aligning with the film\u2019s late-19th-century London atmosphere. The composition foregrounds the lamp as a ritualized, almost hypnotic focal point, hinting at the psychological manipulation at the story\u2019s core. The subtle chiaroscuro and silhouette of surrounding elements reinforce a sense of unease and surveillance, characteristic of the film\u2019s claustrophobic environment and its manipulation of perception.",
+   "content_type": "image/jpeg",
+   "local_filename": "image_00596.jpg"
+  },
+  "status": "indexed",
+  "similarity": 0.545578820293143,
+  "reranker_score": 0.6144906878471375,
+  "diversity_score": 0.5960559672117233
+ },
+ {
+  "id": "a904f604-ca10-4f33-aacc-b52ac3b685a2",
+  "film_id": "e4478922-5ce8-44fd-9440-e51118ed5947",
+  "type": "scene_still",
+  "media_url": "https://cdn.flick.art/films/tt27668559/images/20260317_063943_947b9b9e.jpg",
+  "metadata": {
+   "r2_key": "films/tt27668559/images/20260317_063943_947b9b9e.jpg",
+   "file_size": 192747,
+   "film_info": "Nunmuleui yeowang\n (2024) Description: A miraculous love story of a married couple overcoming a dizzying crisis.. Stars: Kim Soo-hyun, Kim Ji-won, Park Sung-hoon.",
+   "created_at": "2026-03-17T06:39:43.422626+00:00",
+   "source_url": "https://m.media-amazon.com/images/M/MV5BYWRlNjAzNmEtYzI1OC00MGQzLTgzOTctNzkzODk2MGM5NGZlXkEyXkFqcGc@._V1_.jpg",
+   "techniques": {
+    "lens": "standard/normal lens; moderate depth of field",
+    "mood": "tension, restrained anxiety, intimate domestic drama",
+    "lighting": "warm, practical indoor lighting; soft shadows; natural color temperature",
+    "shot_type": "full to medium; group shot",
+    "composition": "framing via doorway; shallow arc of characters; foreground off-camera lead-in",
+    "performance": "subtle, controlled, restrained; ensemble dynamics; quiet exchange",
+    "camera_angle": "eye-level",
+    "color_palette": "warm, desaturated; earthy tones",
+    "production_design": "nostalgic Korean domestic interior; wood panels; ceramics; traditional painting; cozy wardrobe"
+   },
+   "description": "This image appears to be a true scene still from the film Nunmuleui yeowang (2024). It shows a domestic interior with seven characters gathered near a doorway: a woman in a cardigan and vest at left, another woman in pink behind her, a man in dark sweater, two more adults, and a young man in a black knit coat on the right. The group\u2019s attention is directed toward something or someone off-camera left, creating a moment of collective intrigue or emotional tension. The composition places the main actors in a shallow arc, with the doorway acting as a framing device that concentrates gaze toward the unseen subject. The set conveys a lived-in Korean home: wooden paneling, a shelf with ceramics, a framed calligraphy painting, and warm practical lighting. The actors\u2019 expressions range from calm concern to restrained anxiety, hinting at a crisis or revelation within a marital or familial arc. The presence of the young man on the right, slightly separated from the cluster, adds a visual counterpoint and potential narrative tension about distance or choice within the relationship dynamics. Overall, the frame reads as a key narrative beat in which a pivotal development is about to occur or is being revealed to the characters.",
+   "content_type": "image/jpeg",
+   "local_filename": "image_00408.jpg"
+  },
+  "status": "indexed",
+  "similarity": 0.512876794142717,
+  "reranker_score": 0.6646179556846619,
+  "diversity_score": 0.5848638010025025
+ },
+ {
+  "id": "d23bcb38-8bb2-49c4-84be-3bab2c1dd1c7",
+  "film_id": "d5d7e4ab-b565-4bcc-af0f-f7c391bb04a1",
+  "type": "scene_still",
+  "media_url": "https://cdn.flick.art/films/tt4925000/images/20260317_174540_437c9641.jpg",
+  "metadata": {
+   "r2_key": "films/tt4925000/images/20260317_174540_437c9641.jpg",
+   "file_size": 160701,
+   "film_info": "Descendants of the Sun\n (2016) Description: This drama tells of the love story that develops between a surgeon and a special forces officer.. Stars: Song Joong-ki, Song Hye-kyo, Jin Goo.",
+   "created_at": "2026-03-17T17:45:41.094305+00:00",
+   "source_url": "https://m.media-amazon.com/images/M/MV5BNGYzYjdhOGYtYTQzZS00Y2Y0LTk4MGEtZmE4MjM4ZGQ3ZDgzXkEyXkFqcGc@._V1_.jpg",
+   "techniques": {
+    "lens": "Standard focal length, shallow depth to keep faces prominent",
+    "mood": "Intimate, tender, quietly hopeful",
+    "lighting": "Soft, warm practicals; subtle key from candles with ambient fill",
+    "shot_type": "Medium shot, two-shot",
+    "composition": "Rule of thirds; characters balanced across a central tabletop plane; foreground candles add depth",
+    "performance": "Naturalistic, gentle laughter, engaged eye contact, relaxed blocking",
+    "camera_angle": "Eye-level, horizontal framing capturing interaction",
+    "color_palette": "Warm, desaturated tones; natural skin tones with wooden textures",
+    "production_design": "Casual home setting; plaid shirt, towel wrap, simple kitchenware, candles as props"
+   },
+   "description": "The image presents a candid, indoor domestic moment between a male and female character seated across a wooden table. Candles provide soft illumination while a pair of canned beverages sits between them. The woman, with a towel on her head and a red plaid shirt, leans toward the man, who wears a grey sweatshirt with \u201cLOVE\u201d lettering. Their posture and expressions suggest a private, intimate exchange, possibly a late-evening conversation or reconciliatory moment within a shared living space. The background features kitchen shelves, potted plants, and a calm, domestic atmosphere. The framing centers both characters at the table, creating a direct line of contact and enhancing the sense of personal connection. This looks like a narrative-revealing still rather than a posed publicity shot, captured to emphasize character interaction and emotional subtext in a quiet, domestic setting.",
+   "content_type": "image/jpeg",
+   "local_filename": "image_00306.jpg"
+  },
+  "status": "indexed",
+  "similarity": 0.523281204035804,
+  "reranker_score": 0.6217389702796936,
+  "diversity_score": 0.5844346320629119
+ }
+]

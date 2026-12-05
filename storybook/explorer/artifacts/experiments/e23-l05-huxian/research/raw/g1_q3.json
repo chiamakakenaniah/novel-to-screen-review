@@ -1,0 +1,51 @@
+{
+  "success": true,
+  "query": "聊斋志异里狐妖化作美丽孩童的国画工笔插画",
+  "count": 6,
+  "ranked": true,
+  "captioned_count": 6,
+  "results": [
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/6fe74f51c373.jpg",
+      "caption": "国画：芭蕉叶下低头白马，佩华美鞍具。图中有书法题字与红色印章。",
+      "source": "南无三藏玄奘大遍觉祖师- RSSing.com",
+      "original_width": "950px",
+      "original_height": "954px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/37434804fede.jpg",
+      "caption": "《中国文化》书籍封面，常大群编著，山东友谊出版社出版。图中文字：中国文化、ZHONGGUOWENHUA、常大群 编著、山东友谊出版社。",
+      "source": "Scribd",
+      "original_width": "768px",
+      "original_height": "1024px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/278672ded63f.jpeg",
+      "caption": "两名穿红裙的女孩坐在石阶上，有水印“fefe喆妈”。",
+      "source": "搜狐",
+      "original_width": "1400px",
+      "original_height": "1050px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/567792de6a7c.jpg",
+      "caption": "《世界上所有的沙子》书籍封面，含文字：All the Sand in the World、贾行家著、新星出版社。",
+      "source": "Scribd",
+      "original_width": "768px",
+      "original_height": "1024px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/9ce08bbca883.jpg",
+      "caption": "图片为文档截图，大量文字显示为方框乱码，含数字如“8066、13.62%、HSK、93.19%、589、6.81%”及数据表格，文字信息部分缺失无法识别。",
+      "source": "Scribd",
+      "original_width": "768px",
+      "original_height": "1024px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/138b88382d4d.jpg",
+      "caption": "图片为两列表格，包含大量ISBN编号信息，序号1至50，如9787512615106、9787512615137等。",
+      "source": "Scribd",
+      "original_width": "768px",
+      "original_height": "1024px"
+    }
+  ]
+}

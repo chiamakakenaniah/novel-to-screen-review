@@ -1,0 +1,374 @@
+[
+ {
+  "id": "ca297211-d2a2-4f04-bf6d-ca85cd4cec7e",
+  "film_id": "3e539be8-9942-4c8d-94aa-6a139805f1b3",
+  "type": "scene_still",
+  "media_url": "https://cdn.flick.art/films/tt2097298/images/20260221_121838_170ee73f.jpg",
+  "metadata": {
+   "r2_key": "films/tt2097298/images/20260221_121838_170ee73f.jpg",
+   "file_size": 76801,
+   "film_info": "McFarland, USA\n (2015) Directed By: Niki Caro. Description: Jim White moves his family after losing his last job as a football coach, and at his new school he turns seven disappointing students into one of the best cross-country teams in the region.. Stars: Kevin Costner, Maria Bello, Ramiro Rodriguez. Writers: Christopher Cleveland, Bettina Gilois, Grant Thompson.",
+   "created_at": "2026-02-21T12:18:39.353681+00:00",
+   "source_url": "https://m.media-amazon.com/images/M/MV5BMTg2NTQ5ODIwMl5BMl5BanBnXkFtZTgwMjQxODgzNDE@._V1_.jpg",
+   "techniques": {
+    "lens": "Standard focal length; natural depth of field",
+    "mood": "Intimate, reflective, quiet tension",
+    "lighting": "Warm practical light; amber/orange hue; subdued shadows",
+    "shot_type": "Medium to long shot from waist up on bed",
+    "composition": "Rule of thirds; subject left; doorway adds depth and leads eye through frame",
+    "performance": "Relaxed posture; soft gaze; casual engagement with book",
+    "camera_angle": "Eye-level, slightly tilted vantage; intimate perspective",
+    "color_palette": "Warm, desaturated; earthy greens/yellows with orange accents",
+    "production_design": "Worn set dress; improvised furnishings; period-appropriate roughness; curtains, bed mattress"
+   },
+   "description": "The image shows a young man reclining on a bed in a dim, worn room, reading a book. Warm amber light breadth across the wooden floor and sparse furniture, with a doorway draped by sheer curtains leading to a cluttered space. The setting feels intimate and lived-in, suggesting a quiet moment inside a modest home. The character\u2019s relaxed posture and gaze imply introspection or a casual pause in a larger narrative about struggle and growth. The composition centers the figure on the left, with the doorway creating depth and a secondary space that hints at memory or a dividing line between worlds. The color palette leans toward earthy yellows and greens, conveying warmth yet domestic grit. This frame reads as a true scene still, capturing a narrative beat rather than a posed promotion or still-life montage.",
+   "content_type": "image/jpeg",
+   "local_filename": "image_00129.jpg"
+  },
+  "status": "indexed",
+  "similarity": 0.384805948552057,
+  "reranker_score": 0.4223989248275757,
+  "diversity_score": 0.4223989248275757
+ },
+ {
+  "id": "28ff9b0f-58e3-4aac-821c-15e56bc09cef",
+  "film_id": "50f1b324-279f-4c48-b9e0-b1e6455b5c57",
+  "type": "scene_still",
+  "media_url": "https://cdn.flick.art/films/tt13718450/images/20260318_045851_c3b01d18.jpg",
+  "metadata": {
+   "r2_key": "films/tt13718450/images/20260318_045851_c3b01d18.jpg",
+   "file_size": 472434,
+   "film_info": "86\n (2021) Description: The Republic of San Magnolia has been attacked by its neighbor, the Empire.. Stars: Suzie Yeung, Shoya Chiba, Saori Hayami. Writers: Asato Asato.",
+   "created_at": "2026-03-18T04:58:51.685036+00:00",
+   "source_url": "https://m.media-amazon.com/images/M/MV5BZjM1ZGYxNjgtMjM4Ni00NTcxLWI1ZjctYTkyYjgxZGViOGU0XkEyXkFqcGc@._V1_.jpg",
+   "techniques": {
+    "lens": "Wide-angle to exaggerate depth and expanse; shallow foreground bloom detail.",
+    "mood": "Serenity amid implied horizon tension; bucolic beauty with subtle unease.",
+    "lighting": "Natural daylight; high-key, bright, with soft shadows and saturated color.",
+    "shot_type": "Establishing / wide.",
+    "composition": "Leading lines from foreground flowers draw eye toward runner; rule of thirds places figure off-center.",
+    "performance": "Figure appears in motion; body language suggests escape or pursuit; silhouette integrated with landscape.",
+    "camera_angle": "Eye-level to slightly low, giving sense of openness and distance.",
+    "color_palette": "Vibrant, saturated with cool sky and warm florals; high-contrast.",
+    "production_design": "Fantastical pastoral landscape; meticulous flora design; stylized sunlit atmosphere; minimal props."
+   },
+   "description": "The image presents a bright, expansive field of white and yellow flowers under a blue sky, with distant hills and a lone figure in the mid-distance running along a gentle slope. The color palette is saturated and the composition emphasizes vast open space, pastoral calm, and a sense of motion or pursuit. This reads as an anime-style landscape still, likely used as a promotional or concept frame rather than a direct narrative shot. The figure\u2019s position on a slope adds a focal point while the foreground blooms create depth, suggesting a moment of tranquil isolation before or after conflict. The framing mirrors classic wide-screen nature shots used to establish the world\u2019s beauty and fragility, typical of genre anime that blends war-time stakes with serene escapes. The image could be a scene still if it aligns with a narrative beat where a character moves through an idyllic landscape, contrasting with imminent danger implied by the broader series premise. If not scene content, it functions as a poster-like landscape or art card, emphasizing mood and world-building rather than a specific dialogue moment.",
+   "content_type": "image/jpeg",
+   "local_filename": "image_03106.jpg"
+  },
+  "status": "indexed",
+  "similarity": 0.345723954846586,
+  "reranker_score": 0.3920518457889557,
+  "diversity_score": 0.3920518457889557
+ },
+ {
+  "id": "cc70962c-83e9-424a-82a6-1f161689701e",
+  "film_id": "d36fd2c8-25ff-4dfb-8880-44f111b7c3d9",
+  "type": "scene_still",
+  "media_url": "https://cdn.flick.art/films/tt4769824/images/20260221_054529_f0c50edb.jpg",
+  "metadata": {
+   "r2_key": "films/tt4769824/images/20260221_054529_f0c50edb.jpg",
+   "file_size": 520991,
+   "film_info": "In This Corner of the World\n (2016) Directed By: Sunao Katabuchi. Description: A spirited 18-year-old woman is married off to a man she barely knows as she combats the daily struggles of living in Hiroshima during World War II.. Stars: Non, Ava Pickard, Kenna Pickard. Writers: Sunao Katabuchi, Fumiyo Kono.",
+   "created_at": "2026-02-21T05:45:29.794752+00:00",
+   "source_url": "https://m.media-amazon.com/images/M/MV5BMTA4MTM3YzYtNzE2NC00Zjc0LTliOTktYzQwNTNmMGVjNmZhXkEyXkFqcGc@._V1_.jpg",
+   "techniques": {
+    "lens": "mid/standard; medium depth of field for background clarity",
+    "mood": "serenity, quiet domesticity, lyrical nostalgia",
+    "lighting": "soft, diffused; natural daylight simulating a serene afternoon",
+    "shot_type": "establishing/medium",
+    "composition": "leading lines from path; central female focal point; foreground flowers add depth",
+    "performance": "subdued, contemplative posture; gentle, routine task focus",
+    "camera_angle": "slightly elevated eye-level",
+    "color_palette": "pastel, warm greens and yellows; desaturated overall",
+    "production_design": "period-accurate rural attire; basket, tools, and flowers; hand-painted background animation"
+   },
+   "description": "Scene still: A wide, sunlit hillside garden with lush greenery dominates the frame. A woman sits on the grass near dandelions and flowers, weaving or sorting small blossoms from a basket. In the background, two figures\u2014a man and a child\u2014walk along a stone path that cuts through terraced steps, suggesting domestic tranquility and rural life amid wartime strain. The image uses a soft, pastel palette and painterly animation style, with a gentle, lyrical atmosphere that contrasts with the film\u2019s wartime setting. The composition centers the seated woman while the path leads the eye toward the left, creating spatial depth and a sense of everyday routine interrupted by distant events. The overall tone feels intimate, reflective, and bucolic, inviting a moment of respite in the protagonist\u2019s daily life.",
+   "content_type": "image/jpeg",
+   "local_filename": "image_00301.jpg"
+  },
+  "status": "indexed",
+  "similarity": 0.42252605523921,
+  "reranker_score": 0.38550034165382385,
+  "diversity_score": 0.38550034165382385
+ },
+ {
+  "id": "2a52e96d-fcc1-448b-aa6d-3b94c2fb908f",
+  "film_id": "50f1b324-279f-4c48-b9e0-b1e6455b5c57",
+  "type": "scene_still",
+  "media_url": "https://cdn.flick.art/films/tt13718450/images/20260318_045723_aaf72b2f.jpg",
+  "metadata": {
+   "r2_key": "films/tt13718450/images/20260318_045723_aaf72b2f.jpg",
+   "file_size": 96491,
+   "film_info": "86\n (2021) Description: The Republic of San Magnolia has been attacked by its neighbor, the Empire.. Stars: Suzie Yeung, Shoya Chiba, Saori Hayami. Writers: Asato Asato.",
+   "created_at": "2026-03-18T04:57:24.163434+00:00",
+   "source_url": "https://m.media-amazon.com/images/M/MV5BMmY0MTEzN2MtOGU2NC00NTBkLThlNTItMTQ2OWE1YjNjYjYxXkEyXkFqcGc@._V1_.jpg",
+   "techniques": {
+    "lens": "standard to short-telephoto with shallow focus",
+    "mood": "intimate, contemplative, fragile",
+    "lighting": "soft, diffused, warm backlight; hazy bloom",
+    "shot_type": "medium; character from chest up",
+    "composition": "foreground rock, character behind; shallow depth, leading lines toward face",
+    "performance": "subtle; restrained gaze, soft expression, minimal movement",
+    "camera_angle": "eye-level, slightly angled to embed in scene",
+    "color_palette": "warm yellows, desaturated greens; lightly high-key",
+    "production_design": "military jacket; stone ruin; natural setting; world-building cues"
+   },
+   "description": "The image presents a soft, sun-drenched moment featuring a young boy in a military-style jacket peering past a weathered stone wall. The glow across the frame suggests filtered sunlight, with hazy bokeh and overexposed edges, giving a dreamlike, liminal quality. The boy\u2019s expression is restrained\u2014slightly open mouth, wide eyes\u2014implying an intimate, contemplative pause within a moment of discovery or departure. The background is blurred, placing emphasis on the foreground rock and the character\u2019s silhouette, while color shifts toward pale greens and warm yellows. This feels like a genuine narrative beat: a silent, observational cut where proportion and depth cue emotional stakes without overt action. The lighting and color create a delicate contrast between harsh exterior ruin and fragile inner world, aligning with the show\u2019s themes of memory, loss, and the burden of war on ordinary life. The frame communicates restraint, withholding exposition, and inviting viewers to infer backstory from the character\u2019s posture and gaze. Overall, it reads as a calm, reflective scene still that could anchor a pivotal moment of realization or quiet resolve, rather than a staged promo or still-life portrait.",
+   "content_type": "image/jpeg",
+   "local_filename": "image_03056.jpg"
+  },
+  "status": "indexed",
+  "similarity": 0.339951653510252,
+  "reranker_score": 0.39169958233833313,
+  "diversity_score": 0.3799485948681831
+ },
+ {
+  "id": "fdefface-c86b-4080-8623-67d6560fbb5f",
+  "film_id": "a753b6aa-5b29-4867-a864-51bb0f7b746a",
+  "type": "scene_still",
+  "media_url": "https://cdn.flick.art/films/tt6772802/images/20260222_033018_a8fc2dcb.jpg",
+  "metadata": {
+   "r2_key": "films/tt6772802/images/20260222_033018_a8fc2dcb.jpg",
+   "file_size": 434607,
+   "film_info": "Hillbilly Elegy\n (2020) Directed By: Ron Howard. Description: An urgent phone call pulls a Yale Law student back to his Ohio hometown, where he reflects on three generations of family history and his own future.. Stars: Amy Adams, Glenn Close, Gabriel Basso. Writers: JD Vance, Vanessa Taylor.",
+   "created_at": "2026-02-22T03:30:19.105723+00:00",
+   "source_url": "https://m.media-amazon.com/images/M/MV5BM2VhYTA2NGMtZDdlMi00NWNiLTlhOGQtMmY1NGNlYWE5NjdjXkEyXkFqcGc@._V1_.jpg",
+   "techniques": {
+    "lens": "standard; moderate depth of field",
+    "mood": "introspective, tension-laced calm",
+    "lighting": "natural daylight; soft, even, slight warm hue",
+    "shot_type": "medium",
+    "composition": "rule of thirds; foreground subject with background elements guiding gaze",
+    "performance": "soft, hesitant posture; gaze off-frame conveying internal conflict",
+    "camera_angle": "eye-level; balanced, non-dramatic",
+    "color_palette": "warm, desaturated tones; earthy greens and yellows",
+    "production_design": "1950s-1990s rural Ohio cues; modest home, sheriff\u2019s car; period-ambivalent styling"
+   },
+   "description": "The image depicts a still frame from Hillbilly Elegy: a woman sits on a low stone wall beside a gravel driveway, facing slightly toward a parked sheriff\u2019s car and a small house/garage. The suburban setting is bathed in daylight, with green trees and a sense of stillness. The composition places the subject to the left with the car and building receding to the right, implying a moment of pause or confrontation within a rural Ohio milieu. The color palette is warm and slightly desaturated, suggesting a blend of nostalgia and tension as the narrative returns to family history. The frame communicates a quiet, observational tone, as if capturing a reflective interlude between past and present actions. The presence of a police vehicle hints at looming conflict or consequence, even as the character\u2019s body language remains tentative and unresolved. This is a genuine scene still, extracted directly from the film\u2019s ongoing narrative sequence.",
+   "content_type": "image/jpeg",
+   "local_filename": "image_00123.jpg"
+  },
+  "status": "indexed",
+  "similarity": 0.383383565729085,
+  "reranker_score": 0.3693360388278961,
+  "diversity_score": 0.3693360388278961
+ },
+ {
+  "id": "5a3e4042-7a1b-45ee-9e33-43bfb1588fc3",
+  "film_id": "50f1b324-279f-4c48-b9e0-b1e6455b5c57",
+  "type": "scene_still",
+  "media_url": "https://cdn.flick.art/films/tt13718450/images/20260318_050246_7b4f3fd6.jpg",
+  "metadata": {
+   "r2_key": "films/tt13718450/images/20260318_050246_7b4f3fd6.jpg",
+   "file_size": 176267,
+   "film_info": "86\n (2021) Description: The Republic of San Magnolia has been attacked by its neighbor, the Empire.. Stars: Suzie Yeung, Shoya Chiba, Saori Hayami. Writers: Asato Asato.",
+   "created_at": "2026-03-18T05:02:46.724753+00:00",
+   "source_url": "https://m.media-amazon.com/images/M/MV5BMTE5OTcyMzMtNjlhMS00NGE2LWJjODAtY2UxN2JkOTU5ZGY2XkEyXkFqcGc@._V1_.jpg",
+   "techniques": {
+    "lens": "standard lens; shallow depth via silhouetted shapes",
+    "mood": "serenity, nostalgia, quiet resilience",
+    "lighting": "soft, diffused daylight; high-key and warm color temperature",
+    "shot_type": "establishing/meditative wide",
+    "composition": "rule of thirds; foreground shadows as framing elements",
+    "performance": "non-verbal silhouettes; implied relationship via gesture",
+    "camera_angle": "eye-level perspective; static pedestal-like framing",
+    "color_palette": "desaturated greens with warm highlights",
+    "production_design": "grass field; pastoral, stylized natural setting; minimal prop detail"
+   },
+   "description": "The image presents a bright, sunlit grassy field with long, exaggerated shadows resembling two characters or figures forming a playful silhouette. The color palette is saturated greens and yellows, with soft edge lighting suggesting a dreamlike or lyrical moment. The composition centers on elongated shadows cast across the grass, hinting at a quiet, contemplative scene. Given the stylized shading and the absence of obvious action or dialogue, the frame feels like a deliberate, cinematic moment likely used to convey mood or memory rather than a literal narrative beat. The image\u2019s flat, painterly texture and vibrant tonality evoke a gentle, almost magical realism tone typical of anime-adjacent visuals. The protagonists\u2019 silhouettes and their gesture-like shapes suggest a non-verbal, intimate exchange, possibly a memory or a symbolic stand-in for characters\u2019 relationship dynamics. The scene compression and outdoor setting imply a private, reflective interlude within a broader wartime context, aligning with themes of innocence and resilience amid conflict.",
+   "content_type": "image/jpeg",
+   "local_filename": "image_03268.jpg"
+  },
+  "status": "indexed",
+  "similarity": 0.343498851685095,
+  "reranker_score": 0.38529321551322937,
+  "diversity_score": 0.3621756225824356
+ },
+ {
+  "id": "113deab1-2c8a-4dd5-987c-50dc6fefd5b3",
+  "film_id": "3e539be8-9942-4c8d-94aa-6a139805f1b3",
+  "type": "scene_still",
+  "media_url": "https://cdn.flick.art/films/tt2097298/images/20260221_121953_029a029e.jpg",
+  "metadata": {
+   "r2_key": "films/tt2097298/images/20260221_121953_029a029e.jpg",
+   "file_size": 2967448,
+   "film_info": "McFarland, USA\n (2015) Directed By: Niki Caro. Description: Jim White moves his family after losing his last job as a football coach, and at his new school he turns seven disappointing students into one of the best cross-country teams in the region.. Stars: Kevin Costner, Maria Bello, Ramiro Rodriguez. Writers: Christopher Cleveland, Bettina Gilois, Grant Thompson.",
+   "created_at": "2026-02-21T12:19:53.786454+00:00",
+   "source_url": "https://m.media-amazon.com/images/M/MV5BZTk1MDg4MjMtOGIwNS00YTk5LWI1ZTctZmY3MGEzZmVkNmJkXkEyXkFqcGc@._V1_.jpg",
+   "techniques": {
+    "lens": "Standard zoom likely; moderate depth of field.",
+    "mood": "Informal, procedural, behind-the-scenes curiosity.",
+    "lighting": "Natural daylight; soft, even illumination with slight backlight from right.",
+    "shot_type": "Full shot; includes full bodies and equipment.",
+    "composition": "Rule of thirds; subjects offset left, camera gear central, expansive landscape behind.",
+    "performance": "Non-dramatic; posed stance suggesting readiness rather than character action.",
+    "camera_angle": "Eye-level; neutral vantage that documents setup.",
+    "color_palette": "Warm earth tones; desaturated, sunlight-driven hues.",
+    "production_design": "Authentic film gear and transport; casual wardrobe with utility pockets; rural location."
+   },
+   "description": "This image shows two women standing beside a large motion picture camera on a tripod in a dry, hilly landscape. They wear casual production gear and sunglasses, looking at the camera with relaxed, confident poses. The shot feels staged for on-set documentation rather than a narrative moment; it resembles behind-the-scenes photographer stills rather than a scene from the film\u2019s narrative content. The environment suggests a desert or foothill location shoot, with rolling hills in the background and film equipment clearly visible, indicating a production still captured during filming.",
+   "content_type": "image/jpeg",
+   "local_filename": "image_00191.jpg"
+  },
+  "status": "indexed",
+  "similarity": 0.388078455651208,
+  "reranker_score": 0.36732205748558044,
+  "diversity_score": 0.356302395761013
+ },
+ {
+  "id": "456a6278-207b-4a68-be4d-258b376e0e38",
+  "film_id": "566bef39-9d3f-4fcc-bc7b-958f64b41069",
+  "type": "scene_still",
+  "media_url": "https://cdn.flick.art/films/tt0078875/images/20260221_144848_0a2c9945.jpg",
+  "metadata": {
+   "r2_key": "films/tt0078875/images/20260221_144848_0a2c9945.jpg",
+   "file_size": 191660,
+   "film_info": "The Tin Drum\n (1979) Directed By: Volker Schl\u00f6ndorff. Description: In 1924, Oskar Matzerath is born in the Free City of Danzig. At age three, he falls down a flight of stairs and stops growing. In 1939, World War II breaks out.. Stars: David Bennent, Mario Adorf, Angela Winkler. Writers: G\u00fcnter Grass, Jean-Claude Carri\u00e8re, Volker Schl\u00f6ndorff.",
+   "created_at": "2026-02-21T14:48:48.580490+00:00",
+   "source_url": "https://m.media-amazon.com/images/M/MV5BNDI0MzllMzktMTZhMS00MGQwLTk1ZTgtZjkwNTg0YTJmMDk5XkEyXkFqcGc@._V1_.jpg",
+   "techniques": {
+    "lens": "normal to short-telephoto; shallow depth of field",
+    "mood": "tension, desperation, claustrophobia",
+    "lighting": "natural, low-key, diffused; smoke haze",
+    "shot_type": "close-up to medium; within-trench perspective",
+    "composition": "centered face; foreground hand; off-screen tension",
+    "performance": "intense, pleading gaze; physical exertion; unruly posture",
+    "camera_angle": "eye-level; intimate close-up",
+    "color_palette": "muted cool tones; dirt and grime hue",
+    "production_design": "wartime uniform; makeup dirt; muddy ground; period accuracy"
+   },
+   "description": "Scene still plausibly from The Tin Drum (1979): a muddy, low-angle moment in a trench-like setting. A disheveled man with painted face and cap is reaching up toward a figure off-screen, his expression a mix of fear and defiance. Dust, dirt, and a potato on the ground suggest a wartime field environment. The composition centers the character\u2019s face, with hands and another figure partly visible, implying a tense confrontation or plea within a claustrophobic, war-torn moment. The lighting is subdued, with natural, diffuse daylight filtering through smoke or fog, enhancing the grim realism and the character\u2019s worn, dirt-smudged appearance. The performance communicates desperation and vulnerability, matching the film\u2019s grotesque and fateful sensibility, while the production design anchors the scene in a battered, period-accurate setting. Overall, the frame captures a narrative beat of personal crisis amid the larger horrors of the era, consistent with the film\u2019s sardonic, grotesque lens on war and childhood trauma.",
+   "content_type": "image/jpeg",
+   "local_filename": "image_01013.jpg"
+  },
+  "status": "indexed",
+  "similarity": 0.385124455170363,
+  "reranker_score": 0.35349878668785095,
+  "diversity_score": 0.35349878668785095
+ },
+ {
+  "id": "dbdf750d-6259-4e6b-bfc7-5cfa662f49be",
+  "film_id": "d36fd2c8-25ff-4dfb-8880-44f111b7c3d9",
+  "type": "scene_still",
+  "media_url": "https://cdn.flick.art/films/tt4769824/images/20260221_054848_83c55bac.jpg",
+  "metadata": {
+   "r2_key": "films/tt4769824/images/20260221_054848_83c55bac.jpg",
+   "file_size": 243424,
+   "film_info": "In This Corner of the World\n (2016) Directed By: Sunao Katabuchi. Description: A spirited 18-year-old woman is married off to a man she barely knows as she combats the daily struggles of living in Hiroshima during World War II.. Stars: Non, Ava Pickard, Kenna Pickard. Writers: Sunao Katabuchi, Fumiyo Kono.",
+   "created_at": "2026-02-21T05:48:49.195849+00:00",
+   "source_url": "https://m.media-amazon.com/images/M/MV5BM2VkNGI1YzAtOTM4MC00ZTA1LWIwYjQtYjdjYTk0MDRiMjg2XkEyXkFqcGc@._V1_.jpg",
+   "techniques": {
+    "lens": "Standard focal length; shallow depth for slight separation",
+    "mood": "Intimate, resilient, domestic calm amid tension",
+    "lighting": "Soft, warm indoor lighting; natural shadows; practical light feel",
+    "shot_type": "Medium to full group shot",
+    "composition": "Rule of thirds; table as anchor; foreground activity frames group",
+    "performance": "Naturalistic, relaxed blocking; characters engaged in chores and conversation",
+    "camera_angle": "Eye-level, slightly elevated to include all characters",
+    "color_palette": "Warm, desaturated hues; earthy yellows and greens",
+    "production_design": "Period-accurate kimono, room with tatami, low table, basic kitchenware"
+   },
+   "description": "This image depicts a domestic interior scene from In This Corner of the World, showing a family gathered around a low table in a traditional Japanese room. The 4\u20135 characters sit, eat, and engage in everyday activity, with soft, warm lighting suggesting evening or indoors after chores. The framing centers the table as the focal point, with characters arranged around it in a natural, slightly informal posture. The setting communicates a moment of ordinary life during wartime, emphasizing intimate family dynamics, daily resilience, and shared labor in a constrained environment. The animation\u2019s gentle color palette and understated expressions contribute to a sense of quiet endurance amid larger historical upheaval. Given the characters\u2019 positions, props (pots, bowls, utensils), and the room\u2019s tatami mats, this appears to be a narrative scene rather than a promotional or external image.",
+   "content_type": "image/jpeg",
+   "local_filename": "image_00424.jpg"
+  },
+  "status": "indexed",
+  "similarity": 0.41044377780468,
+  "reranker_score": 0.3632688522338867,
+  "diversity_score": 0.3523707866668701
+ },
+ {
+  "id": "6f13d890-7489-49af-9c9d-6b2eb07b0b8d",
+  "film_id": "a753b6aa-5b29-4867-a864-51bb0f7b746a",
+  "type": "scene_still",
+  "media_url": "https://cdn.flick.art/films/tt6772802/images/20260222_033052_d0244bed.jpg",
+  "metadata": {
+   "r2_key": "films/tt6772802/images/20260222_033052_d0244bed.jpg",
+   "file_size": 316731,
+   "film_info": "Hillbilly Elegy\n (2020) Directed By: Ron Howard. Description: An urgent phone call pulls a Yale Law student back to his Ohio hometown, where he reflects on three generations of family history and his own future.. Stars: Amy Adams, Glenn Close, Gabriel Basso. Writers: JD Vance, Vanessa Taylor.",
+   "created_at": "2026-02-22T03:30:52.517670+00:00",
+   "source_url": "https://m.media-amazon.com/images/M/MV5BNTJlMTQxNmYtZWE3NS00NGM5LWI3ZGUtMzVhYTliYjMxNmJhXkEyXkFqcGc@._V1_.jpg",
+   "techniques": {
+    "lens": " standard distance; 50mm-like perspective; shallow depth of field keeps background legible",
+    "mood": " tension, realism, unease",
+    "lighting": " natural daylight; warm color temperature; hard shadows for tension",
+    "shot_type": " medium",
+    "composition": " rule of thirds; actor off-center foreground litter as storytelling anchor; depth via alley receding lines",
+    "performance": " restrained posture; careful step; gaze toward trash\u2014reflective hesitation",
+    "camera_angle": " eye-level; medium shot; slight tracking as character moves",
+    "color_palette": " warm, desaturated; earthy greens and browns with yellow cast",
+    "production_design": " lived-in suburban alley; clutter, bins, bike rack; period-appropriate Ohio setting"
+   },
+   "description": "scene_still: A tense, sunlit Ohio alley exterior as the Yale student (Jaleel) steps cautiously toward a pile of garbage by a white garage. The frame centers him in mid-stride, foreground trash and a bike-rack hinting at a lived-in, working-class setting. Dappled light filters through trees, casting hard shadows and warm skin tones. The composition implies memory and distance as he confronts his roots; background houses recede into a quiet, tense suburbia. The moment feels documentary-like, grounded in everyday detail that echoes the film\u2019s themes of inheritance and choice. The overall mood is a mixture of obligation and foreboding as the past presses into the present.",
+   "content_type": "image/jpeg",
+   "local_filename": "image_00150.jpg"
+  },
+  "status": "indexed",
+  "similarity": 0.382176736387099,
+  "reranker_score": 0.36214280128479004,
+  "diversity_score": 0.3512785172462463
+ },
+ {
+  "id": "69492b15-edff-45c6-bab5-ad0438d17537",
+  "film_id": "1b127202-8b9b-44a6-ac01-d78a97864e56",
+  "type": "scene_still",
+  "media_url": "https://cdn.flick.art/films/tt9351980/images/20260221_152142_953873ae.jpg",
+  "metadata": {
+   "r2_key": "films/tt9351980/images/20260221_152142_953873ae.jpg",
+   "file_size": 191643,
+   "film_info": "American Factory\n (2019) Directed By: Steven Bognar, Julia Reichert. Description: In post-industrial Ohio, a Chinese billionaire opens a factory in an abandoned General Motors plant, hiring two thousand Americans. Early days of hope and optimism give way to setbacks as high-tech China clashes with working-class America.. Stars: Junming &apos;Jimmy&apos; Wang, Robert Allen, Sherrod Brown.",
+   "created_at": "2026-02-21T15:21:42.154681+00:00",
+   "source_url": "https://m.media-amazon.com/images/M/MV5BNWJjMzA5MzAtOTkwMS00YmQ3LTgwYTUtNTFiOTI5MTUyZDdhXkEyXkFqcGc@._V1_.jpg",
+   "techniques": {
+    "lens": "standard zoom; natural depth of field",
+    "mood": "focus, collaborative, modest tension",
+    "lighting": "practical, overhead industrial lights; even, neutral color temperature",
+    "shot_type": "medium; two-person interaction within a larger space",
+    "composition": "rules of thirds; off-center figures; foreground tool tray as leading line",
+    "performance": "calm, deliberate actions; technician-facing interaction",
+    "camera_angle": "eye-level; stable framing",
+    "color_palette": "cool neutrals with safety-yellow accent; desaturated look",
+    "production_design": "authentic PPE; visible factory equipment; real-world set dressing"
+   },
+   "description": "In a factory setting, two workers inspect a glass surface together amid an industrial production line. A woman in a bright safety vest and another in blue scrubs stand close, gloves on, focused on the task at hand. The background reveals machinery, shelving, and overhead lights, conveying a transient moment of collaboration within a sprawling plant. The image captures a documentary-quality frame: practical lighting, natural color, and a sense of everyday labor. The composition places the two figures off-center, creating space for the surrounding equipment and suggesting a larger workflow beyond the frame. The scene feels anchored in real production rhythms rather than staged dramatization, aligning with the documentary approach of American Factory as it charts labor life in a cross-cultural corporate environment.",
+   "content_type": "image/jpeg",
+   "local_filename": "image_00613.jpg"
+  },
+  "status": "indexed",
+  "similarity": 0.386971260652941,
+  "reranker_score": 0.34776240587234497,
+  "diversity_score": 0.34776240587234497
+ },
+ {
+  "id": "0794aa31-07b5-4bac-8dee-7663b322a995",
+  "film_id": "50f1b324-279f-4c48-b9e0-b1e6455b5c57",
+  "type": "scene_still",
+  "media_url": "https://cdn.flick.art/films/tt13718450/images/20260318_045735_e38a6ff3.jpg",
+  "metadata": {
+   "r2_key": "films/tt13718450/images/20260318_045735_e38a6ff3.jpg",
+   "file_size": 333839,
+   "film_info": "86\n (2021) Description: The Republic of San Magnolia has been attacked by its neighbor, the Empire.. Stars: Suzie Yeung, Shoya Chiba, Saori Hayami. Writers: Asato Asato.",
+   "created_at": "2026-03-18T04:57:36.078208+00:00",
+   "source_url": "https://m.media-amazon.com/images/M/MV5BYjI5ZDkxOGQtMzUzYy00OGZkLWE3YmQtZjM1YzE0YTE1YTI0XkEyXkFqcGc@._V1_.jpg",
+   "techniques": {
+    "lens": "standard to slight telephoto compression; shallow depth near center",
+    "mood": "grandiose, tense, catastrophic",
+    "lighting": "high-contrast neon yellow glow; rim light on edges; deep shadows",
+    "shot_type": "wide establishing with significant foreground detail",
+    "composition": "leading lines to center; low horizon; foreground architecture frames the beacon",
+    "performance": "not applicable (non-human focal energy); implied motion",
+    "camera_angle": "low angle looking up at central energy source",
+    "color_palette": "warm dominant yellows with dark blues/priors for contrast",
+    "production_design": "arcane/futuristic ruin; jagged monoliths; ceremonial/futurist tech; weathered textures"
+   },
+   "description": "The image portrays a dramatic, otherworldly scene likely from an action or sci-fi sequence. A central, glowing, weapon-like structure emanates bright yellow energy, with jagged lightning-like arcs surrounding it. The foreground shows angular, ceremonial or mechanical debris and ruined architecture, suggesting a battlefield or ritual site within a devastated urban landscape. The composition emphasizes scale and power through a low horizon line and a halo of luminosity that draws the eye to the central object. The color palette is dominated by electric yellows and deep shadows, heightening a sense of danger and spectacle. The framing implies a moment of imminent action or the culmination of a conflict, with the energy source serving as the focal point. The scene conveys high-stakes tension, awe, and the collapse of a once-ordered environment into chaos, consistent with a climactic confrontation in a war-torn setting.",
+   "content_type": "image/jpeg",
+   "local_filename": "image_03064.jpg"
+  },
+  "status": "indexed",
+  "similarity": 0.346553312976869,
+  "reranker_score": 0.37317386269569397,
+  "diversity_score": 0.3395882150530815
+ }
+]

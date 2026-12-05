@@ -1,0 +1,153 @@
+meta:
+  chapter: 5
+  dialogue_budget: 60
+  kind: production-design-sidecar
+  split:
+    tool: scripts/l1_split_reader_proddesign.py (R9a, deterministic)
+    source: l1-output-ch5.yaml
+scenes:
+- setting_slug: 吴家卧室-夜
+  source_fragments:
+  - 7
+  - 8
+  wardrobe_note: '全家夜寝：父亲深蓝粗布对襟褂和衣而睡；小娟枣红粗布斜襟褂、乌发挽髻松散，整夜搂着孩子；吴劫着不合身的旧白布小褂、酣睡母怀（众人皆灰黑夜色，他独一点白）。爷爷自东厢房冲入：深灰对襟布褂外披挡夜的旧夹袄、肘部补丁、襟内可露一角旧军衣，黑布鞋，手中宽背大砍刀是当兵留下的念想、磨得雪亮能照出人影、刃口完好。老三媳妇（厉鬼）：下葬时的紫金缎面寿衣——暗紫底金竹纹、红领缘黄滚边，做旧而缎面残存光泽；面容浮肿长满尸斑、双眼白惨惨无瞳、嘴角挂死时那丝诡异笑容；一只脚只剩白森森腿骨，踮脚一瘸一拐；浮肿尸斑先行，獠牙利爪不显。
+
+    '
+  narrative_focus: 下葬当夜厉鬼首度叩窗，把丧仪余悸变成贴窗的现实威胁——她独锁吴劫、落下死期倒计时；爷爷的老兵胆气与杀生刃只能逼退不能了结，全家被钉进四天之期。
+  dressing_intent: '未通电年月的夏末夜，青蓝冷调：卧房内只剩窗外惨白月色透过木格窗纸洇进来的一块冷白，土炕旧被的深褐与灰蓝沉在暗部，煤油灯早熄。前景兴趣点是那层薄脆的窗纸与横出的窗棂——叩击的节奏全靠纸面一下一下的震颤显形。纵深自炕沿退向漆黑的堂屋门洞，再透向窗外泛青的夜。厉鬼贴窗现形时，那张浮肿尸斑的脸是全场唯一的暖灰败色；腐臭以父亲被熏得后仰的发丝与窗纸内外的湿冷雾气表现。
+
+    '
+  override_note:
+    changes:
+    - field: wardrobe_note
+      from: 男童吴劫穿小红花棉袄与虎头棉鞋
+      to: 吴劫着不合身的旧白布小褂
+      grounding: Phase-4视觉参考方向——吴劫专有一件不合身的旧白布小褂、众人灰黑他独白，方向优先于阶段稿造型；夜里卧于母怀被褥遮蔽，仅领口一点白可辨
+      provenance: 场景库覆盖
+    - field: wardrobe_note
+      from: 爷爷穿深灰色对襟布褂
+      to: 深灰对襟旧棉袄（絮棉、肘部补丁、襟内露一角旧军衣）配绑腿
+      grounding: Phase-4视觉参考方向——爷爷走沉默老兵路线（旧棉袄+绑腿+旧军衣前史伏笔），方向优先于阶段稿；寒夜冲出睡房合理化为絮棉冬装
+      provenance: 场景库覆盖
+    - field: wardrobe_note
+      from: 卷刃大刀（刀身卷口）
+      to: 刃口完好的雪亮大刀（做旧刀身、缠布刀柄，磨得能照出人影）
+      grounding: 台账状态时点约束——刃口卷于后话头七夜战尸鬼之时，本章原文仅言雪亮、亮的能照出人影；Phase-4拒绝崭新武术刀的做旧要求照旧生效
+      provenance: 场景库覆盖
+    note: null
+  beats:
+  - id: B1
+    visual_text: []
+    filler: false
+  - id: B2
+    visual_text: []
+    filler: false
+  - id: B3
+    visual_text: []
+    filler: false
+  - id: B4
+    visual_text: []
+    filler: false
+  - id: B5
+    visual_text: []
+    filler: false
+  - id: B6
+    visual_text: []
+    filler: false
+  - id: B7
+    visual_text: []
+    filler: false
+  - id: B8
+    visual_text: []
+    filler: false
+- setting_slug: 后山新坟地-日
+  source_fragments:
+  - 9
+  wardrobe_note: '清晨微凉，承前章同地同晨造型：马老三黑色粗布对襟褂裤、皮肤黝黑、络腮胡茬、一夜未眠双眼赤红；随行村人为无名群像，扛锄头、举扁担，灰黑粗布衣，晨光里脚步声散开。
+
+    '
+  narrative_focus: 新坟自内破棺本是真相大白的一刻，马老三却以盗尸结案、老吴家又缄口不言——误会与沉默一起把尸变捂回地里，观众独知那东西当夜还要再来，下一夜的恐怖由此拧紧。
+  dressing_intent: '承前章同地同晨：晨光惨淡发灰的夏末荒坡，四野枯黄、坡地浮着薄薄晨雾；新翻的黑土湿冷油亮，是灰调子里唯一的重色块。前景兴趣点是外翻的土块与散落四周的碎棺板——木茬新白、板身陈旧，茬口一律朝外炸开。纵深自坟头退向晨雾未散的荒坡与远处村子的轮廓。氛围是清晨的死静，人群围而不近，谁也不敢先伸手碰那口碎棺。
+
+    '
+  override_note:
+    changes:
+    - field: time_of_day
+      from: 场景列表载晨光惨淡之晨
+      to: 日
+      grounding: 本场与前章C4末场同属下葬次日清晨的同一发现事件，为同一地点与同一时段，依其已立slug族归入日档，晨光惨淡沉入dressing_intent
+      provenance: 时段推定
+    note: null
+  beats:
+  - id: B1
+    visual_text: []
+    filler: false
+  - id: B2
+    visual_text: []
+    filler: false
+  - id: B3
+    visual_text: []
+    filler: false
+  - id: B4
+    visual_text: []
+    filler: false
+  - id: B5
+    visual_text: []
+    filler: false
+  - id: B6
+    visual_text: []
+    filler: false
+- setting_slug: 吴家卧室-夜
+  source_fragments:
+  - 10
+  - 11
+  - 12
+  wardrobe_note: '跨天同地、全员无换装（承C5S1）：父亲仍深蓝粗布对襟褂和衣而睡，炕头备一根白天寻好的木棍；小娟枣红斜襟褂搂着旧白布小褂的吴劫；爷爷和衣守在堂屋、装束同第一夜，闻声提刀抢入；老三媳妇仍是那身紫金缎面寿衣与浮肿尸斑脸，形态与第一夜无异。
+
+    '
+  narrative_focus: 第二夜叩窗把恐吓升级成对峙：爷爷豁命捅窗亮刃，换来的仍只有三天之期——全家从怕鬼变成掰着指头等死；父亲最后一问把死期挑明，也把请高人这条路逼到眼前。
+  dressing_intent: '同一卧房的第二夜，基调更冷更亮：皎洁月光比头一夜足，把窗纸照成一片惨白，屋内青蓝的暗部压得更沉；父亲炕头斜倚的木棍与扣死的窗闩是前景兴趣点。与卧室一门之隔的堂屋透进一线豆大的油灯暖光——那是爷爷守夜的所在，一线暖衬得满屋更冷。爷爷捅开窗户后夜风灌入，残破窗纸簌簌翻卷，月光直灌进来，屋里屋外的冷白连成一片；收尾时全家缩在这片冷白里，只剩彼此压着的颤息。
+
+    '
+  override_note: null
+  beats:
+  - id: B1
+    visual_text: []
+    filler: false
+  - id: B2
+    visual_text: []
+    filler: false
+  - id: B3
+    visual_text: []
+    filler: false
+  - id: B4
+    visual_text: []
+    filler: false
+  - id: B5
+    visual_text: []
+    filler: false
+  - id: B6
+    visual_text: []
+    filler: false
+  - id: B7
+    visual_text: []
+    filler: false
+  - id: B8
+    visual_text: []
+    filler: false
+  - id: B9
+    visual_text: []
+    filler: false
+  - id: B10
+    visual_text: []
+    filler: false
+  - id: B11
+    visual_text: []
+    filler: false
+  - id: B12
+    visual_text: []
+    filler: false
+  - id: B13
+    visual_text: []
+    filler: false
+beat_ledger: []

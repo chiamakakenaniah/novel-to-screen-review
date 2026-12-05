@@ -1,0 +1,287 @@
+meta:
+  chapter: 7
+  dialogue_budget: 60
+  kind: production-design-sidecar
+  split:
+    tool: scripts/l1_split_reader_proddesign.py (R9a, deterministic)
+    source: l1-output-ch7.yaml
+scenes:
+- setting_slug: 吴家堂屋-夜
+  source_fragments:
+  - 1
+  wardrobe_note: '接上章刘婆子留宿吴家的当晚，众人仍着日间衣裳、无人换装。刘婆子：靛蓝色粗布斜襟褂、黑布鞋，身形佝偻干瘦，满头银发挽髻，盘坐炕沿，手握一根铜锅头乌木长杆的大烟锅。爷爷：深灰色对襟布褂、黑布鞋，灰白短发，皱纹深刻。父亲：深蓝色粗布对襟褂、黑布鞋，短黑发浓眉方脸。小娟：枣红色粗布斜襟褂，乌发挽髻，面带忧色。吴劫：三岁男童，虎头虎脑，一件不合身的旧白布小褂（满屋衣色灰黑，独他一身白）、虎头棉鞋，睡意朦胧地偎在母亲怀里。
+
+    '
+  narrative_focus: 这场戏把连日的敲窗怪事翻成一条烧向头七的引线——尸鬼规则立起倒计时，全家从蒙在鼓里变成眼睁睁数着大难降临的日子。
+  dressing_intent: '油灯昏黄如豆，是全场唯一光源，围出方桌一圈昏暖的小天地；方桌条凳与土炕撑起堂屋纵深，里屋门洞黑黢黢退在最后；窗户糊着麻纸，透着沉沉夜色，窗外的青黑与灯下的昏黄只隔一层纸；前景兴趣点是炕沿上刘婆子的大烟锅与缭绕不散的一缕烟；氛围是压低嗓门的密谈，灯花偶尔一爆，满屋影子跟着一颤。
+
+    '
+  override_note:
+    changes:
+    - field: 全章角色命名（各场beats[].cast与dialogue[].speaker）
+      from: 刘婆婆、吴父、吴母、男童吴劫
+      to: 刘婆子、父亲、小娟、吴劫
+      grounding: 台账为命名权威——刘婆婆为台账刘婆子的阶段稿名与别名，吴父、我爸命中台账父亲，吴母、母亲命中台账小娟的别名，男童吴劫即台账吴劫；别名命中台账即用台账名，全章各场统一执行
+      provenance: 同一指代归一
+    - field: wardrobe_note（吴劫造型）
+      from: 小红花棉袄与虎头棉鞋
+      to: 不合身的旧白布小褂、虎头棉鞋——满屋衣色灰黑，独他一身白
+      grounding: 视觉参考方向冲突规则——参考方向优先于阶段稿造型：吴劫专有一件不合身的旧白布小褂，与后章素白寿衣同色系暗扣，恐怖藏在油灯下过分的俊美与一身白的静默反差里；台账对其着装无约束
+      provenance: 场景库覆盖
+    - field: beats[B5].dialogue
+      from: 她的棺材早空了，是她自己破棺而出，藏不知在哪个阴暗角落。
+      to: 她的棺材早空了，是她自己破棺而出，这会儿不知道藏在哪个阴暗的角落。
+      grounding: 原文对照作她自己破棺而出，这会儿不知道藏在哪个阴暗的角落，藏不知为片段转写时的语序讹字，径改回原文语序并留痕
+      provenance: 源文笔误订正
+    note: null
+  beats:
+  - id: B1
+    visual_text: []
+    filler: false
+  - id: B2
+    visual_text: []
+    filler: false
+  - id: B3
+    visual_text: []
+    filler: false
+  - id: B4
+    visual_text: []
+    filler: false
+  - id: B5
+    visual_text: []
+    filler: false
+  - id: B6
+    visual_text: []
+    filler: false
+  - id: B7
+    visual_text: []
+    filler: false
+- setting_slug: 吴家堂屋-日
+  source_fragments:
+  - 2
+  wardrobe_note: '翌日清晨，众人仍是昨夜那几身衣裳，无人换装；父亲整装待发要跑镇上，裤脚扎紧，鞋面干净。刘婆子盘坐炕沿未动，烟锅别在襟前。
+
+    '
+  narrative_focus: 这场戏把恐惧转成行动——爷爷的伏击策抢回一点主动权，三样筹备各有分量，最难开口的一件落在父亲肩上：给三岁的活儿子订做寿衣。
+  dressing_intent: '晨光透过麻纸窗漫进来，灰白清冷，昨夜的油灯已熄；方桌上粗瓷碗的早饭冒着热气，没人动筷；色彩基调由夜里的昏黄换成晨青灰白，堂屋头一回显得空旷；前景兴趣点是炕沿上别着的大烟锅；纵深退向敞亮的屋门口——那是父亲即将独自去闯的方向；氛围是打起精神办事的紧绷。
+
+    '
+  override_note:
+    changes:
+    - field: time_of_day
+      from: 清晨
+      to: 日
+      grounding: 片段时段为翌日清晨，属日间子段；slug表吴家堂屋只有日、夜两档时段键，清晨归入日档以复用表内slug
+      provenance: 时段推定
+    note: null
+  beats:
+  - id: B1
+    visual_text: []
+    filler: false
+  - id: B2
+    visual_text: []
+    filler: false
+  - id: B3
+    visual_text: []
+    filler: false
+  - id: B4
+    visual_text: []
+    filler: false
+  - id: B5
+    visual_text: []
+    filler: false
+- setting_slug: 寿衣店-日
+  source_fragments:
+  - 2
+  wardrobe_note: '同日出门办事，父亲仍是那身深蓝色粗布对襟褂与黑布鞋，鞋边沾了路上来回的土；寿衣店掌柜为台账之外实体，不上画面（见beat_ledger）。
+
+    '
+  narrative_focus: 这场戏让保命之物第一次有了实感——父亲要站在满铺灰白里给三岁的活儿子订一件寿衣，说不出口的忌讳比鬼更压人。
+  dressing_intent: '镇上街面的市声被门帘隔在外头；铺内门脸窄小昏暗，灰白寿衣一排排低垂，纸扎人马立在暗处，柜台上叠着暗色布匹；一线天光从门帘缝里切进来，照见浮尘缓缓地飘；色彩基调灰白青冷，整间铺子只有父亲那身深蓝褂子是活人的颜色；氛围阴沉憋闷，压得人不敢大声出气。
+
+    '
+  override_note: null
+  beats:
+  - id: B1
+    visual_text: []
+    filler: false
+  - id: B2
+    visual_text: []
+    filler: false
+  - id: B3
+    visual_text: []
+    filler: false
+- setting_slug: 吴家堂屋-夜
+  source_fragments:
+  - 2
+  - 3
+  wardrobe_note: '同景第二夜（守夜首夜）：父亲跑镇上回来仍是白日那身深蓝褂，鞋边沾着镇上带回的土；其余人无换装；黑狗与大公鸡当日已备齐——大黑狗通体乌黑发亮无一丝杂毛、颈项粗壮，三只公鸡毛色鲜亮如火、高冠长尾，关在炕角笼里；寿衣最快明日才能取。
+
+    '
+  narrative_focus: 首夜落空把侥幸浇灭——宽慰、枯守、熊猫眼一层层往下压，刘婆子拼出老命的许诺把这家人钉在必须继续等下去的位置上。
+  dressing_intent: '油灯的芯挑得雪亮，比寻常的昏黄如豆亮出一大截，把围桌一圈人的影子牢牢钉在墙上；土炕炕角新添一只鸡笼，三只火红大公鸡挤作一团；门边卧着黑得发亮的大黑狗；窗纸外是墨一样的夜，静得能听见风刮过檐口；氛围是屏息的枯守，满屋的耳朵都吊在窗外。
+
+    '
+  override_note: null
+  beats:
+  - id: B1
+    visual_text: []
+    filler: false
+  - id: B2
+    visual_text: []
+    filler: false
+  - id: B3
+    visual_text: []
+    filler: false
+  - id: B4
+    visual_text: []
+    filler: false
+  - id: B5
+    visual_text: []
+    filler: false
+  - id: B6
+    visual_text: []
+    filler: false
+  - id: B7
+    visual_text: []
+    filler: false
+  - id: B8
+    visual_text: []
+    filler: false
+- setting_slug: 吴家堂屋-夜
+  source_fragments:
+  - 4
+  wardrobe_note: '同景第三夜（守夜次夜），隔了一日，庄稼人无甚换洗，仍是各自那身衣裳；刘婆子住家第三夜，衣衫齐整如常；寿衣已于白日从镇上取回，由小娟收着，尚未上身。
+
+    '
+  narrative_focus: 第二次空等把主动权彻底交出去——等不来鬼就只能等鬼变成尸鬼，收束在头七前最后一夜的倒计时上。
+  dressing_intent: '还是那间堂屋、那盏灯，只是灯芯没再挑亮，昏黄如豆；鸡笼里的三只公鸡缩着脖子打盹，大黑狗的耳朵却支棱着；围桌一圈人的影子比方才更疲惫地瘫在墙上；窗纸由墨黑熬成灰白的过程就是全场的时辰；氛围是熬干了的沉默，连咳嗽都压着。
+
+    '
+  override_note: null
+  beats:
+  - id: B1
+    visual_text: []
+    filler: false
+  - id: B2
+    visual_text: []
+    filler: false
+- setting_slug: 吴家宅院-日
+  source_fragments:
+  - 4
+  wardrobe_note: '头七当天白日。众人还是那几身衣裳；爷爷从里屋翻出打鬼子那年的宽背大砍刀——老铁发乌、刀柄缠布浸着陈年汗渍、刃口蒙锈，经年裹布收着；磨过之后刀锋雪亮照人。
+
+    '
+  narrative_focus: 头七当天的死寂里，各人把无处安放的恐惧压进各自动作——爷爷磨刀是给老兵的血勇重新开刃，宣告这一家不跑、正面接下这一夜。
+  dressing_intent: '灰白的日头照着北方农村老宅院：青砖院墙环绕，两扇厚重木门完好紧闭，院内散落石磨柴垛，院心一棵焦痕累累的老榆树撑起纵深骨架，正对青瓦正房；色彩基调灰白天光、土黄与砖青，一片死寂里只有磨刀声；前景兴趣点是磨刀石上迸溅的细小火星与斜倚的宽背大刀；纵深自院门经院心老榆树与磨刀石退到正房门口；氛围是大战前的憋闷，静得能听见风过檐口。
+
+    '
+  override_note: null
+  beats:
+  - id: B1
+    visual_text: []
+    filler: false
+  - id: B2
+    visual_text: []
+    filler: false
+  - id: B3
+    visual_text: []
+    filler: false
+  - id: B4
+    visual_text: []
+    filler: false
+- setting_slug: 吴家堂屋-夜
+  source_fragments:
+  - 4
+  wardrobe_note: '头七当晚（与后三场及下一章连场，全程无人换装）：磨得雪亮的大砍刀就靠在爷爷手边的炕沿；小娟枣红斜襟褂；吴劫那件旧白布小褂在灯下白得扎眼。
+
+    '
+  narrative_focus: 一顿无话的饭是心照不宣的告别式——没有遗言，只有扒饭的轻响，人人心里都清楚这也许是没有下顿的一餐。
+  dressing_intent: '天色黑透，油灯又回到昏黄如豆的一点；桌上几样粗瓷碗碟的吃食冒着最后的热气；前景兴趣点是桌心那盏油灯与搭在碗沿上的手；窗纸外是墨一样的夜；氛围是饭香与恐惧同在，安静得能听见嚼咽声与灯芯偶尔的哔剥。
+
+    '
+  override_note: null
+  beats:
+  - id: B1
+    visual_text: []
+    filler: false
+  - id: B2
+    visual_text: []
+    filler: false
+- setting_slug: 吴家宅院-夜
+  source_fragments:
+  - 5
+  wardrobe_note: '头七深夜第一场，与后两场及下一章直接衔接、无人换装。刘婆子：靛蓝斜襟褂、银发挽髻、小脚弓鞋，手握长杆大烟锅；父亲牵着大黑狗——通体乌黑发亮、无一丝杂毛、颈项粗壮。
+
+    '
+  narrative_focus: 大战未起，刘婆子先走了一步没人看懂的棋——支开父亲和大黑狗，吩咐里藏着不解释的章程，院门内外的杀局开始各就各位。
+  dressing_intent: '深夜宅院，冷月高悬；青砖院墙环绕，两扇厚重木门完好紧闭、门闩沉沉；院内石磨柴垛的黑影堆在月光里；正房窗纸透出堂屋油灯一点暖光，是全场唯一的人间光源；色彩基调月白与青蓝打底，暖光只占一角；氛围是夜风过院的空，人一个一个退出这方院子。
+
+    '
+  override_note: null
+  beats:
+  - id: B1
+    visual_text: []
+    filler: false
+  - id: B2
+    visual_text: []
+    filler: false
+  - id: B3
+    visual_text: []
+    filler: false
+- setting_slug: 吴家卧室-夜
+  source_fragments:
+  - 5
+  wardrobe_note: '同一夜连场（与后章卧室戏同景衔接）：小娟仍是枣红斜襟褂，乌发散了一半；吴劫贴身睡衣睡在炕上被窝里；新取回的素白寿衣叠得方正，搁在枕边伸手够得着的地方。
+
+    '
+  narrative_focus: 全家的血勇都围着这间小屋转——帮不上忙的母亲抱着孩子睡下，寿衣搁在枕边伸手可及，熟睡的吴劫就是这一夜所有人拼命要护住的东西。
+  dressing_intent: '卧室只一盏油灯捻到将熄的一点微光；土炕、炕桌、糊麻纸的窗，窗纸外一片青黑；色彩基调夜色青黑、灯芯一点橘；前景兴趣点是炕头叠得方正的素白寿衣，在昏光里白得扎眼；氛围是孩子的酣睡与大人的无眠同在一盏灯下。
+
+    '
+  override_note: null
+  beats:
+  - id: B1
+    visual_text: []
+    filler: false
+  - id: B2
+    visual_text: []
+    filler: false
+- setting_slug: 吴家宅院-夜
+  source_fragments:
+  - 5
+  - 6
+  wardrobe_note: '同一头七夜连场，与下一章开场直接衔接、全程无人换装。爷爷：深灰色对襟布褂、黑布鞋，手提磨得雪亮的宽背大砍刀，刀柄缠布，刀上绑着一条血红布条，红得像血。刘婆子：靛蓝斜襟褂、银发挽髻、小脚弓鞋，手持铜锅头乌木长杆大烟锅，锅头越抽越红。
+
+    '
+  narrative_focus: 备战到此只剩一把刀、一杆烟锅和两个豁出命去的老人——旋风、狗吠、腐臭一步步收走夜的声息，一句低喝把整章的等待顶到门轴上。
+  dressing_intent: '冷月高悬，被薄云半掩；青砖院墙环绕，两扇厚重木门完好紧闭、门闩沉沉，是全场一切不安的聚焦点；前景兴趣点是院子正中的长凳与凳上提刀的人影、刀身一线雪亮反光；院心一棵焦痕累累的老榆树在月色里张着黑枝，与长凳一起撑起纵深骨架；纵深自院门经老榆树与长凳退向正房窗纸的暖光一角；刘婆子的烟雾在月色里缭绕不散；氛围是静到极处的对峙，风一起，杀气贴地打转。
+
+    '
+  override_note: null
+  beats:
+  - id: B1
+    visual_text: []
+    filler: false
+  - id: B2
+    visual_text: []
+    filler: false
+  - id: B3
+    visual_text: []
+    filler: false
+  - id: B4
+    visual_text: []
+    filler: false
+  - id: B5
+    visual_text: []
+    filler: false
+  - id: B6
+    visual_text: []
+    filler: false
+  - id: B7
+    visual_text: []
+    filler: false
+  - id: B8
+    visual_text: []
+    filler: false
+beat_ledger: []

@@ -1,0 +1,374 @@
+[
+ {
+  "id": "6da4b489-39a7-4b0f-96b0-044fc67598e2",
+  "film_id": "1b75f380-003f-4352-98af-5a0c64c31483",
+  "type": "scene_still",
+  "media_url": "https://cdn.flick.art/films/tt4266076/images/20260221_074025_7b95831e.jpg",
+  "metadata": {
+   "r2_key": "films/tt4266076/images/20260221_074025_7b95831e.jpg",
+   "file_size": 148686,
+   "film_info": "The Night Eats the World\n (2018) Directed By: Dominique Rocher. Description: The morning after a party, a young man wakes up to find Paris invaded by zombies.. Stars: Anders Danielsen Lie, Golshifteh Farahani, Denis Lavant. Writers: J\u00e9r\u00e9mie Guez, Guillaume Lemans, Martin Page.",
+   "created_at": "2026-02-21T07:40:25.861524+00:00",
+   "source_url": "https://m.media-amazon.com/images/M/MV5BODAzYTFmNTQtNThmNS00ZTRkLWI5OWMtNmNhYzc1ZmNjOTA1XkEyXkFqcGc@._V1_.jpg",
+   "techniques": {
+    "lens": "wide-angle/dolly-friendly, depth of field across foreground and background",
+    "mood": "isolation, quiet aftermath, impending threat",
+    "lighting": "natural daylight, flat/soft diffuse, minimal contrast, desaturated shadows",
+    "shot_type": "establishing",
+    "composition": "top-down, establishing urban vista, leading lines from street edges toward rooftop center",
+    "performance": "N/A (image without characters), implied human presence through debris",
+    "camera_angle": "high-angle drone/steadicam orbit, aerial overview",
+    "color_palette": "cool desaturated, muted grays and greens, subtle earth tones",
+    "production_design": "post-apocalyptic cityscape, scattered debris, intact architecture, realistic scale"
+   },
+   "description": "This image appears to be a true scene still from The Night Eats the World. It shows an aerial, top-down composition of a Parisian street and rooftop, with scattered debris and abandoned cars, suggesting the aftermath of a zombie outbreak. The framing isolates the urban environment, emphasizing desolation and scale, while maintaining a documentary-like clarity that aligns with the film\u2019s restrained, observational style. The concrete textures and muted palette reinforce the sense of paralysis after an event. The shot\u2019s perspective implies a moment of observer distance, typical of the film\u2019s gradual reveal of danger. Overall, the image functions as a narrative beat that situates the viewer within the derelict city, just before or after a personal confrontation with the threat. The scene\u2019s stillness hints at the protagonist\u2019s isolation, urging contemplation of how the story will unfold from this point of view.",
+   "content_type": "image/jpeg",
+   "local_filename": "image_00638.jpg"
+  },
+  "status": "indexed",
+  "similarity": 0.422179125262887,
+  "reranker_score": 0.6501066088676453,
+  "diversity_score": 0.6501066088676453
+ },
+ {
+  "id": "6d3159e8-005b-47a1-a5ba-c2b881d25197",
+  "film_id": "0df3a49a-c67d-412f-a65f-d96be084d59b",
+  "type": "scene_still",
+  "media_url": "https://cdn.flick.art/films/tt0088993/images/20260221_194415_517c24ef.jpg",
+  "metadata": {
+   "r2_key": "films/tt0088993/images/20260221_194415_517c24ef.jpg",
+   "file_size": 137627,
+   "film_info": "Day of the Dead\n (1985) Directed By: George A. Romero. Description: As the world is overrun by zombies, a group of scientists and military personnel sheltering in an underground bunker in Florida must decide on how they should deal with the undead horde.. Stars: Lori Cardille, Terry Alexander, Joseph Pilato. Writers: George A. Romero.",
+   "created_at": "2026-02-21T19:44:16.349890+00:00",
+   "source_url": "https://m.media-amazon.com/images/M/MV5BZjc3MTM2NjUtNTk5NS00YjdiLTk5NWMtMWQyOGNjNjNmMzVhXkEyXkFqcGc@._V1_.jpg",
+   "techniques": {
+    "lens": "wide-angle for expansive cityscape",
+    "mood": "isolation, claustrophobia, chaos",
+    "lighting": "natural daylight, even exposure across scene",
+    "shot_type": "establishing",
+    "composition": "wide, elevated, leading lines toward crowd; foreground architecture frames depth",
+    "performance": "collective panic, scattered attention, blocking shows fragmentation",
+    "camera_angle": "high-angle, establishing",
+    "color_palette": "desaturated cool tones with muted browns",
+    "production_design": "1980s urban Florida, ruined street, props, makeup"
+   },
+   "description": "This image appears to be a frame from Day of the Dead (1985), showing a downtown street scene littered with debris and scattered zombies or civilians amid a ruined urban environment. The shot is taken high above the street between buildings, with a wide arc of action filling the frame. Distant figures move along a bombed-out boulevard, cars wrecked, and smoke or debris on the ground. The perspective implies an elevated vantage, likely from a rooftop or upper balcony, looking down toward the street. The composition emphasizes scale and chaos, conveying the collapse of civilization while hinting at a safe interior behind the camera\u2019s vantage point. The set design\u2014palm trees, modern mid-1980s automobiles, and art-deco/modern architecture\u2014reads as urban Florida. The color palette includes washed-out daylight tones with muted earth tones and some splashes of brighter clothing, enhancing the sense of disarray. The actors\u2019 posture and distribution suggest panic, with small clusters reacting to unseen threats. The image plausibly depicts a scene still from the film\u2019s narrative, capturing the film\u2019s zombie outbreak aftermath and the encroaching danger.",
+   "content_type": "image/jpeg",
+   "local_filename": "image_01010.jpg"
+  },
+  "status": "indexed",
+  "similarity": 0.380374696075049,
+  "reranker_score": 0.6437881588935852,
+  "diversity_score": 0.6437881588935852
+ },
+ {
+  "id": "24b7619b-733a-48fe-ba08-ab7551964827",
+  "film_id": "1b75f380-003f-4352-98af-5a0c64c31483",
+  "type": "scene_still",
+  "media_url": "https://cdn.flick.art/films/tt4266076/images/20260221_074119_a5752ffc.jpg",
+  "metadata": {
+   "r2_key": "films/tt4266076/images/20260221_074119_a5752ffc.jpg",
+   "file_size": 63683,
+   "film_info": "The Night Eats the World\n (2018) Directed By: Dominique Rocher. Description: The morning after a party, a young man wakes up to find Paris invaded by zombies.. Stars: Anders Danielsen Lie, Golshifteh Farahani, Denis Lavant. Writers: J\u00e9r\u00e9mie Guez, Guillaume Lemans, Martin Page.",
+   "created_at": "2026-02-21T07:41:19.185360+00:00",
+   "source_url": "https://m.media-amazon.com/images/M/MV5BYmI5ODQ5ZjEtYzBkZC00YWJlLWJiMmEtYjViNGUyODczY2M1XkEyXkFqcGc@._V1_.jpg",
+   "techniques": {
+    "lens": "likely standard or slight telephoto with circular mask",
+    "mood": "isolation, tension, unease",
+    "lighting": "natural daylight, soft, slightly overcast",
+    "shot_type": "medium shot",
+    "composition": "subject centered, shallow depth, foreground vignette",
+    "performance": "panicked expression, ragged gait, body language suggests distress",
+    "camera_angle": "eye-level, handheld feel",
+    "color_palette": "desaturated, cool with warm accents",
+    "production_design": "construction site backdrop, debris, bloodstains, improvised setting"
+   },
+   "description": "The frame shows a bloodied woman in a pale sweater and pink skirt, standing near a construction barrier and debris along a waterfront, shot through a circular aperture suggesting a helmet or viewer\u2019s lens. Her mouth is open in an expression of shock or calling, and the background features a bright yellow-orange transport panel and scattered waste, implying a sudden disruption in a quiet urban setting. The composition centers the figure with shallow depth, hinting at isolation within a ruined environment. The image conveys a moment of immediate danger and confusion after a collapse, aligning with a zombie-apocalyptic scenario where the protagonist confronts the aftermath of chaos before re-entering the narrative through a window of opportunity or threat.",
+   "content_type": "image/jpeg",
+   "local_filename": "image_00679.jpg"
+  },
+  "status": "indexed",
+  "similarity": 0.404805673591888,
+  "reranker_score": 0.6275044679641724,
+  "diversity_score": 0.6086793339252472
+ },
+ {
+  "id": "a4645ed9-6407-45e5-b5f6-b75bcfd96045",
+  "film_id": "a30a05b9-6b5d-413d-92b9-d738bd119ef6",
+  "type": "scene_still",
+  "media_url": "https://cdn.flick.art/films/tt30955489/images/20260223_052407_e4907239.jpg",
+  "metadata": {
+   "r2_key": "films/tt30955489/images/20260223_052407_e4907239.jpg",
+   "file_size": 3359562,
+   "film_info": "Until Dawn\n (2025) Directed By: David F. Sandberg. Description: A group of friends trapped in a time loop, where mysterious foes chase and kill them in gruesome ways, must survive until dawn to escape it.. Stars: Ella Rubin, Michael Cimino, Odessa A&apos;zion. Writers: Gary Dauberman, Blair Butler.",
+   "created_at": "2026-02-23T05:24:07.869323+00:00",
+   "source_url": "https://m.media-amazon.com/images/M/MV5BY2JkNjQ3ODAtNDMzNS00YTlkLWJiNDEtYjUxNDUwZmUxNDcxXkEyXkFqcGc@._V1_.jpg",
+   "techniques": {
+    "lens": "normal to short-telephoto for intimate yet expansive feel; shallow depth of field",
+    "mood": "tension; isolation; aftermath of danger",
+    "lighting": "low-key, natural moon/ambient light; cool blue cast; subtle sidelighting",
+    "shot_type": "medium close-up to full-body in frame",
+    "composition": "rule of thirds; foreground grass textures; off-center face; overlapping figure limbs for depth",
+    "performance": "fear-wrought expression; limp body language; subdued, vulnerable blocking",
+    "camera_angle": "eye-level; slightly tilted to enhance unease",
+    "color_palette": "cool desaturated; hints of teal blues; low saturation overall",
+    "production_design": "gritty costume; dirt-smudged makeup; realistic grass; wrecked outdoor setting; practical effects"
+   },
+   "description": "Scene still: A young woman lies on grass, bloodied and traumatized, wearing a dark jacket, while a partially visible figure lies beside her under a blue garment. The framing suggests a late-abyss moment in a tense sequence, with muted cool tones and dim, natural light, emphasizing vulnerability and peril. Facial expression conveys fear and exhaustion, while the position implies an immediate threat or aftermath. The image serves as a narrative pivot, hinting at survival stakes and the claustrophobic environment of a time-loop siege. The composition foregrounds the protagonist\u2019s face while textured grass creates a rough, unsettled ground, suggesting a fall from safety. The overall mood is somber and grave, with the memory of action lingering in the stillness after a confrontation.",
+   "content_type": "image/jpeg",
+   "local_filename": "image_00219.jpg"
+  },
+  "status": "indexed",
+  "similarity": 0.348431543566471,
+  "reranker_score": 0.6016352772712708,
+  "diversity_score": 0.6016352772712708
+ },
+ {
+  "id": "4231de7a-09f0-47c6-a389-f618393e1dd8",
+  "film_id": "3bf398af-6cc2-442c-b189-44fbd0d13b8e",
+  "type": "scene_still",
+  "media_url": "https://cdn.flick.art/films/tt7949218/images/20260318_042629_8cc4300a.jpg",
+  "metadata": {
+   "r2_key": "films/tt7949218/images/20260318_042629_8cc4300a.jpg",
+   "file_size": 352845,
+   "film_info": "See\n (2019) Description: Far in a dystopian future, the human race has lost the sense of sight, and society has had to find new ways to interact, build, hunt, and to survive. All of that is challenged when a set of twins are born with sight.. Stars: Jason Momoa, Sylvia Hoeks, Hera Hilmar. Writers: Steven Knight.",
+   "created_at": "2026-03-18T04:26:29.285634+00:00",
+   "source_url": "https://m.media-amazon.com/images/M/MV5BYzMzYzMwMjItNGE5Mi00ZjdkLWEwNDYtMTA4M2E2OGQxOWI4XkEyXkFqcGc@._V1_.jpg",
+   "techniques": {
+    "lens": "wide with shallow background separation",
+    "mood": "isolation, resilience, desolation",
+    "lighting": "soft, diffused natural light; low key with cool tones",
+    "shot_type": "full to medium; environment-heavy framing",
+    "composition": "centered subject with leading lines from walls converging toward her",
+    "performance": "stoic posture; wary gaze; controlled movement",
+    "camera_angle": "eye-level, slightly wide for environment",
+    "color_palette": "desaturated cool with pops of color from debris",
+    "production_design": "post-apocalyptic debris field; improvised clothing; gritty atmosphere"
+   },
+   "description": "The frame shows a lone woman standing in a desolate, waste-strewn corridor between collapsed structures and hanging debris. She wears a heavy coat and gloves, her expression weary and wary as she surveys the bleak landscape. A cloud of torn color from discarded plastics and textiles fills the background, suggesting a polluted, post-sight world where visual cues are scarce yet haunting. The composition frames her center-left, with rough, organic walls on either side creating a chiaroscuro gateway to the chaotic refuse beyond, emphasizing isolation and endurance. Her stance is grounded and cautious, implying a journey or search. The color palette leans cool and desaturated, punctuated by the multicolored refuse to convey a sense of fragile, broken civilization. This is a narrative-driven image likely staged as a scene still rather than a candid photo or poster, given the cinematic framing and contextual signaling of survival in a ruined environment.",
+   "content_type": "image/jpeg",
+   "local_filename": "image_02381.jpg"
+  },
+  "status": "indexed",
+  "similarity": 0.532280340591379,
+  "reranker_score": 0.5918720364570618,
+  "diversity_score": 0.5918720364570618
+ },
+ {
+  "id": "7334b5b8-00b5-4a0f-b39b-46b3a2815f48",
+  "film_id": "1b75f380-003f-4352-98af-5a0c64c31483",
+  "type": "scene_still",
+  "media_url": "https://cdn.flick.art/films/tt4266076/images/20260221_074052_17e6e75c.jpg",
+  "metadata": {
+   "r2_key": "films/tt4266076/images/20260221_074052_17e6e75c.jpg",
+   "file_size": 112058,
+   "film_info": "The Night Eats the World\n (2018) Directed By: Dominique Rocher. Description: The morning after a party, a young man wakes up to find Paris invaded by zombies.. Stars: Anders Danielsen Lie, Golshifteh Farahani, Denis Lavant. Writers: J\u00e9r\u00e9mie Guez, Guillaume Lemans, Martin Page.",
+   "created_at": "2026-02-21T07:40:52.596444+00:00",
+   "source_url": "https://m.media-amazon.com/images/M/MV5BYjFhMTEyNmMtMmZkOS00NGRjLWEyMjYtZDJlM2ZjOGFkYTdlXkEyXkFqcGc@._V1_.jpg",
+   "techniques": {
+    "lens": "standard to mild telephoto, compressed space",
+    "mood": "tense, claustrophobic, chaotic",
+    "lighting": "natural daylight, even exposure, no harsh shadows",
+    "shot_type": "establishing/large-scale scene",
+    "composition": "overhead vantage, crowd converging on car, leading lines from curb to vehicle",
+    "performance": "frantic, collective effort, dispersed blocking around vehicle",
+    "camera_angle": "high-angle, aerial/overhead shot",
+    "color_palette": "cool desaturated with blood accents",
+    "production_design": "urban debris, bloodstains, period-appropriate clothing, improvised props"
+   },
+   "description": "The image shows a chaotic rooftop view of a car surrounded by a dense crowd reaching toward the vehicle from all sides, with scattered debris and papers on the cobblestone street. The perspective is an overhead shot, placing the audience above the action as if looking down on a high-tension moment where a group attempt to pull someone from the car or defend it. The lighting is natural daylight with even exposure, revealing smears of blood on clothing and the grimy urban environment. The frame suggests a single, continuous moment from a larger sequence, emphasizing claustrophobic proximity and collective action among multiple characters. It feels like a documentary-leaning, zoomed-out stage of a chase or rescue rather than a posed still. The composition compresses vertical and horizontal planes, guiding the eye toward the car\u2019s roof and the bodies collapsing toward it, creating a sense of imminent danger and urgency. This aligns with a film that concentrates on kinetic, human-centered suspense and the social dynamics of a small group under threat in an urban zombie scenario.",
+   "content_type": "image/jpeg",
+   "local_filename": "image_00657.jpg"
+  },
+  "status": "indexed",
+  "similarity": 0.391257337641397,
+  "reranker_score": 0.5978130102157593,
+  "diversity_score": 0.5619442296028136
+ },
+ {
+  "id": "ffa3715c-1c43-4d95-9060-50e5784b0f6a",
+  "film_id": "cbba6c32-cb64-461f-8257-045dfa55e9b7",
+  "type": "scene_still",
+  "media_url": "https://cdn.flick.art/films/tt1441940/images/20260221_060104_0c4e9e8c.jpg",
+  "metadata": {
+   "r2_key": "films/tt1441940/images/20260221_060104_0c4e9e8c.jpg",
+   "file_size": 315906,
+   "film_info": "Broken\n (2012) Directed By: Rufus Norris. Description: Three suburban English families' lives intertwine with tragic consequences.. Stars: Charlie Booty, Lily James, Tim Roth. Writers: Daniel Clay, Mark O&apos;Rowe.",
+   "created_at": "2026-02-21T06:01:04.715406+00:00",
+   "source_url": "https://m.media-amazon.com/images/M/MV5BOWUxOTY0YWItMDI2OS00MzVjLWI1MTgtY2NhN2QwZDQ2MWRhXkEyXkFqcGc@._V1_.jpg",
+   "techniques": {
+    "lens": "normal to wide; deep focus",
+    "mood": "tense, industrial, precarious",
+    "lighting": "natural daylight; soft shadows; even illumination",
+    "shot_type": "wide establishing",
+    "composition": "leading lines from arm to car; foreground clutter; wide frame creates depth",
+    "performance": "none (no actors); implied action through machinery",
+    "camera_angle": "eye-level; panoramic wide",
+    "color_palette": "cool neutrals with orange machinery; overall desaturated",
+    "production_design": "industrial scrapyard; debris, machinery, safety barriers; authentic setting"
+   },
+   "description": "The image shows a large orange construction excavator lifting a car in a scrapyard, with piles of debris and barren trees in the background. The sky is clear with light clouds, and the scene reads as a documentary, industrial moment within a lived environment. It could function as a narrative cutaway or expository insert, suggesting disruption or aftermath within a domestic setting implied by the suburban debris. The composition emphasizes scale contrast between the machinery and the cluttered foreground, creating a sense of intrusion into everyday life. The lighting is natural daylight, with soft shadows and even illumination across the frame, contributing to a clinical, observational mood. The image does not depict actors or overt dramatic interaction; it appears to be a location shot or stock-like frame that could serve as a scene-still if inserted into a narrative about disruption, accident, or reconstruction.",
+   "content_type": "image/jpeg",
+   "local_filename": "image_00197.jpg"
+  },
+  "status": "indexed",
+  "similarity": 0.399607658427934,
+  "reranker_score": 0.5529858469963074,
+  "diversity_score": 0.5529858469963074
+ },
+ {
+  "id": "3dc663e3-9a24-4101-a4bb-11cf9edf6d24",
+  "film_id": "19ffe36b-3140-44df-937f-104f4ad31c26",
+  "type": "scene_still",
+  "media_url": "https://cdn.flick.art/films/tt1918734/images/20260222_193033_57fbf302.jpg",
+  "metadata": {
+   "r2_key": "films/tt1918734/images/20260222_193033_57fbf302.jpg",
+   "file_size": 108389,
+   "film_info": "2067\n (2020) Directed By: Seth Larney. Description: One man's journey to the future to save a dying world.. Stars: Aaron Glenane, Kodi Smit-McPhee, Ryan Kwanten. Writers: Seth Larney, Gareth Davies, Galvin Scott Davis.",
+   "created_at": "2026-02-22T19:30:34.272243+00:00",
+   "source_url": "https://m.media-amazon.com/images/M/MV5BZWI3MWQzZDMtMGM4Yi00ZDliLTk3OTUtZWQ2Nzk1MTE0Mzc5XkEyXkFqcGc@._V1_.jpg",
+   "techniques": {
+    "lens": "standard or slight telephoto for compression",
+    "mood": "grandeur and tension; awe in a ruined world",
+    "lighting": "natural warm backlight; high contrast with silhouettes",
+    "shot_type": "medium",
+    "composition": "leading lines from rubble to figures; depth via foreground debris and background ruin",
+    "performance": "calculated cautiousness; body language suggests exploration and constraint",
+    "camera_angle": "eye-level; mid-shot for two characters",
+    "color_palette": "desaturated earth tones with warm highlights",
+    "production_design": "post-catastrophe set; overgrown vegetation; improvised gear; weathered textures"
+   },
+   "description": "Scene still from a post-catastrophe sequence: two men traverse a sunlit ruin overgrown with vines and debris. One in the foreground kneels, grasping the ground; the other leans against a doorway on the left, surveying the space. The environment is derelict concrete structures entwined with living vegetation, suggesting a world rebuilt or abandoned. Warm backlight bleeds through fractured walls and circular openings, highlighting dust motes and a horizon of twisted metal. The composition guides the eye from the kneeling figure toward the left, creating a diagonal path through chairs, rubble, and organic growth. The characters\u2019 rugged attire and utilitarian gear imply survivalist purposes in a future setting, while the surrounding architecture feels industrial and scarred, hinting at a distant event that reshaped civilization. Overall, the frame communicates both discovery and caution, as if the characters are inching toward a revelation or danger.",
+   "content_type": "image/jpeg",
+   "local_filename": "image_01004.jpg"
+  },
+  "status": "indexed",
+  "similarity": 0.515417228208215,
+  "reranker_score": 0.5476871728897095,
+  "diversity_score": 0.5476871728897095
+ },
+ {
+  "id": "caf52e58-b774-4dd7-8b1f-d0174f3118e0",
+  "film_id": "1b75f380-003f-4352-98af-5a0c64c31483",
+  "type": "scene_still",
+  "media_url": "https://cdn.flick.art/films/tt4266076/images/20260221_074128_9b9d5176.jpg",
+  "metadata": {
+   "r2_key": "films/tt4266076/images/20260221_074128_9b9d5176.jpg",
+   "file_size": 323863,
+   "film_info": "The Night Eats the World\n (2018) Directed By: Dominique Rocher. Description: The morning after a party, a young man wakes up to find Paris invaded by zombies.. Stars: Anders Danielsen Lie, Golshifteh Farahani, Denis Lavant. Writers: J\u00e9r\u00e9mie Guez, Guillaume Lemans, Martin Page.",
+   "created_at": "2026-02-21T07:41:28.219286+00:00",
+   "source_url": "https://m.media-amazon.com/images/M/MV5BZDU4ZGMyNzAtNjQ5NS00ZWFhLThmODgtMGM0MGQ3NGE5ZjJhXkEyXkFqcGc@._V1_.jpg",
+   "techniques": {
+    "lens": "normal to slightly zoomed; mid focus for both subjects and ground texture",
+    "mood": "isolation, quiet tension amid looming chaos",
+    "lighting": "natural ambient; cool, muted; low contrast to emphasize grit",
+    "shot_type": "medium shot; full-body lower halves plus ground",
+    "composition": "foreground cat, legs anchoring center; shallow depth, leading lines from leaves toward subjects",
+    "performance": "stilled posture; casual stance; suggests vigilance and fatigue",
+    "camera_angle": "eye-level; stable framing, slight low angle to include cat",
+    "color_palette": "desaturated with cool blue-gray greens; earthy browns",
+    "production_design": "costumes tattered; barefoot; autumn leaves; urban debris; decayed setting"
+   },
+   "description": "Scene still. The frame centers on a small cat beside the legs of two barefoot figures in torn jeans standing on a leaf-strewn ground. A car wheel and blurred movement suggest an encroaching environment of chaos. The composition foregrounds the cat as a quiet, almost domestic counterpoint to the surrounding disorder, hinting at survival in a collapsed city. The image conveys a moment between normalcy and rupture, where ordinary debris (leaves, shoes, torn clothing) contrasts with an implied apocalypse beyond the frame. The mood is intimate and precarious, inviting the viewer to infer danger just outside the frame while maintaining a micro-scale focus on a fragile domestic detail.",
+   "content_type": "image/jpeg",
+   "local_filename": "image_00688.jpg"
+  },
+  "status": "indexed",
+  "similarity": 0.410188235960938,
+  "reranker_score": 0.5971347093582153,
+  "diversity_score": 0.543392585515976
+ },
+ {
+  "id": "826a5e05-986d-4518-abde-4a6441a4b64d",
+  "film_id": "3bf398af-6cc2-442c-b189-44fbd0d13b8e",
+  "type": "scene_still",
+  "media_url": "https://cdn.flick.art/films/tt7949218/images/20260318_042835_8828f009.jpg",
+  "metadata": {
+   "r2_key": "films/tt7949218/images/20260318_042835_8828f009.jpg",
+   "file_size": 60171,
+   "film_info": "See\n (2019) Description: Far in a dystopian future, the human race has lost the sense of sight, and society has had to find new ways to interact, build, hunt, and to survive. All of that is challenged when a set of twins are born with sight.. Stars: Jason Momoa, Sylvia Hoeks, Hera Hilmar. Writers: Steven Knight.",
+   "created_at": "2026-03-18T04:28:35.226475+00:00",
+   "source_url": "https://m.media-amazon.com/images/M/MV5BY2I3YmFmNGYtOTMyYS00YTkzLTliNjMtNjgyOTY2NTI2Y2M3XkEyXkFqcGc@._V1_.jpg",
+   "techniques": {
+    "lens": "normal to short-telephoto, shallow depth of field",
+    "mood": "gritty, somber, to-be-continued tension",
+    "lighting": "soft, diffuse, low-contrast; desaturated color",
+    "shot_type": "medium",
+    "composition": "rule of thirds, foreground layering, leading lines toward the face",
+    "performance": "stoic, exhausted pose; restrained physicality",
+    "camera_angle": "eye-level, slight low-angle tilt",
+    "color_palette": "desaturated, cool tones with earthy neutrals",
+    "production_design": "ragged blankets, rubble, worn fabric, post-conflict setting"
+   },
+   "description": "This frame appears to be a true scene still from See (2019), showing a wounded person cradled on a rough, improvised bedding in a desolate outdoor setting. The character\u2019s battered face, torn clothing, and the surrounding debris imply a post-disaster or conflict scenario. The shallow depth of field keeps the focus on the injured figure, while the blurred background suggests a cramped, ruinous environment. The composition places the head near the lower left third, guiding the viewer\u2019s eye along the body toward the fabric and the expression of distress. The naturalistic textures\u2014dust, fabric, and stone\u2014emphasize the film\u2019s gritty, survivalist worldbuilding. Lighting is diffuse, with muted tones that reinforce the bleak mood. This image communicates physical vulnerability and the harsh realities of a society adapted to life without sight, now disrupted by violence or catastrophe, which aligns with the film\u2019s premise and visual language.",
+   "content_type": "image/jpeg",
+   "local_filename": "image_02470.jpg"
+  },
+  "status": "indexed",
+  "similarity": 0.50084874088815,
+  "reranker_score": 0.5520623326301575,
+  "diversity_score": 0.5355004626512527
+ },
+ {
+  "id": "54d82372-476a-4ce0-8e2b-40242e617dbb",
+  "film_id": "1b75f380-003f-4352-98af-5a0c64c31483",
+  "type": "scene_still",
+  "media_url": "https://cdn.flick.art/films/tt4266076/images/20260221_074055_929e6035.jpg",
+  "metadata": {
+   "r2_key": "films/tt4266076/images/20260221_074055_929e6035.jpg",
+   "file_size": 90915,
+   "film_info": "The Night Eats the World\n (2018) Directed By: Dominique Rocher. Description: The morning after a party, a young man wakes up to find Paris invaded by zombies.. Stars: Anders Danielsen Lie, Golshifteh Farahani, Denis Lavant. Writers: J\u00e9r\u00e9mie Guez, Guillaume Lemans, Martin Page.",
+   "created_at": "2026-02-21T07:40:55.438920+00:00",
+   "source_url": "https://m.media-amazon.com/images/M/MV5BM2U4ZGEyNGItYTg5Ny00MGJlLWEyY2UtNjRiYTM2Yzg3OTZkXkEyXkFqcGc@._V1_.jpg",
+   "techniques": {
+    "lens": "standard to slight wide for environmental context",
+    "mood": "isolation, calm before storm",
+    "lighting": "natural dusk light; soft, cool palette; low contrast",
+    "shot_type": "establishing",
+    "composition": "wide establishes; foreground clutter guides eye to horizon",
+    "performance": "not applicable (no actors present)",
+    "camera_angle": "eye-level, wide shot",
+    "color_palette": "cool desaturated; hints of blue-gray",
+    "production_design": "detailed rooftop set; scattered tableware; urban debris; late\u2011afternoon weathering"
+   },
+   "description": "The image appears to be a scene-still from a quiet, post-party rooftop in Paris. The wide shot captures a cluttered terrace strewn with dishes, bowls, cups, and kitchenware, with distant city rooftops and a soft, desaturated dusk light. The composition emphasizes emptiness and aftermath, suggesting a moment of stillness after chaos. The objects are scattered in a random, almost ritualistic arrangement that implies a party that ended abruptly. The hazy background cityscape provides depth and a sense of isolation, contrasting the domestic mess with the vast urban environment. The overall mood is somber and contemplative, hinting at vulnerability and the unknown in the wake of catastrophe.",
+   "content_type": "image/jpeg",
+   "local_filename": "image_00661.jpg"
+  },
+  "status": "indexed",
+  "similarity": 0.414946580926975,
+  "reranker_score": 0.5934662222862244,
+  "diversity_score": 0.5222502756118774
+ },
+ {
+  "id": "4a7afc4e-94b4-49c7-a8e7-8717fbd4c717",
+  "film_id": "b882dc94-96e8-4858-8799-79ecfd3b940c",
+  "type": "scene_still",
+  "media_url": "https://pub-af51a02c20b54138b1fc89c4dac0950b.r2.dev/films/tt0472033/images/20251001_093443_3c40be64.jpg",
+  "metadata": {
+   "r2_key": "films/tt0472033/images/20251001_093443_3c40be64.jpg",
+   "file_size": 130461,
+   "film_info": "9\n (2009) Directed By: Shane Acker. Description: A rag doll that awakens in a postapocalyptic future holds the key to humanity's salvation.. Stars: Elijah Wood, Jennifer Connelly, Crispin Glover. Writers: Pamela Pettler, Shane Acker, Ben Gluck.",
+   "created_at": "2025-10-01T09:34:43.932243+00:00",
+   "source_url": "https://m.media-amazon.com/images/M/MV5BYWYzNDZkODQtZGQ4ZS00MmM1LTk3MzctZDgyNzViYzg5ZTk1XkEyXkFqcGc@._V1_.jpg",
+   "techniques": {
+    "lens": "Moderate telephoto or standard lens; shallow depth from foreground to background",
+    "mood": "Desolation, tension, solemnity",
+    "lighting": "Soft, diffused, cool tones; overcast sky; low-key contrast",
+    "shot_type": "Establishing",
+    "composition": "Leading lines along fence toward horizon; depth via foreground debris and mid-ground undulations",
+    "performance": "N/A (no actors present)",
+    "camera_angle": "Eye-level; panoramic depth; static framing",
+    "color_palette": "Desaturated cool with hints of brown; monochromatic slate",
+    "production_design": "Ruined fencing, sand terrain, scattered debris; world-building through material wear and weathering"
+   },
+   "description": "Scene still from 9 (2009): a desolate post-apocalyptic landscape with bent barbed wire fences, scattered debris, and a moody, stormy sky. The frame emphasizes vast emptiness and ruined terrain, implying a moment of stillness amid danger. The muted color palette and soft, diffused lighting create a somber, claustrophobic atmosphere. The composition guides the eye along the fence line toward the horizon, suggesting distance and impending threat. There is no visible doll or character in this frame; it reads as environmental exposition that situates the narrative world and stakes. The texture of sand, metal, and wood conveys hardship and abandonment. The absence of motion heightens the sense of memory or memory-like reverie, a snapshot of ruin that underscores humanity\u2019s fragile foothold in a wasteland. The scene functions as cinematic world-building, signaling the scale of the catastrophe and the perseverance required to endure within it. The craftsmanship aligns with a restrained, painterly approach to post-apocalyptic ambience, where landscape and atmosphere carry emotional weight as much as any character action.",
+   "content_type": "image/jpeg",
+   "local_filename": "image_02192.jpg"
+  },
+  "status": "indexed",
+  "similarity": 0.491258136675779,
+  "reranker_score": 0.5192722678184509,
+  "diversity_score": 0.5192722678184509
+ }
+]

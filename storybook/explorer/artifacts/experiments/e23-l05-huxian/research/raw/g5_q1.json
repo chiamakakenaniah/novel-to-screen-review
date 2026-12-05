@@ -1,0 +1,51 @@
+{
+  "success": true,
+  "query": "雪地里站立张望的黄鼠狼野生动物摄影",
+  "count": 6,
+  "ranked": true,
+  "captioned_count": 6,
+  "results": [
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/62dbf26470d7.jpg",
+      "caption": "雪地上的白鼬，背景为冬季森林，图片有dreamstime水印。",
+      "source": "Dreamstime",
+      "original_width": "1600px",
+      "original_height": "990px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/6f4405304164.jpg",
+      "caption": "白色背景上的一只水獭，图片带有大量水印。\n图中文字：dreamstime, dreamstime.com, ID 182011548, Vasyl Helevachuk。",
+      "source": "Dreamstime",
+      "original_width": "1600px",
+      "original_height": "1157px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/885d7f1fc899.jpeg",
+      "caption": "黄鼬在水边岩石上俯身探望，水中有其倒影，右下角有一只野鸭。",
+      "source": "搜狐",
+      "original_width": "1080px",
+      "original_height": "749px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/bf7e6861724c.jpg",
+      "caption": "书籍《人类吸猫简史》立体封面，印满绿色系猫咪图案，含文字：人类吸猫简史、正经婶儿 著、这个世界冷酷猫可以陪你一起抵御、中国工信出版集团、电子工业出版社。",
+      "source": "Scribd",
+      "original_width": "768px",
+      "original_height": "1024px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/b5eb9139e063.jpg",
+      "caption": "《鬼吹灯之昆仑神宫》书籍封面，含神像图案及“天下霸唱著”等文字。",
+      "source": "Scribd",
+      "original_width": "768px",
+      "original_height": "1024px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/0d02473d0feb.jpg",
+      "caption": "《科幻世界》少年版2025年1-2期封面，机甲少女与神兽，含条形码。图中包含大量文字信息。",
+      "source": "Scribd",
+      "original_width": "768px",
+      "original_height": "1024px"
+    }
+  ]
+}

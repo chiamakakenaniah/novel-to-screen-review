@@ -1,0 +1,51 @@
+{
+  "success": true,
+  "query": "八十年代东北农村老人的黑白老照片",
+  "count": 6,
+  "ranked": true,
+  "captioned_count": 6,
+  "results": [
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/fdafbfdc5a11.jpg",
+      "caption": "黑白老照片，一对中年夫妇合影，男子戴眼镜穿中山装，照片略显模糊陈旧。",
+      "source": "上海纪实",
+      "original_width": "1200px",
+      "original_height": "857px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/f3e311beaedc.jpg",
+      "caption": "黑白老式合影，一对年轻男女，男子戴黑框眼镜，女子短发烫发。",
+      "source": "新浪财经",
+      "original_width": "1024px",
+      "original_height": "804px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/c4362a41896a.jpg",
+      "caption": "杨福东展览《香河》黑白海报，UCCA，含LV等赞助logo。",
+      "source": "新浪财经",
+      "original_width": "1269px",
+      "original_height": "1904px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/848d7aea6d92.png",
+      "caption": "两位长袍老者坐于桌前合影，黑白老照片，含文字“中国政协文史馆”（有水印logo）。",
+      "source": "中国政协网",
+      "original_width": "907px",
+      "original_height": "903px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/52146b3a8fb2.jpg",
+      "caption": "黑白老照片，戴眼镜老者持香烟坐在书桌旁。",
+      "source": "上海纪实",
+      "original_width": "1200px",
+      "original_height": "861px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/66d17e071a63.png",
+      "caption": "白发老人盘坐床上专注弹奏木吉他，画面清晰。",
+      "source": "澎湃新闻",
+      "original_width": "892px",
+      "original_height": "1282px"
+    }
+  ]
+}

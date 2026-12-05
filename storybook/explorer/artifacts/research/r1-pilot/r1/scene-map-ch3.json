@@ -1,0 +1,32 @@
+{
+  "chapter": 3,
+  "scenes": [
+    {
+      "setting": "九山村“我”家院、门口沙丘、屋内、后山",
+      "time": "三岁生日当天白天→次日清晨（后山发现尸体）",
+      "ids": ["c3p1", "c3p2", "c3p3", "c3p4", "c3p5", "c3p6", "c3p7", "c3p8", "c3p9", "c3p10", "c3p11", "c3p12", "c3p13", "c3p14", "c3p15", "c3p16", "c3p17", "c3p18", "c3p19", "c3p20", "c3p21", "c3p22", "c3p23", "c3p24", "c3p25", "c3p26", "c3p27", "c3p28", "c3p29", "c3p30", "c3p31", "c3p32", "c3p33", "c3p34", "c3p35", "c3p36", "c3p37", "c3p38", "c3p39", "c3p40", "c3p41", "c3p42", "c3p43", "c3p44", "c3p45", "c3p46"],
+      "premise_ids": ["c3p1", "c3p2", "c3p3", "c3p5"],
+      "turn_at": "c3p45"
+    }
+  ],
+  "spine_refs": ["三岁生日独处遇小胖子", "血喂风波与恶婆娘施暴", "老三媳妇后山惨死（被啃只剩骨头的正是踢“我”的那只脚）"],
+  "plants": [
+    {"plant_ref": "草丛中绿油油的眼睛（注视“我”与恶婆娘）", "state": "planted_open", "chunk": "c3p27"},
+    {"plant_ref": "小劫/吴劫之名由来（应劫十八劫）", "state": "payoff_same_chapter", "chunk": "c3p39"},
+    {"plant_ref": "三岁之劫=老三媳妇之死", "state": "payoff_same_chapter", "chunk": "c3p45"},
+    {"plant_ref": "被啃的那只脚正是踢过“我”的脚", "state": "payoff_same_chapter", "chunk": "c3p46"}
+  ],
+  "episode_hook": {
+    "ends_on_hook": true,
+    "internal_hooks": [
+      "草丛里的绿眼睛是谁的？（c3p27/37→c3p45 兽群复仇）",
+      "小胖子（老三家的）之后如何？（留白）"
+    ]
+  },
+  "source_defects": [
+    {"chunk": "c3p26", "defect": "长句连写，动作链无标点切分（提溜→甩→砸），不影响内容"},
+    {"chunk": "c3p23", "defect": "“撅着开裆裤”等口语直白描写，不影响内容"}
+  ],
+  "confidence": "high",
+  "flags": ["child_pov_chapter", "animal_revenge_subtext"]
+}

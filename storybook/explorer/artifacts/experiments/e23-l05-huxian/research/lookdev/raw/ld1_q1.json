@@ -1,0 +1,374 @@
+[
+ {
+  "id": "a9620feb-23d1-4975-bde4-c72b305a68b5",
+  "film_id": "24683fbd-f8c7-4258-aca9-039e8223cac5",
+  "type": "scene_still",
+  "media_url": "https://cdn.flick.art/films/tt5635086/images/20260222_020828_cea7e360.jpg",
+  "metadata": {
+   "r2_key": "films/tt5635086/images/20260222_020828_cea7e360.jpg",
+   "file_size": 56710,
+   "film_info": "God's Own Country\n (2017) Directed By: Francis Lee. Description: Spring. Yorkshire. Young farmer Johnny Saxby numbs his daily frustrations with binge drinking and casual sex, until the arrival of a Romanian migrant worker for lambing season ignites an intense relationship that sets Johnny on a new path.. Stars: Josh O&apos;Connor, Alec Secareanu, Gemma Jones. Writers: Francis Lee.",
+   "created_at": "2026-02-22T02:08:29.185530+00:00",
+   "source_url": "https://m.media-amazon.com/images/M/MV5BYTU2ZjE5MWYtZTZhZS00ODdmLWFiYmMtNjEzYTM5YWZiMzU0XkEyXkFqcGc@._V1_.jpg",
+   "techniques": {
+    "lens": "Standard or short-telephoto; shallow depth of field suggested by halo glow",
+    "mood": "Tension, impending confrontation, isolation",
+    "lighting": "Hard, practical headlights; low-key, high-contrast; warm color temperature",
+    "shot_type": "Medium to wide establishing but focused on vehicle",
+    "composition": "Central subject; leading line of headlights; shallow depth; foreground darkness frames the car",
+    "performance": "N/A (image still) \u2013 actor presence implied by vehicle and setting",
+    "camera_angle": "Eye-level to slightly low; straight-on shot emphasizing approach",
+    "color_palette": "Desaturated with warm headlight accents; earthy tones with amber highlights",
+    "production_design": "Rural night location; vintage vehicle; worn walls and dust; period-ambiguous, generic farm/industrial backdrop"
+   },
+   "description": "The image presents a dim, nighttime rural alley with a vehicle (likely a vintage pickup) approaching, its headlights blazing through a hazy, smoke-like atmosphere. The frame centers the car, with surrounding stone walls and a building edge suggesting a narrow lane or backroad. The lighting is harsh and directional from the headlights, creating a strong fall-off and silhouettes, while the environment feels tense and claustrophobic. This appears to be a true scene still from God\u2019s Own Country, capturing a moment of nocturnal intervention or arrival that could precede a pivotal encounter. The color is muted, with warm headlight halos contrasting cooler ambient shadows, enhancing the sense of isolation and anticipation in a rural setting.",
+   "content_type": "image/jpeg",
+   "local_filename": "image_01085.jpg"
+  },
+  "status": "indexed",
+  "similarity": 0.472518893281844,
+  "reranker_score": 0.6068095564842224,
+  "diversity_score": 0.6068095564842224
+ },
+ {
+  "id": "521e5bba-5d23-4b97-87f7-3ad339628d71",
+  "film_id": "b87e615f-2de5-4e5c-8481-6b87ac205b64",
+  "type": "scene_still",
+  "media_url": "https://cdn.flick.art/films/tt0082782/images/20260221_090844_564f3aa6.jpg",
+  "metadata": {
+   "r2_key": "films/tt0082782/images/20260221_090844_564f3aa6.jpg",
+   "file_size": 522193,
+   "film_info": "My Bloody Valentine\n (1981) Directed By: George Mihalka. Description: A decades-old folk tale surrounding a deranged murderer killing those who celebrate Valentine's Day turns out to be true to legend when a group defies the killer's order and people start turning up dead.. Stars: Paul Kelman, Lori Hallier, Neil Affleck. Writers: Stephen A. Miller, John Beaird.",
+   "created_at": "2026-02-21T09:08:44.149274+00:00",
+   "source_url": "https://m.media-amazon.com/images/M/MV5BYmE4YjhmNTctMDRiMy00ZTk3LTk4MjctNzQyOGNhNjI3ZmFlXkEyXkFqcGc@._V1_.jpg",
+   "techniques": {
+    "lens": "normal to short-telephoto; intimate depth",
+    "mood": "tonal mix of warmth and creeping dread",
+    "lighting": "practical lantern light; low-key; warm color temperature",
+    "shot_type": "medium shot",
+    "composition": "central figures with lantern; shallow depth; foreground lighting enhances faces",
+    "performance": "smiling, inviting posture; underlying tension via body language",
+    "camera_angle": "eye-level; slight low angle on faces",
+    "color_palette": "warm, desaturated tones; amber glow",
+    "production_design": "period-accurate 1980s costumes; lantern as key prop; rustic setting"
+   },
+   "description": "The image shows a smiling woman holding a glowing lantern aloft, accompanied by a man in the background, both in a dark setting. The woman\u2019s vintage floral blouse and light cardigan, along with the lantern\u2019s warm glow, create a nostalgic, folk-horror vibe. The framing emphasizes their faces and the lantern, suggesting a moment of discovery or invitation as they venture into darkness. The contrast between warm practical light and surrounding shadow enhances mystery and a sense of impending danger, aligning with the film\u2019s folklore-driven terror where a celebratory mood collides with menace lurking in the dark. Production-era styling, compact lantern, and soft makeup signal a late-70s/early-80s small-town aesthetic, contributing to the film\u2019s archetypal slasher-bolstered by folk tale atmosphere.",
+   "content_type": "image/jpeg",
+   "local_filename": "image_00124.jpg"
+  },
+  "status": "indexed",
+  "similarity": 0.469390377934227,
+  "reranker_score": 0.5927014946937561,
+  "diversity_score": 0.5927014946937561
+ },
+ {
+  "id": "1f0fc505-1a81-45b6-a7d2-fb8349377e7b",
+  "film_id": "22f8de32-4307-40bb-becf-110c8001ad3c",
+  "type": "scene_still",
+  "media_url": "https://cdn.flick.art/films/tt8296030/images/20260221_214451_12abd838.jpg",
+  "metadata": {
+   "r2_key": "films/tt8296030/images/20260221_214451_12abd838.jpg",
+   "file_size": 211706,
+   "film_info": "You Won't Be Alone\n (2022) Directed By: Goran Stolevski. Description: In an isolated mountain village in 19th century Macedonia, a young girl is kidnapped and then transformed into a witch by an ancient spirit.. Stars: Sara Klimoska, Leontina Bainovic, Anamaria Marinca. Writers: Goran Stolevski.",
+   "created_at": "2026-02-21T21:44:51.581099+00:00",
+   "source_url": "https://m.media-amazon.com/images/M/MV5BMmNkN2Y2MjItM2MyZS00MGFmLWFjOTctMTRhMDNmMjUyZWVjXkEyXkFqcGc@._V1_.jpg",
+   "techniques": {
+    "lens": "standard focal length; shallow depth from mid-ground to background",
+    "mood": "isolation, quiet foreboding, rural mystique",
+    "lighting": "soft, diffuse natural light; overcast feel; low contrast",
+    "shot_type": "medium to full (figure in foreground, landscape in background)",
+    "composition": "natural framing with trees; leading lines toward figure and hut; depth via foreground trees",
+    "performance": "body language suggests stillness, hesitant movement; back-facing, introspective stance",
+    "camera_angle": "eye-level, rear view of character",
+    "color_palette": "desaturated greens and browns; cool, earthy",
+    "production_design": "period-appropriate rural village; handmade hut; natural surroundings; authentic costume tones"
+   },
+   "description": "The image shows a young girl with long dark hair seen from behind, standing in a lush, green mountainous setting framed by dark tree trunks. A small cottage or hut sits in the mid-ground, suggesting a rural 19th-century village. The composition uses natural framing to draw the viewer\u2019s eye toward the central figure and the distant structure, conveying isolation and a remote, mythic atmosphere. The muted greens and earthy tones imply a somber mood and a sense of quiet, foreboding potential transformation typical of folk-horror tones.",
+   "content_type": "image/jpeg",
+   "local_filename": "image_00120.jpg"
+  },
+  "status": "indexed",
+  "similarity": 0.480041382480709,
+  "reranker_score": 0.5914212465286255,
+  "diversity_score": 0.5914212465286255
+ },
+ {
+  "id": "d5d8be6c-ce2c-438f-9455-4cfd55e96ee6",
+  "film_id": "b5dc5ac6-3865-45e9-9f26-c89e8bc497f8",
+  "type": "scene_still",
+  "media_url": "https://cdn.flick.art/films/tt2251281/images/20260223_063204_219ac970.jpg",
+  "metadata": {
+   "r2_key": "films/tt2251281/images/20260223_063204_219ac970.jpg",
+   "file_size": 153356,
+   "film_info": "Dark Was the Night\n (2014) Directed By: Jack Heller. Description: An evil is unleashed in a small town when a logging company sets up shop in the neighboring woods.. Stars: Kevin Durand, Lukas Haas, Bianca Kajlich. Writers: Tyler Hisel.",
+   "created_at": "2026-02-23T06:32:04.276043+00:00",
+   "source_url": "https://m.media-amazon.com/images/M/MV5BMTlhNDQzZDYtZGE2Mi00YjM0LWJmOTctZGY0ZTk0ZGM3ZjZkXkEyXkFqcGc@._V1_.jpg",
+   "techniques": {
+    "lens": "Standard zoom; shallow depth of field to separate figures",
+    "mood": "Tension and unease; quiet foreboding",
+    "lighting": "Low-key blue-tinted practicals; cold, desaturated atmosphere",
+    "shot_type": "Medium establishing scene",
+    "composition": "Rule of thirds; foreground officer left, others mid-ground, fence leading depth",
+    "performance": "Controlled, wary stance; restrained dialogue implied by posture",
+    "camera_angle": "Eye-level; medium shot capturing group dynamics",
+    "color_palette": "Cool desaturated blue; minimal warm accents",
+    "production_design": "Rural police wardrobe; rustic fence, bare trees; wintery set dressing"
+   },
+   "description": "Scene still: A rural, frost-lit yard and split-rail fence frame a tense moment as two officers approach an older man in a wide-brimmed hat. The blue-tinted lighting suggests night-for-night or early dawn, with bare trees and a distant log cabin evoking a small-town woodland setting. The officers engage in a restrained, wary exchange, their body language signaling authority and caution. The composition emphasizes distance between characters and the open, encroaching wilderness beyond the fence, underscoring the film\u2019s folklore-horror tension and the intrusion of danger into a quiet community. The shot implies a procedural/police confrontation scene within the town\u2019s edge, foreshadowing supernatural or malevolent force linked to the woods and logging activity.",
+   "content_type": "image/jpeg",
+   "local_filename": "image_00622.jpg"
+  },
+  "status": "indexed",
+  "similarity": 0.504644495470498,
+  "reranker_score": 0.5719978213310242,
+  "diversity_score": 0.5719978213310242
+ },
+ {
+  "id": "72be1949-406a-4301-87c6-1ef2ef3752f5",
+  "film_id": "917d19a7-8070-4505-996c-f100e2190575",
+  "type": "scene_still",
+  "media_url": "https://cdn.flick.art/films/tt3387520/images/20260221_211553_da80cd23.jpg",
+  "metadata": {
+   "r2_key": "films/tt3387520/images/20260221_211553_da80cd23.jpg",
+   "file_size": 168500,
+   "film_info": "Scary Stories to Tell in the Dark\n (2019) Directed By: Andr\u00e9 \u00d8vredal. Description: Pennsylvania, 1968. After playing a joke on a school bully, Stella and her friends decide to sneak into a haunted house that once belonged to the powerful Bellows family, unleashing dark forces that they will be unable to control.. Stars: Zoe Colletti, Michael Garza, Gabriel Rush. Writers: Dan Hageman, Kevin Hageman, Guillermo del Toro.",
+   "created_at": "2026-02-21T21:15:53.656781+00:00",
+   "source_url": "https://m.media-amazon.com/images/M/MV5BMzUwY2ViYmQtNjIwYS00YThhLTk2ZTctZTRmZDZlNjhmMTgwXkEyXkFqcGc@._V1_.jpg",
+   "techniques": {
+    "lens": "normal to slightly wide; shallow depth of field",
+    "mood": "unease; claustrophobic isolation; impending danger",
+    "lighting": "natural golden hour; soft, directional; silhouettes create tension",
+    "shot_type": "wide establishing with focused subject",
+    "composition": "leading lines from cornrows; low angle; centered figure for dominance",
+    "performance": "static, menacing pose; inhuman stillness; implied threat",
+    "camera_angle": "low angle; tracking feel; slight tilt",
+    "color_palette": "desaturated; warm oranges and browns; subtle cyan shadows",
+    "production_design": "haunted scarecrow figure; worn clothing; cornfield setting; decayed props"
+   },
+   "description": "The image shows a scarecrow-like figure suspended in a desaturated cornfield at dusk, with tattered clothing and a humanoid head, creating a menacing silhouette. The perspective places the viewer low and close to the ground, looking up slightly at the suspended figure, framed by tall cornstalks that loom on either side. The scene suggests an impending confrontation or discovery, with the eerie stillness and decayed setting heightening dread. The color palette is muted with warm sunset tones, emphasizing a vintage, haunted atmosphere. This appears to be a narrative frame from Scary Stories to Tell in the Dark, likely a moment where a threat or discovery is introduced in the Bellows house mythos, using a rural,\u968eDistant environment to amplify fear through isolation and uncanny inanimate agents.",
+   "content_type": "image/jpeg",
+   "local_filename": "image_01574.jpg"
+  },
+  "status": "indexed",
+  "similarity": 0.477678601610359,
+  "reranker_score": 0.5457992553710938,
+  "diversity_score": 0.5457992553710938
+ },
+ {
+  "id": "20024ff9-216c-455a-8e99-f05ed402f78a",
+  "film_id": "0b7c8aaf-ac80-4713-b330-3c246b6f69d0",
+  "type": "scene_still",
+  "media_url": "https://cdn.flick.art/films/tt5516328/images/20260221_085828_1ec21851.jpg",
+  "metadata": {
+   "r2_key": "films/tt5516328/images/20260221_085828_1ec21851.jpg",
+   "file_size": 51622,
+   "film_info": "Ghost Stories\n (2017) Directed By: Jeremy Dyson, Andy Nyman. Description: After receiving a file with details of three unexplained cases of apparitions, skeptical professor Phillip Goodman embarks on a terrifying trip.. Stars: Samuel Bottomley, Deborah Wastell, Amy Doyle. Writers: Jeremy Dyson, Andy Nyman.",
+   "created_at": "2026-02-21T08:58:29.522771+00:00",
+   "source_url": "https://m.media-amazon.com/images/M/MV5BOTExNTI3NmYtYmE5MC00NTBjLWEwZGMtNDBlZTk5ODhiZWMwXkEyXkFqcGc@._V1_.jpg",
+   "techniques": {
+    "lens": "standard/medium, shallow depth for background blur",
+    "mood": "tension, claustrophobia, unease",
+    "lighting": "low-key, minimal fill, natural moon-like feel, muted highlights",
+    "shot_type": "establishing/medium",
+    "composition": "leading lines, off-center subject, negative space, depth via forest layers",
+    "performance": "neutral, tense posture, wary gaze implied by body language",
+    "camera_angle": "eye-level, slight low tilt to emphasize threat",
+    "color_palette": "desaturated, cool tones, subtle blue-grey",
+    "production_design": "dark forest set, creature practical effects, wet textured surface"
+   },
+   "description": "Scene still: A dark, wooded night frame featuring a gnarled, tree-like apparition looming toward a lone figure wearing a light-colored shirt at the bottom left. The creature appears organic, almost root-like, with a wet, textured surface that blends into the shadowed undergrowth. The frame conveys claustrophobic menace, suggesting a supernatural encounter as the protagonist edges closer to the unknown. The lighting is minimal, with faint highlights catching the creature\u2019s silhouette and the character\u2019s shoulder, heightening mystery. The composition leans on negative space and the creature\u2019s elongated form to draw the viewer\u2019s eye across the frame, implying a sudden, terrifying reveal just off-screen. This shot plays on fear of the unseen and uses darkness to conceal details, forcing the audience to fill in the horror. The scene is likely a crucial turning point where skepticism confronts evidence of the paranormal, maintaining a restrained, atmospheric approach rather than explicit gore.",
+   "content_type": "image/jpeg",
+   "local_filename": "image_00462.jpg"
+  },
+  "status": "indexed",
+  "similarity": 0.48522662024771,
+  "reranker_score": 0.525439977645874,
+  "diversity_score": 0.525439977645874
+ },
+ {
+  "id": "5cf49779-9187-4f4d-8434-b69450a7a7ec",
+  "film_id": "24683fbd-f8c7-4258-aca9-039e8223cac5",
+  "type": "scene_still",
+  "media_url": "https://cdn.flick.art/films/tt5635086/images/20260222_020859_5810fb7a.jpg",
+  "metadata": {
+   "r2_key": "films/tt5635086/images/20260222_020859_5810fb7a.jpg",
+   "file_size": 89890,
+   "film_info": "God's Own Country\n (2017) Directed By: Francis Lee. Description: Spring. Yorkshire. Young farmer Johnny Saxby numbs his daily frustrations with binge drinking and casual sex, until the arrival of a Romanian migrant worker for lambing season ignites an intense relationship that sets Johnny on a new path.. Stars: Josh O&apos;Connor, Alec Secareanu, Gemma Jones. Writers: Francis Lee.",
+   "created_at": "2026-02-22T02:08:59.633936+00:00",
+   "source_url": "https://m.media-amazon.com/images/M/MV5BOTMyZWUzMjgtZjVjZC00Mjk1LTgzZTMtMWU4ODg0ZTFlZDFlXkEyXkFqcGc@._V1_.jpg",
+   "techniques": {
+    "lens": "standard or short-telephoto; shallow focus on faces",
+    "mood": "intimacy, tension, isolation; quiet vulnerability",
+    "lighting": "low-key, warm firelight; naturalistic; high-contrast shadows",
+    "shot_type": "medium close-up to full body in a single frame; establishing implied space",
+    "composition": "central fire as anchor; two figures balance frame; shallow depth creates isolation",
+    "performance": "subtle gestures; restrained dialogue; tentative eye contact; body language relaxed yet guarded",
+    "camera_angle": "eye-level; static framing; intimate proximity",
+    "color_palette": "warm amber/orange; cool surrounding darkness; desaturated skin tones",
+    "production_design": "ragged outdoor clothes; makeshift camp; fire pit; cups; rough terrain; naturalistic props"
+   },
+   "description": "A night-time outdoor scene around a small, glowing campfire. Two men sit on rough ground, each holding a cup, with one extending his hand toward the other. The dim, amber firelight illuminates their faces and torsos, while the background recedes into deep shadow, suggesting isolation and intimate conversation. The image conveys a moment of quiet connection amid a bleak, rural setting, emphasizing mood over action and hinting at vulnerability beneath rugged exteriors. The composition centers the fire as a warm anchor between the two figures, creating a natural, domestic focal point within otherwise harsh surroundings. The mood teeters between fatigue and tentative openness, characteristic of a late-night exchange that may redefine their relationship or inner states.",
+   "content_type": "image/jpeg",
+   "local_filename": "image_01116.jpg"
+  },
+  "status": "indexed",
+  "similarity": 0.483840935879066,
+  "reranker_score": 0.5400538444519043,
+  "diversity_score": 0.5238522291183472
+ },
+ {
+  "id": "5820855d-9f79-43c3-a9c2-934dad37fb31",
+  "film_id": "b5dc5ac6-3865-45e9-9f26-c89e8bc497f8",
+  "type": "scene_still",
+  "media_url": "https://cdn.flick.art/films/tt2251281/images/20260223_063257_0ba73c19.jpg",
+  "metadata": {
+   "r2_key": "films/tt2251281/images/20260223_063257_0ba73c19.jpg",
+   "file_size": 326497,
+   "film_info": "Dark Was the Night\n (2014) Directed By: Jack Heller. Description: An evil is unleashed in a small town when a logging company sets up shop in the neighboring woods.. Stars: Kevin Durand, Lukas Haas, Bianca Kajlich. Writers: Tyler Hisel.",
+   "created_at": "2026-02-23T06:32:57.989287+00:00",
+   "source_url": "https://m.media-amazon.com/images/M/MV5BMDVjZjU5NjgtY2MwNC00MjUzLTkyMTMtMTkyYmYwNTNhNzYyXkEyXkFqcGc@._V1_.jpg",
+   "techniques": {
+    "lens": "standard to short-telephoto; shallow depth of field",
+    "mood": "tension; claustrophobia; imminent danger",
+    "lighting": "low-key with practical flashlight; greenish night ambient",
+    "shot_type": "medium; two-shot",
+    "composition": "rule of thirds; foreground figures; depth with background blur",
+    "performance": "alert, wary expressions; guarded stance and weapon-ready posture",
+    "camera_angle": "eye-level; handheld implied by motion",
+    "color_palette": "cool desaturated; green nocturnal tint",
+    "production_design": "night wardrobe; sheriff patch; winter coats; rural woods"
+   },
+   "description": "The image appears to be a true scene still from Dark Was the Night (2014). It shows two men\u2014one wearing a sheriff hat\u2014in a nighttime outdoor setting, with a flashlight/torch aimed toward the camera, creating a tense, confrontational moment likely captured during a quiet, illuminated chase or investigation sequence. The composition emphasizes proximity and reaction, with the flashlight flare acting as a narrative cue to danger and urgency amid a dim, wooded backdrop. The left figure looks alert and wary, while the right figure brandishes a light and possibly a weapon, suggesting an escalation or discovery. The greenish night palette and shallow depth of field draw attention to faces and the immediate threat, while the blurred background reinforces isolation and concealment within a rural environment. The image conveys a moment of imminent revelation or confrontation within a minor-town setting, aligning with the film\u2019s premise of a creeping evil unleashed near a logging operation.",
+   "content_type": "image/jpeg",
+   "local_filename": "image_00660.jpg"
+  },
+  "status": "indexed",
+  "similarity": 0.493893066251853,
+  "reranker_score": 0.5321224331855774,
+  "diversity_score": 0.5161587601900101
+ },
+ {
+  "id": "dd9a9a20-47b6-46f4-a0ff-1ee7b6efc462",
+  "film_id": "744b2042-257c-43d6-b7d0-ef77840dfc56",
+  "type": "scene_still",
+  "media_url": "https://cdn.flick.art/films/tt11240506/images/20260222_145649_33324e73.jpg",
+  "metadata": {
+   "r2_key": "films/tt11240506/images/20260222_145649_33324e73.jpg",
+   "file_size": 368307,
+   "film_info": "Nobody Sleeps in the Woods Tonight\n (2020) Directed By: Bartosz M. Kowalski. Description: A group of technology-dependent teenagers goes to offline camp and faces a deadly danger lurking in the woods.. Stars: Julia Wieniawa-Narkiewicz, Michal Lupa, Wiktoria Gasiewska. Writers: Bartosz M. Kowalski, Jan Kwiecinski, Mirella Zaradkiewicz.",
+   "created_at": "2026-02-22T14:56:49.635879+00:00",
+   "source_url": "https://m.media-amazon.com/images/M/MV5BMjgxZmJhZjMtYzIxZC00OWQ0LTljNTQtYmRhYzYwOTliNmExXkEyXkFqcGc@._V1_.jpg",
+   "techniques": {
+    "lens": "Medium focal length; shallow depth of field",
+    "mood": "Tension; menace; isolation",
+    "lighting": "Natural warm backlight; subtle fill; soft shadows on face",
+    "shot_type": "Medium close-up",
+    "composition": "Central framing; shallow depth; foreground subject dominates space",
+    "performance": "Contained, stoic posture; creature\u2019s head slightly angled toward camera",
+    "camera_angle": "Eye-level",
+    "color_palette": "Earthy warm tones; desaturated greens/browns",
+    "production_design": "Rugged plaid shirt; prosthetic facial texture; forest setting"
+   },
+   "description": "This image shows a menacing, humanoid creature with a scarred, stone-like face and heavy plaid shirt, standing in a sunlit forest. The composition centers the creature\u2019s head and upper torso, creating a sense of imminent threat as the blurred trees recede into the background. The warm, late-afternoon light casts soft highlights on its contoured, textured skin, emphasizing its grotesque features. The shallow depth of field isolates the figure from the environment, while the worn clothing suggests a rural, off-grid setting. The frame conveys isolation and danger, with the creature half-turned toward the camera, implying a confrontation or lurking menace just outside the frame. The image appears to be a still chosen from a production with practical effects, not a stylized poster or behind-the-scenes shot. The overall mood hints at horror through a practical creature design and restrained color palette that leans toward earthy tones. The scene likely belongs to a tense moment where characters encounter the creature in a wooded camp area, leveraging atmosphere over overt action.",
+   "content_type": "image/jpeg",
+   "local_filename": "image_00136.jpg"
+  },
+  "status": "indexed",
+  "similarity": 0.488191651558915,
+  "reranker_score": 0.5124630331993103,
+  "diversity_score": 0.5124630331993103
+ },
+ {
+  "id": "3ab85411-01cf-4d6c-b0fa-cfe78fe5317d",
+  "film_id": "9de6c54d-cf3a-4c73-a95d-34404c43bc6d",
+  "type": "scene_still",
+  "media_url": "https://cdn.flick.art/films/tt9204328/images/20260222_095744_ec6b76fc.jpg",
+  "metadata": {
+   "r2_key": "films/tt9204328/images/20260222_095744_ec6b76fc.jpg",
+   "file_size": 144133,
+   "film_info": "Dark Harvest\n (2023) Directed By: David Slade. Description: In a small Midwestern town, a deadly annual ritual unfolds when the mythical nightmare, Sawtooth Jack, rises from the cornfields and challenges the town\u2019s teenage boys in a bloody battle of survival.. Stars: Casey Likes, Emyri Crutchfield, Dustin Ceithamer. Writers: Michael Gilio, Norman Partridge.",
+   "created_at": "2026-02-22T09:57:45.404526+00:00",
+   "source_url": "https://m.media-amazon.com/images/M/MV5BNWNiYWFlNDktNGNkMy00ODdkLWIwOGMtNmNkZDExYWZkZDNhXkEyXkFqcGc@._V1_.jpg",
+   "techniques": {
+    "lens": "Mid to wide; shallow depth of field to separate foreground grass.",
+    "mood": "Tension with serenity; impending threat looming.",
+    "lighting": "Natural sunset; low-key warm tone; subtle rim and lens flare.",
+    "shot_type": "Establishing",
+    "composition": "Rule of thirds; house towers right, figures left; leading lines from sidewalk.",
+    "performance": "Minimal action; silhouettes imply readiness and coordination.",
+    "camera_angle": "Eye-level, expansive establishing feel.",
+    "color_palette": "Desaturated warm with cool shadows; golden hour balance.",
+    "production_design": "Period-appropriate cars; weathered siding; bulletin board; rural town vibe."
+   },
+   "description": "The image reads as a true scene still from the film. It presents a quiet Midwestern street at sunset, with a weathered two-story house, vintage cars parked along a road, and two silhouetted figures near a small group on the grass. The horizon glows with the sun low, casting long shadows and a warm, desaturated palette that emphasizes isolation and a foreboding calm before the ritual confrontation. The composition centers on the house\u2019s massing to anchor the frame, while the figures provide a human scale against the vast rural setting. Subtle foreground grass and a sidewalk edge frame the lower boundary, enhancing depth and a sense of pause before action. The lighting suggests natural late-day sun with a low angle, rim highlights on the house siding, and a slight lens flare near the horizon, contributing to a melancholic mood. The scene implies preparation or gathering rather than action, aligning with a narrative beat preceding danger. The overall tone supports a horror-thriller atmosphere through restrained color and quiet, uneasy stillness.",
+   "content_type": "image/jpeg",
+   "local_filename": "image_00690.jpg"
+  },
+  "status": "indexed",
+  "similarity": 0.507614482062846,
+  "reranker_score": 0.505543053150177,
+  "diversity_score": 0.505543053150177
+ },
+ {
+  "id": "1661d9d2-bcb7-4078-a85b-befc3a959cca",
+  "film_id": "24683fbd-f8c7-4258-aca9-039e8223cac5",
+  "type": "scene_still",
+  "media_url": "https://cdn.flick.art/films/tt5635086/images/20260222_020804_12897e3f.jpg",
+  "metadata": {
+   "r2_key": "films/tt5635086/images/20260222_020804_12897e3f.jpg",
+   "file_size": 132214,
+   "film_info": "God's Own Country\n (2017) Directed By: Francis Lee. Description: Spring. Yorkshire. Young farmer Johnny Saxby numbs his daily frustrations with binge drinking and casual sex, until the arrival of a Romanian migrant worker for lambing season ignites an intense relationship that sets Johnny on a new path.. Stars: Josh O&apos;Connor, Alec Secareanu, Gemma Jones. Writers: Francis Lee.",
+   "created_at": "2026-02-22T02:08:05.237281+00:00",
+   "source_url": "https://m.media-amazon.com/images/M/MV5BMjJkZGNiMDAtY2E2MS00OGM1LTg5NjMtN2U5NGFiNGRhZDdkXkEyXkFqcGc@._V1_.jpg",
+   "techniques": {
+    "lens": "Normal to slight telephoto for compression of the farmstead",
+    "mood": "Isolation, stillness, impending change",
+    "lighting": "Low-key, natural dusk with a single warm interior light for contrast",
+    "shot_type": "Establishing",
+    "composition": "Rule of thirds; the cottage sits off-center with foreground hill leading to the building",
+    "performance": "N/A (frame focuses on environment; no actors present)",
+    "camera_angle": "Eye-level to slightly low, expansive rural vista",
+    "color_palette": "Cool desaturated blues with a warm amber interior glow",
+    "production_design": "Rural Yorkshire farm: stone cottage, barn, stone walls, thatch/rooflines, utilitarian props"
+   },
+   "description": "A moody, dusk-lit rural farmstead in Yorkshire: a stone cottage with a warmly lit interior peeks through a doorway, set against a darkening blue sky and surrounding bare trees and fields. The quiet landscape and restrained farm buildings evoke isolation and the encroaching night, hinting at a turning point in the characters\u2019 lives as the narrative tension builds off-screen.",
+   "content_type": "image/jpeg",
+   "local_filename": "image_01061.jpg"
+  },
+  "status": "indexed",
+  "similarity": 0.459235988918551,
+  "reranker_score": 0.531840443611145,
+  "diversity_score": 0.4999300169944763
+ },
+ {
+  "id": "31b438b4-23dd-4615-965d-cad125f8a399",
+  "film_id": "22f8de32-4307-40bb-becf-110c8001ad3c",
+  "type": "scene_still",
+  "media_url": "https://cdn.flick.art/films/tt8296030/images/20260221_214459_3da09bbb.jpg",
+  "metadata": {
+   "r2_key": "films/tt8296030/images/20260221_214459_3da09bbb.jpg",
+   "file_size": 59987,
+   "film_info": "You Won't Be Alone\n (2022) Directed By: Goran Stolevski. Description: In an isolated mountain village in 19th century Macedonia, a young girl is kidnapped and then transformed into a witch by an ancient spirit.. Stars: Sara Klimoska, Leontina Bainovic, Anamaria Marinca. Writers: Goran Stolevski.",
+   "created_at": "2026-02-21T21:44:59.865809+00:00",
+   "source_url": "https://m.media-amazon.com/images/M/MV5BNDk3ZmNhY2MtZjBkZS00Nzk4LWE4MzYtNjFiYjBiZmNlYmU5XkEyXkFqcGc@._V1_.jpg",
+   "techniques": {
+    "lens": "Standard to short-telephoto for restrained depth",
+    "mood": "Isolation, foreboding, quiet tension",
+    "lighting": "Low-key, natural dusk light; soft, blue cool tones",
+    "shot_type": "Medium shot on a diagonal hillside",
+    "composition": "Rule of thirds with figure on left; horizon high, foreground hill creates depth",
+    "performance": "Subdued, tentative gait; restrained movement",
+    "camera_angle": "Eye-level, slightly low to emphasize ascent",
+    "color_palette": "Cool desaturated blues; limited warm accents",
+    "production_design": "Period-appropriate costume; rural landscape; minimal props"
+   },
+   "description": "The image depicts a solitary figure in a dim, dusky landscape, moving up a grassy slope at dusk. The figure wears a light, flowing garment that reads as historical or folkloric, and the overall mood hints at isolation and mystery. The low light and soft, grainy texture suggest a contemplative, intimate moment rather than a posed promotional shot. The composition places the figure against an expansive sky and hillside, reinforcing a sense of being watched by the terrain itself. This could be a narrative frame capturing a character in transition or pursuit, typical of a mythic or rural-horror texture rather than a studio still. The lack of overt branding or advertisement implies it's a genuine scene from the film rather than a publicity still.",
+   "content_type": "image/jpeg",
+   "local_filename": "image_00127.jpg"
+  },
+  "status": "indexed",
+  "similarity": 0.456681849184332,
+  "reranker_score": 0.5139709711074829,
+  "diversity_score": 0.4985518419742584
+ }
+]

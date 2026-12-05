@@ -1,0 +1,51 @@
+{
+  "success": true,
+  "query": "民国时期裹小脚的中国老太太和三寸金莲小脚的老照片",
+  "count": 6,
+  "ranked": true,
+  "captioned_count": 6,
+  "results": [
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/453393795f29.jpg",
+      "caption": "三双老旧织锦布鞋鞋面，花色各异，摆放于白色地面。",
+      "source": "BigGo",
+      "original_width": "3000px",
+      "original_height": "3000px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/83bb49d06c4e.jpg",
+      "caption": "《姑苏往事》书籍封面及出版信息，包含文字：《姑苏往事》、作者：李国正、古吴轩出版社、2013-3、233页、23.00元、平装、ISBN:978-7-5546-0424-3。",
+      "source": "Scribd",
+      "original_width": "768px",
+      "original_height": "1024px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/de2c5641f6bf.png",
+      "caption": "三义卡通形象在树下石路上指向远处房屋，画面清晰无文字。",
+      "source": "狸猫故事网",
+      "original_width": "1597px",
+      "original_height": "793px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/6918ff226e96.jpg",
+      "caption": "《丑陋的中国人》书籍封面，柏杨著，古吴轩出版社。",
+      "source": "Scribd",
+      "original_width": "768px",
+      "original_height": "1024px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/5d47dc4b2f58.jpg",
+      "caption": "图片显示大量乱码文字（方块字符），含标题“睡觉 睡觉（1）”，文字内容无法辨认。",
+      "source": "Scribd",
+      "original_width": "768px",
+      "original_height": "1024px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/f80763134f2e.jpg",
+      "caption": "古装剧剧照，几位古装男子聚集树旁，背景有马车和驴，画面清晰无文字。",
+      "source": "爱奇艺",
+      "original_width": "1280px",
+      "original_height": "720px"
+    }
+  ]
+}

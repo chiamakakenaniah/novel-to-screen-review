@@ -1,0 +1,51 @@
+{
+  "success": true,
+  "query": "农村大黑狗看家护院夜晚",
+  "count": 6,
+  "ranked": true,
+  "captioned_count": 6,
+  "results": [
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/831a7175b21d.jpg",
+      "caption": "黑色小狗戴红色胸背带，草地站立。图中包含文字：“养狗必选”、“抢一个！”。",
+      "source": "淘宝好物网- Taobao",
+      "original_width": "1200px",
+      "original_height": "1200px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/75debe5cae7b.jpeg",
+      "caption": "主人指着黑狗握手，狗穿黑色连帽衫，背景有吉他。",
+      "source": "m.baidu.com",
+      "original_width": "1172px",
+      "original_height": "838px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/532ee5cde32f.jpg",
+      "caption": "老人伸手喂坐在街边的土黄色狗",
+      "source": "爱奇艺",
+      "original_width": "1280px",
+      "original_height": "720px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/4ae6b51a3d80.jpg",
+      "caption": "红外相机夜间拍到野生动物，含CCTV13台标及文字：红外相机拍摄画面、北京、生态空间 共生共享、温榆河公园为野生动物留住“一心三核”。",
+      "source": "国家林业和草原局",
+      "original_width": "1920px",
+      "original_height": "992px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/33b13ec322b4.jpg",
+      "caption": "黑鹳飞过水面，央视新闻截图，含台标和字幕：北京房山、中国野生动物保护协会理事 李理、和咱们越冬的黑鹳结为夫妻、资料。（有台标logo）",
+      "source": "国家林业和草原局",
+      "original_width": "1920px",
+      "original_height": "995px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/f1ee74eaabda.png",
+      "caption": "黑暗山洞中人物持灯探查，画面包含文字：三多·望舒、不败声、BUZHISHENG。",
+      "source": "小宇宙",
+      "original_width": "2048px",
+      "original_height": "2048px"
+    }
+  ]
+}

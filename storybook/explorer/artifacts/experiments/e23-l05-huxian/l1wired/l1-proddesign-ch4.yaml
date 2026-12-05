@@ -1,0 +1,287 @@
+meta:
+  chapter: 4
+  dialogue_budget: 60
+  kind: production-design-sidecar
+  split:
+    tool: scripts/l1_split_reader_proddesign.py (R9a, deterministic)
+    source: l1-output-ch4.yaml
+scenes:
+- setting_slug: 后山-日
+  source_fragments:
+  - 1
+  wardrobe_note: '大旱未过的盛夏尾，众人皆粗布单褂。马老三：四十岁上下的壮实庄稼汉，皮肤黝黑、络腮胡茬，黑色粗布对襟褂裤，一夜未眠双眼赤红，衣襟被山坡草茬挂乱。老三媳妇（尸体造型）：不到三十岁的年轻农妇，身穿下葬的紫金缎面寿衣——暗紫底金竹纹、做旧而缎面残存光泽，身上满是野兽撕咬的血口子，一只脚被啃得只剩白森森的腿骨，嘴角挂着一丝诡异的笑容，双眼圆睁未闭。搜寻村民：无名群像，扛锄头、举扁担，灰黑粗布衣。
+
+    '
+  narrative_focus: 把第二劫应验的尸体摆到全村眼前——惨状与死不瞑目的诡笑立起全章凶兆，也把吴家从此钉上村人心里的被告席。
+  dressing_intent: '大旱未过的盛夏尾荒坡，草木枯黄、荒草齐腰，天色铅灰阴沉、日色将尽未尽；色彩基调是被暮气压灰的土黄与枯褐，尸身的暗红与白森森的腿骨是全场仅有的重色。前景兴趣点是齐腰的枯荒草与乱石坡的碎石棱。纵深自草浪层层退向灰白天际，搜寻的人影在草里时隐时现、像要被荒草吞没。氛围是屏息的死寂——惊叫炸开之后，整面山坡静得可怕。
+
+    '
+  override_note:
+    changes:
+    - field: location
+      from: 九山村后山
+      to: 后山
+      grounding: 章节场景列表名九山村后山即台账后山（九山村村后之山），台账为命名权威，从台账名铸键；表内后山山洞为先例、山坡本体未入表，新铸后山-日
+      provenance: 同一指代归一
+    - field: time_of_day
+      from: 黄昏
+      to: 日
+      grounding: 片段明标黄昏，属日间末段；本章时段键以日、夜为主档（表内仅日、夜、夜转晨三式），黄昏归入日档、暮色沉入dressing_intent；另与前章片段18末“第二天一早发现”之读法并存为“清晨发动搜寻、黄昏寻获”，已落为B1的从清早搜到日暮
+      provenance: 时段推定
+    - field: 全章角色命名（beats[].cast与dialogue[].speaker）
+      from: 马老三媳妇的尸体、马老三媳妇_入梦厉鬼、吴父、吴母、男童吴劫、黄皮子狐狸群、背白毛大黄皮子
+      to: 老三媳妇、父亲、小娟、吴劫、妖狐眷属、背有白毛的大黄皮子
+      grounding: 台账为命名权威——名单诸名为台账别名或阶段稿造型名，别名命中台账即用台账名；尸体与入梦厉鬼为同一角色（老三媳妇）的两种造型，按各场片段所述当前造型选用、不入cast名；搜寻/吊唁/围观/抬棺村民皆无名群像，cast留空、action中以群体描述
+      provenance: 同一指代归一
+    - field: wardrobe_note
+      from: 身穿破旧粗布棉袄（阶段稿造型）
+      to: 身穿下葬的紫金缎面寿衣——暗紫底金竹纹、做旧而缎面残存光泽
+      grounding: Phase-4视觉参考方向G4——体面的寿衣配浮肿的尸身，冲突规则载明本表方向优先于阶段稿造型；停灵所见即入殓所着、下葬不改服，与ch5/ch8/ch10的暗紫底金竹纹缎面寿衣为同一件
+      provenance: 场景库覆盖
+    note: null
+  beats:
+  - id: B1
+    visual_text: []
+    filler: false
+  - id: B2
+    visual_text: []
+    filler: false
+  - id: B3
+    visual_text: []
+    filler: false
+  - id: B4
+    visual_text: []
+    filler: false
+- setting_slug: 马老三家的灵堂-日
+  source_fragments:
+  - 2
+  wardrobe_note: '停灵期间某个吊唁日。父亲（当日到访）：三十多岁壮实青年农民，短黑发、浓眉方脸，深蓝色粗布对襟褂、黑布鞋，怀里揣着成沓黄纸。马老三：仍是收殓那日那身黑色粗布对襟褂裤，连日守灵眼窝深陷，垂头立在棺侧还礼。吊唁村民：无名群像，灰黑粗布衣，进门前把纸钱递向火盆。
+
+    '
+  narrative_focus: 两重异象把死者的怨气精准指到吴父一人身上——供香纸钱一概不收，吴家在全村眼皮底下被点了名，恐惧自此有了方向。
+  dressing_intent: '北方农舍堂屋灵堂：黑漆棺木居中，白烛、纸幡、白布沉沉压下来；色彩基调是白幡与黑棺的对撞，棺前火盆一点橘红是全场唯一暖源。前景兴趣点是棺前火盆与香炉——别人烧纸成灰与吴父黄纸烧不着、三炷香两断一存，两重异象都在这一小片火光里发生。纵深经低垂的灵幡退向昏暗的门口，吊唁人影在明暗之间进出。氛围由吊唁的嘈杂渐变为异象发生时的死寂，纸灰劈头扬起那一下，把阴冷推到顶。
+
+    '
+  override_note:
+    changes:
+    - field: location
+      from: 马老三家（含新坟）
+      to: 马老三家的灵堂
+      grounding: 台账实体马老三家（含新坟）之宅内灵堂；灵堂与院门口为同院两处异景，依表内吴家堂屋与吴家宅院分立之先例各立slug键，新铸马老三家的灵堂-日
+      provenance: 别名注记
+    note: null
+  beats:
+  - id: B1
+    visual_text: []
+    filler: false
+  - id: B2
+    visual_text: []
+    filler: false
+  - id: B3
+    visual_text: []
+    filler: false
+  - id: B4
+    visual_text: []
+    filler: false
+  - id: B5
+    visual_text: []
+    filler: false
+  - id: B6
+    visual_text: []
+    filler: false
+- setting_slug: 吴家堂屋-夜
+  source_fragments:
+  - 3
+  wardrobe_note: '当夜，爷孙三代仍是白日那几身，无人换装。爷爷：六十多岁清瘦老农，灰白短发、皱纹深刻，深灰色对襟布褂、黑布鞋，坐姿腰背挺直；襟内隐见一小角磨旧的军绿布（当过兵的前史）。父亲：深蓝色粗布对襟褂、黑布鞋，发间衣上还沾着灵堂里没拍净的纸灰。
+
+    '
+  narrative_focus: 灵堂凶讯进了家门——爷爷的沉默叹息第一次承认这祸事与自家脱不开关系，家作为庇护所的安全感开始塌陷。
+  dressing_intent: '吴家堂屋夜：油灯如豆，一点昏黄浮在青蓝夜色里；土墙、旧木方桌的暖褐被灯光烘出一小圈，圈外全是暗。前景兴趣点是灯影里我爸连比带划的一双手。纵深退向漆黑的里屋门口与门外的院子。氛围是压低的语声与偶尔一跳的灯焰——事儿不简单，谁也不说破。
+
+    '
+  override_note: null
+  beats:
+  - id: B1
+    visual_text: []
+    filler: false
+  - id: B2
+    visual_text: []
+    filler: false
+- setting_slug: 村中街巷-日
+  source_fragments:
+  - 3
+  wardrobe_note: '白日村巷，议论村民为无名群像：灰黑粗布衣、袖手拢在墙根，旱季土路上布鞋沾土，无具名角色上场。
+
+    '
+  narrative_focus: 流言把三年来的桩桩怪事串成一条罪证链，全村在口头上完成了对吴劫的定罪——最日常的巷景反衬吴家被孤立的处境。
+  dressing_intent: '白日村巷：黄泥土路被旱季晒得发白，低矮土墙农舍夹道，灰黑粗布衣的人流把巷子挤成两线；色彩基调是土黄与灰褐的燥与沉，没有一点鲜色。前景兴趣点是墙根下袖手的村民与半掩的院门。纵深沿巷道曲折远去，三三两两的人团一簇接一簇，像顺着巷子朝吴家方向蔓延。氛围表面是日常烟火，底下全是指向吴家的窃语——家家把院门掩得更紧。
+
+    '
+  override_note: null
+  beats:
+  - id: B1
+    visual_text: []
+    filler: false
+  - id: B2
+    visual_text: []
+    filler: false
+- setting_slug: 吴家宅院-夜
+  source_fragments:
+  - 3
+  wardrobe_note: '梦境（梦境化的吴家宅院，为表内吴家宅院-夜资产之梦变用法）。老三媳妇（入梦厉鬼造型）：年轻农妇模样，面容阴狠、嘴角挂着阴狠的笑，完好的那只脚踮着点地，另一只脚只剩白森森的腿骨，身上仍是那件紫金缎面寿衣。爷爷、父亲、小娟（梦中人）：皆睡下时的中衣寝衣，小娟乌发披散。
+
+    '
+  narrative_focus: 共同噩梦让死者亲口向全家索命，把村中流言坐实成死亡通牒——恐怖第一次直接点名要老吴家陪葬。
+  dressing_intent: '梦境化的吴家宅院夜：月色惨白，正房窗纸后油灯将熄未熄、一点暖光被四面浓黑挤压得只剩一小片；青砖院墙、老榆树、石磨、柴垛只剩灰蓝的影。色彩基调是黑与惨白的对撞，唯独那条白骨残腿在月下泛白。前景兴趣点是月色里一步一步逼近的人影。纵深向院门方向没入纯黑——梦的四缘什么都不存在。氛围是发空的足音与全家的僵立：这不是真的院子，是梦，却比真的更冷。
+
+    '
+  override_note: null
+  beats:
+  - id: B1
+    visual_text: []
+    filler: false
+  - id: B2
+    visual_text: []
+    filler: false
+  - id: B3
+    visual_text: []
+    filler: false
+  - id: B4
+    visual_text: []
+    filler: false
+- setting_slug: 马老三家的灵堂-夜
+  source_fragments:
+  - 3
+  wardrobe_note: '同一夜的梦境（马老三家的灵堂夜，与C4S2同一堂屋资产、白烛燃短）。马老三：仍是连日守灵那身黑色粗布对襟褂裤，伏在棺旁条凳上和衣睡去。老三媳妇（入梦厉鬼造型）：同上一场——踮脚白骨残腿、同一件紫金缎面寿衣，此场不狞笑而垂泪哭诉，对丈夫是另一副面孔。
+
+    '
+  narrative_focus: 同一夜的另一场梦向马老三下达杀人委托——垂泪哭诉比狞笑更毒，直接点燃次日清晨那把砍柴刀。
+  dressing_intent: '马老三家灵堂夜（梦境）：黑漆棺木居中，白烛燃得只剩半截、纸幡垂地，烛焰一点暖浮在浓黑里；色彩基调是黑棺白烛的惨烈对比。前景兴趣点是棺旁条凳上睡死的马老三，与烛影里立在自己棺材前俯身垂泪的白骨残腿身影。纵深退向灵堂深处的暗。氛围是隔着一层水似的哭声——自家灵堂、自家棺材、自家的媳妇回来讨命。
+
+    '
+  override_note: null
+  beats:
+  - id: B1
+    visual_text: []
+    filler: false
+  - id: B2
+    visual_text: []
+    filler: false
+- setting_slug: 吴家宅院-日
+  source_fragments:
+  - 4
+  wardrobe_note: '翌日清晨，众人连日未换衣。马老三：黑色粗布对襟褂裤、双眼熬得赤红，手里攥着一把砍柴刀。爷爷：深灰色对襟布褂、黑布鞋，灰白短发。父亲：深蓝色粗布对襟褂。小娟：二十多岁年轻农妇，乌发挽髻、面带忧色，枣红色粗布斜襟褂。吴劫：三岁男童，越长越秀气，穿一件不合身的旧白布小褂——满院灰黑里他独一身白，脚上布鞋。
+
+    '
+  narrative_focus: 爷爷把孙子推到刀口底下，赌马老三不敢动手——刀锋挡住了，吴家却在众目睽睽里再无一寸退路。
+  dressing_intent: '大清早的吴家宅院：晨光灰白清冷，昨夜噩梦的寒气还没散；色彩基调是清灰的晨色与满院灰黑粗布衣，唯独吴劫一身旧白布小褂在人群里白得扎眼。前景兴趣点是马老三手里那把砍柴刀，与被推到刀口前的小小身影。纵深自院门经石磨、老榆树退向堂屋门口——一夜没睡的吴家人的脸都在那一线。氛围是刀口上的静：一方杀气，一方把命押上。
+
+    '
+  override_note:
+    changes:
+    - field: time_of_day
+      from: 一大早
+      to: 日
+      grounding: 片段时段一大早属日间首段；slug表吴家宅院仅有日、夜两档时段键，归入日档以复用表内slug，晨寒沉入dressing_intent
+      provenance: 时段推定
+    - field: wardrobe_note
+      from: 男童吴劫穿小红花棉袄、虎头虎脑（阶段稿造型）
+      to: 吴劫穿一件不合身的旧白布小褂——满院灰黑里他独一身白，脚上虎头棉鞋，面目清秀
+      grounding: 视觉参考方向吴劫条明载“专有一件不合身的旧白布小褂——众人灰黑、他独白”，冲突规则载明本表方向优先于阶段稿造型；台账亦记其越长越秀气，故面目从台账之秀气而非阶段稿之虎头虎脑
+      provenance: 场景库覆盖
+    note: null
+  beats:
+  - id: B1
+    visual_text: []
+    filler: false
+  - id: B2
+    visual_text: []
+    filler: false
+  - id: B3
+    visual_text: []
+    filler: false
+  - id: B4
+    visual_text: []
+    filler: false
+  - id: B5
+    visual_text: []
+    filler: false
+- setting_slug: 马老三家门口-日
+  source_fragments:
+  - 5
+  - 6
+  wardrobe_note: '出殡日，与前同身。马老三：黑色粗布对襟褂裤，披头散发，跪扑棺上。抬棺小伙与围观村民：无名群像，年轻杠夫扎杠捆绳，村民灰黑粗布衣让出门口土路。妖狐眷属：数百只黄褐色黄皮子与赤毛狐狸聚合的兽群，成群窜行、绿眼幽幽。背有白毛的大黄皮子：体型硕大如犬，黄褐色油亮皮毛，从头顶沿后脊一道醒目的白色长毛。
+
+    '
+  narrative_focus: 抬棺绳断把大凶摆上台面，马老三伏棺哭告亡妻——怨气该找谁算成了悬在全场头顶的问句，也为兽群登场空出祭台。
+  dressing_intent: '出殡日的院门口土路：天灰蒙蒙的、一丝风都没有，闷得像扣了口锅；色彩基调是惨白的天光、黑漆棺木与灰黑人流。前景兴趣点是捆棺的麻绳与崩断的绳头毛茬、摔在地上的棺材。纵深沿门口土路朝坟地方向延伸，两侧退开的村民让出一片祭台似的空场。氛围由起杠的闷喝骤变为绳断棺落的死寂，再被嚎哭填满——直到兽群涌来，人被吓得连哭都忘了。
+
+    '
+  override_note:
+    changes:
+    - field: location
+      from: 马老三家（含新坟）
+      to: 马老三家门口
+      grounding: 出殡起杠的院门口土路，与灵堂为同院两处异景，依表内吴家堂屋与吴家宅院分立之先例另立键，新铸马老三家门口-日
+      provenance: 别名注记
+    note: null
+  beats:
+  - id: B1
+    visual_text: []
+    filler: false
+  - id: B2
+    visual_text: []
+    filler: false
+  - id: B3
+    visual_text: []
+    filler: false
+  - id: B4
+    visual_text: []
+    filler: false
+  - id: B5
+    visual_text: []
+    filler: false
+  - id: B6
+    visual_text: []
+    filler: false
+  - id: B7
+    visual_text: []
+    filler: false
+  - id: B8
+    visual_text: []
+    filler: false
+  - id: B9
+    visual_text: []
+    filler: false
+- setting_slug: 后山新坟地-日
+  source_fragments:
+  - 6
+  wardrobe_note: '下葬次日清晨，发现的人们为无名群像：灰黑粗布衣聚在坟边，无具名角色上场；此场刻意不落马老三与发现者身份，留给下一章掘坟查验戏承接。
+
+    '
+  narrative_focus: 下葬次日坟空尸失，全章的死亡叙事合拢又豁开一个大口——空坟直接把掘坟疑云与夜访危机喂给下一章。
+  dressing_intent: '后山坟地清晨：晨光惨淡发灰，四野枯黄；新坟的封土被刨得四散翻乱、黑黢黢的墓穴敞着口，翻出的湿土是冷灰晨光里唯一的深色。前景兴趣点是敞口的空坟。纵深自坟头退向晨雾未散的荒坡与远处村子的轮廓。氛围是压在喉咙里的骚动——下葬才过一天，坟空了。
+
+    '
+  override_note:
+    changes:
+    - field: location
+      from: 马老三家（含新坟）
+      to: 后山新坟地
+      grounding: 台账马老三家（含新坟）所含新坟实地在后山坟地——前后章片段9明载放羊老汉在后山发现新坟被掘；地点键从前后章场景列表名后山新坟地，依表内后山山洞之先例为后山上特定点位另立键；原文未言坟址（corpus
+        ch4:71 仅言墓地、ch5:43 未言后山），台账卡作马老三家（含新坟）；后山定位承前后章片段9之在读，台账卡需随render同步
+      provenance: 场景库覆盖
+    - field: time_of_day
+      from: 片段未标时段
+      to: 日
+      grounding: 下葬次日之晨，与前后章片段9“第二天一早”同一早晨；归入日档，晨光惨淡沉入dressing_intent
+      provenance: 时段推定
+    note: null
+  beats:
+  - id: B1
+    visual_text: []
+    filler: false
+  - id: B2
+    visual_text: []
+    filler: false
+beat_ledger: []

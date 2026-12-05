@@ -1,0 +1,92 @@
+{
+ "book": "e23",
+ "chapters": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10
+ ],
+ "inventory": [
+  {
+   "chapter": 1,
+   "scenes": 9,
+   "shots": 91,
+   "verdict": "validate-l3 0-FAIL (s67/s68 revalidation)"
+  },
+  {
+   "chapter": 2,
+   "scenes": 11,
+   "shots": 83,
+   "verdict": "validate-l3 0-FAIL (s67/s68 revalidation)"
+  },
+  {
+   "chapter": 3,
+   "scenes": 7,
+   "shots": 69,
+   "verdict": "validate-l3 0-FAIL (s67/s68 revalidation)"
+  },
+  {
+   "chapter": 4,
+   "scenes": 9,
+   "shots": 67,
+   "verdict": "validate-l3 0-FAIL (s67/s68 revalidation)"
+  },
+  {
+   "chapter": 5,
+   "scenes": 3,
+   "shots": 61,
+   "verdict": "validate-l3 0-FAIL (s67/s68 revalidation)"
+  },
+  {
+   "chapter": 6,
+   "scenes": 6,
+   "shots": 73,
+   "verdict": "validate-l3 0-FAIL (s67/s68 revalidation)"
+  },
+  {
+   "chapter": 7,
+   "scenes": 10,
+   "shots": 116,
+   "verdict": "validate-l3 0-FAIL (s67/s68 revalidation)"
+  },
+  {
+   "chapter": 8,
+   "scenes": 1,
+   "shots": 51,
+   "verdict": "validate-l3 0-FAIL (s67/s68 revalidation)"
+  },
+  {
+   "chapter": 9,
+   "scenes": 2,
+   "shots": 72,
+   "verdict": "validate-l3 0-FAIL (s67/s68 revalidation)"
+  },
+  {
+   "chapter": 10,
+   "scenes": 7,
+   "shots": 95,
+   "verdict": "validate-l3 0-FAIL (s67/s68 revalidation)"
+  }
+ ],
+ "census": {
+  "shots": 778,
+  "dialogue": 133,
+  "vo": 79,
+  "visual_text": 0,
+  "prop_state": 772,
+  "gap_notes": 127,
+  "alt_refs": 180,
+  "shots_without_characters": 89
+ },
+ "consumer_shape": {
+  "fails": 0,
+  "verdict": "PASS"
+ },
+ "tool": "scripts/e23-seam-package.py"
+}

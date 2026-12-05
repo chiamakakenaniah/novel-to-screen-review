@@ -1,0 +1,51 @@
+{
+  "success": true,
+  "query": "民国时期大刀队士兵手持大刀的老照片",
+  "count": 6,
+  "ranked": true,
+  "captioned_count": 6,
+  "results": [
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/7de1a219cf10.png",
+      "caption": "清代士兵持长矛老照片上色图，含文字“搜狐号@历史小破站”（有水印）。",
+      "source": "搜狐",
+      "original_width": "800px",
+      "original_height": "1342px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/4a2243a710df.jpg",
+      "caption": "博物馆展出的清代镖宝锁口宝剑，含标签文字：武林天下 说明历史、镖宝锁口宝剑、清代、中国武术 史话展。",
+      "source": "知乎专栏",
+      "original_width": "1080px",
+      "original_height": "1138px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/cdcb82a97814.jpg",
+      "caption": "男子于《军人魂》新书发表会演讲，背景有书封与青天白日旗，含文字：军人魂、新書發表會、聯合開Pod、部隊鍋、圖／聯合報系資料照片。",
+      "source": "YouTube",
+      "original_width": "1280px",
+      "original_height": "720px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/270864f745cc.jpg",
+      "caption": "图片为书籍页面《尾张的形势》，包含大量文字信息及注释，无需完整输出。",
+      "source": "Scribd",
+      "original_width": "768px",
+      "original_height": "1024px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/56d4218f6f29.jpg",
+      "caption": "老照片：戴棉帽眼镜的男子坐椅持书，包含文字“政协赫章县委员会副主席 葛布教会传道 王明道 先生”。",
+      "source": "走近石门坎",
+      "original_width": "1200px",
+      "original_height": "1824px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/36ed94e397f9.jpg",
+      "caption": "《封神演义》书籍封面，武士斗龙图，文字：封神演义、〔明〕许仲琳 著",
+      "source": "百度百科",
+      "original_width": "1029px",
+      "original_height": "1029px"
+    }
+  ]
+}

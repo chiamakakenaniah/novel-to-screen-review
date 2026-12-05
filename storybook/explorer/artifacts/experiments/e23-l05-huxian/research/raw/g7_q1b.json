@@ -1,0 +1,51 @@
+{
+  "success": true,
+  "query": "北方农村老院子夜晚昏暗灯光老照片",
+  "count": 6,
+  "ranked": true,
+  "captioned_count": 5,
+  "results": [
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/3ce9f3185dc7.jpg",
+      "caption": "夜晚古街，挂满红灯笼，右侧有招牌，含大量文字信息。",
+      "source": "川叶",
+      "original_width": "1360px",
+      "original_height": "1360px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/d77cae3d3c21.jpeg",
+      "caption": "黄昏下的大桥剪影，天空有新月，水面倒映灯光。图中有水印文字：©FENG。",
+      "source": "InfoQ 写作社区",
+      "original_width": "864px",
+      "original_height": "1151px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/02ccfcce4894.png",
+      "caption": "仿轻小说封面插画，夕阳楼宇，含文字“ある哥群周刊帅气の15”、“Toaru Shuaiqino Gequnweekly”，右下有“文库”logo。",
+      "source": "洛谷",
+      "original_width": "1920px",
+      "original_height": "1080px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/069539108468.jpg",
+      "caption": "民国传统店铺老照片，图中包含大量文字信息。",
+      "source": "北京日报",
+      "original_width": "991px",
+      "original_height": "1024px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/538639a1fcc0.jpg",
+      "caption": "",
+      "source": "北京日报",
+      "original_width": "1022px",
+      "original_height": "1024px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/f4e51d44dbb6.jpg",
+      "caption": "雪中老旧厂舍，墙上有残缺标语“艰苦奋斗”，画面清晰。",
+      "source": "凤凰网",
+      "original_width": "1080px",
+      "original_height": "1334px"
+    }
+  ]
+}

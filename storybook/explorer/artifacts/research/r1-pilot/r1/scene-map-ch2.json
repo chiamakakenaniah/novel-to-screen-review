@@ -1,0 +1,32 @@
+{
+  "chapter": 2,
+  "scenes": [
+    {
+      "setting": "九山村“我”家（堂屋、院、屋门口）与村外路上",
+      "time": "吴半仙死后数日→此后三年（含一夜兽送口粮、三年生活蒙太奇）",
+      "ids": ["c2p1", "c2p2", "c2p3", "c2p4", "c2p5", "c2p6", "c2p7", "c2p8", "c2p9", "c2p10", "c2p11", "c2p12", "c2p13", "c2p14", "c2p15", "c2p16", "c2p17", "c2p18", "c2p19", "c2p20", "c2p21", "c2p22", "c2p23", "c2p24", "c2p25", "c2p26", "c2p27", "c2p28", "c2p29", "c2p30", "c2p31", "c2p32", "c2p33", "c2p34", "c2p35", "c2p36", "c2p37", "c2p38", "c2p39", "c2p40", "c2p41", "c2p42"],
+      "premise_ids": ["c2p1", "c2p2", "c2p4", "c2p5"],
+      "turn_at": "c2p42"
+    }
+  ],
+  "spine_refs": ["吴半仙横死与抱回婴儿", "兽群夜送口粮（三年不断）", "三岁生日应劫：村中死一人，众口归咎于“我”"],
+  "plants": [
+    {"plant_ref": "吴半仙心术不正、贪图“我”身上一样东西、还想要“我”的命（师父后文揭）", "state": "planted_open", "chunk": "c2p8"},
+    {"plant_ref": "三劫之难：九岁那劫最厉害，渡不过即死（最大转机）", "state": "planted", "chunk": "c2p2"},
+    {"plant_ref": "三年一大劫（三岁首劫）", "state": "payoff_same_chapter", "chunk": "c2p42"},
+    {"plant_ref": "兽群供养（眷属身份的持续证明）", "state": "planted", "chunk": "c2p33"}
+  ],
+  "episode_hook": {
+    "ends_on_hook": true,
+    "internal_hooks": [
+      "吴半仙到底贪图“我”身上什么东西？（c2p8，留待师父揭）",
+      "夜里进院的白毛狐狸是何身份？（c2p16-18）",
+      "三岁这劫死者是谁、怎么死的？（c2p42，下章）"
+    ]
+  },
+  "source_defects": [
+    {"chunk": "c2p19", "defect": "长句连写、心理夹杂动作（心里的想的是→心里的想法是），口语别字，不影响内容"}
+  ],
+  "confidence": "high",
+  "flags": ["time_skip_heavy_chapter", "montage_required"]
+}

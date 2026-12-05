@@ -1,0 +1,51 @@
+{
+  "success": true,
+  "query": "东北农村农家院木大门院墙照片",
+  "count": 6,
+  "ranked": true,
+  "captioned_count": 6,
+  "results": [
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/9d16bbd77824.jpeg",
+      "caption": "乡村庭院中两棵开满白花的树，背景为土墙瓦房。",
+      "source": "荆楚网",
+      "original_width": "1200px",
+      "original_height": "900px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/2d1dd07afc23.jpg",
+      "caption": "刻有精忠报国的石碑，背景包含大量文字信息。",
+      "source": "北京市文化和旅游局",
+      "original_width": "1269px",
+      "original_height": "1034px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/3952f46f4ccf.png",
+      "caption": "日寇屠村遗址石碑，含监控及公众号冬雷无声电光闪水印。",
+      "source": "新媒体经济网",
+      "original_width": "1080px",
+      "original_height": "735px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/34c678c8be94.jpg",
+      "caption": "蓝天下的古村池塘，传统砖瓦建筑倒映水中。",
+      "source": "百度百科",
+      "original_width": "1524px",
+      "original_height": "1524px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/604f5a9e9580.jpg",
+      "caption": "装饰画：乡村小院里孩子写作业、老人推磨，门贴福字。",
+      "source": "Taobao",
+      "original_width": "1440px",
+      "original_height": "1440px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/6069893d9a29.jpg",
+      "caption": "江津古镇长桌宴，右下角有江津融媒体中心水印。",
+      "source": "重庆- 凤凰网",
+      "original_width": "1080px",
+      "original_height": "809px"
+    }
+  ]
+}

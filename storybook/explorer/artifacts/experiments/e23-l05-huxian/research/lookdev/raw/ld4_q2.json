@@ -1,0 +1,362 @@
+[
+ {
+  "id": "e00fb51f-0241-45c0-a87c-0fe44388e8b8",
+  "film_id": "e87dd9b6-8c3b-4ce0-90e3-e42371514e16",
+  "type": "scene_still",
+  "media_url": "https://cdn.flick.art/films/tt4574334/images/20260318_020324_68fd45b8.jpg",
+  "metadata": {
+   "r2_key": "films/tt4574334/images/20260318_020324_68fd45b8.jpg",
+   "file_size": 235541,
+   "film_info": "Stranger Things\n (2016) Description: In 1980s Indiana, a group of young friends witness supernatural forces and secret government exploits. As they search for answers, the children unravel a series of extraordinary mysteries.. Stars: Millie Bobby Brown, Finn Wolfhard, Winona Ryder. Writers: Matt Duffer, Ross Duffer.",
+   "created_at": "2026-03-18T02:03:24.557730+00:00",
+   "source_url": "https://m.media-amazon.com/images/M/MV5BNWU0MjcyMWEtMTZkZS00Yzk1LTgxYmUtMTBmMTU2MDliZDY5XkEyXkFqcGc@._V1_.jpg",
+   "techniques": {
+    "lens": "wide-angle, deep space, fore/mid/background layers",
+    "mood": "grandiose danger, dread, awe",
+    "lighting": "high-contrast, warm firelight, backlit silhouette",
+    "shot_type": "establishing",
+    "composition": "central silhouette, horizon line, foreground trees, diagonal lightning",
+    "performance": "not applicable (creature silhouette); implied threat and scale",
+    "camera_angle": "eye-level to slightly low, expansive wide view",
+    "color_palette": "desaturated orange/red, high contrast",
+    "production_design": "industrial rural setting, fire effects, supernatural silhouette, period-accurate landscape"
+   },
+   "description": "A dramatic frame from Stranger Things depicting a fiery landscape at night with a large, shadowy creature-like silhouette suspended above the trees as lightning splits the sky. The glow from the flames illuminates smoke and bare branches, while a barbed-wire fence runs horizontally across the mid-ground, suggesting a rural Indiana setting. The image conveys imminent danger and otherworldly intrusion, with the creature\u2019s form invoking a classic monster-on-the-horizon motif. The composition centers the silhouette within a volcanic palette of orange and red, heightening danger and mystery. This appears to be a scene still captured from the film\u2019s narrative content, likely used to convey a pivotal encounter between the kids and the supernatural threat.",
+   "content_type": "image/jpeg",
+   "local_filename": "image_01245.jpg"
+  },
+  "status": "indexed",
+  "similarity": 0.455515613946778,
+  "reranker_score": 0.6568146347999573,
+  "diversity_score": 0.6568146347999573
+ },
+ {
+  "id": "73bad98e-b4e4-4b77-b9e7-5e4c5f20c761",
+  "film_id": "e87dd9b6-8c3b-4ce0-90e3-e42371514e16",
+  "type": "scene_still",
+  "media_url": "https://cdn.flick.art/films/tt4574334/images/20260318_023747_355bf7f1.jpg",
+  "metadata": {
+   "r2_key": "films/tt4574334/images/20260318_023747_355bf7f1.jpg",
+   "file_size": 2307656,
+   "film_info": "Stranger Things\n (2016) Description: In 1980s Indiana, a group of young friends witness supernatural forces and secret government exploits. As they search for answers, the children unravel a series of extraordinary mysteries.. Stars: Millie Bobby Brown, Finn Wolfhard, Winona Ryder. Writers: Matt Duffer, Ross Duffer.",
+   "created_at": "2026-03-18T02:37:48.271699+00:00",
+   "source_url": "https://m.media-amazon.com/images/M/MV5BMjE5NDY1Mzc0NF5BMl5BanBnXkFtZTgwNTI4MzcyNDM@._V1_.jpg",
+   "techniques": {
+    "lens": "likely standard to short-telephoto; compressed depth",
+    "mood": "tension, impending threat, awe",
+    "lighting": "high-contrast, practical firelight; backlit silhouette; warm orange tones",
+    "shot_type": "wide establishing with foreground silhouettes",
+    "composition": "central silhouette; foreground silhouettes; vertical lightning line; contrast between fire and night",
+    "performance": "n/a (non-human creature; implied menace through stance and framing)",
+    "camera_angle": "eye-level to slightly low, immersive scale",
+    "color_palette": "hot, desaturated oranges and deep blues",
+    "production_design": "period-appropriate rural setting; practical effects for fire and creature silhouette"
+   },
+   "description": "The image presents a dramatic, atmospheric frame likely from a Stranger Things scene: a large, dark creature with multiple limbs looms above a blazing landscape, illuminated by a bright vertical lightning bolt that cuts through smoke and fire. The frame conveys a moment of supernatural intrusion into a rural setting, with silhouetted trees and utility lines grounding the fantasy in a 1980s Indiana milieu. The composition emphasizes scale and danger, contrasting the creature\u2019s silhouette against the fiery glow, while the night sky adds tension and isolation. This looks like a true scene still intended to communicate a narrative beat of threat and mystery, rather than a behind-the-scenes, promotional, or fan-made image.",
+   "content_type": "image/jpeg",
+   "local_filename": "image_02556.jpg"
+  },
+  "status": "indexed",
+  "similarity": 0.449708832395149,
+  "reranker_score": 0.5759361386299133,
+  "diversity_score": 0.5586580544710159
+ },
+ {
+  "id": "587059cd-e570-4207-8c09-b62cc03cee37",
+  "film_id": "0f02f530-f743-4368-8652-fa10af642798",
+  "type": "scene_still",
+  "media_url": "https://pub-af51a02c20b54138b1fc89c4dac0950b.r2.dev/films/tt0092991/images/20251002_194617_d3f9726d.jpg",
+  "metadata": {
+   "film_info": "Evil Dead II\n (1987) Directed By: Sam Raimi. Description: Ash Williams, the lone survivor of an earlier onslaught of flesh-possessing spirits, holes up in a cabin with a group of strangers while the demons continue their attack.. Stars: Bruce Campbell, Sarah Berry, Dan Hicks. Writers: Sam Raimi, Scott Spiegel.",
+   "techniques": {
+    "lens": "likely standard to short-telephoto; shallow depth enhances texture",
+    "mood": "isolation, foreboding, claustrophobic",
+    "lighting": "blue-tinted practical/fill light; high contrast with deep shadows",
+    "shot_type": "establishing/scene-transition cue",
+    "composition": "vertical emphasis; foreground trunk as barrier; off-center negative space invites off-frame threat",
+    "performance": "no visible performance; actor presence implied off-frame",
+    "camera_angle": "low-angle upward look; partial enclosure via trunk",
+    "color_palette": "cool blue dominant; desaturated greens",
+    "production_design": "slick, wet bark textures; jungle undergrowth; fog/smoke atmosphere"
+   },
+   "description": "This frame appears to be a true scene-still from Evil Dead II, capturing a night-time exterior moment where the camera peers up a wet, textured tree trunk with blue-tinted smoke or fog in the background. The shot emphasizes the claustrophobic forest environment and the supernatural menace looming beyond the trunk, consistent with the film\u2019s cabin/woods sequence where naturalistic texture meets eerie lighting. The composition suggests a vertical, upward gaze that isolates the environment rather than characters, heightening suspense and suggesting something unseen just off-frame. The image functions as a narrative cutaway or transitional moment, not a posed portrait, and aligns with the film\u2019s practical effects aesthetic and atmosphere-driven suspense. The blue fill light and dark shadows contribute to the spectral mood and imply a imminent threat outside the frame. Overall, the frame serves to immerse the audience in a hostile, uncanny wilderness rather than providing character-centric emphasis.",
+   "scene_description": "In this chilling scene from 'Evil Dead II', the camera focuses on a gnarled tree trunk, which serves as a menacing symbol of the supernatural forces at play. The tree's twisted bark and protruding branches create an unsettling visage, enhanced by the eerie blue-green lighting that casts shadows and highlights the texture of the wood. Wisps of fog curl around the base, adding to the atmosphere of dread and foreboding. This shot effectively establishes the setting as a haunted forest, where nature itself seems to be alive and hostile. The composition draws the viewer's eye to the tree, suggesting that it is not merely a backdrop but a character in its own right, embodying the evil that lurks in the woods. The use of low-angle framing emphasizes the tree's imposing presence, while the selective focus blurs the background, isolating the trunk and enhancing the sense of danger. This scene exemplifies Sam Raimi's skillful use of practical effects and lighting to evoke fear and tension, making the environment a key player in the horror narrative.",
+   "filmmaking_technique": "The scene employs low-angle shots to create a sense of foreboding, making the tree appear larger and more threatening. The lighting is carefully designed, using a blue-green hue to evoke a supernatural atmosphere, while fog effects add depth and mystery. The texture of the tree is highlighted through selective focus, drawing attention to its grotesque features. This combination of practical effects and cinematography enhances the horror elements, making the environment feel alive and menacing."
+  },
+  "status": "indexed",
+  "similarity": 0.352022415417671,
+  "reranker_score": 0.5581761002540588,
+  "diversity_score": 0.5581761002540588
+ },
+ {
+  "id": "0498fec1-4c0c-4ad1-a66b-43575e7cde98",
+  "film_id": "e87dd9b6-8c3b-4ce0-90e3-e42371514e16",
+  "type": "scene_still",
+  "media_url": "https://cdn.flick.art/films/tt4574334/images/20260318_030008_41ea2c6a.jpg",
+  "metadata": {
+   "r2_key": "films/tt4574334/images/20260318_030008_41ea2c6a.jpg",
+   "file_size": 2429063,
+   "film_info": "Stranger Things\n (2016) Description: In 1980s Indiana, a group of young friends witness supernatural forces and secret government exploits. As they search for answers, the children unravel a series of extraordinary mysteries.. Stars: Millie Bobby Brown, Finn Wolfhard, Winona Ryder. Writers: Matt Duffer, Ross Duffer.",
+   "created_at": "2026-03-18T03:00:09.058613+00:00",
+   "source_url": "https://m.media-amazon.com/images/M/MV5BNzI0Mjk1YzItNmIxYy00MTY1LWJlNmEtMWRmZTUwNGYzZWM2XkEyXkFqcGc@._V1_.jpg",
+   "techniques": {
+    "lens": "long shot with shallow depth of field emphasis on figure",
+    "mood": "tension, awe, danger",
+    "lighting": "high-contrast, supernatural backlight; color-drenched red hues",
+    "shot_type": "establishing",
+    "composition": "leading lines converge on the central figure; depth via layered silhouettes",
+    "performance": "non-specific; figure frozen in perilous suspension, implied movement",
+    "camera_angle": "eye-level to slightly tilted, dynamic framing",
+    "color_palette": "desaturated dark purples with saturated crimson",
+    "production_design": "fantastical, cosmic debris landscape; otherworldly trees; period-appropriate wardrobe implied"
+   },
+   "description": "This image appears to be a high-intensity moment from Stranger Things, showing a dramatic, otherworldly sky with red lightning and jagged, dark tree-like forms reaching across the frame. A small silhouette of a figure is suspended between the ominous, glowing fissures, suggesting a moment of peril or confrontation within a supernatural environment. The color palette is saturated with crimson and deep purples, and the textures imply cosmic or dimensional disturbance rather than everyday scenery. Composition centers the figure within a vortical glow, making the scene feel expansive yet focused on the character\u2019s risk. The visual cues\u2014contrasted lighting, fearsome silhouettes, and otherworldly landscape\u2014align with the series\u2019 recurring motifs of parallel realities breaking into the normal world. The image captures a pivotal, cinematic beat typical of the show: children or young characters encountering an extraordinary force during a climactic moment of discovery and danger. The overall tone communicates tension, awe, and imminent threat, consistent with the show\u2019s blend of sci-fi and fantasy elements.",
+   "content_type": "image/jpeg",
+   "local_filename": "image_03431.jpg"
+  },
+  "status": "indexed",
+  "similarity": 0.441745595819246,
+  "reranker_score": 0.5752226114273071,
+  "diversity_score": 0.5407092547416686
+ },
+ {
+  "id": "e72c0d97-f3e5-4732-a101-3a9b3f574166",
+  "film_id": "e87dd9b6-8c3b-4ce0-90e3-e42371514e16",
+  "type": "scene_still",
+  "media_url": "https://cdn.flick.art/films/tt4574334/images/20260318_024720_1fa862ff.jpg",
+  "metadata": {
+   "r2_key": "films/tt4574334/images/20260318_024720_1fa862ff.jpg",
+   "file_size": 702970,
+   "film_info": "Stranger Things\n (2016) Description: In 1980s Indiana, a group of young friends witness supernatural forces and secret government exploits. As they search for answers, the children unravel a series of extraordinary mysteries.. Stars: Millie Bobby Brown, Finn Wolfhard, Winona Ryder. Writers: Matt Duffer, Ross Duffer.",
+   "created_at": "2026-03-18T02:47:21.334524+00:00",
+   "source_url": "https://m.media-amazon.com/images/M/MV5BMTM2ZDlhYTUtMjZiNi00Y2VjLTljZWUtMDM0ZWJmNWE2ZWY5XkEyXkFqcGc@._V1_.jpg",
+   "techniques": {
+    "lens": "Wide to mid, deep space with atmospheric depth",
+    "mood": "Intense, claustrophobic, awe-inspiring",
+    "lighting": "Low-key with red/orange hue, high contrast, rim silhouettes",
+    "shot_type": "Wide establishing with dramatic foreground silhouettes",
+    "composition": "Centralized action with diagonal limbs creating dynamic tension",
+    "performance": "Non-human entities; implied motion and threat through posture",
+    "camera_angle": "Eye-level to slightly low, immersive scale",
+    "color_palette": "Cool ambient blues contrasted with hot reds",
+    "production_design": "Otherworldly debris, fog, stormy sky, plausible sci-fi architecture"
+   },
+   "description": "This image appears to be a scene still from Stranger Things, depicting a dramatic, otherworldly event: three towering, broken-flesh-like forms arc through a stormy, red-tinged sky with lightning. The Netflix watermark suggests a cut from promotional or episodic material. The composition centers the mid-air creatures against a turbulent backdrop, implying a moment of confrontation or collapse. The color palette is dominated by dark blues and intense reds, signaling danger and the supernatural. The lack of human subjects and the presence of otherworldly entities places this firmly within the film\u2019s sci-fi/horror aesthetic. The image conveys scale and peril, likely from a climactic sequence where the kids witness or confront a portal or creature in flight. The visual cues\u2014fractured silhouettes, lightning, and smoky atmosphere\u2014align with Stranger Things\u2019 season-wide motifs of interdimensional threats. Overall, it functions as a scene still that captures mood, scale, and key narrative tension rather than a posed actor shot or poster art.",
+   "content_type": "image/jpeg",
+   "local_filename": "image_02930.jpg"
+  },
+  "status": "indexed",
+  "similarity": 0.427084907240212,
+  "reranker_score": 0.5427348613739014,
+  "diversity_score": 0.4938887238502503
+ },
+ {
+  "id": "1fc3f82b-e0c5-45dd-956d-91519df61e55",
+  "film_id": "bdb9e084-4369-4703-b7f2-09919fde01b8",
+  "type": "scene_still",
+  "media_url": "https://cdn.flick.art/films/tt4189022/images/20260318_094810_9baf9273.jpg",
+  "metadata": {
+   "r2_key": "films/tt4189022/images/20260318_094810_9baf9273.jpg",
+   "file_size": 8690970,
+   "film_info": "Ash vs Evil Dead\n (2015) Description: Ash has spent the last thirty years avoiding responsibility, maturity, and the terrors of the Evil Dead until a Deadite plague threatens to destroy all of mankind and Ash becomes mankind's only hope.. Stars: Bruce Campbell, Ray Santiago, Dana DeLorenzo. Writers: Ivan Raimi, Sam Raimi, Tom Spezialy.",
+   "created_at": "2026-03-18T09:48:10.697066+00:00",
+   "source_url": "https://m.media-amazon.com/images/M/MV5BN2ViYTUzNjMtNDY2My00YWNhLWE4Y2YtOTA5MTBkMzhmMTgyXkEyXkFqcGc@._V1_.jpg",
+   "techniques": {
+    "lens": "Medium telephoto; shallow depth of field to isolate subject from background",
+    "mood": "Tension, isolation, foreboding",
+    "lighting": "Low-key, practical flashlight beam; cool color temperature; soft fill to preserve texture",
+    "shot_type": "Medium shot to full-body",
+    "composition": "Framing with trees; leading lines toward the central figure; negative space on the right adds tension",
+    "performance": "Focused, alert; controlled stance; weapon-ready; calm determination",
+    "camera_angle": "Eye-level to slight low angle; balanced for situational immediacy",
+    "color_palette": "Desaturated blues; cool tonality with slight teal-green accents",
+    "production_design": "Forest set; rugged clothing; tactical gear; practical effects implied by the fog and moisture"
+   },
+   "description": "A tense night-time forest standoff: a female character moves through towering pines, flashlight beam cutting the fog as she aims a rifle forward. The frame centers her stance, knees slightly bent, body angled to the left, eyes focused ahead. Dark, desaturated blues imbue the scene with a eerie calm; wet bark glistens from moisture in the air. Subtle wind animates cords and vines around her, while a cold mist blankets the ground, hinting at lurking danger beyond the trees. The lighting is practical and directional, created by the gunlight and a hidden fill, emphasizing texture on clothing and weapon. The composition uses the trees as natural pillars framing the protagonist, with negative space to the right suggesting vast, unseen threat. The moment crystallizes Ash vs. Evil Dead\u2019s blend of survivalism and pulp horror: a lone fighter facing encroaching dread, poised for combat as the Deadite plague looms.",
+   "content_type": "image/jpeg",
+   "local_filename": "image_04968.jpg"
+  },
+  "status": "indexed",
+  "similarity": 0.353397439007724,
+  "reranker_score": 0.48504775762557983,
+  "diversity_score": 0.48504775762557983
+ },
+ {
+  "id": "29b043f2-734f-4678-87e6-0c806e9be4bc",
+  "film_id": "0f02f530-f743-4368-8652-fa10af642798",
+  "type": "scene_still",
+  "media_url": "https://pub-af51a02c20b54138b1fc89c4dac0950b.r2.dev/films/tt0092991/images/20251002_194853_be637c5a.jpg",
+  "metadata": {
+   "film_info": "Evil Dead II\n (1987) Directed By: Sam Raimi. Description: Ash Williams, the lone survivor of an earlier onslaught of flesh-possessing spirits, holes up in a cabin with a group of strangers while the demons continue their attack.. Stars: Bruce Campbell, Sarah Berry, Dan Hicks. Writers: Sam Raimi, Scott Spiegel.",
+   "techniques": {
+    "lens": "Wide-angle feel; deep focus across foreground to background",
+    "mood": "Isolation, unease, foreboding calm",
+    "lighting": "Low-key, blue-tinted, hard shadows; moonlit/torch ambience implied",
+    "shot_type": "Establishing",
+    "composition": "Leading lines from branches; depth via foreground silhouettes and layered trees",
+    "performance": "Not applicable (no characters present)",
+    "camera_angle": "Eye-level to slightly high, expansive forest frame",
+    "color_palette": "Cool, desaturated with monochromatic blue tones",
+    "production_design": "Naturalistic forest setting; practical effects minimal; post-graded for mood"
+   },
+   "description": "This image appears to be a stylized, moody exterior shot of a dark forest at night, with heavy blue tones and silhouettes of tree trunks and branches. The composition emphasizes depth and mystery, suggesting film-grade lighting and color grading rather than a candid or promotional still. It lacks visible characters or explicit narrative cues, leaning toward a mood piece or atmospheric establishing shot rather than a direct scene moment with action. Given the grain, texture, and color palette, it reads as a deliberate, cinematic frame typical of low-key horror atmospherics, likely used to preface or punctuate a sequence rather than a single, isolated moment of dialogue or interaction.",
+   "scene_description": "This frame from 'Evil Dead II' captures a dark, foreboding atmosphere, emphasizing the eerie presence of the forest surrounding the cabin. The shot is dominated by twisted branches and dense foliage, creating a sense of claustrophobia and impending danger. The low-key lighting enhances the shadows, making the trees appear almost monstrous, which aligns with the film's horror themes. The use of deep blues and greens in the color palette contributes to the unsettling mood, suggesting that the forest itself is alive and potentially hostile. This scene effectively sets the tone for the supernatural elements that will unfold, as the viewer is left with a feeling of dread and anticipation. The framing draws the eye upward, hinting at the vastness of the forest while simultaneously enclosing the viewer in its dark embrace, a technique that heightens the tension and fear of the unknown.",
+   "filmmaking_technique": "The filmmakers employed low-key lighting to create stark contrasts between light and shadow, enhancing the ominous atmosphere. The choice of a wide shot allows for the expansive yet claustrophobic feel of the forest, while the color grading leans towards cooler tones, reinforcing the horror aesthetic. The camera angle is slightly tilted, which adds to the disorienting effect, making the viewer feel uneasy. Additionally, the depth of field is shallow, focusing on the foreground elements while blurring the background, which creates a sense of isolation and heightens the suspense."
+  },
+  "status": "indexed",
+  "similarity": 0.344071444062251,
+  "reranker_score": 0.49990949034690857,
+  "diversity_score": 0.4849122056365013
+ },
+ {
+  "id": "9ed69183-a9cb-4c1b-b2e9-b42f2002c1ce",
+  "film_id": "6fee6e72-6ace-4ee1-bd1a-ff4d1ff4e228",
+  "type": "scene_still",
+  "media_url": "https://cdn.flick.art/films/tt0083907/images/20260223_062938_340a72dd.jpg",
+  "metadata": {
+   "r2_key": "films/tt0083907/images/20260223_062938_340a72dd.jpg",
+   "file_size": 392551,
+   "film_info": "The Evil Dead\n (1981) Directed By: Sam Raimi. Description: Five friends travel to a cabin in the woods, where they unknowingly release flesh-possessing demons.. Stars: Bruce Campbell, Ellen Sandweiss, Richard DeManincor. Writers: Sam Raimi.",
+   "created_at": "2026-02-23T06:29:39.942541+00:00",
+   "source_url": "https://m.media-amazon.com/images/M/MV5BNjc3MmJjOTktYjU4NC00NzhkLTgyYWMtNGNmYmM5YzcxNDM4XkEyXkFqcGc@._V1_.jpg",
+   "techniques": {
+    "lens": "Normal to short-telephoto; shallow depth of field; soft background",
+    "mood": "Tension; isolation; impending danger",
+    "lighting": "Low-key; practical moonlight effect; cool color temperature; directional key on face",
+    "shot_type": "Medium close-up; waist-up",
+    "composition": "Rule of thirds; subject off-center; foreground branches implied; shallow depth; environmental framing",
+    "performance": "Subdued emotional discharge; alert, wary; body language ready to move",
+    "camera_angle": "Eye-level; slight tilt of head suggests unease; static framing",
+    "color_palette": "Cool, desaturated tones with pale skin highlight",
+    "production_design": "Period-appropriate coat; natural forest setting; atmospheric fog/faint mist"
+   },
+   "description": "The image shows a woman with shoulder-length red hair wrapped in a light coat, standing outdoors at night with a worried expression. The scene feels staged as a suspenseful moment from a horror film, with low-key lighting and a sense of isolation. Given the composition, limited depth, and the actress\u2019s gaze off-camera, the frame reads as a deliberate narrative beat\u2014likely a scene still from a dramatic sequence rather than a candid production photo or poster still. The foggy background and the tree branches contribute to an eerie forest setting typical of The Evil Dead\u2019s cabin-in-the-woods atmosphere, suggesting a moment of confrontation or revelation. The lighting isolates her face, emphasizing fear and uncertainty, while the framing centers her slightly to the right, implying an unseen threat off-frame. Overall, the image functions as a true scene still that captures a moment of tension within the film\u2019s narrative arc.",
+   "content_type": "image/jpeg",
+   "local_filename": "image_00726.jpg"
+  },
+  "status": "indexed",
+  "similarity": 0.347902373449894,
+  "reranker_score": 0.476662278175354,
+  "diversity_score": 0.476662278175354
+ },
+ {
+  "id": "60cb9110-8027-4e01-a6db-1db17ea3dbd2",
+  "film_id": "3d21b53b-facf-45ff-8424-d0a037fd2868",
+  "type": "scene_still",
+  "media_url": "https://cdn.flick.art/films/tt1288558/images/20260221_095354_e0bf3f84.jpg",
+  "metadata": {
+   "r2_key": "films/tt1288558/images/20260221_095354_e0bf3f84.jpg",
+   "file_size": 196498,
+   "film_info": "Evil Dead\n (2013) Directed By: Fede Alvarez. Description: Five friends head to a remote cabin, where the discovery of a Book of the Dead leads them to unwittingly summon up demons living in the nearby woods.. Stars: Jane Levy, Shiloh Fernandez, Jessica Lucas. Writers: Fede Alvarez, Rodo Sayagues, Sam Raimi.",
+   "created_at": "2026-02-21T09:53:54.847149+00:00",
+   "source_url": "https://m.media-amazon.com/images/M/MV5BOThjNTVjZGEtMTI0Yi00NGEwLTlhZWMtYmRjYWI4MWI4NjZhXkEyXkFqcGc@._V1_.jpg",
+   "techniques": {
+    "lens": "standard to short-telephoto, shallow depth of field",
+    "mood": "tension, claustrophobia, dread",
+    "lighting": "low-key, red practicals, high contrast, silhouette hints",
+    "shot_type": "full or medium, foreground tree framing",
+    "composition": "centered figure, vertical tree lines, diagonal arm, foreground/background depth",
+    "performance": "intense scream, strained posture, arm reach as threat cue",
+    "camera_angle": "eye-level, slightly low to empower distress",
+    "color_palette": "monochromatic red with dark greens/browns",
+    "production_design": "muddy forest, drenched clothing, rustic cabin backdrop, supernatural cues"
+   },
+   "description": "The image is a true scene still from Evil Dead (2013). A female character is in a forest at night, drenched and screaming with an outstretched arm, illuminated by a red-tinted light that suggests demonic presence or danger. The background reveals a cabin silhouette, enhancing isolation and threat. The composition centers the figure against trees, with strong verticals and a raised arm creating a dynamic diagonal line. The color grading and practical effects imply a supernatural, visceral moment rather than a posed promo image. The lighting floods the frame with a harsh red hue, amplifying fear and urgency while keeping the face partially obscured, maintaining ambiguity about the demon\u2019s influence. The scene exploits claustrophobic forest space, heightening tension as the protagonist confronts an otherworldly force. The performance communicates agony and surrender, reinforced by body tension and open mouth. Production design emphasizes a rustic setting, wet textures, and haunting atmosphere consistent with the film\u2019s ritual nightmare motif.",
+   "content_type": "image/jpeg",
+   "local_filename": "image_00953.jpg"
+  },
+  "status": "indexed",
+  "similarity": 0.538728543714873,
+  "reranker_score": 0.47056278586387634,
+  "diversity_score": 0.47056278586387634
+ },
+ {
+  "id": "70980e7a-e9b8-49e4-9368-988ac5436d8c",
+  "film_id": "e87dd9b6-8c3b-4ce0-90e3-e42371514e16",
+  "type": "scene_still",
+  "media_url": "https://cdn.flick.art/films/tt4574334/images/20260318_030321_ca9b1ed8.jpg",
+  "metadata": {
+   "r2_key": "films/tt4574334/images/20260318_030321_ca9b1ed8.jpg",
+   "file_size": 116991,
+   "film_info": "Stranger Things\n (2016) Description: In 1980s Indiana, a group of young friends witness supernatural forces and secret government exploits. As they search for answers, the children unravel a series of extraordinary mysteries.. Stars: Millie Bobby Brown, Finn Wolfhard, Winona Ryder. Writers: Matt Duffer, Ross Duffer.",
+   "created_at": "2026-03-18T03:03:21.919674+00:00",
+   "source_url": "https://m.media-amazon.com/images/M/MV5BY2JjNmZjZWYtNjJjYy00MTNiLWFlMTItYjQ1OTU3MWRlZmYyXkEyXkFqcGc@._V1_.jpg",
+   "techniques": {
+    "lens": "standard or short tele, shallow depth",
+    "mood": "tension, alarm, isolation",
+    "lighting": "natural daylight, soft dappled light, slight warm tonality",
+    "shot_type": "medium",
+    "composition": "centered subject with vertical framing, foreground tree adds depth",
+    "performance": "frantic, alert, protective posture",
+    "camera_angle": "eye-level, medium shot",
+    "color_palette": "warm with cool greens, slight desaturation",
+    "production_design": "period-appropriate 1980s wardrobe; forest setting"
+   },
+   "description": "The image shows a young woman in a red shirt in a dense forest, startled, peering around a tree with one hand raised in alarm and the other gripping the trunk. The lighting is natural, with dappled sunlight filtering through the leaves, suggesting an outdoor chase or discovery moment. Her wide eyes and open mouth convey shock, while the hand on the tree suggests she\u2019s trying to steady herself or hide from something off-screen. The composition centers her figure against the vertical tree trunks, creating a sense of immediacy and danger within a seemingly ordinary woodland setting. The color palette leans warm against the cool greens, heightening tension as the scene suggests a boundary between safety and the unknown. The surrounding forest implies isolation and a potential pursuit, common in late-evening or daylight sequences where ordinary environments become stage for extraordinary events. Overall, this frame captures a pivotal, character-driven moment of confrontation with the unknown, consistent with Stranger Things\u2019 blend of suburban realism and supernatural suspense.",
+   "content_type": "image/jpeg",
+   "local_filename": "image_03554.jpg"
+  },
+  "status": "indexed",
+  "similarity": 0.458978572753883,
+  "reranker_score": 0.5312120914459229,
+  "diversity_score": 0.4674666404724121
+ },
+ {
+  "id": "91004d23-d432-4625-a6d6-272966c1e36b",
+  "film_id": "6fee6e72-6ace-4ee1-bd1a-ff4d1ff4e228",
+  "type": "scene_still",
+  "media_url": "https://cdn.flick.art/films/tt0083907/images/20260223_062526_2c63a669.jpg",
+  "metadata": {
+   "r2_key": "films/tt0083907/images/20260223_062526_2c63a669.jpg",
+   "file_size": 7439523,
+   "film_info": "The Evil Dead\n (1981) Directed By: Sam Raimi. Description: Five friends travel to a cabin in the woods, where they unknowingly release flesh-possessing demons.. Stars: Bruce Campbell, Ellen Sandweiss, Richard DeManincor. Writers: Sam Raimi.",
+   "created_at": "2026-02-23T06:25:28.962205+00:00",
+   "source_url": "https://m.media-amazon.com/images/M/MV5BMTg1MjA3MTIzOF5BMl5BanBnXkFtZTgwOTUwODU0NjM@._V1_.jpg",
+   "techniques": {
+    "lens": "Standard to short-telephoto; slight compression of background",
+    "mood": "Isolation, tension, ominous foreboding",
+    "lighting": "Colorful, synthetic key lights; blue/purple sky gradient; warm frontal fill for contrast",
+    "shot_type": "Full body; medium close-in feel to emphasize equipment and stance",
+    "composition": "Rule of thirds; central figure; background layers create depth with skyline and skeletal branches",
+    "performance": "Confident, alert posture; gaze off-frame; ready-for-action blocking",
+    "camera_angle": "Eye-level; slightly dynamic stance emphasizes readiness",
+    "color_palette": "Desaturated earth tones with electric blue and purple accents",
+    "production_design": "Primitive set pieces; barren ground; animal skulls; faux weapons; apocalyptic vibe"
+   },
+   "description": "The image depicts a male character in a desolate outdoor set, holding an axe slung over his shoulder and a rifle in his other hand. The scene appears staged with eerie, colored lighting and barren landscape props, suggesting a high-contrast, stylized moment rather than a candid production still or promo shot. The character\u2019s stance is ready-for-action, with a skull and broken branches on the ground, implying danger and a pivot toward survival conflict. The composition centers the figure against a purple-blue sky, with dead trees framing him, conveying isolation and foreboding. This aligns with The Evil Dead\u2019s tonal approach: heightened, hyper-real violence and ritualistic wilderness imagery. While it could be a studio test or promotional still, the narrative-readiness and prop setup strongly echo a moment intended to convey imminent confrontation, consistent with a scene still from the film.",
+   "content_type": "image/jpeg",
+   "local_filename": "image_00583.jpg"
+  },
+  "status": "indexed",
+  "similarity": 0.333971458766763,
+  "reranker_score": 0.4648934602737427,
+  "diversity_score": 0.4509466564655304
+ },
+ {
+  "id": "371d21e7-18f9-4b58-aec4-ee02cd4f6a27",
+  "film_id": "0f02f530-f743-4368-8652-fa10af642798",
+  "type": "scene_still",
+  "media_url": "https://pub-af51a02c20b54138b1fc89c4dac0950b.r2.dev/films/tt0092991/images/20251002_194310_c5f0cae7.jpg",
+  "metadata": {
+   "film_info": "Evil Dead II\n (1987) Directed By: Sam Raimi. Description: Ash Williams, the lone survivor of an earlier onslaught of flesh-possessing spirits, holes up in a cabin with a group of strangers while the demons continue their attack.. Stars: Bruce Campbell, Sarah Berry, Dan Hicks. Writers: Sam Raimi, Scott Spiegel.",
+   "techniques": {
+    "lens": "standard to short-telephoto; compressed perspective",
+    "mood": "tension with martial-arts bravado; claustrophobic forest menace",
+    "lighting": "blue moonlight; practical fog; high-contrast rim light on silhouette",
+    "shot_type": "full/medium shot to show stance and weapon",
+    "composition": "diagonal leading lines; low-angle to exaggerate hero; foreground branch frames action",
+    "performance": "persevering, determined expression; athletic, strained pose",
+    "camera_angle": "low-angle, dynamic, slightly tilted to amplify threat",
+    "color_palette": "cool/blue desaturated; subtle color pops from clothing",
+    "production_design": "timber props; forest set; practical effects; period-accurate 1980s gear"
+   },
+   "description": "The frame shows Ash Williams mid-action in a moonlit forest clearing, gripping a large branch as a weapon. The camera angles upward, making him loom over the viewer with a tense, exaggerated stance. Blue-tinted lighting and fog create a climactic, nocturnal vibe, with gnarled trees and rocky ground forming a claustrophobic natural set-piece. The composition emphasizes Ash\u2019s silhouette against the mist, while the branch forms a dynamic diagonal line across the frame. This is a narrative moment likely from the cabin-into-woods escalation sequence, capturing the horror-action crossover hallmark of Evil Dead II. The image conveys a forced, almost comic-strained heroism characteristic of the film\u2019s tonal blend of slapstick and dread. The costume\u2014a dark shirt and slacks\u2014reads as ordinary but becomes iconic in action, highlighting the character\u2019s everyman vulnerability amid supernatural peril. The practical effects (tree branches, fog) read as tactile, enhancing the realism of the demonic threat while keeping the scene within an earthy, kinetic fantasy register. Overall, the frame serves as a decisive plot beat: Ash confronting a hostile, wooded environment with improvised weaponry, underscored by a stylized, high-stakes energy that defines the film\u2019s physical comedy-horror sensibility.",
+   "scene_description": "In this intense moment from 'Evil Dead II', Ash Williams is depicted in a dramatic stance, wielding a large branch as a weapon against the unseen forces of evil. The low-angle shot emphasizes his determination and vulnerability, making him appear larger than life while simultaneously highlighting the ominous atmosphere surrounding him. The blue-tinted lighting creates a chilling effect, enhancing the horror elements of the scene. The background is shrouded in darkness, with faint outlines of trees, contributing to the sense of isolation and danger. This frame captures the essence of Ash's struggle against the supernatural, showcasing both his physicality and the psychological tension of the moment.",
+   "filmmaking_technique": "The use of a low-angle shot not only elevates Ash's character but also instills a sense of dread, as the viewer is positioned to look up at him, suggesting both his bravery and the looming threat. The color palette, dominated by cool blues, evokes a sense of unease and otherworldliness, typical of horror films. The lighting is strategically placed to create shadows that obscure parts of the background, enhancing the mystery and tension. Additionally, the framing draws attention to Ash's facial expression, which conveys a mix of fear and resolve, making the audience empathize with his plight. The overall composition effectively combines elements of horror and action, characteristic of Sam Raimi's directorial style."
+  },
+  "status": "indexed",
+  "similarity": 0.338043849420628,
+  "reranker_score": 0.4784415662288666,
+  "diversity_score": 0.44973507225513454
+ }
+]

@@ -1,0 +1,374 @@
+[
+ {
+  "id": "bfda354c-dba7-4d41-88a2-7abc0b80c778",
+  "film_id": "ad98f0d9-a36a-4710-90df-18c0fb9c30a5",
+  "type": "scene_still",
+  "media_url": "https://cdn.flick.art/films/tt3427252/images/20260221_162237_5c7ae333.jpg",
+  "metadata": {
+   "r2_key": "films/tt3427252/images/20260221_162237_5c7ae333.jpg",
+   "file_size": 875998,
+   "film_info": "The Boogeyman\n (2023) Directed By: Rob Savage. Description: Two sisters grieving the recent death of their mother without receiving much support from their father, a therapist who is dealing with his own grief, must face a supernatural entity that feeds on the suffering of its victims.. Stars: Sophie Thatcher, Chris Messina, Vivien Lyra Blair. Writers: Scott Beck, Bryan Woods, Mark Heyman.",
+   "created_at": "2026-02-21T16:22:37.560167+00:00",
+   "source_url": "https://m.media-amazon.com/images/M/MV5BM2U0YmJhYjUtMGZkMC00NjE4LWI1N2YtYjVlYmU2MDVmOTgwXkEyXkFqcGc@._V1_.jpg",
+   "techniques": {
+    "lens": "Standard to short-telephoto; shallow depth of field keeps face in focus while background recedes.",
+    "mood": "Tension and claustrophobic dread; quietude punctured by a lurking presence.",
+    "lighting": "Low-key, cool blue; practical bedside glow minimal, backlit doorway creates silhouette and menace.",
+    "shot_type": "Medium close-up on the sleeping/alert figure with visible doorway reveal.",
+    "composition": "Leading lines from bed and door guide gaze to eyes; depth via foreground subject and background doorway.",
+    "performance": "Subtle vigilance; tense stillness, half-hidden glance toward the doorway implies fear without overt action.",
+    "camera_angle": "Eye-level/slightly above; intimate POV that places viewer in the bed with the character.",
+    "color_palette": "Desaturated blue tones; cool contrast with warm eyes in darkness.",
+    "production_design": "Bedscape with striped blanket, dim room, partially visible wall art; doorway prop creates the haunting doorway reveal."
+   },
+   "description": "The image is a scene still from a horror feature. A dark, blue-tinged bedroom at night shows a woman lying in bed, eyes open and alert, partially covered by a striped blanket. An ajar door in the background reveals a black hallway with two glowing yellow eyes, signaling a supernatural presence. The composition centers the bed and the sleeping figure in the lower half, with negative space around and a looming doorway creating depth and threat. The taglines and title placement anchor the frame as a promotional still that preserves narrative tension and mood. Overall, it captures a moment of uneasy calm interrupted by the otherworldly gaze, implying a creeping danger visiting the protagonist. The image also doubles as a poster-like still, merging narrative cut with marketing visual. ",
+   "content_type": "image/jpeg",
+   "local_filename": "image_00113.jpg"
+  },
+  "status": "indexed",
+  "similarity": 0.578411285261659,
+  "reranker_score": 0.7360618114471436,
+  "diversity_score": 0.7360618114471436
+ },
+ {
+  "id": "6bcee688-21d0-48ca-baa7-12fce8ccf393",
+  "film_id": "4ce72678-0951-4cf5-98dd-8920e9bfd106",
+  "type": "scene_still",
+  "media_url": "https://cdn.flick.art/films/tt11252440/images/20260221_114850_d3a62e68.jpg",
+  "metadata": {
+   "r2_key": "films/tt11252440/images/20260221_114850_d3a62e68.jpg",
+   "file_size": 70317,
+   "film_info": "Psycho Goreman\n (2020) Directed By: Steven Kostanski. Description: After unearthing a gem that controls an evil monster looking to destroy the Universe, a young girl and her brother use it to make him do their bidding.. Stars: Nita-Jos\u00e9e Hanna, Owen Myre, Matthew Ninaber. Writers: Steven Kostanski.",
+   "created_at": "2026-02-21T11:48:50.684435+00:00",
+   "source_url": "https://m.media-amazon.com/images/M/MV5BZjA1NGJkNzgtMzliYi00MThjLTk0MTAtMWZlYjQyMmNjNTY1XkEyXkFqcGc@._V1_.jpg",
+   "techniques": {
+    "lens": "Medium zoom, shallow depth of field to isolate face",
+    "mood": "Tension, menace, claustrophobic dread",
+    "lighting": "Low-key, cool blue accents, subtle rim light, practical glow",
+    "shot_type": "Close-up to medium close-up",
+    "composition": "Rule of thirds with foreground creature and energy glow as counterbalance",
+    "performance": "Silhouette-like menace, restrained menace; eyes imply threat",
+    "camera_angle": "Eye-level to slightly lower, intimate confrontation feel",
+    "color_palette": "Cool, desaturated with neon pink/purple highlights",
+    "production_design": "Rugged creature texture, glowing prosthetic eyes, cavern backdrop, wet surfaces"
+   },
+   "description": "The image appears to be a true scene still from Psycho Goreman, capturing a close encounter with the monster in a dark cavern. The glow from its eyes and the blue energy near the creature\u2019s head imply a moment of confrontation or power use, consistent with the film\u2019s sci\u2011fi fantasy aesthetic. The framing suggests a partial character reveal, with the creature occupying the right foreground and a luminous energy effect traced along the left background, enhancing menace and otherworldliness. The moody, low\u2011key lighting and damp texture on the creature\u2019s skin emphasize a tactile, practical-sfx feel common in the movie\u2019s practical creature design. This frame likely sits mid\u2011scene during a confrontation rather than a montage or B\u2011roll capture, and it lacks overt marketing elements like title cards or credits, reinforcing its function as narrative footage.",
+   "content_type": "image/jpeg",
+   "local_filename": "image_00040.jpg"
+  },
+  "status": "indexed",
+  "similarity": 0.547420494598863,
+  "reranker_score": 0.6778632402420044,
+  "diversity_score": 0.6778632402420044
+ },
+ {
+  "id": "9a76f5b2-0ea2-4332-bdaf-93ac639deea2",
+  "film_id": "7ea48f0c-4bda-4de8-9646-b8b7628eb24e",
+  "type": "scene_still",
+  "media_url": "https://cdn.flick.art/films/tt3387542/images/20260222_062615_e9557eac.jpg",
+  "metadata": {
+   "r2_key": "films/tt3387542/images/20260222_062615_e9557eac.jpg",
+   "file_size": 331433,
+   "film_info": "The Forest\n (2016) Directed By: Jason Zada. Description: A young woman's desperate search for her twin sister brings her to a ghost-filled stretch of wilderness known as the 'Suicide Forest.'. Stars: Natalie Dormer, Eoin Macken, Stephanie Vogt. Writers: Ben Ketai, Sarah Cornwell, Nick Antosca.",
+   "created_at": "2026-02-22T06:26:16.252793+00:00",
+   "source_url": "https://m.media-amazon.com/images/M/MV5BZWVjMDMzMzItN2U4Zi00ZWM1LWI1MTEtYjE4NTc5M2ZkZjE3XkEyXkFqcGc@._V1_.jpg",
+   "techniques": {
+    "lens": "standard to short-telephoto for flat but intimate perspective",
+    "mood": "terror and claustrophobia",
+    "lighting": "low-key; minimal frontal fill; cool, desaturated tones",
+    "shot_type": "close-up",
+    "composition": "tight head-and-shoulders; negative space around frame emphasizes isolation",
+    "performance": "intense, predatory gaze; controlled, unnerving smile",
+    "camera_angle": "slightly low, eye-line with eerie proximity",
+    "color_palette": "cool desaturated; green eyes as accent",
+    "production_design": "grim makeup; cracked mask-like skin; undead/haunted look"
+   },
+   "description": "The frame shows a close, chilling portrait of a young woman with a haunted, corpse-like visage emerging from darkness. Her green eyes blaze with unsettling intensity, and her cracked, pale skin is smeared with shadow and minor red marks, suggesting transformation or possession. The scene feels Alpha-teen horror: the viewer is drawn into a claustrophobic, night-bound moment where the threat is both within and around the character. The framing isolates her head and upper torso against near-black surroundings, heightening tension and focus on the disturbing facial expression. The subdued color palette, with cool blues and desaturated tones, underscores the eerie mood, while the makeup and prosthetics imply a supernatural infestation or psychological breakdown. The lighting appears minimal, with a single low-key light source gradually revealing texture on the face, amplifying the creepiness of the character\u2019s smile and cracked skin. This shot likely occurs during a late-reveal moment, designed to shock with a direct gaze from the monster-like figure.",
+   "content_type": "image/jpeg",
+   "local_filename": "image_00060.jpg"
+  },
+  "status": "indexed",
+  "similarity": 0.483173242247511,
+  "reranker_score": 0.6182137727737427,
+  "diversity_score": 0.6182137727737427
+ },
+ {
+  "id": "97f70f84-ab04-4550-b85b-d8516f25ed62",
+  "film_id": "8947f20b-5037-4643-9383-744595c2903b",
+  "type": "scene_still",
+  "media_url": "https://cdn.flick.art/films/tt0089200/images/20260223_052537_086e88c7.jpg",
+  "metadata": {
+   "r2_key": "films/tt0089200/images/20260223_052537_086e88c7.jpg",
+   "file_size": 86824,
+   "film_info": "Ghoulies\n (1984) Directed By: Luca Bercovici. Description: A young man and his girlfriend move into his parents' old mansion, where his satanic father is buried, and immediately becomes possessed by a desire to conjure and control tiny demons.. Stars: Peter Liapis, Lisa Pelikan, Michael Des Barres. Writers: Luca Bercovici, Jefery Levy.",
+   "created_at": "2026-02-23T05:25:38.604388+00:00",
+   "source_url": "https://m.media-amazon.com/images/M/MV5BYjQzMDZkMGQtNGI4MC00MjIyLWFhNWYtZmFlMTIyMDkxYjcxXkEyXkFqcGc@._V1_.jpg",
+   "techniques": {
+    "lens": "Standard to slight telephoto for compressed facial features",
+    "mood": "Tension, claustrophobia, horror overwhelm",
+    "lighting": "Chiaroscuro with harsh fill; high-contrast skin tones; green iris glow",
+    "shot_type": "Close-up",
+    "composition": "Close-up foreground dominance; off-center gaze line; shallow depth of field",
+    "performance": "Overt shock expression; mouth open; eyes wide; body tensed",
+    "camera_angle": "Low-angle shot intensifying threat",
+    "color_palette": "Desaturated skin, lime-green eyes, warm background tones",
+    "production_design": "1980s horror makeup; pale skin; green contact lenses; metallic earrings; costuming dark"
+   },
+   "description": "This image appears to be a genuine frame from a horror film, showing a character with a wide-eyed, pallid face, glowing green eyes, and an open mouth in a scream. The composition places the head and expression in the foreground with soft, out-of-focus background hints, suggesting a dramatic, reverse-lit moment likely during a possession or demonic reveal. The character\u2019s stylized makeup (pale skin, dark lips) and swirling hair imply a supernatural transformation. Since Ghoulies (1984) centers on tiny demons and possession, this frame aligns with a climactic, intensity-driven moment where the protagonist or antagonist experiences a terrifying eruption of power. The image\u2019s grain, color saturation, and performance cues reflect practical effects typical of 1980s low-budget horror, reinforcing its authenticity as a scene still rather than a still from a poster, behind-the-scenes shot, or fan-made compilation.",
+   "content_type": "image/jpeg",
+   "local_filename": "image_00702.jpg"
+  },
+  "status": "indexed",
+  "similarity": 0.555335162157524,
+  "reranker_score": 0.6171062588691711,
+  "diversity_score": 0.6171062588691711
+ },
+ {
+  "id": "42c0c552-478b-47a5-a6ef-7824473a5faf",
+  "film_id": "4ce72678-0951-4cf5-98dd-8920e9bfd106",
+  "type": "scene_still",
+  "media_url": "https://cdn.flick.art/films/tt11252440/images/20260221_114905_bd46d3c9.jpg",
+  "metadata": {
+   "r2_key": "films/tt11252440/images/20260221_114905_bd46d3c9.jpg",
+   "file_size": 113057,
+   "film_info": "Psycho Goreman\n (2020) Directed By: Steven Kostanski. Description: After unearthing a gem that controls an evil monster looking to destroy the Universe, a young girl and her brother use it to make him do their bidding.. Stars: Nita-Jos\u00e9e Hanna, Owen Myre, Matthew Ninaber. Writers: Steven Kostanski.",
+   "created_at": "2026-02-21T11:49:06.009541+00:00",
+   "source_url": "https://m.media-amazon.com/images/M/MV5BZmM0YTFlYzYtYzZjNi00MTkxLTgyOWQtNWM0NjdkMDUxMmJkXkEyXkFqcGc@._V1_.jpg",
+   "techniques": {
+    "lens": "Medium telephoto with shallow depth of field",
+    "mood": "Tension, menace, otherworldly ritual",
+    "lighting": "Low-key, blue-cyan rim light; practical glow on eyes and lines",
+    "shot_type": "Medium close-up",
+    "composition": "Framing centers the creature; foreground hands and control evoke scale and intent",
+    "performance": "Stoic, menacing demeanor; restrained menace via posture",
+    "camera_angle": "Eye-level with slight downward tilt for dominance",
+    "color_palette": "Cool, desaturated with neon cyan accents",
+    "production_design": "Elaborate alien armor; ceremonial props; color-coded energy lines"
+   },
+   "description": "The image presents a still frame from the film, capturing a close-up of the grotesque, armored antagonist in a dim, otherworldly interior. The creature\u2019s blue-tinged skin and sinister yellow eyes peer over a high collar, with glowing cyan accents tracing lines along the armor. The foreground includes a wooden surface with a faint blue-lit button or control, suggesting a moment of confrontation or ritual within a sci-fi/horror setting. The composition isolates the character against a blurred background, emphasizing menace, scale, and the creature\u2019s expression. The color palette blends cool neon tones with muted, stone-like textures, reinforcing a sterile, ceremonial ambiance. The image reads as a crafted film frame: controlled lighting, practical makeup, and a staged environment aimed at maximizing intensity in a single moment, not a promotional still or candid behind-the-scenes shot.",
+   "content_type": "image/jpeg",
+   "local_filename": "image_00054.jpg"
+  },
+  "status": "indexed",
+  "similarity": 0.534488774400189,
+  "reranker_score": 0.6258737444877625,
+  "diversity_score": 0.6070975321531296
+ },
+ {
+  "id": "1513e1d8-2796-4981-9df3-02d9b4be01d7",
+  "film_id": "917d19a7-8070-4505-996c-f100e2190575",
+  "type": "scene_still",
+  "media_url": "https://cdn.flick.art/films/tt3387520/images/20260221_211717_33e08551.jpg",
+  "metadata": {
+   "r2_key": "films/tt3387520/images/20260221_211717_33e08551.jpg",
+   "file_size": 40926,
+   "film_info": "Scary Stories to Tell in the Dark\n (2019) Directed By: Andr\u00e9 \u00d8vredal. Description: Pennsylvania, 1968. After playing a joke on a school bully, Stella and her friends decide to sneak into a haunted house that once belonged to the powerful Bellows family, unleashing dark forces that they will be unable to control.. Stars: Zoe Colletti, Michael Garza, Gabriel Rush. Writers: Dan Hageman, Kevin Hageman, Guillermo del Toro.",
+   "created_at": "2026-02-21T21:17:17.347213+00:00",
+   "source_url": "https://m.media-amazon.com/images/M/MV5BNDM2MjY4Y2EtYjkxNi00OTVlLWExMzItNTdlMWIwYjg1YzZiXkEyXkFqcGc@._V1_.jpg",
+   "techniques": {
+    "lens": "telephoto or medium lens; shallow depth of field",
+    "mood": "tension; claustrophobia; foreboding",
+    "lighting": "low-key; somber blue-green tint; subtle practical light",
+    "shot_type": "close-up",
+    "composition": "rule of thirds; off-center subject; foreground/background layering",
+    "performance": "dog's alert expression; stillness implying listening/anticipation",
+    "camera_angle": "eye-level to slightly upward tilt",
+    "color_palette": "cool; desaturated; monochromatic with blue/green lean",
+    "production_design": "domestic interior; period-appropriate decor; muted textures; emphasis on shadow"
+   },
+   "description": "A close-up of a black dog with a collar in a dim, ominous interior. The dog's eyes reflect fear or alertness as its head tilts upward, suggesting unseen threat or attention drawn to a source of danger. The frame is moody, with low-key lighting and shallow depth of field that isolates the animal from a blurred, domestic background, implying a moment of suspense within the Bellows house. The canine is positioned off-center, creating tension and implying a reaction to an approaching or unseen force. This image likely occurs during the film\u2019s haunted-house sequence when eerie, unforeseen phenomena escalate. The visual tone blends practical lighting with the film\u2019s supernatural atmosphere, using restrained color and shadow to heighten unease. The dog\u2019s expression and posture function as a narrative cue, foreshadowing danger and heightening the stakes for Stella and her friends as they explore the haunted space.",
+   "content_type": "image/jpeg",
+   "local_filename": "image_01646.jpg"
+  },
+  "status": "indexed",
+  "similarity": 0.579101496695495,
+  "reranker_score": 0.6020270586013794,
+  "diversity_score": 0.6020270586013794
+ },
+ {
+  "id": "239d5835-8c70-434e-bc1b-2ab0c349cd04",
+  "film_id": "ad98f0d9-a36a-4710-90df-18c0fb9c30a5",
+  "type": "scene_still",
+  "media_url": "https://cdn.flick.art/films/tt3427252/images/20260221_162400_296efb81.jpg",
+  "metadata": {
+   "r2_key": "films/tt3427252/images/20260221_162400_296efb81.jpg",
+   "file_size": 1710536,
+   "film_info": "The Boogeyman\n (2023) Directed By: Rob Savage. Description: Two sisters grieving the recent death of their mother without receiving much support from their father, a therapist who is dealing with his own grief, must face a supernatural entity that feeds on the suffering of its victims.. Stars: Sophie Thatcher, Chris Messina, Vivien Lyra Blair. Writers: Scott Beck, Bryan Woods, Mark Heyman.",
+   "created_at": "2026-02-21T16:24:00.542286+00:00",
+   "source_url": "https://m.media-amazon.com/images/M/MV5BNmNmOTA4YTgtMGY1OS00OWMyLTgwY2ItNGNmMGFiYTNmMjQ3XkEyXkFqcGc@._V1_.jpg",
+   "techniques": {
+    "lens": "moderate telephoto-ish compression; shallow focus",
+    "mood": "isolation with intimate tension",
+    "lighting": "low-key, practical glow from orb; soft, cool ambient spill; high-contrast shadows",
+    "shot_type": "medium shot",
+    "composition": "central framing with glow as focal point; shallow depth; foreground foreground-to-background layering",
+    "performance": "calm, reserved gaze; subtle tension in posture; gentle hold of orb",
+    "camera_angle": "eye-level, slightly off-center for unease",
+    "color_palette": "cool neutrals with warm skin tones; desaturated backdrop",
+    "production_design": "dim interior; muted walls; simple clothing; glowing prop as focal item; child as vulnerable figure"
+   },
+   "description": "The image depicts a young girl in a dim, shadowy interior holding a glowing orb that softly illuminates her face. The frame centers her with the orb as a primary light source, suggesting a moment of quiet tension or revelation within the family-haunted setting. The surrounding darkness and limited depth of field heighten the sense of mystery and potential supernatural menace, while the girl\u2019s calm yet focused gaze implies an intimate, personal confrontation with unseen forces. The atmosphere leans on restrained emotion rather than explicit action, aligning with a psychological horror cadence in The Boogeyman (2023). The orb\u2019s glow adds an almost ritual or lullaby-like motif, contrasting with the bleak surroundings and implying the girl\u2019s tentative agency. This is clearly a narrative moment, likely staged for a scene transition or a key emotional beat, rather than a generic portrait or behind-the-scenes photo. The image\u2019s composition, lighting, and expression collectively convey a scene-still quality that serves the film\u2019s themes of grief, otherworldly threat, and protective innocence amid trauma.",
+   "content_type": "image/jpeg",
+   "local_filename": "image_00181.jpg"
+  },
+  "status": "indexed",
+  "similarity": 0.565794772816852,
+  "reranker_score": 0.5996568202972412,
+  "diversity_score": 0.581667115688324
+ },
+ {
+  "id": "13017fba-ee5a-4499-9be6-864387797f19",
+  "film_id": "4051e678-41ef-49b3-b0d4-8b5343ac9727",
+  "type": "scene_still",
+  "media_url": "https://cdn.flick.art/films/tt26736843/images/20260222_065525_47aa3eeb.jpg",
+  "metadata": {
+   "r2_key": "films/tt26736843/images/20260222_065525_47aa3eeb.jpg",
+   "file_size": 97810,
+   "film_info": "The Watchers\n (2024) Directed By: Ishana Shyamalan. Description: A young artist gets stranded in an extensive, immaculate forest in western Ireland, where, after finding shelter, she becomes trapped alongside three strangers, stalked by mysterious creatures each night.. Stars: Dakota Fanning, Georgina Campbell, Olwen Fou\u00e9r\u00e9. Writers: Ishana Shyamalan, A.M. Shine.",
+   "created_at": "2026-02-22T06:55:26.342513+00:00",
+   "source_url": "https://m.media-amazon.com/images/M/MV5BY2E4MzA4MzktNzAwYi00MzRlLTk5YjEtODM5OTkwODExN2ZkXkEyXkFqcGc@._V1_.jpg",
+   "techniques": {
+    "lens": "macro/shallow depth of field",
+    "mood": "tension, isolation, foreboding",
+    "lighting": "low-key, warm, artificial heat-lamp feel",
+    "shot_type": "close-up",
+    "composition": "rule of thirds; subject on branch; foreground texture dominates",
+    "performance": "n/a (non-human subject)",
+    "camera_angle": "eye-level to slightly below; intimate framing",
+    "color_palette": "warm, amber/orange tonality",
+    "production_design": "terrarium setting with rock, branch, reptile prop"
+   },
+   "description": "The image presents a close-up, warm-toned shot of a lizard perched on a rock inside a dark enclosure. Its textured skin reads as a deliberate creature design element, with controlled lighting emphasizing surface detail and a shallow depth of field that isolates the animal from a blurred background. The composition centers the lizard on a rough branch, suggesting a moment of stillness before a potential action; the orange glow implies an artificial heat lamp typical of terrarium setups. This frame could plausibly be a scene-still from a film where a mysterious, otherworldly environment is established or a creature reveals itself, though the setting reads more like a practical prop or creature reference than a forest environment. Given the brief synopsis of The Watchers, this could be a stand-in for a creature encounter or a staged reveal in a controlled interior space; however, it does not clearly depict the forest or three strangers, which makes it ambiguous whether it is a direct narrative frame or a behind-the-scenes/production image. Without recognizable characters or setting, it leans toward a stylized creature study used to convey the film\u2019s mood of threat and mystery rather than a specific moment in the narrative.",
+   "content_type": "image/jpeg",
+   "local_filename": "image_01103.jpg"
+  },
+  "status": "indexed",
+  "similarity": 0.467923991628773,
+  "reranker_score": 0.5733402371406555,
+  "diversity_score": 0.5733402371406555
+ },
+ {
+  "id": "459beb72-1e07-4d22-b452-f601708676f9",
+  "film_id": "2a430af7-bb1f-446b-b472-8ab4f4ef2fc0",
+  "type": "scene_still",
+  "media_url": "https://cdn.flick.art/films/tt2625810/images/20260221_164127_e229b672.jpg",
+  "metadata": {
+   "r2_key": "films/tt2625810/images/20260221_164127_e229b672.jpg",
+   "file_size": 275988,
+   "film_info": "Into the Forest\n (2015) Directed By: Patricia Rozema. Description: After a massive power outage, two sisters learn to survive on their own in their isolated woodland home.. Stars: Elliot Page, Evan Rachel Wood, Max Minghella. Writers: Patricia Rozema, Jean Hegland.",
+   "created_at": "2026-02-21T16:41:27.813657+00:00",
+   "source_url": "https://m.media-amazon.com/images/M/MV5BMzEzYTNiY2ItZDJkMC00OTIxLTk1MWQtOGQyN2QyNDI0NDNlXkEyXkFqcGc@._V1_.jpg",
+   "techniques": {
+    "lens": "standard to mild telephoto; shallow depth through foreground darkness",
+    "mood": "isolation and anticipation; calm but tense",
+    "lighting": "practical interior warmth; exterior darkness; high contrast",
+    "shot_type": "establishing",
+    "composition": "natural framing; foreground trees; rule of thirds with house off-center",
+    "performance": "not applicable (frame is static opening title)",
+    "camera_angle": "eye-level; cinematic establishing feel",
+    "color_palette": "cool night exterior with warm interior",
+    "production_design": "modern woodland home; glass walls; visible interior activity; period-ambiguous"
+   },
+   "description": "The image presents a nighttime exterior view of a secluded woodland home, with warm interior light visible through glass walls. The title card 'INTO THE FOREST' sits centered, framed by dark trees, implying a narrative entry or foreboding mood. It functions as a film opening still, not a promotional poster, capturing the film\u2019s isolated setting and quiet tension. The scene suggests a focus on domestic space within a natural sanctuary, foreshadowing survival themes and intimate family dynamics. The composition uses natural framing (trees) to isolate the house, reinforcing themes of seclusion and vulnerability. The glow from inside contrasts with the surrounding darkness, signaling a boundary between safety and unknowns outside. The color temperature leans warm inside, cool outside, enhancing mood and highlighting the interior as a refuge. Overall, the image acts as a narrative portal, not a posed promotional portrait.",
+   "content_type": "image/jpeg",
+   "local_filename": "image_00506.jpg"
+  },
+  "status": "indexed",
+  "similarity": 0.463889877875,
+  "reranker_score": 0.5716490745544434,
+  "diversity_score": 0.5716490745544434
+ },
+ {
+  "id": "1ba3d044-26de-4450-b367-c15ac9573c98",
+  "film_id": "af85b9e6-b4f0-4c87-b941-36cd1dc13ff6",
+  "type": "scene_still",
+  "media_url": "https://cdn.flick.art/films/tt1270761/images/20260222_131617_4cab71a5.jpg",
+  "metadata": {
+   "r2_key": "films/tt1270761/images/20260222_131617_4cab71a5.jpg",
+   "file_size": 128607,
+   "film_info": "Don't Be Afraid of the Dark\n (2010) Directed By: Troy Nixey. Description: A young girl sent to live with her father and his new girlfriend believes that she has released creatures from a sealed ash pit in the basement of her new home.. Stars: Katie Holmes, Guy Pearce, Bailee Madison. Writers: Guillermo del Toro, Matthew Robbins, Nigel McKeand.",
+   "created_at": "2026-02-22T13:16:18.485946+00:00",
+   "source_url": "https://m.media-amazon.com/images/M/MV5BNjUwNjJhYTgtNmFlNi00YmE2LWE0N2EtN2M1OGFiYTQ4ZmEyXkEyXkFqcGc@._V1_.jpg",
+   "techniques": {
+    "lens": "Macro/short telephoto; shallow focus; textural detail emphasized",
+    "mood": "Claustrophobia; menace; visceral unease",
+    "lighting": "Low-key; muted greens; practical light spill; high contrast on eyes",
+    "shot_type": "Close-up",
+    "composition": "Close-up; foreground fills frame; off-center eye detail; shallow depth creates isolation",
+    "performance": "Creature is static but menacing; implied movement; texture reads as corrupted life",
+    "camera_angle": "Eye-level to slightly elevated; intimate tension",
+    "color_palette": "Cool, desaturated; damp basement hues",
+    "production_design": "Prop creature with fur/skin prosthetics; grime and decay; dim basement setting"
+   },
+   "description": "This is a scene still from a horror sequence in Don't Be Afraid of the Dark (2010). A grotesque, ratty creature\u2019s face fills the frame in near-darkness, its bulging pale eyes and cracked, decayed mouth catching the viewer\u2019s focus. The texture reads as torn fur and coarse skin, suggesting a fearsome, inhuman presence emerging from the shadows. The frame emphasizes claustrophobic proximity, forcing the audience to confront the creature\u2019s unsettling details at close range. The low-key lighting and murky grain reinforce the sense of danger and the unknown lurking in the basement. The image appears to be captured at a moment of tension, possibly during a reveal or attack setup where the protagonist is confronted by the entity. Overall, it functions as a narrative beat: the intrusion of the creature into the human space, heightening fear through close, intimate framing and tactile makeup effects.",
+   "content_type": "image/jpeg",
+   "local_filename": "image_00552.jpg"
+  },
+  "status": "indexed",
+  "similarity": 0.608099876715599,
+  "reranker_score": 0.5660234689712524,
+  "diversity_score": 0.5660234689712524
+ },
+ {
+  "id": "6eacc121-6cf8-495c-8ffc-d12799a0c8be",
+  "film_id": "8947f20b-5037-4643-9383-744595c2903b",
+  "type": "scene_still",
+  "media_url": "https://cdn.flick.art/films/tt0089200/images/20260223_052708_27f22c54.jpg",
+  "metadata": {
+   "r2_key": "films/tt0089200/images/20260223_052708_27f22c54.jpg",
+   "file_size": 418178,
+   "film_info": "Ghoulies\n (1984) Directed By: Luca Bercovici. Description: A young man and his girlfriend move into his parents' old mansion, where his satanic father is buried, and immediately becomes possessed by a desire to conjure and control tiny demons.. Stars: Peter Liapis, Lisa Pelikan, Michael Des Barres. Writers: Luca Bercovici, Jefery Levy.",
+   "created_at": "2026-02-23T05:27:09.244498+00:00",
+   "source_url": "https://m.media-amazon.com/images/M/MV5BN2NhMzRiYWMtYjFjZi00NzkzLTkzMjctMjQzNzM4YTc5MDhkXkEyXkFqcGc@._V1_.jpg",
+   "techniques": {
+    "lens": "normal to short-telephoto, shallow depth of field",
+    "mood": "claustrophobic, eerie, tactile menace",
+    "lighting": "low-key, warm tungsten, practical light interacting with creature",
+    "shot_type": "close-up to medium",
+    "composition": "rule of thirds, foreground subject framed by vertical elements",
+    "performance": "static, confrontational stare; implied threat through posture",
+    "camera_angle": "eye-level, slightly off-center",
+    "color_palette": "desaturated warm tones with amber highlights",
+    "production_design": "prosthetic creature, rustic wood set, everyday props for contrast"
+   },
+   "description": "The frame shows a grotesque, furred demon creature peering from a dim doorway or shelf, its menacing face illuminated by a warm, amber light. The creature appears small in scale, with a textured, wet-looking hide and an expression that blends ferocity with curiosity. The setting includes wooden architectural elements and a pair of white candlesticks or rolled papers on a ledge, suggesting a domestic, rustic interior. The shot uses tight framing that foregrounds the creature against the dark background, creating a sense of creeping threat. The image reads as a practical-effects creature reveal, likely from a late-80s horror production, where miniature prosthetics and set lighting emphasize tactile texture and physical presence. The creature\u2019s eyes lock onto the viewer, anchoring the moment as a confrontation or discovery within the protagonist\u2019s space. The composition leverages oblique geometry and vertical rails to guide the eye toward the creature\u2019s face, while the quiet domestic props contrast with the uncanny presence, heightening unease. The overall tone feels tactile, eerie, and somewhat campy, characteristic of low-budget demon-summoning stories of the era.",
+   "content_type": "image/jpeg",
+   "local_filename": "image_00764.jpg"
+  },
+  "status": "indexed",
+  "similarity": 0.526515237621737,
+  "reranker_score": 0.5765915513038635,
+  "diversity_score": 0.5592938047647477
+ },
+ {
+  "id": "00ead660-b59b-4a2d-9029-5509613494ce",
+  "film_id": "4ce72678-0951-4cf5-98dd-8920e9bfd106",
+  "type": "scene_still",
+  "media_url": "https://cdn.flick.art/films/tt11252440/images/20260221_114810_483c6977.jpg",
+  "metadata": {
+   "r2_key": "films/tt11252440/images/20260221_114810_483c6977.jpg",
+   "file_size": 178773,
+   "film_info": "Psycho Goreman\n (2020) Directed By: Steven Kostanski. Description: After unearthing a gem that controls an evil monster looking to destroy the Universe, a young girl and her brother use it to make him do their bidding.. Stars: Nita-Jos\u00e9e Hanna, Owen Myre, Matthew Ninaber. Writers: Steven Kostanski.",
+   "created_at": "2026-02-21T11:48:11.457018+00:00",
+   "source_url": "https://m.media-amazon.com/images/M/MV5BMDY0MTA5MjYtOGUxMi00MWQ1LWE4NmEtNzc4NDc0MGE4N2RiXkEyXkFqcGc@._V1_.jpg",
+   "techniques": {
+    "lens": "Telephoto/president shallow depth; compression of background",
+    "mood": "Tension; menace; impending clash",
+    "lighting": "Practical glow on eyes; warm ambient sunlight; high contrast on textures",
+    "shot_type": "Medium shot; partial body; weapon in frame",
+    "composition": "Central framing; shallow depth of field; leading lines from weapon toward face",
+    "performance": "Intense, feral expression; ready-for-battle stance",
+    "camera_angle": "Eye-level to slightly low; dynamic action feel",
+    "color_palette": "Desaturated earth tones; neon red/green accents",
+    "production_design": "Armor, horns, cape; crafted monster prosthetics; rocky set"
+   },
+   "description": "The frame shows a menacing monster with red eyes and a glowing green eye, wearing a tattered red cape, against a rocky outdoor backdrop. The creature holds a weapon with a glowing red/orange orb, suggesting a magical or sci-fi element. The lighting emphasizes the creature\u2019s textured armor and menacing mask, while the blurred background implies action or motion. This appears to be a narrative moment captured to convey threat and power, likely pulled from the film\u2019s climactic confrontation or a transformation sequence. The color contrast between the creature\u2019s dark, armored skin and the warm natural environment reinforces the otherworldly menace within a rugged landscape. The composition centers the monster\u2019s face, creating a confrontational, high-stakes moment useful for marketing or key sequence framing.",
+   "content_type": "image/jpeg",
+   "local_filename": "image_00003.jpg"
+  },
+  "status": "indexed",
+  "similarity": 0.542151802230288,
+  "reranker_score": 0.5853900909423828,
+  "diversity_score": 0.5502666854858398
+ }
+]

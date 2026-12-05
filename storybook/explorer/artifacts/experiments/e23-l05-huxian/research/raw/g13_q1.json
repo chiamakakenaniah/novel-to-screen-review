@@ -1,0 +1,37 @@
+{
+  "success": true,
+  "query": "黄鼠狼黄皮子特写照片",
+  "count": 4,
+  "ranked": true,
+  "captioned_count": 4,
+  "results": [
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/8fe70b5f9d1b.jpg",
+      "caption": "一只黄喉貂站在树桩上，画面有dreamstime水印及文字：dreamstime.com、ID 17109431 © Christian Schmalhofer。",
+      "source": "Dreamstime",
+      "original_width": "1600px",
+      "original_height": "1153px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/ab62aab603fd.jpeg",
+      "caption": "黄鼠狼站在木板上，旁边有粉色花朵。",
+      "source": "搜狐",
+      "original_width": "1308px",
+      "original_height": "800px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/706364bb94e3.jpg",
+      "caption": "一只棕色石貂站在苔藓岩石上，画面清晰。图中有dreamstime水印，文字：dreamstime.com、ID 74971233 © Miroslav Hlavko。",
+      "source": "Dreamstime",
+      "original_width": "1600px",
+      "original_height": "1117px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/9620b0c85a0c.jpg",
+      "caption": "白化雪貂被人捧在手中，画面布满dreamstime水印。",
+      "source": "Dreamstime",
+      "original_width": "1380px",
+      "original_height": "1690px"
+    }
+  ]
+}

@@ -1,0 +1,492 @@
+{
+ "scope": "e23:full-ch1-10",
+ "arc_plan_ref": "e23-arcs@v1",
+ "budget_check": {
+  "mode": "preserve-all",
+  "budget": {
+   "profile": "短剧 default assumption (design §3.3; configurable, budget owner still to be decided when L0.6 goes live)",
+   "leads": "1-3",
+   "supporting": "4-8",
+   "named_on_screen": "10-15"
+  },
+  "cast_units": 14,
+  "breakdown": {
+   "leads": {"count": 3, "units": ["吴劫", "爷爷", "八尾妖狐"]},
+   "supporting": {"count": 7, "units": ["父亲", "小娟", "吴半仙", "妖狐眷属", "老三媳妇", "背有白毛的大黄皮子", "刘婆子"]},
+   "episodic_on_screen": {"count": 4, "units": ["接生婆", "老猎户", "小胖子", "马老三"]},
+   "never_on_screen": {"count": 0, "units": [], "note": "师父: 1 mention (ch2) but never on screen in scope, so 0 on-screen units per the never-on-screen rule (design §3.3); his one beat rides A2's montage as narrator voice-over, see his verdict. No census entity is zero-presence in ch1-10 (census totals.entities_zero_in_range = 0), so no OUT_OF_SCOPE rows either (design §9) — see the out_of_scope field."},
+   "collectives": {"妖狐眷属": "1 unit — 数百只黄皮子与狐狸 normalized as one collective (design §3.3); its individually-identified leader is counted separately as his own unit (背有白毛的大黄皮子)."},
+   "possession_voices_with_host": [
+    "柳仙 counts with host 刘婆子: the ch8:69-75 possession (eyes 幽绿, young woman's voice, 烟锅子 strikes with fire) plays through 刘婆子's body — 0 separate cast units (design §3.3)",
+    "八尾妖狐's ch9 manifestation counts with host 吴劫: the 八尾巨影 and the woman's “滚！” (ch9:93-99) play through 吴劫's body — 0 additional units; her ch1 cave body (independently cast) is what makes her own 1 unit"
+   ],
+   "delta_vs_pilot": "13 (pilot s0:test-ch1-4) → 14: all 13 pilot on-screen units remain, redistributed (八尾妖狐 and 背有白毛的大黄皮子 promote from episodic into lead/supporting exactly as the pilot's verdicts anticipated); the net +1 is 刘婆子's arrival (ch6). 柳仙 arrives with her but adds 0 units (possession rule); 师父 stays at 0 (never on screen).",
+   "unit_notes": "背有白毛的大黄皮子 counted as his own unit: individually-identified leader with solo action beats in three arcs (ch4 拍棺三下, ch9 掀翻尸鬼, ch10 率众离去) and a distinct census card; group-vs-member with 妖狐眷属, NOT a merge candidate (design §3.5). Unnamed villagers, playing children, pallbearers, the 放羊老汉 and the 大刀队 history are extras/background, not named-on-screen units. Census collision config verified by grep: 黄大仙 (default → 妖狐眷属 at ch7:13, ch8:37; ch10 → 大黄皮子 at ch10:31, 33) and 尸鬼 (default → 老三媳妇: 51 literal hits, ch7×7 / ch8×5 / ch9×24 / ch10×15, owner-aware counting per design §9.2 — a naive counter would have lost them)."
+  },
+  "checks": {
+   "leads": "3 of 1-3 — within, AT the ceiling (zero margin): the third slot takes the 八尾妖狐 promotion the pilot explicitly deferred to the scope containing the ch9 climax (design §5; pilot verdict: promotion to LEAD expected in that scope). A fourth lead (e.g. the 尸鬼) would breach; she is held at SUPPORTING, see her verdict.",
+   "supporting": "7 of 4-8 — within (up from the pilot's 5: 刘婆子 enters, 大黄皮子 promotes).",
+   "named_on_screen_total": "14 of 10-15 — within, under the ceiling by 1 unit. Design §3.3's margin note applies in full: a budget owner setting the ceiling at ≤13 flips this scope to triage; the pre-evaluated first move there is the 接生婆→吴半仙 merge (design §3.5, fully evaluated in 接生婆's verdict as a deferred option, not exercised here)."
+  },
+  "class_note": "Locations and props follow the character pilot per design §7 (budget dimensions: set count and hero-prop count): 5 location sets and 4 hero-props, both trivially under any 短剧 budget — preserved all. The live 大黑狗 needs an animal actor but is budgeted as a prop attachment, not a named cast unit.",
+  "pipeline_order": "arc plan (l06/arc-plan-ch1-10.json, e23-arcs@v1) first → cast-unit normalization → count (14) → under budget on all dimensions → preserve-all mode; classification emitted for every census entity (25 of 25), no CUT/MERGE exercised — the two flagged merge candidates are evaluated and recorded as deferred triage options only.",
+  "decided_by": "l06-full-v1",
+  "decided_at": "2026-11-17"
+ },
+ "verdicts": [
+  {
+   "entity": "八尾妖狐",
+   "type": "character",
+   "status": "LEAD",
+   "scope": "e23:full-ch1-10",
+   "arc_plan_ref": "e23-arcs@v1",
+   "reason": "The premise's demonic author and the range's climax: her 夺舍 of the newborn IS the premise (A1's diagnosis), her death-sigh plants the thematic hook (未决线 #4), and the range's payoff image is hers — the eight-tailed shadow and the “滚！” that breaks the 尸鬼 (A9). The pilot verdict explicitly deferred her promotion to the scope containing the ch9 payoff; this is that scope, so she takes the third lead slot (at ceiling).",
+   "evidence": {
+    "mechanical": "CENSUS: 6 mentions, chapters [ch1] only; card_updates [ch1, ch2, ch9, ch10] — the ch9/ch10 updates record her alias-referenced climaxes (the 八个尾巴的狐狸巨影 ch9:93; the retold 八条尾巴的影子 ch10:59), not literal-name appearances (update ≠ appearance, design §3.1).",
+    "judgment": "JUDGMENT: verified in corpus — her own-body scene is the A1 cold-open (ch1:5-13, hearsay in the source “还有人说” but dramatized per the arc plan), and the climax plays through her: the shadow on the wall, the woman's voice through 吴劫, the golden light (ch9:91-101), retold by the mother (ch10:59) and explained by 刘婆子 as the 仙家元神出体 (ch10:63). Her ch9 voice counts with host 吴劫 (possession rule); her ch1 body is an independent casting, making her own 1 unit. The unresolved identity thread (未决线 #5: whether the in-body 仙家 is this same fox) does not affect the casting — she is cast continuously either way. LEAD, slot 3 of 1-3."
+   },
+   "decided_by": "l06-full-v1",
+   "decided_at": "2026-11-17"
+  },
+  {
+   "entity": "爷爷",
+   "type": "character",
+   "status": "LEAD",
+   "scope": "e23:full-ch1-10",
+   "arc_plan_ref": "e23-arcs@v1",
+   "reason": "Co-drives the adapted range's spine with 吴劫 across all ten arcs: every family decision is his — refusing to abandon the demon infant, summoning 吴半仙, ruling the beasts' gift kept (“把血放了留给孩子，咱们吃肉”), rescuing 吴劫, staring down 马老三's 柴刀, the window stands against the revenant, submitting to 刘婆子's staging, striking the 尸鬼, and owning the aftermath (burying the fallen beasts, driving the wounded 刘婆子 to town, receiving the 九岁 prophecy). The adult moral center the audience follows; on screen in every arc.",
+   "evidence": {
+    "mechanical": "CENSUS: 103 mentions, chapters [ch1-ch10] — present in every chapter of the scope (the only full-range card besides the narrator's family frame); card_updates [ch1, ch2, ch5, ch6, ch7, ch9, ch10].",
+    "judgment": "JUDGMENT: verified in corpus — decisive on-scene beats in every arc: ch1:33-37 the council; ch2:41, 61 the knife charge and the game-gift ruling; ch3:61-69 the rescue; ch4:59-63 the confrontation; ch5:29-37, 71-77 both window stands; ch7:59-81 the sharpening and the yard last-stand; ch8:51-55 the strike; ch9:67-71 kicked down protecting the bedroom door; ch10:69 the burial, 75-81 the ride and the prophecy. LEAD, slot 2 of 1-3."
+   },
+   "decided_by": "l06-full-v1",
+   "decided_at": "2026-11-17"
+  },
+  {
+   "entity": "父亲",
+   "type": "character",
+   "status": "SUPPORTING",
+   "scope": "e23:full-ch1-10",
+   "arc_plan_ref": "e23-arcs@v1",
+   "reason": "Recurring function the lead's story needs across the whole range: the family's agent and its horror-reactor. He fetches 吴半仙 overnight (A1), throws the brick at the white fox and witnesses the offerings (A2), makes the offering the dead refuses (A4), takes both window terrors (A5), runs the humbling errand to 三十里铺 (A6), the 寿衣店 run (A7), freezes at the gate holding the black dog — the mistimed move that traps the 尸鬼 between dog and roosters (A8-A9) — and carts the corpse at dawn (A10). Reactive rather than driving, hence SUPPORTING, not LEAD.",
+   "evidence": {
+    "mechanical": "CENSUS: 73 mentions, chapters [ch1, ch2, ch4, ch5, ch6, ch7, ch8, ch9, ch10] (absent ch3, where he appears only through the 爸妈 household referent); card_updates [ch1, ch9].",
+    "judgment": "JUDGMENT: verified in corpus — on-screen or on-call in every arc (ch1:37-41; ch2:31-39; ch3:85 the parents return and discipline him; ch4:21-33 the failed offering; ch5:13-19, 63-69 both window scenes; ch6:15-17; ch7:31; ch8:83 → ch9:1-19; ch10:67). The unburnable-paper beat (ch4:23-27) and the frozen-at-the-gate beat (ch9:3-7) must play through him specifically: his paper, his fear, his mistake."
+   },
+   "decided_by": "l06-full-v1",
+   "decided_at": "2026-11-17"
+  },
+  {
+   "entity": "吴半仙",
+   "type": "character",
+   "status": "SUPPORTING",
+   "scope": "e23:full-ch1-10",
+   "arc_plan_ref": "e23-arcs@v1",
+   "reason": "Single-arc on-screen presence (A1: arrival, diagnosis, departure, roadside death) plus a cross-arc function the drama keeps audible: his 十八劫 doctrine is the range's engine, cited at the naming of 吴劫 (A3), the 应劫 accounting after the kill (A4), and standing behind every later prophecy — 刘婆子 restates it on the exit ride (A10). Recurring function via doctrine → SUPPORTING, not EPISODIC; the design itself notes he is NOT one-scene. He is also the designated merge ANCHOR for 接生婆 (design §3.5) — see her verdict for the evaluated, deferred option.",
+   "evidence": {
+    "mechanical": "CENSUS: 29 mentions, chapters [ch1, ch2, ch3, ch4] — mentioned in every chapter through ch4 despite dying in A1; card_updates [ch1, ch2].",
+    "judgment": "JUDGMENT: verified in corpus — diagnosis and death ch1:63-86; posthumous doctrine citations ch2:1-3, ch3:77 (the naming), ch4:41 (the 应劫 accounting), echoed by 刘婆子 at ch10:77. His hidden motive (贪图吴劫身上之物、欲取其命) is revealed only in narration (ch2:15) and stays an open thread (未决线 #3) — no on-screen scene for it in this range."
+   },
+   "decided_by": "l06-full-v1",
+   "decided_at": "2026-11-17"
+  },
+  {
+   "entity": "接生婆",
+   "type": "character",
+   "status": "EPISODIC",
+   "scope": "e23:full-ch1-10",
+   "arc_plan_ref": "e23-arcs@v1",
+   "reason": "Single scene in A1: she delivers 吴劫, is the first to name the horror (妖胎) and the story's first verdict-giver — “这样的怪胎不能留”， urging abandonment at the 乱葬岗 — the moral beat 爷爷's refusal then answers. Kept because A1 is dramatized; the beat plays through her own on-screen scene, so no scene_carrier.",
+   "evidence": {
+    "mechanical": "CENSUS: 2 mentions, chapters [ch1] only; card_updates [ch1].",
+    "judgment": "JUDGMENT: verified in corpus — ch1:15-25 (the shocked first look, the lifetime-of-midwifery claim, the abandon-verdict). She is the design §3.5 REAL merge candidate 接生婆→吴半仙; the full evaluation is recorded below as a deferred triage option, not exercised under preserve-all."
+   },
+   "deferred_triage_option": {
+    "merge": "接生婆→吴半仙 (design §3.5; both deliver early supernatural verdicts — a drama can play both beats through one face)",
+    "direction": "吴半仙 absorbs 接生婆 — direction matters: he is NOT one-scene (CENSUS: 29 mentions across ch1-ch4 vs her 2 in ch1), so the one-scene counterpart is the absorbed side.",
+    "merge_map": "吴半仙 inherits her lifetime-practitioner authority (干了一辈子接生，十里八村一大半人经其手) and her role as the first horrified witness of the 妖胎.",
+    "reattributed_beats": "The birth-shock reaction and the “怪胎不能留” abandon-counsel move from the delivery scene to 吴半仙's ch1 arrival; his summoning motivation shifts from her verdict to the thunder-ring birth and the fox-faced infant themselves, so no beat is lost — the refusal beat stays 爷爷's either way.",
+    "tripwire_check": "Not a collective-absorbs-individual case (both are individuals); the displaced beat stays inside A1's span, consistent with arc_plan_ref e23-arcs@v1.",
+    "trigger": "Budget owner sets the named-on-screen ceiling at ≤13 (design §3.3 margin note) — the effect would be 14 → 13 units, keeping the scope under a tightened ceiling.",
+    "status": "NOT EXERCISED — this scope lands at 14 of 10-15 (preserve-all); the option stands pre-evaluated as the first move of any future triage pass over this span."
+   },
+   "decided_by": "l06-full-v1",
+   "decided_at": "2026-11-17"
+  },
+  {
+   "entity": "老猎户",
+   "type": "character",
+   "status": "EPISODIC",
+   "scope": "e23:full-ch1-10",
+   "arc_plan_ref": "e23-arcs@v1",
+   "reason": "Sole witness of the inciting incident: the cave encounter with the dying eight-tailed beauty (her debt-sigh, her collapse, the vanished body). Kept because A1 is dramatized, and under this plan the beat plays through his own on-screen cold-open, so no carrier is needed — this verdict exists precisely to replace implicit casting (the l1ab prototype filmed him with invented dialogue) with an explicit, reversible status (design §3.5 L1 precedence rule).",
+   "evidence": {
+    "mechanical": "CENSUS: 4 mentions, chapters [ch1] only; card_updates [ch1].",
+    "judgment": "JUDGMENT: verified in corpus — ch1:5-13; the passage is hearsay in the source (“还有人说”), and A1's dramatize treatment casts him on screen for the cold-open. Deferred triage option (not exercised under preserve-all): MERGE_INTO 吴半仙 if a future triage scope consolidates the prologue into told-rumor (design §5) — the displaced beat's carrier would be 吴半仙 as the hearer."
+   },
+   "decided_by": "l06-full-v1",
+   "decided_at": "2026-11-17"
+  },
+  {
+   "entity": "妖狐眷属",
+   "type": "character",
+   "status": "SUPPORTING",
+   "scope": "e23:full-ch1-10",
+   "arc_plan_ref": "e23-arcs@v1",
+   "reason": "The collective is the premise's supernatural patron system and functions on screen in nine of ten arcs: the hundreds bowing at the gate (A1), the nightly blood-food offerings (A2), the green eyes witnessing the assault (A3), the coffin-ritual escort (A4), the head-seven war — torn apart, one eaten alive (A8), swarming as 挂件 on her 铜皮铁骨 (A9) — and the thirty-plus dead the family buries (A10). Recurring function the lead's story needs → SUPPORTING, normalized to 1 cast unit as a collective.",
+   "evidence": {
+    "mechanical": "CENSUS: 66 mentions, chapters [ch1, ch2, ch3, ch4, ch6, ch7, ch8, ch9, ch10] — 9 of 10 chapters (absent only ch5, the revenant's solo arc); card_updates [ch2, ch3, ch7, ch10]. Collective (cardinality: collective), so 1 unit toward budget.",
+    "judgment": "JUDGMENT: verified in corpus — ch1:45-57 the bowing; ch2:31-71 the offerings; ch3:53, 73 the watching eyes; ch4:75-87 the coffin escort; ch7:7 the motive lore (欺负吴劫即欺负仙家); ch8:29-43 the wave and its mauling; ch9:11-13 the swarm; ch10:69 the mass burial. The 黄大仙 group-referent hits (ch7:13, ch8:37) count here per the collision config (default branch, verified by grep). Kept as one ensemble (creature/VFX); its leader 大黄皮子 is verdicted separately — group-vs-member, NOT a merge candidate (design §3.5)."
+   },
+   "decided_by": "l06-full-v1",
+   "decided_at": "2026-11-17"
+  },
+  {
+   "entity": "师父",
+   "type": "character",
+   "status": "EPISODIC",
+   "scope": "e23:full-ch1-10",
+   "arc_plan_ref": "e23-arcs@v1",
+   "reason": "Never on screen in this scope — his single mention is the retrospective aside that 吴半仙 died because he coveted something on 吴劫 and meant to kill him (未决线 #3). The beat is kept (it rides A2's montage as narrator voice-over), but displaced from any cast scene, so the carrier is the narrator; 0 on-screen cast units per the never-on-screen rule. Promotion expected in the scope where the 玄门接引 thread (未决线 #2) pays off.",
+   "evidence": {
+    "mechanical": "CENSUS: 1 mention, chapters [ch2] only; card_updates [ch2]. Counts 0 toward the on-screen budget (never-on-screen, design §3.3).",
+    "judgment": "JUDGMENT: verified in corpus — exactly one line, ch2:15 (“后来我听我师父说……”), pure narration; zero scenes in ch1-10 (verified by grep). EPISODIC (single-arc mention inside A2) with the kept beat carried by voice-over rather than a cast face."
+   },
+   "scene_carrier": "吴劫（成年叙述者，画外音）",
+   "decided_by": "l06-full-v1",
+   "decided_at": "2026-11-17"
+  },
+  {
+   "entity": "吴劫",
+   "type": "character",
+   "status": "LEAD",
+   "scope": "e23:full-ch1-10",
+   "arc_plan_ref": "e23-arcs@v1",
+   "reason": "The first-person protagonist and spine of the range: the demon birth (A1), the blood-fed growth (A2), the first friendship and the beating that triggers the second 劫 (A3), the child the dead demands as payment (A4-A5), the 仙家 the 出马仙 kneels to (A6), the protected target of the head-seven siege (A7-A9), and the sleeper whose waking closes the range (A10). Every arc is his; the adaptation is his story told in retrospective voice, and the A9 climax plays through his body.",
+   "evidence": {
+    "mechanical": "CENSUS: 23 mentions, chapters [ch1, ch2, ch3, ch6, ch8, ch9, ch10]; card_updates [ch3, ch6, ch9, ch10].",
+    "judgment": "JUDGMENT: the token count undercounts a first-person narrator (the pronoun 我 is continuous in every scene — the known census limitation flagged in the pilot); scene presence is verified continuous in the corpus (ch3:9-47 the sand-hill day; ch6:23-47 presented to 刘婆子; ch8:15 named as her target; ch9:73-105 the climax through his body — the 尸鬼 seeks him, the 寿衣 hides him, the 仙家 speaks through him; ch10:53 the coma, 83 the waking). LEAD, slot 1 of 1-3."
+   },
+   "decided_by": "l06-full-v1",
+   "decided_at": "2026-11-17"
+  },
+  {
+   "entity": "小胖子",
+   "type": "character",
+   "status": "EPISODIC",
+   "scope": "e23:full-ch1-10",
+   "arc_plan_ref": "e23-arcs@v1",
+   "reason": "The range's emotional pivot, but single-arc on screen: the only child unafraid of the 怪胎 — the candy given, the blood reciprocated and spilled, the spill that draws his mother's fury (A3). After A3 he exists only by reference (the motive cited at the funeral and by 刘婆子). The friendship beat is A3's heart and cannot be cut without gutting the arc; kept because A3 is kept.",
+   "evidence": {
+    "mechanical": "CENSUS: 10 mentions, chapters [ch3, ch4]; card_updates [ch3, ch4].",
+    "judgment": "JUDGMENT: verified in corpus — on-screen scenes concentrated in ch3:27-47 (the sand-hill, the candy, the spilled bowl); the ch4 presence is by reference only (ch4:39 “因为他儿子小胖喝血的事情”). Single-arc on-screen → EPISODIC."
+   },
+   "decided_by": "l06-full-v1",
+   "decided_at": "2026-11-17"
+  },
+  {
+   "entity": "老三媳妇",
+   "type": "character",
+   "status": "SUPPORTING",
+   "scope": "e23:full-ch1-10",
+   "arc_plan_ref": "e23-arcs@v1",
+   "reason": "The antagonist-function of the entire back half and the second 劫 itself: her assault on 吴劫 (A3), her smiling corpse, refused offerings, shared dream and funeral (A4), her countdown visits from the grave she broke open (A5), and her unveiled 尸鬼 form through the siege and the three-knock ending (A8-A10). Recurring function the lead's story needs → SUPPORTING. Mention mass does not make a lead (the 马老三 teaching case): the spine is 吴劫's fate, and the lead slots hold the protagonist, the guardian and the premise's demonic author — the monster that fate sends is the function, not the spine.",
+   "evidence": {
+    "mechanical": "CENSUS: 161 mentions — the census maximum; chapters [ch3, ch4, ch5, ch6, ch7, ch8, ch9, ch10] (8 of 10); card_updates [ch3, ch4, ch5, ch7, ch8, ch9, ch10]. The 尸鬼 state-alias maps to her (owner-aware collision counting, design §9.2 — the 51 literal 尸鬼 hits, ch7×7 / ch8×5 / ch9×24 / ch10×15, verified by grep, count under her card and would have vanished under a naive counter).",
+    "judgment": "JUDGMENT: verified in corpus — on-screen beats ch3:51-63 (the throwing, the kicks, the gate cursing); ch4:9-13 (the smiling corpse), 23-29 (the refused offering), 53-57 (the shared dream); ch5:15-37 and 63-85 (both window visits with the countdown “还有四天……还有三天……”); ch8:1-9 (the unveiled 尸鬼), 15-23 (口吐人言); ch9:59-101 (the bedroom break-in to the golden light); ch10:1-17 (the three knocks). Six arcs of on-screen antagonist function → SUPPORTING; the pilot's reading (antagonist-function → SUPPORTING) extends unchanged through her 尸鬼 arc."
+   },
+   "decided_by": "l06-full-v1",
+   "decided_at": "2026-11-17"
+  },
+  {
+   "entity": "马老三",
+   "type": "character",
+   "status": "EPISODIC",
+   "scope": "e23:full-ch1-10",
+   "arc_plan_ref": "e23-arcs@v1",
+   "reason": "The most-cited entity in the census after his wife, yet single-arc-weight on screen: ch3 names him only by reference (the assault scene is his wife's), his screen function concentrates in A4 — the death-night account, the coffin grief, the dawn confrontation with the 柴刀 that 爷爷 stares down — plus one brief morning beat at the opened grave (ch5:43). From A6 on he is off-screen: he believes the 盗尸 story, and at range end the reburial notification is still pending. The 重葬 fuse (未决线 #9) is deliberately unexploded — promotion likely in the scope where it blows; here EPISODIC. The teaching case that mentions ≠ appearance.",
+   "evidence": {
+    "mechanical": "CENSUS: 113 mentions — second-highest in the census; chapters [ch3, ch4, ch5, ch6, ch7, ch8, ch9, ch10] (8 of 10); card_updates [ch4, ch5, ch10].",
+    "judgment": "JUDGMENT: verified in corpus — no 马老三 scene in ch3 (checked line by line; the corpse discovery names no one); A4 gives him ch4:3-15 (the death-night account), 59-63 (the confrontation), 69-73 (the broken rope and the wailing); ch5:43 the grave examination (brief, crowd scene); from ch6 on he is only talked about (ch5:51, ch10:43, 67 the pending notification). Mention mass is narration about the funeral and the stolen-corpse theory, not screen presence → EPISODIC despite the 113."
+   },
+   "decided_by": "l06-full-v1",
+   "decided_at": "2026-11-17"
+  },
+  {
+   "entity": "背有白毛的大黄皮子",
+   "type": "character",
+   "status": "SUPPORTING",
+   "scope": "e23:full-ch1-10",
+   "arc_plan_ref": "e23-arcs@v1",
+   "reason": "The collective's individually-identified leader, with solo decisive beats in three arcs: the coffin ritual that alone lets the burial proceed (A4), the only beast able to move her — 掀翻在地 (A9) — and the bloodied farewell leading the wounded away against 爷爷's “谢谢黄大仙” (A10). Recurring function the lead's story needs → SUPPORTING, the promotion the pilot anticipated (its verdict deferred promotion to the scope containing the ch9 beat; this is that scope). Cast as his own unit (distinct card, solo action beats), not folded into the collective; group-vs-member with 妖狐眷属 — NOT a merge candidate (design §3.5, his decisive beat is ch9:15).",
+   "evidence": {
+    "mechanical": "CENSUS: 8 mentions, chapters [ch4, ch8, ch10]; card_updates [ch4, ch8, ch9, ch10] — the ch9 update records the 掀翻 beat, where the text says 个头儿很大的黄皮子 (ch9:15) rather than the card name; alias recall is a known census limitation (§9.3 R2), so 8 is a floor. The 黄大仙 collision maps ch10 to this card (ch10:31, 33, verified by grep) and the default branch to 妖狐眷属 (ch7:13, ch8:37).",
+    "judgment": "JUDGMENT: verified in corpus — ch4:79-89 the funeral ritual (绕棺三圈、拍棺三下); ch8:31-43 the charge that she pushes away; ch9:15 the felling; ch10:25-33 the wounded departure. Three arcs of decisive solo function → SUPPORTING."
+   },
+   "decided_by": "l06-full-v1",
+   "decided_at": "2026-11-17"
+  },
+  {
+   "entity": "刘婆子",
+   "type": "character",
+   "status": "SUPPORTING",
+   "scope": "e23:full-ch1-10",
+   "arc_plan_ref": "e23-arcs@v1",
+   "reason": "The expert who reads the premise and wins the war: the kneeling reversal and the 仙家 revelation (A6), the 尸鬼 lore and the staging of the defense (A7), the challenge, the 尸气-counter and the 柳仙 channeling (A8), the head-smash that opens the finish (A9), and the three knocks that end it (A10) — then the wounded ride home and the 九岁 prophecy that exits the range. She co-drives the entire back half, but the spine remains 吴劫's fate → SUPPORTING; five arcs of function, the most-mentioned newcomer in the census.",
+   "evidence": {
+    "mechanical": "CENSUS: 110 mentions, chapters [ch6, ch7, ch8, ch9, ch10] — present in every chapter from her arrival; card_updates [ch6, ch7, ch8, ch9, ch10].",
+    "judgment": "JUDGMENT: verified in corpus — ch6:19-89 the arrival, the kneeling and the revelation; ch7:11-97 the lore, the requisitions and the vigils; ch8:13-75 the challenge and the possession through her body; ch9:17 the head-smash; ch10:3-17 the three knocks, 35-39 the wounding, 75-81 the prophecy. Her ch7:1 foresight aside (吴劫日后救她一命) rides as narrator voice-over, not a cast scene."
+   },
+   "decided_by": "l06-full-v1",
+   "decided_at": "2026-11-17"
+  },
+  {
+   "entity": "柳仙",
+   "type": "character",
+   "status": "EPISODIC",
+   "scope": "e23:full-ch1-10",
+   "arc_plan_ref": "e23-arcs@v1",
+   "reason": "The possession voice of the head-seven battle: through 刘婆子's body — eyes turning 幽绿, the voice of a young woman — she proclaims the challenge and strikes fire at every blow. Per design §3.3 the possession voice counts WITH her host (0 separate cast units: the beat is the host actor's performance with a voice-cast at most, not an independent body). Single-arc, kept because A8 is dramatized → EPISODIC. Whether she is the 常仙 of 刘婆子's forty-year household altar is unresolved (未决线 #11); a later scope may promote her if she ever manifests independently of the host.",
+   "evidence": {
+    "mechanical": "CENSUS: 1 mention, chapters [ch8] only; card_updates [ch8]. 0 own cast units (possession-voice-with-host rule, design §3.3 — the rule fires in this scope, unlike the pilot's).",
+    "judgment": "JUDGMENT: verified in corpus — ch8:69-75: the eyes change, the register drops to a young woman's voice, and the line “三山皆有主，此家有神灵，大胆邪祟，柳仙在此，还敢造次？！” rings out with fire at each 烟锅子 strike; no independent body or separate scene anywhere in ch1-10 (verified by grep)."
+   },
+   "decided_by": "l06-full-v1",
+   "decided_at": "2026-11-17"
+  },
+  {
+   "entity": "小娟",
+   "type": "character",
+   "status": "SUPPORTING",
+   "scope": "e23:full-ch1-10",
+   "arc_plan_ref": "e23-arcs@v1",
+   "reason": "The mother: her body is the premise's first horror image (the newborn's bite, A1) and her terror and grief carry the family's emotional register to the end — the weeping through the feeding crisis (A2), the window terrors held shaking around the child (A5), and in the climax the 寿衣 dressing under siege, the body-block plea to the 尸鬼, and the family's only eyewitness account of the eight-tailed shadow (A9-A10). Recurring function → SUPPORTING.",
+   "evidence": {
+    "mechanical": "CENSUS: 31 mentions, chapters [ch1, ch2, ch5, ch6, ch7, ch9, ch10]; card_updates [ch9, ch10]. The literal name occurs once (ch9:29, verified by grep); the count rides the 妈妈/我妈/母亲 aliases, with the L05 card-update bridge noted at §9.3 (母亲-updates recorded under her card).",
+    "judgment": "JUDGMENT: verified in corpus — ch1:21 the bite; ch2:29 the weeping; ch5:25, 67 the window terrors; ch9:23, 29-31 the shielding and the 寿衣 dressing; ch9:83-87 the body-block (“三嫂……求求你放过我儿子吧……”); ch10:53-59 the cry for the unconscious child and the shadow account. In ch3-ch4 she is referenced through generic household terms, which alias hygiene rightly does not count — the same thin-token pattern the pilot flagged."
+   },
+   "decided_by": "l06-full-v1",
+   "decided_at": "2026-11-17"
+  },
+  {
+   "entity": "九山村",
+   "type": "location",
+   "status": "SUPPORTING",
+   "scope": "e23:full-ch1-10",
+   "arc_plan_ref": "e23-arcs@v1",
+   "reason": "The world-set of every arc and a dramatic function in itself: the community whose gaze makes 吴劫 a 丧门星 — the onlookers at the beast-bowing (A1), the gossip after 吴半仙's death (A2), the children's rejection (A3), the mourning crowd and village-wide search (A4) — and the whole-village omen of every dog barking at once at midnight (A8). Recurring set → SUPPORTING by the location analogue of the character rule (design §7).",
+   "evidence": {
+    "mechanical": "CENSUS: 4 mentions, chapters [ch1, ch4, ch5, ch10]; card_updates [ch2, ch4, ch5] — updated across the range though the name-token is sparse (the village is the default setting and usually unmarked).",
+    "judgment": "JUDGMENT: verified in corpus — the village-as-community acts at ch1:49-51 (onlookers), ch2:23 (the 丧门星 verdict), ch3:17-23 (the children), ch4:7-19 (the search and mourning), ch8:89 (every dog barking). One standing village set plus dressed corners covers it; preserved under the set-count budget."
+   },
+   "decided_by": "l06-full-v1",
+   "decided_at": "2026-11-17"
+  },
+  {
+   "entity": "吴家宅院",
+   "type": "location",
+   "status": "SUPPORTING",
+   "scope": "e23:full-ch1-10",
+   "arc_plan_ref": "e23-arcs@v1",
+   "reason": "The primary set of the entire range: the birth and the beast-bowing at its gate (A1), the offerings and the knife charge in its yard (A2), the assault at its door (A3), the confrontation (A4), both window sieges (A5), 刘婆子's arrival (A6), the head-seven battle that smashes its gate (A8-A9), and the mass grave dug in its corner for the fallen beasts (A10). Recurring in every arc → SUPPORTING.",
+   "evidence": {
+    "mechanical": "CENSUS: 6 mentions, chapters [ch1, ch3, ch4, ch5, ch6, ch10]; card_updates [ch2, ch5, ch8, ch9, ch10].",
+    "judgment": "JUDGMENT: verified in corpus — the courtyard is the anchor set of the range (ch1:45-55, ch2:31-43, ch3:51-75, ch4:59-63, ch5:63-85, ch6:23-89, ch7:77-97, ch8:1-75, ch10:19-69). Single build, redressed across three years and one battle; preserved under the set-count budget."
+   },
+   "decided_by": "l06-full-v1",
+   "decided_at": "2026-11-17"
+  },
+  {
+   "entity": "后山",
+   "type": "location",
+   "status": "SUPPORTING",
+   "scope": "e23:full-ch1-10",
+   "arc_plan_ref": "e23-arcs@v1",
+   "reason": "The numinous counter-space, on screen in more than one arc: the cave of the dying fox (A1 cold-open), the site where the retribution corpse is found (A3's cliffhanger, retold in A4 and A6), and where the finished 尸鬼's corpse is dumped before dawn (A10). Recurring set → SUPPORTING.",
+   "evidence": {
+    "mechanical": "CENSUS: 6 mentions, chapters [ch1, ch3, ch4, ch7, ch10]; card_updates [ch3, ch10].",
+    "judgment": "JUDGMENT: verified in corpus — ch1:5-13 (the cave), ch3:89-91 (the corpse with the gnawed foot), ch4:7 (the search retold), ch7:5 (the discovery retold to 刘婆子), ch10:67 (the corpse return before the reburial notification). One mountain location dressing serves all beats; preserved."
+   },
+   "decided_by": "l06-full-v1",
+   "decided_at": "2026-11-17"
+  },
+  {
+   "entity": "三十里铺",
+   "type": "location",
+   "status": "EPISODIC",
+   "scope": "e23:full-ch1-10",
+   "arc_plan_ref": "e23-arcs@v1",
+   "reason": "Single-arc set: 刘婆子's home village — the humbling fetch with money, gifts and the hired 驴车 (A6), plus her spoken self-identification in the battle (ch8:13). On screen in A6 only (her doorstep and the road out); kept because A6 is dramatized.",
+   "evidence": {
+    "mechanical": "CENSUS: 6 mentions, chapters [ch6, ch8]; card_updates [ch6].",
+    "judgment": "JUDGMENT: verified in corpus — ch6:7-17 the errand and the fetch; ch8:13 “我是三十里铺的出马弟子刘婆子” (spoken reference, no set). One set used once → EPISODIC; preserved under the set-count budget."
+   },
+   "decided_by": "l06-full-v1",
+   "decided_at": "2026-11-17"
+  },
+  {
+   "entity": "马老三家（含新坟）",
+   "type": "location",
+   "status": "EPISODIC",
+   "scope": "e23:full-ch1-10",
+   "arc_plan_ref": "e23-arcs@v1",
+   "reason": "A4's staging ground: the wake, the failed offering, the broken coffin-rope and the ritual burial — plus the grave that opens from inside (A5's morning reveal) and the pending reburial destination at range end. Single-arc-weight on-screen set, kept because A4 is kept; the empty-turned grave is the act-break image's location.",
+   "evidence": {
+    "mechanical": "CENSUS: 3 mentions, chapters [ch4, ch5, ch10]; card_updates [] (no card update in range — stable staging).",
+    "judgment": "JUDGMENT: verified in corpus — ch4:15-91 the wake, the omens, the funeral chain and the burial; ch5:43 the grave opened from inside; ch10:43, 67 the reburial handover pending. One set used across one funeral phase → EPISODIC; preserved under the set-count budget."
+   },
+   "decided_by": "l06-full-v1",
+   "decided_at": "2026-11-17"
+  },
+  {
+   "entity": "爷爷的大刀",
+   "type": "prop",
+   "status": "SUPPORTING",
+   "scope": "e23:full-ch1-10",
+   "arc_plan_ref": "e23-arcs@v1",
+   "reason": "The hero-prop of the range, promoted from the pilot's EPISODIC exactly as its verdict anticipated (the promotion belonged to the scope containing the head-seven battle): the knife charge (A2), both window stands (A5), the 杀生刃 doctrine and the midnight sharpening with the red-cloth binding (A7), the strike that rebounds off her stone skull (A8), and the blade rolled and seized barehanded as 爷爷 falls (A9). Recurring function across five chapters → SUPPORTING.",
+   "evidence": {
+    "mechanical": "CENSUS: 15 mentions, chapters [ch2, ch5, ch7, ch8, ch9]; card_updates [ch5, ch7, ch8, ch9]. Known census limitation (§9.3 R1): the 大刀-inside-大刀队 token at ch2:41 (大刀队的小队长) is a false positive for the prop — adjusted literal presence is about 14; the count's shape (five chapters, back-loaded) is unaffected.",
+    "judgment": "JUDGMENT: verified in corpus — ch2:41 the charge; ch5:29-37, 71-77 both stands (“死在这把刀下的日本鬼子不知道多少”); ch7:59, 77-79 the sharpening and the 杀生刃 doctrine (妖魔鬼怪都怕这样的刀); ch8:51-55 the rebounding strike; ch9:27 the 卷刃 blade, 69 seized barehanded. The 柴刀 in 马老三's hands (ch4:59) is a different, incidental blade and not this card. Preserved under the hero-prop budget."
+   },
+   "decided_by": "l06-full-v1",
+   "decided_at": "2026-11-17"
+  },
+  {
+   "entity": "吴劫的寿衣",
+   "type": "prop",
+   "status": "SUPPORTING",
+   "scope": "e23:full-ch1-10",
+   "arc_plan_ref": "e23-arcs@v1",
+   "reason": "The commissioned 保命 device with a two-arc setup-to-payoff structure: the hard-to-source errand and the doctrine (only the dead wear 寿衣; it shields the living 生气) in A7's montage, then the climax hinge in A9 — the dressing under siege and the 尸鬼 standing over a child she cannot find. Recurring function across two arcs → SUPPORTING; the prop dimension's clearest hero-prop after the 大刀.",
+   "evidence": {
+    "mechanical": "CENSUS: 12 mentions, chapters [ch7, ch9]; card_updates [ch7, ch9].",
+    "judgment": "JUDGMENT: verified in corpus — ch7:27-33 the requisition and the 订做 errand; ch9:29-31 the dressing on 爷爷's command (“小娟，别怕，赶紧给孩子穿上寿衣”); ch9:77-81 the payoff (她找不到我了 — 寿衣屏蔽活人生气). Preserved under the hero-prop budget."
+   },
+   "decided_by": "l06-full-v1",
+   "decided_at": "2026-11-17"
+  },
+  {
+   "entity": "刘婆子的大烟锅子",
+   "type": "prop",
+   "status": "SUPPORTING",
+   "scope": "e23:full-ch1-10",
+   "arc_plan_ref": "e23-arcs@v1",
+   "reason": "Her icon and the resolution weapon in every chapter she is in: in hand at the gate (A6), the vigil smoking (A7), the red-hot bowl countering the 尸气 and striking fire at every blow of the possession duel (A8), the head-smash that opens the finish (A9), and the three knocks that end the 尸鬼 — still lit on the hospital ride (A10). Recurring → SUPPORTING.",
+   "evidence": {
+    "mechanical": "CENSUS: 11 mentions, chapters [ch6, ch7, ch8, ch9, ch10]; card_updates [ch8, ch10].",
+    "judgment": "JUDGMENT: verified in corpus — ch6:19 in hand at the arrival; ch7:83 the vigil; ch8:61-63, 75 the 尸气-counter and the fire strikes; ch9:17 the head-smash; ch10:3-15 the three knocks (“一敲离魂！”“二敲走魄！”“三敲了冤孽！”); ch10:81 smoking on the ride. Preserved under the hero-prop budget."
+   },
+   "decided_by": "l06-full-v1",
+   "decided_at": "2026-11-17"
+  },
+  {
+   "entity": "大黑狗",
+   "type": "prop",
+   "status": "EPISODIC",
+   "scope": "e23:full-ch1-10",
+   "arc_plan_ref": "e23-arcs@v1",
+   "reason": "The requisitioned blocker: 纯黑无杂毛、阳气重, stationed at the gate (A7's montage). Its decisive function is single-arc — the two-meter leap that saves the frozen 父亲, hanging on the 尸鬼 without felling her, and the death it costs (A9, corpse in A10's dawn tableau). Kept because A9 is kept → EPISODIC. As a live animal it needs an animal actor, but it is budgeted as a prop attachment (design §7), not a named cast unit.",
+   "evidence": {
+    "mechanical": "CENSUS: 14 mentions, chapters [ch7, ch9, ch10]; card_updates [ch9, ch10].",
+    "judgment": "JUDGMENT: verified in corpus — ch7:27, 39, 65 the requisition and the deployment order (堵门用的); ch9:9-13 the leap and the hold; ch10:23 the gutting (被那尸鬼剖开了肚子……已然没了声息). Function concentrated in the battle arc's sacrifice beat; the requisition rides A7's montage and the corpse rides A10's aftermath."
+   },
+   "decided_by": "l06-full-v1",
+   "decided_at": "2026-11-17"
+  }
+ ],
+ "candidate_review": [
+  {
+   "candidate": "东西",
+   "census": {"mentions": 15, "chapters": 8, "method": "jieba-POS proper-noun heuristic (nr/ns/nt/nz + cross-chapter recurrence; proposal list, review required)"},
+   "disposition": "reject — not an entity; no card, no verdict",
+   "reason": "Every hit is the generic noun 东西 (thing/stuff). Fourteen of fifteen are ordinary generic uses; the single referential use is ch2:15 贪图我身上的一样东西 — the thing 吴半仙 coveted on 吴劫 — which is an unresolved mystery referent with no identity in the source (未决线 #3), i.e. an open thread, not a nameable, castable roster member. Excluded from the entity set; tracked as a thread in the ledger's 未决线清单.",
+   "evidence": {
+    "mechanical": "CENSUS: candidate list, 15 mentions across 8 chapters; discovery method marked heuristic, review required.",
+    "judgment": "JUDGMENT: all 15 occurrences verified by grep (ch1:65, ch2:15, 27, 51, 53, ch3:7, 25, 39, 83, ch4:11, ch5:13, ch6:27, ch7:13, 27, ch8:59) — fourteen generic, one referential (ch2:15). Recommend the alias-hygiene spec add 东西 to the generic-term stoplist so the heuristic does not re-propose it (the pilot's ch1-4 review reached the same conclusion; the full corpus confirms it)."
+   },
+   "decided_by": "l06-full-v1",
+   "decided_at": "2026-11-17"
+  },
+  {
+   "candidate": "那马",
+   "census": {"mentions": 22, "chapters": 7, "method": "jieba-POS proper-noun heuristic (proposal list, review required)"},
+   "disposition": "reject — not an entity; substring artifact of the demonstrative 那 + 马老三",
+   "reason": "Every hit is the string 那马老三 / 那马老三的媳妇 / 那马老三的老婆 — the demonstrative 那 prefixed to the 马老三 family references that the census already counts under the 马老三 and 老三媳妇 cards. No standalone 那马 (that horse) use exists anywhere in the corpus (the only equid in the text is the 驴车). Creating an entity here would double-count an existing card.",
+   "evidence": {
+    "mechanical": "CENSUS: candidate list, 22 mentions across 7 chapters; discovery method marked heuristic, review required.",
+    "judgment": "JUDGMENT: verified by grep across ch4-ch10 — every occurrence is 那 prefixed to 马老三-family references (ch4:5, ch5:57, ch6:13, ch7:9, 13, 21, 33, 37, 43, 49, ch8:25, 27, 53, 55, 57, 61, ch9:3, 17, 61, ch10:43); zero standalone uses. Recommend the heuristic drop 那-prefixed tokens (left-truncation on demonstratives) so it does not re-propose them."
+   },
+   "decided_by": "l06-full-v1",
+   "decided_at": "2026-11-17"
+  },
+  {
+   "candidate": "家里人",
+   "census": {"mentions": 14, "chapters": 6, "method": "jieba-POS proper-noun heuristic (proposal list, review required)"},
+   "disposition": "reject — not an entity; group-referent phrase decomposing onto existing cards",
+   "reason": "Every hit is the generic household group noun, whose referents are all already census entities (爷爷、父亲、小娟, and by extension 吴劫). Creating a card for it would double-count the family as a pseudo-collective. Per the census alias-hygiene spec, generic relation terms (the 爹/娘 class) do not create entities; 家里人 belongs on that stoplist.",
+   "evidence": {
+    "mechanical": "CENSUS: candidate list, 14 mentions across 6 chapters; discovery method marked heuristic, review required.",
+    "judgment": "JUDGMENT: all 14 occurrences verified by grep (ch2:7, 21, 65, 71, 77; ch3:1, 87; ch4:55 twice, 73; ch6:1, 89; ch7:19; ch10:29) — each decomposes onto named household cards; none names a distinct referent. Recommend stoplisting 家里人 alongside 爹/娘 in the versioned alias spec (the pilot's ch1-4 review reached the same conclusion)."
+   },
+   "decided_by": "l06-full-v1",
+   "decided_at": "2026-11-17"
+  },
+  {
+   "candidate": "孙子",
+   "census": {"mentions": 9, "chapters": 6, "method": "jieba-POS proper-noun heuristic (proposal list, review required)"},
+   "disposition": "reject — not an entity; generic relation term, alias-referent of the 吴劫 card",
+   "reason": "Every hit is the kinship term grandson, and every referent is 吴劫 as 爷爷's grandson (or 刘婆子 addressing 爷爷 about him). It is an alias-referent of an existing card, not a roster member; per the alias-hygiene spec's generic relation terms (爹/娘 class), it creates no entity.",
+   "evidence": {
+    "mechanical": "CENSUS: candidate list, 9 mentions across 6 chapters; discovery method marked heuristic, review required.",
+    "judgment": "JUDGMENT: verified by grep (ch1:35, ch3:61, ch6:13, 55, ch7:81, ch8:25, ch10:77 — two tokens on the ch10:77 line) — every occurrence refers to 吴劫 through the 爷爷 relationship (e.g. ch3:61 “你打我孙子干啥”； ch10:77 “你孙子能够被上仙看中”). Recommend adding 孙子 to the kinship stoplist."
+   },
+   "decided_by": "l06-full-v1",
+   "decided_at": "2026-11-17"
+  },
+  {
+   "candidate": "二人",
+   "census": {"mentions": 4, "chapters": 3, "method": "jieba-POS proper-noun heuristic (proposal list, review required)"},
+   "disposition": "reject — not an entity; generic dual pronoun decomposing onto existing cards",
+   "reason": "Every hit is the generic two-people pronoun; its referents vary by scene (爷爷 and 父亲 at ch1:73; the parents at ch5:31, 63; mother and child at ch10:63) and all are existing census entities. A pronoun with shifting referents cannot be a roster member.",
+   "evidence": {
+    "mechanical": "CENSUS: candidate list, 4 mentions across 3 chapters; discovery method marked heuristic, review required.",
+    "judgment": "JUDGMENT: all 4 occurrences verified by grep (ch1:73 二人纷纷摇头 — 爷爷与父亲; ch5:31, 63 the 爸妈; ch10:63 母子二人) — each decomposes onto named cards. Recommend the POS filter drop generic numerals-plus-人 tokens."
+   },
+   "decided_by": "l06-full-v1",
+   "decided_at": "2026-11-17"
+  },
+  {
+   "candidate": "雪亮",
+   "census": {"mentions": 4, "chapters": 2, "method": "jieba-POS proper-noun heuristic (proposal list, review required)"},
+   "disposition": "reject — not an entity; adjective (the blade's gleam), corroborating evidence for the 爷爷的大刀 card",
+   "reason": "All four hits are the adjective 雪亮 modifying 爷爷's blade. Not only is it not an entity — the occurrences are actually texture belonging to the 爷爷的大刀 prop card (its gleam is the blade's recurring visual signature).",
+   "evidence": {
+    "mechanical": "CENSUS: candidate list, 4 mentions across 2 chapters; discovery method marked heuristic, review required.",
+    "judgment": "JUDGMENT: all 4 occurrences verified by grep — ch5:29 雪亮的大刀, ch5:33 雪亮的大刀片, ch5:71 雪亮的大砍刀, ch7:59 磨刀石磨的雪亮. Recommend the heuristic's POS filter drop non-noun tokens (adjectives proposed as entities are pure noise)."
+   },
+   "decided_by": "l06-full-v1",
+   "decided_at": "2026-11-17"
+  },
+  {
+   "candidate": "白森森",
+   "census": {"mentions": 3, "chapters": 2, "method": "jieba-POS proper-noun heuristic (proposal list, review required)"},
+   "disposition": "reject — not an entity; adjective (the gnawed bone), texture inside 老三媳妇's retribution-corpse beat",
+   "reason": "All three hits are the adjective 白森森 (ghastly white) describing the kicked-off foot gnawed to bone — the signature image of 老三媳妇's retribution corpse. It is descriptive texture of an existing card's beat, not a roster member.",
+   "evidence": {
+    "mechanical": "CENSUS: candidate list, 3 mentions across 2 chapters; discovery method marked heuristic, review required.",
+    "judgment": "JUDGMENT: all 3 occurrences verified by grep — ch4:11, ch4:55 (the shared dream's bone foot), ch5:83 (the window visit's bone foot): all describe the same gnawed foot of the 老三媳妇 corpse/dream thread. Same recommendation as 雪亮: drop non-noun tokens from the heuristic's proposals."
+   },
+   "decided_by": "l06-full-v1",
+   "decided_at": "2026-11-17"
+  }
+ ],
+ "out_of_scope": {
+  "count": 0,
+  "note": "Design §9 makes OUT_OF_SCOPE a sixth status: zero-presence-in-scope census entities get a 0-unit verdict row with arc_plan_ref and evidence, instead of the pilot's separate zero_presence_review section. This scope has none to record — the census totals report entities_zero_in_range = 0, and every one of the 25 entities carries at least one mention in ch1-10 — so every row above is a classification verdict and no OUT_OF_SCOPE row is emitted. The nearest case, 师父 (1 mention, ch2, never on screen), takes an EPISODIC row with 0 on-screen units under the never-on-screen rule (design §3.3) rather than OUT_OF_SCOPE, because he does have in-scope census presence."
+ },
+ "tripwire_check": "No tripwires tripped (design §3.2): no CUT_BACKGROUND verdicts exist (threads intact by construction), no MERGE verdicts are exercised (so no collective can absorb an individual), and every beat cited in any verdict's evidence lies inside the arc_plan_ref span e23:full-ch1-10 (ch1-ch10) — verified against the corpus by grep. The two flagged merge candidates are evaluated and recorded as deferred triage options inside those verdicts only (接生婆→吴半仙 per design §3.5, with full merge_map/reattributed_beats/direction/trigger; 老猎户→吴半仙 per design §5), not exercised under preserve-all. The 大黄皮子/妖狐眷属 group-vs-member pair is explicitly NOT proposed for merge (design §3.5).",
+ "reversibility_note": "All verdicts are statuses, never deletations (design §3.6): the ledger, cards and plot forest in run2/story-distillate.json keep every entity at full fidelity; each row here is one edit from reversal and scoped to (entity, e23:full-ch1-10), so any later scope is free to promote or re-verdict. Expected next-scope movements noted in-verdict: 师父 (the 玄门接引 thread, 未决线 #2), 马老三 (the 重葬 fuse, 未决线 #9), 柳仙 (if she ever manifests independently of 刘婆子, 未决线 #11), and everything the ch10 exit beats point at — the 六岁 and 九岁之劫 range, where 刘婆子's promised help and the 九岁生日 warning come due.",
+ "decided_by": "l06-full-v1",
+ "decided_at": "2026-11-17"
+}

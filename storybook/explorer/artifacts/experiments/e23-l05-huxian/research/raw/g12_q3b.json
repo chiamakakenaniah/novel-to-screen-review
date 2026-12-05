@@ -1,0 +1,51 @@
+{
+  "success": true,
+  "query": "农村门口挂红布辟邪老照片",
+  "count": 6,
+  "ranked": true,
+  "captioned_count": 5,
+  "results": [
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/7624f388a5f8.png",
+      "caption": "",
+      "source": "荔枝FM",
+      "original_width": "1032px",
+      "original_height": "1314px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/0d113bdfd202.jpg",
+      "caption": "图片为《农民工访谈录》封面，文字：传知行底层访谈录之、农民工访谈录、主编杨子立、编辑田奇庄、撰稿人名单、传知行社会经济研究所。",
+      "source": "Scribd",
+      "original_width": "768px",
+      "original_height": "1024px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/f47e9a211aa1.jpg",
+      "caption": "书籍《岁时请神：中国诸神图志》封面，皮影诸神插画，含文字：李龙、Immortals of Shadow Puppetry等。",
+      "source": "Scribd",
+      "original_width": "768px",
+      "original_height": "1024px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/6219fd785e0d.jpg",
+      "caption": "央视采访航天员张陆，字幕“我的任务那就是要带领武飞出去”。图含台标“CCTV13新闻”“央视新闻”，文字：航天员 张陆、张陆·出舱拍裂纹、面对面。",
+      "source": "国学- 凤凰网",
+      "original_width": "1920px",
+      "original_height": "989px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/8e649f4f13b9.jpg",
+      "caption": "文档首页谈房市走势与“鬼城”，含大量文字，有金色圆形logo。",
+      "source": "Scribd",
+      "original_width": "768px",
+      "original_height": "1024px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/f725162f4a71.jpg",
+      "caption": "书籍《痛苦的中国人》封面，含Peter Handke等文字。",
+      "source": "Scribd",
+      "original_width": "768px",
+      "original_height": "1024px"
+    }
+  ]
+}

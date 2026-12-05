@@ -1,0 +1,374 @@
+[
+ {
+  "id": "aafa83e2-1ef9-4eb5-ab30-ff28bdb7621f",
+  "film_id": "2d508252-f60a-48e5-864f-88898afb59e7",
+  "type": "scene_still",
+  "media_url": "https://cdn.flick.art/films/tt6193408/images/20260221_090412_a7616de1.jpg",
+  "metadata": {
+   "r2_key": "films/tt6193408/images/20260221_090412_a7616de1.jpg",
+   "file_size": 87138,
+   "film_info": "Shaun, o Carneiro: O Filme - A Fazenda Contra-Ataca\n (2019) Directed By: Will Becher, Richard Phelan. Description: When an alien with amazing powers crash-lands near Mossy Bottom Farm, Shaun the Sheep goes on a mission to shepherd the intergalactic visitor home before a sinister organization can capture her.. Stars: Justin Fletcher, John Sparkes, Amalia Vitale. Writers: Mark Burton, Jon Brown, Richard Starzak.",
+   "created_at": "2026-02-21T09:04:12.887947+00:00",
+   "source_url": "https://m.media-amazon.com/images/M/MV5BOWY3ZDQ0YzQtYzhhMS00ZDdjLTgxY2QtNWQ1NGQ2M2RiMDBiXkEyXkFqcGc@._V1_.jpg",
+   "techniques": {
+    "lens": "standard/normal lens; shallow depth of field",
+    "mood": "whimsical, playful, lighthearted",
+    "lighting": "natural daylight; even, soft shadows; warm color temperature",
+    "shot_type": "medium to wide; establishing feel of environment",
+    "composition": "rule of thirds; central clay figure; horizon high, foreground post acts as vertical anchor",
+    "performance": "static puppet pose; implied movement through balance and props",
+    "camera_angle": "eye-level; frontal framing of character",
+    "color_palette": "warm, desaturated pastoral tones",
+    "production_design": "stop-motion miniatures; rustic farm set; handcrafted textures; practical effects"
+   },
+   "description": "The image shows a stylized clay-animated rooster figure perched on a fence post in a rural setting, foregrounded with a blurred farmstead in the distance. The rooster holds a white mug in one wing, with a blue sky and golden fields behind, suggesting a crafted miniature world common to Shaun the Sheep. The shallow depth of field isolates the figure, giving a playful, whimsical mood while implying a larger story beyond the frame. The composition centers the rooster, using the fence post as a vertical anchor and the open farmland as a wide, expansive backdrop, typical of stop-motion exteriors. The lighting is bright and even, simulating daytime sun, with soft shadows enhancing the sculpture\u2019s textures without harsh contrasts. The color palette leans warm with yellows, browns, and muted greens, reinforcing a pastoral, comedic tone rather than dramatic tension. Overall, the image communicates the film\u2019s world-building and cheeky, family-friendly humor through a single, character-focused moment on the farm. The miniature set, practical-looking textures, and deliberate framing indicate a scene drawn from the film\u2019s narrative rather than a behind-the-scenes or promotional shot.",
+   "content_type": "image/jpeg",
+   "local_filename": "image_00642.jpg"
+  },
+  "status": "indexed",
+  "similarity": 0.303854412136698,
+  "reranker_score": 0.6635480523109436,
+  "diversity_score": 0.6635480523109436
+ },
+ {
+  "id": "ddafee3e-0d2b-4820-96ec-b9e12cb5d733",
+  "film_id": "2d508252-f60a-48e5-864f-88898afb59e7",
+  "type": "scene_still",
+  "media_url": "https://cdn.flick.art/films/tt6193408/images/20260221_090433_e5b8dcb0.jpg",
+  "metadata": {
+   "r2_key": "films/tt6193408/images/20260221_090433_e5b8dcb0.jpg",
+   "file_size": 2492030,
+   "film_info": "Shaun, o Carneiro: O Filme - A Fazenda Contra-Ataca\n (2019) Directed By: Will Becher, Richard Phelan. Description: When an alien with amazing powers crash-lands near Mossy Bottom Farm, Shaun the Sheep goes on a mission to shepherd the intergalactic visitor home before a sinister organization can capture her.. Stars: Justin Fletcher, John Sparkes, Amalia Vitale. Writers: Mark Burton, Jon Brown, Richard Starzak.",
+   "created_at": "2026-02-21T09:04:33.449228+00:00",
+   "source_url": "https://m.media-amazon.com/images/M/MV5BMjQ2MjE4OTUwM15BMl5BanBnXkFtZTgwMTY5Mzg3NzM@._V1_.jpg",
+   "techniques": {
+    "lens": "Standard/normal lens; shallow focus on characters",
+    "mood": "Whimsical, curious, light adventure",
+    "lighting": "Natural daylight; warm color temperature; soft shadows",
+    "shot_type": "Medium shot; full character visibility",
+    "composition": "Rule of thirds; foreground wheat framing; shallow depth; off-center characters",
+    "performance": "Expressive, eager postures; mutual gaze suggests teamwork",
+    "camera_angle": "Eye-level, slightly low to emphasize characters",
+    "color_palette": "Warm, desaturated golds and blues; vibrant character colors",
+    "production_design": "Claymation textures; farm setting with wheat field and distant cottages"
+   },
+   "description": "This image presents two sheep-like characters from Shaun the Sheep in a sunlit golden wheat field. The blue and purple character on the left and a black-faced sheep on the right appear expressive and inflated with curiosity or concern, set against a rural farm backdrop with distant buildings and a bright blue sky. The characters are rendered in stop-motion-like claymation style, suggesting the moment captures a playful, yet potentially tense exchange as they explore or flee from something off-camera. The composition emphasizes foreground flora with shallow depth, placing the duo just off-center to balance the wide landscape. The warm, saturated palette enhances the whimsical, family-friendly tone, while the natural lighting reinforces a daytime scene. This still reads as a narrative moment likely from a key sequence where the characters react to their surroundings, characteristic of Shaun the Sheep\u2019s blend of humor and gentle adventure. The frame conveys movement and companionship, inviting viewers into a moment of discovery within the farm setting.",
+   "content_type": "image/jpeg",
+   "local_filename": "image_00655.jpg"
+  },
+  "status": "indexed",
+  "similarity": 0.305435684680064,
+  "reranker_score": 0.6166319251060486,
+  "diversity_score": 0.5981329673528671
+ },
+ {
+  "id": "fd31711e-b703-4628-a336-172bfd87fa75",
+  "film_id": "14814062-3e45-4d17-8526-4fd5bb38e94c",
+  "type": "scene_still",
+  "media_url": "https://pub-af51a02c20b54138b1fc89c4dac0950b.r2.dev/films/tt0120630/images/20251001_052752_78cb0ec8.jpg",
+  "metadata": {
+   "r2_key": "films/tt0120630/images/20251001_052752_78cb0ec8.jpg",
+   "file_size": 172222,
+   "film_info": "Chicken Run\n (2000) Directed By: Peter Lord, Nick Park. Description: When a cockerel apparently flies into a chicken farm, the chickens see him as an opportunity to escape their evil owners.. Stars: Mel Gibson, Julia Sawalha, Phil Daniels. Writers: Peter Lord, Nick Park, Karey Kirkpatrick.",
+   "created_at": "2025-10-01T05:27:52.941069+00:00",
+   "source_url": "https://m.media-amazon.com/images/M/MV5BMzgzYmFjNmMtMjJmZC00OWFjLThkMjctNzljMzc1MGYxOGIwXkEyXkFqcGc@._V1_.jpg",
+   "techniques": {
+    "lens": "Standard/wide focal length for broad view",
+    "mood": "Serene yet anticipatory; quiet before action",
+    "lighting": "Natural daylight with even exposure; soft shadows",
+    "shot_type": "Establishing",
+    "composition": "Leading lines from huts to central chicken statues; layered foreground/background for depth",
+    "performance": "N/A",
+    "camera_angle": "Eye-level, wide to establish environment",
+    "color_palette": "Desaturated earth tones with cool blue sky",
+    "production_design": "Rundown chicken huts, weathered wood, numeric markings, rustic props"
+   },
+   "description": "The image depicts a desolate chicken farm yard with weathered wooden huts labeled with numbers, scattered debris, and stylized poultry statues peering from doorways. The sky is clear blue, suggesting daytime. The overall palette is earthy browns and muted greens, giving a rustic, industrial-meets-countryside vibe. The composition places the turrets of the huts near the right third, with a sense of depth created by overlapping structures and a large rounded object in the foreground. The scene feels staged for a moment of calm before activity, typical of the film\u2019s stop-motion world-building. The characters (chickens) are not visible as living actors in this frame, focusing instead on the environment as a setup for the escape narrative. The image\u2019s texture emphasizes weathered wood, metal, and dirt, reinforcing the grim-but-humorous tone of the farm. It could plausibly be a scene-setting shot used to establish the world rather than a specific dramatic moment. Overall, the image aligns with Chicken Run\u2019s visual style: tactile, whimsical, and slightly claustrophobic in its enclosed yard.",
+   "content_type": "image/jpeg",
+   "local_filename": "image_00223.jpg"
+  },
+  "status": "indexed",
+  "similarity": 0.359590879536361,
+  "reranker_score": 0.5820603370666504,
+  "diversity_score": 0.5820603370666504
+ },
+ {
+  "id": "1a09c607-f021-4388-8d52-5673b6e6add2",
+  "film_id": "4c3c8479-a3ce-4f33-bec4-379fee8bb732",
+  "type": "scene_still",
+  "media_url": "https://cdn.flick.art/films/tt0983983/images/20260222_175125_44088f2a.jpg",
+  "metadata": {
+   "r2_key": "films/tt0983983/images/20260222_175125_44088f2a.jpg",
+   "file_size": 71615,
+   "film_info": "Shaun the Sheep\n (2007) Description: Shaun The Sheep is a cheeky and mischievous sheep at Mossy Bottom farm who's the leader of the flock and always plays slapstick jokes, pranks and causes trouble especially on Farmer X and his grumpy guide dog, Bitzer.. Stars: Justin Fletcher, John Sparkes, Kate Harbour. Writers: David Fine, Alison Snowden, Richard Starzak.",
+   "created_at": "2026-02-22T17:51:27.053277+00:00",
+   "source_url": "https://m.media-amazon.com/images/M/MV5BODAzNzc3NWMtYjY0Yy00ZjQ5LTkxNWItNmNmNjFiZjdiNDc1XkEyXkFqcGc@._V1_.jpg",
+   "techniques": {
+    "lens": "Standard/normal lens; moderate depth of field",
+    "mood": "Playful mischief; anticipation; light-hearted tension",
+    "lighting": "Natural daylight; hard, vibrant color contrast; high-key outdoors",
+    "shot_type": "Medium close-up to full-frame of characters",
+    "composition": "Central placement; rule of thirds implied by character focal points; shallow depth keeps background simple",
+    "performance": "Expressive, wide-eyed dialogue within body language; slight head tilt suggesting curiosity",
+    "camera_angle": "Eye-level; stable framing",
+    "color_palette": "Bright cool blue sky; warm yellows; desaturated greens",
+    "production_design": "Stop-motion puppets; fabric textures; prop muzzle; country-farm setting implied"
+   },
+   "description": "A bright, cheeky frame from Shaun the Sheep showing Shaun-like characters in a close, comedic moment. The two sheep-like figures stand shoulder-to-shoulder against a vivid blue sky, with one wearing a blue knit cap and fluffy wool, the other with a metal muzzle-like apparatus and a watch. The scene captures their expressive, wide-eyed surveillance of something off-frame, hinting at mischief and slapstick humor. The lighting is natural and crisp, suggesting an outdoor daytime shot with bold primary colors that emphasize the claymation/stop-motion look. The composition centers the two figures, allowing their oversized heads and curious gazes to dominate the frame, while the background remains minimal but legible (trees and sky). This image clearly presents a narrative moment rather than a posed portrait or advertising material, indicative of a scene still from the film.",
+   "content_type": "image/jpeg",
+   "local_filename": "image_00144.jpg"
+  },
+  "status": "indexed",
+  "similarity": 0.347658795170719,
+  "reranker_score": 0.5818724036216736,
+  "diversity_score": 0.5818724036216736
+ },
+ {
+  "id": "753da3d3-cee3-4ca8-9e1a-2cd1f634e41c",
+  "film_id": "3b00b41e-0e08-4f94-bab0-724bd5b6a80b",
+  "type": "scene_still",
+  "media_url": "https://cdn.flick.art/films/tt10541088/images/20260318_092509_a320aafa.jpg",
+  "metadata": {
+   "r2_key": "films/tt10541088/images/20260318_092509_a320aafa.jpg",
+   "file_size": 275772,
+   "film_info": "Clarkson's Farm\n (2021) Description: Follow Jeremy Clarkson as he attempts to run a farm in the countryside.. Stars: Jeremy Clarkson, Kaleb Cooper, Charlie Ireland.",
+   "created_at": "2026-03-18T09:25:10.017665+00:00",
+   "source_url": "https://m.media-amazon.com/images/M/MV5BMmFlZTA2ZWItZjkzOC00NzhjLThlYTUtZTU4YTUyMDEwNjJmXkEyXkFqcGc@._V1_.jpg",
+   "techniques": {
+    "lens": "standard focal length, moderate depth of field",
+    "mood": "operational, pragmatic, unembellished",
+    "lighting": "natural daylight, even, minimal shadows",
+    "shot_type": "full/large body of machinery within frame",
+    "composition": "dominant central subject, foreground earth for depth, horizon line high",
+    "performance": "non-acted, procedural activity implied by digging",
+    "camera_angle": "eye-level, slight low tilt to emphasize scale",
+    "color_palette": "warm earth tones, yellow machinery stands out",
+    "production_design": "functional farm equipment, realistic setting, rural landscape"
+   },
+   "description": "The image shows a bright yellow excavator actively digging in a rural field, with soil mounded around a deep trench. The machine is centered, angled to reveal its hydraulic arm and bucket, while a blue sky and sparse trees provide a stark, open backdrop. The setting feels documentary and practical, capturing a concrete moment of farm modernization. Lighting is natural, with crisp daylight highlighting metal surfaces and soil texture. The scene conveys ongoing work and a hands-on, iterative approach to farming tasks, aligning with Clarkson\u2019s hands-on, trial-and-error ethos on the show. The frame feels authentic to the series\u2019 blend of rural life and machinery, emphasizing process over narrative drama. The composition places the excavator as the dominant subject, with foreground earth creating a sense of depth and immediacy. The environment suggests a temporary construction phase rather than a finished landscape.",
+   "content_type": "image/jpeg",
+   "local_filename": "image_03669.jpg"
+  },
+  "status": "indexed",
+  "similarity": 0.399757768391591,
+  "reranker_score": 0.5769761800765991,
+  "diversity_score": 0.5769761800765991
+ },
+ {
+  "id": "72d1ac16-1f40-40e1-a51e-18216c8b3983",
+  "film_id": "7501f2d2-4025-4a7e-b38f-a013ee5b1c2c",
+  "type": "scene_still",
+  "media_url": "https://cdn.flick.art/films/tt0047834/images/20260222_154439_a59fa0c5.jpg",
+  "metadata": {
+   "r2_key": "films/tt0047834/images/20260222_154439_a59fa0c5.jpg",
+   "file_size": 146340,
+   "film_info": "Animal Farm\n (1954) Directed By: Joy Batchelor, John Halas. Description: A successful farmyard revolution by the resident animals vs. the farmer goes horribly wrong when the victors create a new tyranny among themselves.. Stars: Gordon Heath, Maurice Denham, Gilles Cheslton. Writers: George Orwell, Lothar Wolff, Borden Mace.",
+   "created_at": "2026-02-22T15:44:39.339048+00:00",
+   "source_url": "https://m.media-amazon.com/images/M/MV5BNTUwZGJmYmYtZmQzZS00N2IzLTlhYjktODhmNDdiOGZkMTRmXkEyXkFqcGc@._V1_.jpg",
+   "techniques": {
+    "lens": "Standard/normal lens implied, no distortion",
+    "mood": "Serene, pastoral, with undertone of anticipation",
+    "lighting": "Naturalistic, soft daylight, even illumination, no harsh shadows",
+    "shot_type": "Medium to wide establishing field",
+    "composition": "Leading lines from stalks, vertical rhythm, depth via foreground/background layers",
+    "performance": "N/A (animated still)",
+    "camera_angle": "Eye-level, static framing",
+    "color_palette": "Warm golds and greens, cool distant blues",
+    "production_design": "Stylized agrarian landscape, hand-drawn cell animation aesthetics"
+   },
+   "description": "The image depicts a stylized field of tall wheat against distant rolling hills and water, rendered in a cel animation style. The frames\u2019 foreground grasses dominate the lower half, with pale golden heads catching light, while the midground recedes into cool greens and blues. The composition centers on vertical plant lines that create a sense of enclosure and reach toward an expansive horizon. This appears to be a scene still from an animated film, with simplified shapes and flat shading characteristic of 1950s animation, focusing on landscape as mood and symbol rather than immediate action. The framing suggests a moment of quiet observation or transition, possibly establishing setting before a shift in plot. The color palette is warm in the crops and cooler in the background, reinforcing depth and pastoral mood. The image\u2019s texture is smooth, with clean outlines and minimal detail, consistent with classic hand-drawn animation techniques. The overall tone feels serene yet potentially symbolic, as crops often represent abundance, labor, and cycles within adaptation narratives.",
+   "content_type": "image/jpeg",
+   "local_filename": "image_00241.jpg"
+  },
+  "status": "indexed",
+  "similarity": 0.353659570335328,
+  "reranker_score": 0.5663219094276428,
+  "diversity_score": 0.5663219094276428
+ },
+ {
+  "id": "bc75c22b-33b5-49d3-b1bc-7e059bb194c1",
+  "film_id": "f63eac6a-34f5-463d-8f78-0427c07904f5",
+  "type": "scene_still",
+  "media_url": "https://cdn.flick.art/films/tt0093206/images/20260221_150554_f348ccbe.jpg",
+  "metadata": {
+   "r2_key": "films/tt0093206/images/20260221_150554_f348ccbe.jpg",
+   "file_size": 137715,
+   "film_info": "Red Sorghum\n (1988) Directed By: Yimou Zhang. Description: When a leprous winery owner in 1930s China dies a few days after his arranged marriage, his young widow is forced to run the winery to make a living while contending with bandits, her drunkard lover, and the invading Japanese army.. Stars: Gong Li, Wen Jiang, Rujun Teng. Writers: Jianyu Chen, Yan Mo, Wei Zhu.",
+   "created_at": "2026-02-21T15:05:54.471986+00:00",
+   "source_url": "https://m.media-amazon.com/images/M/MV5BYWRjMzA1NWYtYTY0Yi00ZWYwLTgzYTktNjdhMTMzNGVhZmYxXkEyXkFqcGc@._V1_.jpg",
+   "techniques": {
+    "lens": "Standard to short-telephoto, shallow depth of field",
+    "mood": "Tension mixed with levity, human resilience",
+    "lighting": "Natural sunlight, warm color temperature, soft shadows",
+    "shot_type": "Medium close-up",
+    "composition": "Rule of thirds; foreground subject with background activity creates depth",
+    "performance": "Dynamic smile, open body language, engaged with scene",
+    "camera_angle": "Eye-level, slight tilt to keep subject dominant",
+    "color_palette": "Warm, earthy tones with subtle desaturation",
+    "production_design": "Period costume; dusty rural set; background extras in modest attire"
+   },
+   "description": "The image presents a mid-action frame of a young woman in period costume, smiling amid a dusty, tense crowd in a rural setting. The lighting is warm, suggesting a sunlit outdoor scene with people in the background. The composition centers the actress with a shallow depth of field that separates her from the crowd, implying a narrative moment of surprise or (semi\u2011comedic) relief within a conflict zone. This aligns with Red Sorghum\u2019s blend of rustic life and intermittent humor amidst upheaval, capturing a brief human moment within the larger, volatile backdrop of early 20th\u2011century China.",
+   "content_type": "image/jpeg",
+   "local_filename": "image_00431.jpg"
+  },
+  "status": "indexed",
+  "similarity": 0.47170595680568,
+  "reranker_score": 0.556635856628418,
+  "diversity_score": 0.556635856628418
+ },
+ {
+  "id": "953ffc3f-84a0-45af-a1dc-b25df855b111",
+  "film_id": "3b00b41e-0e08-4f94-bab0-724bd5b6a80b",
+  "type": "scene_still",
+  "media_url": "https://cdn.flick.art/films/tt10541088/images/20260318_092510_ab576e76.jpg",
+  "metadata": {
+   "r2_key": "films/tt10541088/images/20260318_092510_ab576e76.jpg",
+   "file_size": 119043,
+   "film_info": "Clarkson's Farm\n (2021) Description: Follow Jeremy Clarkson as he attempts to run a farm in the countryside.. Stars: Jeremy Clarkson, Kaleb Cooper, Charlie Ireland.",
+   "created_at": "2026-03-18T09:25:10.468190+00:00",
+   "source_url": "https://m.media-amazon.com/images/M/MV5BODljZGQ5MDQtNmUyYS00NzljLWJiNjQtZDI1ZmFiNzBmMjk0XkEyXkFqcGc@._V1_.jpg",
+   "techniques": {
+    "lens": "standard; mid focal length",
+    "mood": "serenity; openness; rural calm",
+    "lighting": "natural daylight; soft, even; minimal shadows",
+    "shot_type": "establishing",
+    "composition": "rule of thirds; horizon low; foreground grasses; fence as leading line",
+    "performance": "null",
+    "camera_angle": "eye-level",
+    "color_palette": "warm earth tones; cool blue sky",
+    "production_design": "null"
+   },
+   "description": "The image depicts an expansive rural landscape under a clear blue sky. A low, windswept embankment with dried grasses and a wooden fence runs along the bottom third, suggesting a farm boundary or hedgerow edge. The horizon is faint, with distant trees breaking the plane. Lighting is natural daylight with soft shadows, giving a serene, bucolic feel. The frame emphasizes openness and the quiet, unpopulated countryside, aligning with the documentary tone of Clarkson's Farm. The absence of people or equipment makes it more of a contextual establishing shot than a moment of action. The composition uses the rule of thirds, placing horizon low to mid-lower portion to amplify the sky\u2019s vastness. The color palette leans warm in earth tones with a cool sky, enhancing calmness. Overall, the image reads as a tranquil landscape establishing shot, not a narrative moment with specific character activity.",
+   "content_type": "image/jpeg",
+   "local_filename": "image_03670.jpg"
+  },
+  "status": "indexed",
+  "similarity": 0.369246102326162,
+  "reranker_score": 0.5705479979515076,
+  "diversity_score": 0.5534315580129623
+ },
+ {
+  "id": "74bfc36b-ffdd-4ca3-8a30-0652109edaaa",
+  "film_id": "2d508252-f60a-48e5-864f-88898afb59e7",
+  "type": "scene_still",
+  "media_url": "https://cdn.flick.art/films/tt6193408/images/20260221_090024_326dff97.jpg",
+  "metadata": {
+   "r2_key": "films/tt6193408/images/20260221_090024_326dff97.jpg",
+   "file_size": 7999337,
+   "film_info": "Shaun, o Carneiro: O Filme - A Fazenda Contra-Ataca\n (2019) Directed By: Will Becher, Richard Phelan. Description: When an alien with amazing powers crash-lands near Mossy Bottom Farm, Shaun the Sheep goes on a mission to shepherd the intergalactic visitor home before a sinister organization can capture her.. Stars: Justin Fletcher, John Sparkes, Amalia Vitale. Writers: Mark Burton, Jon Brown, Richard Starzak.",
+   "created_at": "2026-02-21T09:00:24.646658+00:00",
+   "source_url": "https://m.media-amazon.com/images/M/MV5BOWI4MDU0MDMtY2Q5OC00YjNiLTgwYzktNGNmM2EyZjQ4YWY4XkEyXkFqcGc@._V1_.jpg",
+   "techniques": {
+    "lens": "standard focal length; moderate depth of field",
+    "mood": "gentle, curious, hopeful",
+    "lighting": "naturalistic sunlight; soft shadows; warm color temperature",
+    "shot_type": "medium",
+    "composition": "rule of thirds; subjects slightly off-center; depth with foreground crops and distant barns",
+    "performance": "expressive, cartoonish reactions; close proximity interaction",
+    "camera_angle": "eye-level; slight downward tilt to include field",
+    "color_palette": "warm, desaturated yellows and browns; character colors pop",
+    "production_design": "farmhouse backdrop; deliberately stylized sheep characters; field texture"
+   },
+   "description": "The image shows two animated sheep-like characters in a sunlit wheat field with rustic farm buildings in the distance. The blue character with purple accents and the black-faced sheep with fluffy white wool lean toward the camera, displaying surprised or curious expressions. The composition centers the duo in the foreground, with vast golden crops and a rural horizon behind them, suggesting a moment of discovery or reunion. The scene conveys warmth, humor, and a sense of adventure typical of Shaun the Sheep\u2019s lighthearted family tone. Given the optical softness and toy-like texture, it reads as a computer-animated frame rather than a real-world candid still. The lighting is bright, naturalistic, and slightly diffused, evoking late afternoon sunlight on a rural set. The characters\u2019 interaction and the field setting imply a narrative beat\u2014likely a moment of companionship before a journey or challenge.",
+   "content_type": "image/jpeg",
+   "local_filename": "image_00529.jpg"
+  },
+  "status": "indexed",
+  "similarity": 0.306456245819618,
+  "reranker_score": 0.5866014361381531,
+  "diversity_score": 0.5514053499698639
+ },
+ {
+  "id": "3e2ffc7a-2555-4332-8cec-865b8fedcbac",
+  "film_id": "14814062-3e45-4d17-8526-4fd5bb38e94c",
+  "type": "scene_still",
+  "media_url": "https://pub-af51a02c20b54138b1fc89c4dac0950b.r2.dev/films/tt0120630/images/20251001_052754_43ca66d2.jpg",
+  "metadata": {
+   "r2_key": "films/tt0120630/images/20251001_052754_43ca66d2.jpg",
+   "file_size": 601188,
+   "film_info": "Chicken Run\n (2000) Directed By: Peter Lord, Nick Park. Description: When a cockerel apparently flies into a chicken farm, the chickens see him as an opportunity to escape their evil owners.. Stars: Mel Gibson, Julia Sawalha, Phil Daniels. Writers: Peter Lord, Nick Park, Karey Kirkpatrick.",
+   "created_at": "2025-10-01T05:27:54.273704+00:00",
+   "source_url": "https://m.media-amazon.com/images/M/MV5BMTA0NjMyMTQ5MzNeQTJeQWpwZ15BbWU3MDc2NzI1MzM@._V1_.jpg",
+   "techniques": {
+    "lens": "standard, shallow depth of field",
+    "mood": "comedic tension, anticipation",
+    "lighting": "natural daylight, soft shadows, even fill",
+    "shot_type": "group medium",
+    "composition": "rule of thirds, foreground ensemble, depth with background huts",
+    "performance": "character blocking suggests plan-making, varied facial expressions",
+    "camera_angle": "eye-level, medium shot",
+    "color_palette": "desaturated warm tones, earthy browns",
+    "production_design": "handmade puppets, rustic farm props, period-evocative textures"
+   },
+   "description": "Scene still. A group of anthropomorphic chickens loiter in a rural farmyard, with one in the foreground gripping a pump while others gaze toward a large metal pot and a fan held by a chicken. The composition emphasizes ensemble comedic menace and the threshold moment before action, capturing the film\u2019s blend of stop-motion absurdity and sly danger. The setting shows weathered wooden buildings, dirt ground, and mismatched farm equipment, establishing the world of Chicken Run as quaint yet fraught with captivity. The chickens\u2019 exaggerated, puzzled expressions and body language convey collective intent and character dynamics, hinting at escape plans while maintaining a playful tone. The lighting is naturalistic daylight, revealing textures of clay-animated figures and prop materials. The image functions as a single moment within a sequence, presenting a clear narrative beat where planning and mischief converge with a clumsy, humorous tension.",
+   "content_type": "image/jpeg",
+   "local_filename": "image_00225.jpg"
+  },
+  "status": "indexed",
+  "similarity": 0.345432803296966,
+  "reranker_score": 0.5679353475570679,
+  "diversity_score": 0.5508972871303558
+ },
+ {
+  "id": "968b72ee-233c-42d5-8dde-854ccc40d095",
+  "film_id": "4c3c8479-a3ce-4f33-bec4-379fee8bb732",
+  "type": "scene_still",
+  "media_url": "https://cdn.flick.art/films/tt0983983/images/20260222_175148_9b853d7b.jpg",
+  "metadata": {
+   "r2_key": "films/tt0983983/images/20260222_175148_9b853d7b.jpg",
+   "file_size": 83854,
+   "film_info": "Shaun the Sheep\n (2007) Description: Shaun The Sheep is a cheeky and mischievous sheep at Mossy Bottom farm who's the leader of the flock and always plays slapstick jokes, pranks and causes trouble especially on Farmer X and his grumpy guide dog, Bitzer.. Stars: Justin Fletcher, John Sparkes, Kate Harbour. Writers: David Fine, Alison Snowden, Richard Starzak.",
+   "created_at": "2026-02-22T17:51:50.606527+00:00",
+   "source_url": "https://m.media-amazon.com/images/M/MV5BNTkwMWM0MjktNzg5Yy00MWI2LThkMGQtNDM1NTQ1MTdkOGZjXkEyXkFqcGc@._V1_.jpg",
+   "techniques": {
+    "lens": "standard; shallow focus to separate background",
+    "mood": "humorous, cheeky; playful mischief",
+    "lighting": "natural, bright daytime; soft shadows; warm color temperature",
+    "shot_type": "full/medium; mid-range",
+    "composition": "rule of thirds; central character; foreground rocks for texture depth",
+    "performance": "slapstick, expressive pose; deliberate prop interaction",
+    "camera_angle": "eye-level; medium shot",
+    "color_palette": "warm, saturated; earthy tones",
+    "production_design": "practical puppets, textured fur, handmade set pieces, rural farmyard"
+   },
+   "description": "The image appears to be a frame from Shaun the Sheep, showing Shaun\u2019s world in practical-puppet charm. A dog-like character (a sheep with beige fur and brown ears) sits among a pile of rocks, holding a carrot in one paw and wearing a small cap and a watch, with a rural farm backdrop including wooden fencing, grass, and distant hills. The composition centers the character with shallow depth in a mid shot, emphasizing the humorous, gambit-like moment as the character presents the carrot. Lighting is bright and natural, suggesting daytime outdoors, with warm tones that convey a friendly, pastoral mood. The setting emphasizes tactile textures: fur makings, rough ground, improvised set pieces, and a simple, tactile world built from practical props. The character\u2019s pose and facial expression read as mischief or planning, typical of Shaun the Sheep\u2019s slapstick humor. Overall, the frame captures the studio\u2019s handcrafted stop-motion aesthetic, where movement and gag timing are conveyed through static key poses and carefully staged props within a farmyard environment.",
+   "content_type": "image/jpeg",
+   "local_filename": "image_00161.jpg"
+  },
+  "status": "indexed",
+  "similarity": 0.344601207811517,
+  "reranker_score": 0.5642337799072266,
+  "diversity_score": 0.5473067665100098
+ },
+ {
+  "id": "8594673d-81c9-428a-93f2-0558294538d0",
+  "film_id": "2d508252-f60a-48e5-864f-88898afb59e7",
+  "type": "scene_still",
+  "media_url": "https://cdn.flick.art/films/tt6193408/images/20260221_090250_286b377a.jpg",
+  "metadata": {
+   "r2_key": "films/tt6193408/images/20260221_090250_286b377a.jpg",
+   "file_size": 263518,
+   "film_info": "Shaun, o Carneiro: O Filme - A Fazenda Contra-Ataca\n (2019) Directed By: Will Becher, Richard Phelan. Description: When an alien with amazing powers crash-lands near Mossy Bottom Farm, Shaun the Sheep goes on a mission to shepherd the intergalactic visitor home before a sinister organization can capture her.. Stars: Justin Fletcher, John Sparkes, Amalia Vitale. Writers: Mark Burton, Jon Brown, Richard Starzak.",
+   "created_at": "2026-02-21T09:02:51.196433+00:00",
+   "source_url": "https://m.media-amazon.com/images/M/MV5BZDBkOTVjMWItMTMzZS00NjlhLWJiYjItYTE0YjNmMGZhNTU2XkEyXkFqcGc@._V1_.jpg",
+   "techniques": {
+    "lens": "standard/flat lens for broad scene; shallow focus on character",
+    "mood": "humorous yet tense; resilient teamwork",
+    "lighting": "natural daylight; high-key, vibrant color boost",
+    "shot_type": "wide establishing",
+    "composition": "rule of thirds; foreground character, midground machine, expansive background",
+    "performance": "peppy stance, confident grin; thumbs-up signaling optimism",
+    "camera_angle": "eye-level, slight low-angle emphasis on character",
+    "color_palette": "warm, saturated yellows and reds; blue sky contrast",
+    "production_design": "farm machinery, puppetry textures, wheat field, practical effects"
+   },
+   "description": "Scene still: A wide, sunlit rural field with a red harvesting combine halted in tall golden wheat. Shaun the Sheep-like character stands in foreground, looking toward camera with a raised arm and thumb up, while the machine tilts on its side in the middle-ground. The composition emphasizes vastness of the landscape, bright blue sky, and a moment of pause before action. The character\u2019s body language and the machine\u2019s precarious angle suggest a humorous, adventure-driven sequence as the intergalactic visitor remains implied nearby. This frame nails the film\u2019s family-friendly tone: playful danger, resilience, and teamwork in an agricultural setting, with expressive puppetry and color saturation that enhances the whimsical world.",
+   "content_type": "image/jpeg",
+   "local_filename": "image_00602.jpg"
+  },
+  "status": "indexed",
+  "similarity": 0.314737005824788,
+  "reranker_score": 0.5825023651123047,
+  "diversity_score": 0.5300771522521973
+ }
+]

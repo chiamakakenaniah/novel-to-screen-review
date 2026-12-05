@@ -1,0 +1,374 @@
+[
+ {
+  "id": "8d5c915e-ea8d-4d0c-9cd1-36ece6e7ea8e",
+  "film_id": "761a60d2-928b-405a-a3f8-c16bf3d4b977",
+  "type": "scene_still",
+  "media_url": "https://pub-af51a02c20b54138b1fc89c4dac0950b.r2.dev/films/tt22248376/images/20251001_204858_d6f9ad80.jpg",
+  "metadata": {
+   "r2_key": "films/tt22248376/images/20251001_204858_d6f9ad80.jpg",
+   "file_size": 194321,
+   "film_info": "Frieren: Beyond Journey's End\n (2023) Description: Elf mage Frieren and her fellow adventurers have defeated the Demon King and brought peace to the land. But Frieren will long outlive the rest of her former party. How will she come to understand what life means to the people around her?. Stars: Atsumi Tanezaki, Kana Ichinose, Mallorie Rodak. Writers: Tsukasa Abe, Kanehito Yamada.",
+   "created_at": "2025-10-01T20:48:58.697934+00:00",
+   "source_url": "https://m.media-amazon.com/images/M/MV5BNjNmNjQ2MTgtYTUzNy00ZmQ0LWIxMzktNzYzNjk4Zjk4MWMxXkEyXkFqcGc@._V1_.jpg",
+   "techniques": {
+    "lens": "Standard to mildly telephoto; shallow depth of field to separate foreground silhouettes from monument",
+    "mood": "Serenity, reverence, solemn ceremony",
+    "lighting": "Low-key, cool blue wash; backlit figure with soft halo; high contrast between warm central outline and blue surroundings",
+    "shot_type": "Wide establishing with foreground silhouettes",
+    "composition": "Central horizon, leading lines to monument; layered foreground silhouettes; vertical symmetry around sculpture",
+    "performance": "Muted, ceremonial posture; restrained gesturing; distant gaze toward monument",
+    "camera_angle": "Eye-level to slightly low, placing viewer at participants' eye line",
+    "color_palette": "Cool desaturated blues with a golden halo for the central figure",
+    "production_design": "Minimalist set; monumental sculptural monument; stark, otherworldly environment; ceremonial robes"
+   },
+   "description": "The image presents a single, ethereal frame likely from Frieren: Beyond Journey's End where a luminous figure stands atop steps or a pedestal, bathed in pale blue light. Silhouetted companions\u2014five figures in shadow\u2014stand at varying distances, facing the central monument, suggesting a ceremonial or revelation moment. The color palette is cool and desaturated, dominated by blue tones with a warmer, golden outline around the central figure. The composition emphasizes scale and ritual distance, with the central figure framed by a tall obelisk-like structure and a spherical element above, creating a sense of otherworldly significance. The setting appears to be a stark, almost dreamlike environment, underscoring themes of endurance, memory, and the passage of time. While the image reads as a still, its deliberate staging implies a moment of narrative importance, possibly a healing or transfer of knowledge across generations. The mood feels contemplative and ceremonial, inviting reflection on Frieren\u2019s long view of life versus the fleeting presence of companions.",
+   "content_type": "image/jpeg",
+   "local_filename": "image_00638.jpg"
+  },
+  "status": "indexed",
+  "similarity": 0.474555674680335,
+  "reranker_score": 0.705369234085083,
+  "diversity_score": 0.705369234085083
+ },
+ {
+  "id": "02be75b3-cc1f-4f8e-a162-4566ffa5012e",
+  "film_id": "301b5655-0389-46db-b47a-f0eb26afe6cd",
+  "type": "scene_still",
+  "media_url": "https://cdn.flick.art/films/tt10234724/images/20260317_035159_b4ee55ba.jpg",
+  "metadata": {
+   "r2_key": "films/tt10234724/images/20260317_035159_b4ee55ba.jpg",
+   "file_size": 246659,
+   "film_info": "Moon Knight\n (2022) Description: Steven Grant discovers he's been granted the powers of an Egyptian moon god. But he soon finds out that these newfound powers can be both a blessing and a curse to his troubled life.. Stars: Oscar Isaac, Ethan Hawke, May Calamawy. Writers: Jeremy Slater.",
+   "created_at": "2026-03-17T03:51:59.911789+00:00",
+   "source_url": "https://m.media-amazon.com/images/M/MV5BOGVmYjc0OTYtNTM2YS00Y2NiLWE0OWEtZjdhOThiMTdiZTRiXkEyXkFqcGc@._V1_.jpg",
+   "techniques": {
+    "lens": "likely standard to short-tele for compression and focus",
+    "mood": "mysterious; tense; ominous",
+    "lighting": "low-key; warm background bokeh; practical glow on eyes",
+    "shot_type": "close-up",
+    "composition": "close-up; framing centers head/shoulders; low contrast with dark edges",
+    "performance": "facial features obscured; body language suggests menace/power",
+    "camera_angle": "slightly low, head-on; intimate perspective",
+    "color_palette": "cool shadows with warm tungsten accents; desaturated overall",
+    "production_design": "wrapped fabric suit; glowing eyes as supernatural cue; dark costume texture"
+   },
+   "description": "The frame shows a close-up of a wrapped figure with glowing eyes peering from its hood, suggesting an armored or mummified persona. The lighting is moody and low-key, with warm bokeh in the distant background, implying a nighttime action or suspenseful moment. The composition centers the head and shoulders, with the hood creating strong silhouettes and a sense of mystery as if the character is turning toward the camera. The fabric textures are emphasized by directional light, highlighting the costume\u2019s layered, wrapped material and the eerie glow of the eyes. The image conveys an otherworldly presence, aligning with Moon Knight\u2019s mythic, supernatural tone. The shot likely occurs during a tense scene where the character reveals or awakens powers, given the dramatic framing and the visual focus on the eyes as a cue to power or menace. Overall, it reads as a narrative-driven moment rather than a posed promo or behind-the-scenes still.",
+   "content_type": "image/jpeg",
+   "local_filename": "image_00309.jpg"
+  },
+  "status": "indexed",
+  "similarity": 0.520434753809026,
+  "reranker_score": 0.7052469849586487,
+  "diversity_score": 0.7052469849586487
+ },
+ {
+  "id": "03963a91-6b8f-46d6-9db2-17664d219c3d",
+  "film_id": "333fc1c5-7991-4753-9fbb-5eaf7e1adac1",
+  "type": "scene_still",
+  "media_url": "https://cdn.flick.art/films/tt8733182/images/20260222_064512_9c5b20cd.jpg",
+  "metadata": {
+   "r2_key": "films/tt8733182/images/20260222_064512_9c5b20cd.jpg",
+   "file_size": 746830,
+   "film_info": "Outside the Walls of Orvud District\n (2018) Directed By: Tetsur\u00f4 Araki, Matsuo Asami, Ry\u00f4suke Azuma. Description: When everything falls apart, Eren must believe in himself to save his friends. But Eren alone may not be enough to stop the impending doom.. Stars: Y\u00fbki Kaji, Yui Ishikawa, Marina Inoue. Writers: Hajime Isayama, Aaron Dismuke, Yasuko Kobayashi.",
+   "created_at": "2026-02-22T06:45:12.555971+00:00",
+   "source_url": "https://m.media-amazon.com/images/M/MV5BYWE3MTBkOTItZWNhMy00ZDk2LTk4OTgtYzlmMDQwYTQyOGY5XkEyXkFqcGc@._V1_.jpg",
+   "techniques": {
+    "lens": "soft focus with bloom; potential telephoto compression",
+    "mood": "tension and wonder, determined resolve",
+    "lighting": "high-contrast backlight, warm golden, soft edge glow",
+    "shot_type": "medium shot",
+    "composition": "backlit silhouette, vertical tree trunks, strong diagonal lens flares",
+    "performance": "stoic posture, head turned, measured stride",
+    "camera_angle": "eye-level to slightly low, implied motion",
+    "color_palette": "warm, golden; desaturated midtones",
+    "production_design": "animated character design, forest environment, gear and backpack"
+   },
+   "description": "The image appears to be a vivid frame from an animated sequence. A female figure with light-colored hair tied back stands in a glowing forest of tall, vertical trunks. Bright golden light radiates from behind and to the left, creating dynamic lens-flare patterns that cut across the frame. The character wears a red-and-white outfit with a backpack, suggesting a journey or combat-ready moment. The overall palette is warm with high-contrast highlights, and the composition uses strong backlighting to silhouette the figure against the luminous background, implying a pivotal, possibly odyssey-like moment in which the character confronts or moves toward a transformative force.",
+   "content_type": "image/jpeg",
+   "local_filename": "image_00039.jpg"
+  },
+  "status": "indexed",
+  "similarity": 0.484826451517372,
+  "reranker_score": 0.7045338749885559,
+  "diversity_score": 0.7045338749885559
+ },
+ {
+  "id": "a28f0c32-934e-4d6a-8021-6b1617350374",
+  "film_id": "1b35c321-9d50-4dbb-85d9-7953fb65e004",
+  "type": "scene_still",
+  "media_url": "https://cdn.flick.art/films/tt1751634/images/20260318_033144_669312ba.jpg",
+  "metadata": {
+   "r2_key": "films/tt1751634/images/20260318_033144_669312ba.jpg",
+   "file_size": 6956858,
+   "film_info": "The Sandman\n (2022) Description: Upon escaping after decades of imprisonment by a mortal wizard, Dream, the personification of dreams, sets about to reclaim his lost equipment.. Stars: Tom Sturridge, Vivienne Acheampong, Patton Oswalt. Writers: Neil Gaiman, David S. Goyer, Allan Heinberg.",
+   "created_at": "2026-03-18T03:31:45.312515+00:00",
+   "source_url": "https://m.media-amazon.com/images/M/MV5BNDM1MWRjZWQtOTNmMi00NGZjLTkwNDUtZDQzNDg4NDNhOWQ1XkEyXkFqcGc@._V1_.jpg",
+   "techniques": {
+    "lens": "Standard to short telephoto; shallow depth of field",
+    "mood": "Grandeur with underlying tension and isolation",
+    "lighting": "Natural warm side light; golden hour, soft shadows, sculpted highlights",
+    "shot_type": "Medium to full body; establishing context within location",
+    "composition": "Rule of thirds; subject off-center with leading lines from railing and columns",
+    "performance": "Calm, controlled posture; subtle intensity in gaze",
+    "camera_angle": "Eye-level, slightly low to enhance stature",
+    "color_palette": "Warm, desaturated with rich blacks",
+    "production_design": "Elegant couture; ceremonial jewelry; weathered stone architecture"
+   },
+   "description": "This image presents a poised, crime-noir aesthetic: a regal Afro-futurist figure stands on a stone balcony, bathed in warm, golden hour light. The subject wears an off-shoulder black dress with voluminous sleeves and an ankh necklace, exuding authority and mystery. The architectural backdrop features weathered stone columns and balustrades, suggesting an ancient or magical setting. The framing isolates the character against the shallowly lit fa\u00e7ade, implying a moment of contemplation or confrontation. The composition emphasizes the character\u2019s upper body and face, with subtle depth cues from the railing and pillars that anchor her within a stately, otherworldly environment. The mood blends grandeur with latent menace, signaling a pivotal yet restrained moment rather than a dynamic action beat. If this is from The Sandman (2022), it aligns with the series\u2019 tactile, mythic atmosphere where Dream and allied figures navigate symbolic spaces tied to power and memory. The wardrobe and prop styling reinforce a ceremonial, dreamlike tone, while the lighting grounds the scene in a realist texture that the show often juxtaposes with surreal elements.",
+   "content_type": "image/jpeg",
+   "local_filename": "image_00030.jpg"
+  },
+  "status": "indexed",
+  "similarity": 0.469818703575317,
+  "reranker_score": 0.6735631227493286,
+  "diversity_score": 0.6735631227493286
+ },
+ {
+  "id": "3415db28-b567-4306-96a3-602160427da0",
+  "film_id": "301b5655-0389-46db-b47a-f0eb26afe6cd",
+  "type": "scene_still",
+  "media_url": "https://cdn.flick.art/films/tt10234724/images/20260317_035604_020f3814.jpg",
+  "metadata": {
+   "r2_key": "films/tt10234724/images/20260317_035604_020f3814.jpg",
+   "file_size": 148598,
+   "film_info": "Moon Knight\n (2022) Description: Steven Grant discovers he's been granted the powers of an Egyptian moon god. But he soon finds out that these newfound powers can be both a blessing and a curse to his troubled life.. Stars: Oscar Isaac, Ethan Hawke, May Calamawy. Writers: Jeremy Slater.",
+   "created_at": "2026-03-17T03:56:04.306287+00:00",
+   "source_url": "https://m.media-amazon.com/images/M/MV5BYzU5ODFjMmMtMTI5Ny00N2U1LWJjYmYtZmQ2YjY4N2E2MzQ4XkEyXkFqcGc@._V1_.jpg",
+   "techniques": {
+    "lens": "Standard to telephoto for compression and isolation of subject.",
+    "mood": "Grandeur and tension; looming confrontation.",
+    "lighting": "High-contrast, warm firelight; cool street lighting; rim light on cape.",
+    "shot_type": "Wide to full body, establishing the scene.",
+    "composition": "Centered figure; foreground focus with bus as background layer; leading lines from bus windows.",
+    "performance": "Stance bold; cape drape suggests power; glowing eyes imply magic.",
+    "camera_angle": "Eye-level to slightly low, amplifying stature.",
+    "color_palette": "Warm ambers and golds against cool night blues.",
+    "production_design": "Heroic costume with weathered metallics; realistic bus set; urban debris and smoke."
+   },
+   "description": "Scene still. A moon-empowered figure stands in front of a red double-decker bus at night, with flames near a car and onlookers visible through the bus windows. The costume is ornate and mythic, suggesting a heroic or antagonistic moment. The lighting emphasizes warm fire tones against cool night air, creating a dramatic contrast. The composition centers the character in the foreground with the bus and urban environment receding, implying confrontation or arrival. The image conveys a confrontation sequence or a take-charge moment within a chase or showdown, typical of Moon Knight\u2019s mythic-cosmology blend with modern cityscape. The mask, cape, and glowing eyes imply supernatural possession or a transformation in progress. Overall, it reads as a narrative frame from the film rather than a posed promo still.",
+   "content_type": "image/jpeg",
+   "local_filename": "image_00459.jpg"
+  },
+  "status": "indexed",
+  "similarity": 0.521134552198071,
+  "reranker_score": 0.6885688304901123,
+  "diversity_score": 0.6679117655754089
+ },
+ {
+  "id": "a8898254-f899-4ac8-a05d-e48a534be113",
+  "film_id": "926661c7-056e-4088-bf6d-444c652dce3e",
+  "type": "scene_still",
+  "media_url": "https://cdn.flick.art/films/tt6195094/images/20260221_080100_92a88e9e.jpg",
+  "metadata": {
+   "r2_key": "films/tt6195094/images/20260221_080100_92a88e9e.jpg",
+   "file_size": 79114,
+   "film_info": "Incident in a Ghostland\n (2018) Directed By: Pascal Laugier. Description: A mother of two who inherits a house is confronted with murderous intruders on the first night in their new home and fights for her daughters' lives. Sixteen years later when the daughters reunite at the house, things get really strange.. Stars: Crystal Reed, Myl\u00e8ne Farmer, Anastasia Phillips. Writers: Pascal Laugier.",
+   "created_at": "2026-02-21T08:01:00.308286+00:00",
+   "source_url": "https://m.media-amazon.com/images/M/MV5BOGI3ZTExZWYtMjA2Yy00ZGMzLTgwNjktNTY1YmYxMTU2MmY4XkEyXkFqcGc@._V1_.jpg",
+   "techniques": {
+    "lens": "standard to short-telephoto; shallow depth from foreground",
+    "mood": "tension and glamour; restrained danger beneath charm",
+    "lighting": "warm, low-key; practical lights with bokeh; golden ambiance",
+    "shot_type": "medium; two-shot framing with foreground profile",
+    "composition": "rule of thirds; central male figure as focal point; foreground profile creates depth",
+    "performance": "controlled, poised dialogue; subtle gaze exchange; formal posture",
+    "camera_angle": "eye-level; slight turn toward subject",
+    "color_palette": "warm desaturated; amber/gold hues",
+    "production_design": "formal gala setting; tuxedos; string lights; reflective surfaces; period-appropriate decor"
+   },
+   "description": "Scene still from Incident in a Ghostland: a formal party at night with warm bokeh lights in the background. A man in a tuxedo engages a woman with red hair in the foreground, while another figure faces away on the right. The composition centers the man as a conversational pivot, suggesting a social tension or pivotal dialogue within the house\u2019s eerie, festive milieu. The lighting is warm and intimate, with practical lights and decorative string lights contributing to a glamorous but slightly claustrophobic atmosphere. This frame appears to be a narrative moment rather than a behind-the-scenes or promotional image, capturing a character interaction within the story\u2019s interior space.",
+   "content_type": "image/jpeg",
+   "local_filename": "image_00706.jpg"
+  },
+  "status": "indexed",
+  "similarity": 0.436502265646418,
+  "reranker_score": 0.6511521339416504,
+  "diversity_score": 0.6511521339416504
+ },
+ {
+  "id": "e0ba3062-bb45-40b4-b26d-001dcc89e815",
+  "film_id": "ba83b801-40c3-421e-8e8f-9ae86ac5a135",
+  "type": "scene_still",
+  "media_url": "https://cdn.flick.art/films/tt2473510/images/20260221_161219_d7a25aab.jpg",
+  "metadata": {
+   "r2_key": "films/tt2473510/images/20260221_161219_d7a25aab.jpg",
+   "file_size": 544512,
+   "film_info": "Paranormal Activity: The Ghost Dimension\n (2015) Directed By: Gregory Plotkin. Description: Using a special camera that can see spirits, a family must protect their daughter from an evil entity with a sinister plan.. Stars: Chris J. Murray, Brit Shaw, Ivy George. Writers: Jason Pagan, Andrew Deutschman, Adam Robitel.",
+   "created_at": "2026-02-21T16:12:22.427334+00:00",
+   "source_url": "https://m.media-amazon.com/images/M/MV5BN2Q0ZDI4YTItNDA0Ni00ZjRhLTg4ZjItMDgxYjhmNjNmNzQ4XkEyXkFqcGc@._V1_.jpg",
+   "techniques": {
+    "lens": "Moderate telephoto feel; shallow depth with subject in sharp relief against background",
+    "mood": "Tension, claustrophobia, unease in domestic space",
+    "lighting": "Low-key, limited practical light; cool blue plus red hue; moonlit silhouette",
+    "shot_type": "Medium to full shot capturing figure and room",
+    "composition": "Rule of thirds; central figure; layered depth with bed foreground and doorway background",
+    "performance": "Silhouette/pauses suggest awareness; body language cautious, still stance",
+    "camera_angle": "Eye-level, static framing with handheld grainy texture",
+    "color_palette": "Desaturated cool tones with warm accent (blue-grey + red/orange)",
+    "production_design": "Cozy bedroom: wallpaper butterflies, bed clutter, nightstand, lamp, wardrobe hints at home life"
+   },
+   "description": "Scene still: a girl stands on a bed in a dim, cluttered bedroom, seen through a grainy, night-vision style view. The left wall features butterfly decals and a dresser with knick-knacks; the right shows a lit lamp and a red-tinted glow. The figure faces a doorway or mirror at the far end, suggesting a moment of confrontation or discovery. The image reads as a static frame that captures a narrative beat: a vulnerable interior space suddenly charged with supernatural tension. The composition centers the silhouetted figure, with layered depth from foreground bed and mid/background room, implying a surveillance-like perspective consistent with the film\u2019s device. The grain and color cast heighten unease, while the props (bed, wallpaper, decorations) anchor it in a domestic setting. The frame implies an impending encounter, maintaining ambiguity about scale and intent, typical of a found-footage paranormal tone. Overall, it functions as a decisive scene still, conveying mood, character posture, and spatial relationships that drive the plot\u2019s suspense. ",
+   "content_type": "image/jpeg",
+   "local_filename": "image_00384.jpg"
+  },
+  "status": "indexed",
+  "similarity": 0.420009027590634,
+  "reranker_score": 0.6482735872268677,
+  "diversity_score": 0.6482735872268677
+ },
+ {
+  "id": "e3aa0e48-f057-4d13-b12e-dd36b8ef724f",
+  "film_id": "301b5655-0389-46db-b47a-f0eb26afe6cd",
+  "type": "scene_still",
+  "media_url": "https://cdn.flick.art/films/tt10234724/images/20260317_035436_dea4279b.jpg",
+  "metadata": {
+   "r2_key": "films/tt10234724/images/20260317_035436_dea4279b.jpg",
+   "file_size": 321021,
+   "film_info": "Moon Knight\n (2022) Description: Steven Grant discovers he's been granted the powers of an Egyptian moon god. But he soon finds out that these newfound powers can be both a blessing and a curse to his troubled life.. Stars: Oscar Isaac, Ethan Hawke, May Calamawy. Writers: Jeremy Slater.",
+   "created_at": "2026-03-17T03:54:36.689641+00:00",
+   "source_url": "https://m.media-amazon.com/images/M/MV5BMTc1NmUyZWQtNWVlYi00NjllLWE4YWItMmY3NjAxNDkyOTQ5XkEyXkFqcGc@._V1_.jpg",
+   "techniques": {
+    "lens": "standard to mildly telephoto for compression",
+    "mood": "grandiose, transformative, ceremonial",
+    "lighting": "warm, directional, chiaroscuro, rim glow on edges",
+    "shot_type": "full",
+    "composition": "low angle, center-framed, negative space, vertical emphasis",
+    "performance": "heroic, statuesque stance, gaze upward, controlled tension",
+    "camera_angle": "low angle",
+    "color_palette": "warm palette, golds and earth tones",
+    "production_design": "Armored suit with central emblem, ancient-cosmology set pieces, dim warm environment"
+   },
+   "description": "A dramatic, vertically framed shot of a male figure (Moon Knight) standing with arms open in a dim, ceremonial chamber. The character wears an elaborate, textured suit with a circular sun/eye emblem at the chest, suggesting awakening power. The lighting is warm and directional, casting strong shadows that sculpt the suit\u2019s ridges and create a statuesque presence. The camera hovers at a low angle, giving the character a monumental, godlike stature as he gazes upward, implying transformation, revelation, or rising power. The background features architectural elements and a glow from a golden structure, reinforcing mythic ambiance. The composition centers the hero within negative space, emphasizing isolation and ascent while the costume design signals mystic, Karnak-like energy. The scene conveys a pivotal, awe-struck moment\u2014charging the aura of an ancient Power with a contemporary edge.",
+   "content_type": "image/jpeg",
+   "local_filename": "image_00415.jpg"
+  },
+  "status": "indexed",
+  "similarity": 0.519317844908005,
+  "reranker_score": 0.668005108833313,
+  "diversity_score": 0.6279248023033142
+ },
+ {
+  "id": "96113ce7-5604-4cf2-8efe-3942d509d3b4",
+  "film_id": "96cf646a-e2e8-4764-8baf-8990e473e674",
+  "type": "scene_still",
+  "media_url": "https://cdn.flick.art/films/tt11639414/images/20260222_210432_235c0e18.jpg",
+  "metadata": {
+   "r2_key": "films/tt11639414/images/20260222_210432_235c0e18.jpg",
+   "file_size": 236407,
+   "film_info": "The Midnight Gospel\n (2020) Description: Traversing trippy worlds inside his universe simulator, a space caster explores existential questions about life, death, and everything in between.. Stars: Phil Hendrie, Duncan Trussell, Joey Diaz. Writers: Pendleton Ward, Duncan Trussell.",
+   "created_at": "2026-02-22T21:04:33.044626+00:00",
+   "source_url": "https://m.media-amazon.com/images/M/MV5BYjRjNTVkY2ItZjk2Yy00Y2MyLTk1NWQtNDU3MmFmM2IzYjU1XkEyXkFqcGc@._V1_.jpg",
+   "techniques": {
+    "lens": "standard/normal, flat perspective",
+    "mood": "serenity, introspection",
+    "lighting": "synthetic, warm center fade, flat shading",
+    "shot_type": "full",
+    "composition": "central subject, radial halo, layered background",
+    "performance": "stillness, closed eyes, limp posture",
+    "camera_angle": "eye-level, static frame",
+    "color_palette": "warm yellows, soft greens, desaturated pinks",
+    "production_design": "hand-drawn style, symbolic aura, minimal texture"
+   },
+   "description": "Scene still likely from The Midnight Gospel: a stylized, psychedelic frame showing a yellow humanoid figure floating within a radiant circular aura, surrounded by a textured green landscape. The composition centers the figure in a soft gradient halo, suggesting a dreamlike or metaphysical moment. The image reads as a single moment of internal exploration, with bold line work and flat color fields that emphasize surreal, symbolic storytelling. The figure is immobile, eyes closed, conveying a moment of contemplation or near-death framing within the series\u2019 universe-hopping dialogue. The surrounding environment feels abstract rather than concrete, reinforcing the show\u2019s shift between dialogue and trippy visual metaphors. The lighting is implied through color rather than realistic illumination, with warm yellows at the center and cooler greens at the periphery, enhancing the sense of otherworldly space. Overall, the frame functions as a narrative pivot or introspective beat, rather than a conventional action scene, consistent with the show\u2019s existential explorations.",
+   "content_type": "image/jpeg",
+   "local_filename": "image_00900.jpg"
+  },
+  "status": "indexed",
+  "similarity": 0.432259583036938,
+  "reranker_score": 0.6265585422515869,
+  "diversity_score": 0.6265585422515869
+ },
+ {
+  "id": "d99e0961-4686-4a59-9fd9-e8269fbe43d7",
+  "film_id": "1b35c321-9d50-4dbb-85d9-7953fb65e004",
+  "type": "scene_still",
+  "media_url": "https://cdn.flick.art/films/tt1751634/images/20260318_033349_e2be9943.jpg",
+  "metadata": {
+   "r2_key": "films/tt1751634/images/20260318_033349_e2be9943.jpg",
+   "file_size": 5071136,
+   "film_info": "The Sandman\n (2022) Description: Upon escaping after decades of imprisonment by a mortal wizard, Dream, the personification of dreams, sets about to reclaim his lost equipment.. Stars: Tom Sturridge, Vivienne Acheampong, Patton Oswalt. Writers: Neil Gaiman, David S. Goyer, Allan Heinberg.",
+   "created_at": "2026-03-18T03:33:50.881063+00:00",
+   "source_url": "https://m.media-amazon.com/images/M/MV5BMzE1NTBiYzgtMWNhYy00MjIzLWE2YmItMjNlZDExNzU0ZWE5XkEyXkFqcGc@._V1_.jpg",
+   "techniques": {
+    "lens": "Standard to short-telephoto; shallow depth of field emphasizes silhouette while background blurs",
+    "mood": "Grandeur, tension, ritualistic confrontation; mythic atmosphere",
+    "lighting": "Low-key, warm candlelight; chiaroscuro shadows; practical lights shaping silhouettes",
+    "shot_type": "Medium to establishing; figures framed against grand backdrop",
+    "composition": "Central framing; foreground figure with back to camera; background vignettes and murals; depth via layered lighting",
+    "performance": "Contained, deliberate gesture; restrained menace; implied power struggle",
+    "camera_angle": "Eye-level to slightly low, immersive; suggests confrontation and scale",
+    "color_palette": "Warm golden tones; desaturated midtones; subtle color in murals",
+    "production_design": "Lavish set dressing; chandeliers, tapestries, sculpture; periodized fantasy aesthetics"
+   },
+   "description": "The image shows a dim, candlelit interior with grand murals and ornate columns, likely a throne room or chapel. A central figure, back to camera, raises an arm in a dramatic gesture while another figure stands in the blurred background. Warm, flickering light from chandeliers creates long shadows and a sense of ritual or confrontation, suggesting a pivotal narrative moment in which Dream confronts an obstacle and reclaiming his authority is imminent. The composition centers the protagonist against the lit backdrop, implying a high-stakes, supernatural confrontation within a stately, otherworldly setting. The texture of stone, tapestry, and candlelight reinforces mythic stakes and timelessness, typical of a fantasy climactic sequence. The image exudes a staging quality that feels like a deliberate, cinematic still rather than a candid production photo. Based on visual cues (set dressing, lighting, and blocking), this is a true scene still rather than a generic image type.",
+   "content_type": "image/jpeg",
+   "local_filename": "image_00107.jpg"
+  },
+  "status": "indexed",
+  "similarity": 0.440109128756884,
+  "reranker_score": 0.6387066841125488,
+  "diversity_score": 0.6195454835891724
+ },
+ {
+  "id": "cb9c63dd-e990-41e2-8f9f-630d9b063871",
+  "film_id": "ba83b801-40c3-421e-8e8f-9ae86ac5a135",
+  "type": "scene_still",
+  "media_url": "https://cdn.flick.art/films/tt2473510/images/20260221_161215_d0c066ae.jpg",
+  "metadata": {
+   "r2_key": "films/tt2473510/images/20260221_161215_d0c066ae.jpg",
+   "file_size": 231293,
+   "film_info": "Paranormal Activity: The Ghost Dimension\n (2015) Directed By: Gregory Plotkin. Description: Using a special camera that can see spirits, a family must protect their daughter from an evil entity with a sinister plan.. Stars: Chris J. Murray, Brit Shaw, Ivy George. Writers: Jason Pagan, Andrew Deutschman, Adam Robitel.",
+   "created_at": "2026-02-21T16:12:15.738806+00:00",
+   "source_url": "https://m.media-amazon.com/images/M/MV5BOTNjZTc0OTMtZWRkOC00YTBhLTkyNTctN2E4YTAzOGY1ODM3XkEyXkFqcGc@._V1_.jpg",
+   "techniques": {
+    "lens": "standard focal length; shallow depth of field to emphasize silhouette",
+    "mood": "tension, claustrophobia, impending danger",
+    "lighting": "low-key with red practical glow; cold blue highlight from portal",
+    "shot_type": "medium to wide establishing",
+    "composition": "central bed leads to doorway; foreground clutter frames depth",
+    "performance": "non-diegetic presence; implied movement via ghostly figure",
+    "camera_angle": "eye-level, slightly off-center\n",
+    "color_palette": "cool desaturated tones with a lone red accent",
+    "production_design": "domestic bedroom with child-friendly decor; time-stamped footage motif"
+   },
+   "description": "The image appears to be a frame from Paranormal Activity: The Ghost Dimension. A dimly lit bedroom at night features a mysterious translucent silhouette in a doorway or portal, with a red glow from a lava-lamp on a side table. Chalk-like markings and a cluttered, child-friendly decor imply a domestic setting under supernatural threat. A visible timestamp overlay (AM 3:26:40) suggests footage captured by a camera that reveals spiritual activity. The composition centers the bed and the doorway, guiding the viewer\u2019s eye toward the eerie figure. The scene conveys vulnerability of a family space invaded by an unseen force, reinforcing the franchise\u2019s found-footage aesthetic and thematic stakes: protection, secrecy, and the unknown entity with sinister plans for the child.",
+   "content_type": "image/jpeg",
+   "local_filename": "image_00382.jpg"
+  },
+  "status": "indexed",
+  "similarity": 0.419490349600935,
+  "reranker_score": 0.6080762147903442,
+  "diversity_score": 0.5898339283466338
+ },
+ {
+  "id": "ff0882ea-4b92-472c-8f6c-d56fee20023d",
+  "film_id": "1b35c321-9d50-4dbb-85d9-7953fb65e004",
+  "type": "scene_still",
+  "media_url": "https://cdn.flick.art/films/tt1751634/images/20260318_033206_32f4fb74.jpg",
+  "metadata": {
+   "r2_key": "films/tt1751634/images/20260318_033206_32f4fb74.jpg",
+   "file_size": 3945805,
+   "film_info": "The Sandman\n (2022) Description: Upon escaping after decades of imprisonment by a mortal wizard, Dream, the personification of dreams, sets about to reclaim his lost equipment.. Stars: Tom Sturridge, Vivienne Acheampong, Patton Oswalt. Writers: Neil Gaiman, David S. Goyer, Allan Heinberg.",
+   "created_at": "2026-03-18T03:32:06.819625+00:00",
+   "source_url": "https://m.media-amazon.com/images/M/MV5BYjY4NTdiNDQtOTY4Yi00NmZhLTlkNWUtYjgzZTgzOGFlNmU3XkEyXkFqcGc@._V1_.jpg",
+   "techniques": {
+    "lens": "likely standard to short-telephoto with shallow depth of field",
+    "mood": "tension, grandeur, otherworldly aura",
+    "lighting": "high-contrast backlight; warm, hazy; practical feel",
+    "shot_type": "medium to full; characters in foreground with background glow",
+    "composition": "symmetrical columns frame characters; backlight creates depth and halo",
+    "performance": "standoffish posture; direct gaze; restrained, formal blocking",
+    "camera_angle": "eye-level to slightly low; intimate confrontation",
+    "color_palette": "warm amber/golden tones; desaturated shadows",
+    "production_design": "mythic-costume for Dream; contemporary attire for other; marble-like columns; foggy atmosphere"
+   },
+   "description": "This image appears to be a true scene still from The Sandman (2022). It shows Dream (left, cloaked) and a figure in a defined interior space with dramatic backlighting, suggesting a narrative confrontation or exchange. The composition emphasizes symmetry of vertical columns and a central light source behind the characters, creating a halo effect that underscores otherworldly stakes. The costumes are elaborate, with Dream\u2019s cape and armor reading as timeless mythic; the other character\u2019s suit reads as modern procedural attire, implying a clash of realms. The hazy atmospheric glow suggests practical or volumetric lighting to convey a dreamlike environment. Blocking places Dream and the other character in profile, facing each other across a shallow threshold, heightening tension. The image reads as a controlled, cinematic moment rather than a behind-the-scenes or promotional still, capturing mid-scene dialogue or revelation.",
+   "content_type": "image/jpeg",
+   "local_filename": "image_00044.jpg"
+  },
+  "status": "indexed",
+  "similarity": 0.43859318238029,
+  "reranker_score": 0.6215887069702148,
+  "diversity_score": 0.584293384552002
+ }
+]

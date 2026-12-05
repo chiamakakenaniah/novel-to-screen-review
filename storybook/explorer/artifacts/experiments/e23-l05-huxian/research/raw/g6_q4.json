@@ -1,0 +1,37 @@
+{
+  "success": true,
+  "query": "长白山原始森林迷雾缭绕的幽暗深山老林风光摄影",
+  "count": 4,
+  "ranked": true,
+  "captioned_count": 3,
+  "results": [
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/8730ec56e318.jpg",
+      "caption": "",
+      "source": "百度百科",
+      "original_width": "1600px",
+      "original_height": "1067px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/4764f81838e2.jpg",
+      "caption": "图片为大量文字截图，文字多为乱码方块，可见：1974249197、chloe、Tag、BL、100元、20、70、VPN、Amford、loli.net图片链接等。",
+      "source": "Scribd",
+      "original_width": "768px",
+      "original_height": "1024px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/9ce08bbca883.jpg",
+      "caption": "文档页显示HSK数据统计，含数字表格，大量方块乱码文字。",
+      "source": "Scribd",
+      "original_width": "768px",
+      "original_height": "1024px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/f8a3c234a0b0.jpg",
+      "caption": "小说《升格前夜》简介页，作者Andlao，含电子书网站文字。",
+      "source": "Scribd",
+      "original_width": "768px",
+      "original_height": "1024px"
+    }
+  ]
+}

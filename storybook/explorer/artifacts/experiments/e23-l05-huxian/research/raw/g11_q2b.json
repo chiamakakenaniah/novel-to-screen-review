@@ -1,0 +1,51 @@
+{
+  "success": true,
+  "query": "农村老人抽旱烟袋老照片",
+  "count": 6,
+  "ranked": true,
+  "captioned_count": 6,
+  "results": [
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/4f0140ba6b80.jpg",
+      "caption": "一只手持黑杆黄铜长柄烟斗，木纹背景。",
+      "source": "Taobao",
+      "original_width": "2992px",
+      "original_height": "2992px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/71434e5ab38f.jpg",
+      "caption": "四支白铜鎏金老烟杆，挂弥勒佛、铜钱吊坠。",
+      "source": "Taobao",
+      "original_width": "960px",
+      "original_height": "960px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/d3b386035d53.jpg",
+      "caption": "书籍《昨天的云》封面，含“回忆的诗篇之一”、王鼎钧作品系列及“生活·读书·新知 三联书店”字样。",
+      "source": "Scribd",
+      "original_width": "768px",
+      "original_height": "1024px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/10bbc3d3a151.jpg",
+      "caption": "红衣女子在酒窖中抱酒坛，图有水印“知乎 @作家泾河”。",
+      "source": "知乎专栏",
+      "original_width": "1440px",
+      "original_height": "902px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/ad3101a33ce4.jpg",
+      "caption": "传统铜质烟斗商品图，含文字：無斗煙不、顺丰包邮、极速发货、送运费险、质量保证、假一赔十。",
+      "source": "Taobao",
+      "original_width": "1440px",
+      "original_height": "1440px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/0813e559776f.jpg",
+      "caption": "金属烟斗置于铜龟摆件上，白花背景。文字：烟斗商贸、烟丝型、总长14厘米左右、烟锅内径1.4厘米、烟锅外径1.8厘米。",
+      "source": "Taobao",
+      "original_width": "1200px",
+      "original_height": "1200px"
+    }
+  ]
+}

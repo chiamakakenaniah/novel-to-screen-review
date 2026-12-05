@@ -1,0 +1,374 @@
+[
+ {
+  "id": "7457d437-0f5e-4fe5-b3e9-21db5a2b3c22",
+  "film_id": "86887bf4-f9ab-48bd-8692-1512a3033106",
+  "type": "scene_still",
+  "media_url": "https://cdn.flick.art/films/tt13345606/images/20260221_120050_0f32c95e.jpg",
+  "metadata": {
+   "r2_key": "films/tt13345606/images/20260221_120050_0f32c95e.jpg",
+   "file_size": 441374,
+   "film_info": "Evil Dead Rise\n (2023) Directed By: Lee Cronin. Description: A twisted tale of two estranged sisters whose reunion is cut short by the rise of flesh-possessing demons, thrusting them into a primal battle for survival as they face the most nightmarish version of family imaginable.. Stars: Mirabai Pease, Richard Crouchley, Anna-Maree Thomas. Writers: Lee Cronin.",
+   "created_at": "2026-02-21T12:00:50.547653+00:00",
+   "source_url": "https://m.media-amazon.com/images/M/MV5BNTRhM2U5MGUtMzIzNS00ODNjLWI0OWItZDkzNDExNDU5ODY0XkEyXkFqcGc@._V1_.jpg",
+   "techniques": {
+    "lens": "Standard to short-telephoto; shallow depth of field",
+    "mood": "Tension, claustrophobia, grotesque intensity",
+    "lighting": "Low-key, practical flicker; high contrast with cold tones",
+    "shot_type": "Close-up to medium close-up",
+    "composition": "Rule of thirds; off-center figure; foreground arm creates depth and framing",
+    "performance": "Intense, unhinged expression; restrained body language exaggerates threat",
+    "camera_angle": "Eye-level to slightly downward; intimate, claustrophobic",
+    "color_palette": "Desaturated with cool blues and sickly flesh tones",
+    "production_design": "Grimy interior, bloodied makeup, distressed costume, plausible demonic possession aesthetic"
+   },
+   "description": "Scene still: A close, dimly lit frame of a possessed woman (or girl) with a wide, unsettling grin and blood-streaked face; her arm is raised in a claustrophobic, interior setting. The image emphasizes a primal, horror-infused moment, suggesting a character moment of attack or threat within a chaotic environment. The lighting is minimal, casting harsh shadows to reveal facial deformities and smeared makeup, while the frame foregrounds a single figure in a tense, encroaching space. This appears to be a narrative beat rather than a promotional image, capturing the film\u2019s visceral tone and physicality of possession.",
+   "content_type": "image/jpeg",
+   "local_filename": "image_01359.jpg"
+  },
+  "status": "indexed",
+  "similarity": 0.55233702282766,
+  "reranker_score": 0.8321144580841064,
+  "diversity_score": 0.8321144580841064
+ },
+ {
+  "id": "f2c998e2-70be-405f-a775-16c59e3666bc",
+  "film_id": "86887bf4-f9ab-48bd-8692-1512a3033106",
+  "type": "scene_still",
+  "media_url": "https://cdn.flick.art/films/tt13345606/images/20260221_115727_57eaebc2.jpg",
+  "metadata": {
+   "r2_key": "films/tt13345606/images/20260221_115727_57eaebc2.jpg",
+   "file_size": 465300,
+   "film_info": "Evil Dead Rise\n (2023) Directed By: Lee Cronin. Description: A twisted tale of two estranged sisters whose reunion is cut short by the rise of flesh-possessing demons, thrusting them into a primal battle for survival as they face the most nightmarish version of family imaginable.. Stars: Mirabai Pease, Richard Crouchley, Anna-Maree Thomas. Writers: Lee Cronin.",
+   "created_at": "2026-02-21T11:57:27.923275+00:00",
+   "source_url": "https://m.media-amazon.com/images/M/MV5BNjgwNjc2ZGQtN2Y0MC00M2U2LThjNDEtMDU1NjAwZGE1MjY4XkEyXkFqcGc@._V1_.jpg",
+   "techniques": {
+    "lens": "telephoto-like compression, shallow depth of field",
+    "mood": "intense, claustrophobic, threatening",
+    "lighting": "low-key, cool color temperature, subtle rim, underlit face",
+    "shot_type": "close-up",
+    "composition": "close-up, off-center, overlapping foreground feel, depth via dark surroundings",
+    "performance": "extreme grimace, feral eyes, aggressive mouth, restrained body",
+    "camera_angle": "slightly low angle, dolly-in feel, pushing toward viewer",
+    "color_palette": "cool teal/blue tints, desaturated skin tones",
+    "production_design": "makeup-heavy prosthetics, dark damp setting, practical effects"
+   },
+   "description": "Scene still: A close-up of a possessed woman (bloodied, pale) with a crazed expression and bared teeth, pressed to the camera from a low angle, evoking claustrophobic danger. Subtle blue-green backlight suggests a damp, underground space; the face shows pronounced makeup effects (cuts, swollen skin), intensified by grimace and white eyes. The framing concentrates on the character\u2019s menacing gaze, heightening threat and immediacy of the horror. The image implies a moment of supernatural possession breaking into a vulnerable, confined setting, with the audience privy to an intimate, terrifying flip between humanity and demonic aggression.",
+   "content_type": "image/jpeg",
+   "local_filename": "image_01201.jpg"
+  },
+  "status": "indexed",
+  "similarity": 0.552668280815093,
+  "reranker_score": 0.8192387819290161,
+  "diversity_score": 0.7946616184711456
+ },
+ {
+  "id": "e0421192-4afc-4d3e-894c-4ba889b8ea54",
+  "film_id": "73959ec5-6bfa-4fb8-ba4d-90b8b73fdcc2",
+  "type": "scene_still",
+  "media_url": "https://cdn.flick.art/films/tt0093624/images/20260221_222632_be67b8a8.jpg",
+  "metadata": {
+   "r2_key": "films/tt0093624/images/20260221_222632_be67b8a8.jpg",
+   "file_size": 83990,
+   "film_info": "Night of the Demons\n (1988) Directed By: Kevin Tenney. Description: Ten teenagers party at an abandoned funeral parlor on Halloween night. When an evil force awakens, demonic spirits keep them from leaving and turn their gathering into a living Hell.. Stars: Cathy Podewell, Alvin Alexis, Hal Havins. Writers: Joe Augustyn.",
+   "created_at": "2026-02-21T22:26:32.605036+00:00",
+   "source_url": "https://m.media-amazon.com/images/M/MV5BYWYyNzkzZjItODUyOS00NzUzLWEwZjItZjQ2NDk4MGYzZDZmXkEyXkFqcGc@._V1_.jpg",
+   "techniques": {
+    "lens": "Standard to short-telephoto; shallow depth of field",
+    "mood": "Claustrophobia, horror, shock",
+    "lighting": "Low-key, hard key with stark shadows; practical/side lighting to reveal textures",
+    "shot_type": "Close-up",
+    "composition": "Center-framed face; tight crop; dark negative space amplifies threat",
+    "performance": "Agonized scream; distorted features; chaotic physicality",
+    "camera_angle": "Close-up; eye line level with subject",
+    "color_palette": "Desaturated with sickly skin tones; subtle pink from blouse",
+    "production_design": "Practical makeup effects; torn flesh; period-appropriate 80s wardrobe hints"
+   },
+   "description": "Scene still capturing a demonic possession moment from Night of the Demons (1988): a young woman with a mutilated, screaming face illuminated against a dark background, wearing a pink blouse with lace. The frame conveys horror intensity and immediacy, suggesting a confrontation in a dim interior space, likely a ritualized or possession sequence. The photograph\u2019s composition centers the maw and distorted features, while negative space around her heightens claustrophobic dread. The makeup effects emphasize torn flesh, gory details, and a loss of humanity, while the lighting sculpts the face to reveal textures and gruesome details. Overall, it\u2019s a precise microcosm of the film\u2019s blend of practical effects, low light, and sudden, shocking escalation, designed to shock and foreground the supernatural threat imposing on the characters. The shot\u2019s intimacy implies a near-contact danger, possibly a close reveal to a protagonist, and functions as a key beat in the sequence of possession turning points.",
+   "content_type": "image/jpeg",
+   "local_filename": "image_01067.jpg"
+  },
+  "status": "indexed",
+  "similarity": 0.646325944050813,
+  "reranker_score": 0.7795918583869934,
+  "diversity_score": 0.7795918583869934
+ },
+ {
+  "id": "1c446054-5884-4d3c-907f-bcff353f033f",
+  "film_id": "86887bf4-f9ab-48bd-8692-1512a3033106",
+  "type": "scene_still",
+  "media_url": "https://cdn.flick.art/films/tt13345606/images/20260221_115836_c5264313.jpg",
+  "metadata": {
+   "r2_key": "films/tt13345606/images/20260221_115836_c5264313.jpg",
+   "file_size": 407544,
+   "film_info": "Evil Dead Rise\n (2023) Directed By: Lee Cronin. Description: A twisted tale of two estranged sisters whose reunion is cut short by the rise of flesh-possessing demons, thrusting them into a primal battle for survival as they face the most nightmarish version of family imaginable.. Stars: Mirabai Pease, Richard Crouchley, Anna-Maree Thomas. Writers: Lee Cronin.",
+   "created_at": "2026-02-21T11:58:37.393505+00:00",
+   "source_url": "https://m.media-amazon.com/images/M/MV5BOGU1YzgzMDctNzA2NC00ZTE2LTlmM2MtNGRmMGM1ZmI1ZjJkXkEyXkFqcGc@._V1_.jpg",
+   "techniques": {
+    "lens": "telephoto or standard lens; tight framing",
+    "mood": "intense, claustrophobic, horrific",
+    "lighting": "low-key; single warm practical light; high contrast shadows",
+    "shot_type": "close-up",
+    "composition": "centered close-up; shallow depth of field; foreground darkness fades to face",
+    "performance": "intense feral gaze; strained facial muscles; battered appearance",
+    "camera_angle": "eye-level; slight downward tilt",
+    "color_palette": "cool desaturated tones with warm skin highlights",
+    "production_design": "makeup: bruising, cuts, grime; wet, dirty clothing; dim indoor set"
+   },
+   "description": "The image is a close, unsettling frame from Evil Dead Rise, depicting a battered, possessed-looking woman with smeared makeup and a feral glare. The low-key lighting and shallow depth of field isolate her face, enhancing the sense of imminent threat and claustrophobic danger within a dark interior. The expression blends pain, anger, and hunger, suggesting a possession reveal or transformation moment. This frame likely occurs during a tense, survival-oriented beat where the protagonist confronts the demonic threat up close, emphasizing physical distress and psychological dread as the film builds its menopoint of fear. The composition centers the subject\u2019s face, with grimy textures and wet sheen intensifying the horror. The visual cues (dim ambient glow, skin damage, blood/mud streaks) communicate a visceral, primal atmosphere characteristic of the Evil Dead franchise. The image functions as a narrative anchor, signaling a turning point in the demolition of familial safety and the encroachment of the supernatural.\n",
+   "content_type": "image/jpeg",
+   "local_filename": "image_01254.jpg"
+  },
+  "status": "indexed",
+  "similarity": 0.551281988028588,
+  "reranker_score": 0.8050693869590759,
+  "diversity_score": 0.7567652237415313
+ },
+ {
+  "id": "ee7f1951-8dc0-485c-b007-cc9b9932fe58",
+  "film_id": "c37c464c-f2a5-4cfa-9b61-377287d19d90",
+  "type": "scene_still",
+  "media_url": "https://cdn.flick.art/films/tt0431021/images/20260221_154048_c4beb333.jpg",
+  "metadata": {
+   "r2_key": "films/tt0431021/images/20260221_154048_c4beb333.jpg",
+   "file_size": 95237,
+   "film_info": "The Possession\n (2012) Directed By: Ole Bornedal. Description: A young girl buys an antique box at a yard sale, unaware that inside the collectible lives a malicious ancient spirit. The girl's father teams with his ex-wife to find a way to end the curse upon their child.. Stars: Natasha Calis, Jeffrey Dean Morgan, Kyra Sedgwick. Writers: Juliet Snowden, Stiles White, Leslie Gornstein.",
+   "created_at": "2026-02-21T15:40:48.283010+00:00",
+   "source_url": "https://m.media-amazon.com/images/M/MV5BZTU3YTdhYjctMzI5OS00NTM1LTg2YTAtZGZiZTk5ODFlMTVjXkEyXkFqcGc@._V1_.jpg",
+   "techniques": {
+    "lens": "Standard to short-telephoto, shallow depth of field",
+    "mood": "Tension, claustrophobia, horror shock",
+    "lighting": "Low-key, directional, cool tones, subtle practical glow",
+    "shot_type": "Close-up to extreme close-up",
+    "composition": "Centered face, low angle, face fills frame, foreground darkness edges",
+    "performance": "Dramatic, distressed expression, mouth open, eyes wide",
+    "camera_angle": "High-contrast overhead/tilted orientation, slight dutch feel",
+    "color_palette": "Desaturated with cool blues, pale skin contrasted by red blood",
+    "production_design": "Minimal set visible; makeup emphasizes pallor and wounds, blood detail"
+   },
+   "description": "The image depicts a woman (likely a possessed or distressed character) lying on her back with an open mouth, blood at the lips and chin, pale skin, and wide, frightened eyes. The lighting is moody and dim, emphasizing a sense of menace and immediacy. The composition centers the face, rotated due to the camera angle, suggesting a moment of intensity or revelation within the narrative. The visual cues\u2014blood, open mouth, and blank stare\u2014signal horror and danger consistent with a possession sequence. The overall tone is claustrophobic and unsettling, implying a sudden eruption of danger or a critical turning point in the scene.",
+   "content_type": "image/jpeg",
+   "local_filename": "image_00914.jpg"
+  },
+  "status": "indexed",
+  "similarity": 0.631384338763464,
+  "reranker_score": 0.7489283680915833,
+  "diversity_score": 0.7489283680915833
+ },
+ {
+  "id": "40af0123-e514-465f-a810-0686d5dcdfd2",
+  "film_id": "73959ec5-6bfa-4fb8-ba4d-90b8b73fdcc2",
+  "type": "scene_still",
+  "media_url": "https://cdn.flick.art/films/tt0093624/images/20260221_222625_71c7fd4d.jpg",
+  "metadata": {
+   "r2_key": "films/tt0093624/images/20260221_222625_71c7fd4d.jpg",
+   "file_size": 225517,
+   "film_info": "Night of the Demons\n (1988) Directed By: Kevin Tenney. Description: Ten teenagers party at an abandoned funeral parlor on Halloween night. When an evil force awakens, demonic spirits keep them from leaving and turn their gathering into a living Hell.. Stars: Cathy Podewell, Alvin Alexis, Hal Havins. Writers: Joe Augustyn.",
+   "created_at": "2026-02-21T22:26:26.231846+00:00",
+   "source_url": "https://m.media-amazon.com/images/M/MV5BOGYyMmJkZGQtZmJlMy00MzE5LThiY2MtOWIzYzc1NTk5YTZjXkEyXkFqcGc@._V1_.jpg",
+   "techniques": {
+    "lens": "short focal length for distortion, shallow focus",
+    "mood": "intense, claustrophobic, visceral",
+    "lighting": "high-contrast, low-key with red/pink practical glow",
+    "shot_type": "extreme close-up",
+    "composition": "close-up dominates, depth of field shallow, foreground emphasis on face",
+    "performance": "unrestrained scream, wide-eyed, possessed expression",
+    "camera_angle": "eye-level, extreme close-up",
+    "color_palette": "warm, desaturated pink-red tones",
+    "production_design": "smeared makeup, blood, distressed hair, uncanny prosthetics"
+   },
+   "description": "This is a true scene still from Night of the Demons (1988). It captures a demonic possession moment: a close-up of a female character with wide mouth, bloodied, distorted features, and glowing eyes, conveying frenetic horror. The frame emphasizes physical transformation, raw distress, and the film\u2019s campy yet brutal creature design. The lighting is harsh and lurid, highlighting pallid skin, smeared makeup, and the grotesque scream as a catalyst for escalating chaos in the abandoned parlor setting. The composition foregrounds the face and open mouth, with a shallow depth of field that isolates terror from the background, while the red-pink hues reinforce danger and feverish energy. This image embodies the moment-to-moment intensity of the possession subplot, signaling a turning point where the characters confront the supernatural force unleashed at the gathering.",
+   "content_type": "image/jpeg",
+   "local_filename": "image_01062.jpg"
+  },
+  "status": "indexed",
+  "similarity": 0.648777634457008,
+  "reranker_score": 0.7618815302848816,
+  "diversity_score": 0.7390250843763351
+ },
+ {
+  "id": "86891bcf-bb37-43dc-b6cd-e267fafe6a3b",
+  "film_id": "86887bf4-f9ab-48bd-8692-1512a3033106",
+  "type": "scene_still",
+  "media_url": "https://cdn.flick.art/films/tt13345606/images/20260221_120432_382bc083.jpg",
+  "metadata": {
+   "r2_key": "films/tt13345606/images/20260221_120432_382bc083.jpg",
+   "file_size": 493980,
+   "film_info": "Evil Dead Rise\n (2023) Directed By: Lee Cronin. Description: A twisted tale of two estranged sisters whose reunion is cut short by the rise of flesh-possessing demons, thrusting them into a primal battle for survival as they face the most nightmarish version of family imaginable.. Stars: Mirabai Pease, Richard Crouchley, Anna-Maree Thomas. Writers: Lee Cronin.",
+   "created_at": "2026-02-21T12:04:32.818633+00:00",
+   "source_url": "https://m.media-amazon.com/images/M/MV5BMDhlNmMyM2MtYWIyMy00YWUwLWIwMGEtMDM5ZDlhMzc4OTdkXkEyXkFqcGc@._V1_.jpg",
+   "techniques": {
+    "lens": "Macro/short-tele for shallow depth; highlights texture",
+    "mood": "Claustrophobic; visceral horror; imminent threat",
+    "lighting": "Low-key; hard, directional light; color shifts to sickly green/blue tones",
+    "shot_type": "Close-up",
+    "composition": "Close-up; foreground subject dominates; off-center gaze creates tension",
+    "performance": "Extreme distress; teeth bared; strained neck; entangled hairscrews the frame",
+    "camera_angle": "Eye-level close-up; slight tilt to intensify unease",
+    "color_palette": "Desaturated with sickly greens and warm skin tones",
+    "production_design": "Practical makeup; prosthetics; damp, oily skin; messy costume"
+   },
+   "description": "Scene still. A close-up of a possessed, disfigured woman leaning toward the camera with a gruesome grin, wild hair clinging to a pale, ruined face. The frame captures the moment of contact, suggesting imminent physical threat and a primal, intimate confrontation that foregrounds the demonic transformation. The lighting emphasizes the sickly flesh tones and the saturation of the eyes, heightening the sense of danger and body horror. The composition places the victim in a foreground proximity that collapses space between viewer and apparition, creating claustrophobic intensity. The image epitomizes Evil Dead Rise\u2019s tactile horror\u2014reliant on practical makeup, grotesque detalle, and an intimate, relentless pace that pits family fear against supernatural menace.",
+   "content_type": "image/jpeg",
+   "local_filename": "image_01526.jpg"
+  },
+  "status": "indexed",
+  "similarity": 0.558504615716625,
+  "reranker_score": 0.8012389540672302,
+  "diversity_score": 0.7291274482011796
+ },
+ {
+  "id": "871086b5-ab9b-4b06-9137-222cffc04534",
+  "film_id": "73959ec5-6bfa-4fb8-ba4d-90b8b73fdcc2",
+  "type": "scene_still",
+  "media_url": "https://cdn.flick.art/films/tt0093624/images/20260221_222635_b21e315b.jpg",
+  "metadata": {
+   "r2_key": "films/tt0093624/images/20260221_222635_b21e315b.jpg",
+   "file_size": 173507,
+   "film_info": "Night of the Demons\n (1988) Directed By: Kevin Tenney. Description: Ten teenagers party at an abandoned funeral parlor on Halloween night. When an evil force awakens, demonic spirits keep them from leaving and turn their gathering into a living Hell.. Stars: Cathy Podewell, Alvin Alexis, Hal Havins. Writers: Joe Augustyn.",
+   "created_at": "2026-02-21T22:26:35.481948+00:00",
+   "source_url": "https://m.media-amazon.com/images/M/MV5BNzg5ZmQ1MGEtNjM3YS00OTQ2LTg1NDMtNjZkMzA4MmUxMzg0XkEyXkFqcGc@._V1_.jpg",
+   "techniques": {
+    "lens": "standard, shallow depth of field to isolate subject",
+    "mood": "claustrophobic, impending threat, supernatural tension",
+    "lighting": "low-key with warm practicals, stark highlights on face",
+    "shot_type": "medium shot capturing pose and environment",
+    "composition": "central figure, foreground action, cluttered background adds depth",
+    "performance": "intense, controlled physicality, restrained facial expression",
+    "camera_angle": "eye-level with slight tilt to heighten unease",
+    "color_palette": "desaturated earth tones with pale skin highlight",
+    "production_design": "ragged interior, candles, debris, period-appropriate costumes"
+   },
+   "description": "The image appears to be a frame from Night of the Demons (1988): a woman in a dark, voluminous dress raises her hands in a defensive or possessed stance, while a man sits in the background along a dim, gritty corridor of an abandoned interior. Spooky practical lighting and cluttered set pieces\u2014candles, scattered debris, rough wood walls\u2014create a claustrophobic, occult atmosphere. The actress\u2019s pale face and intense expression suggest demonic possession or ritualized transformation, with motion implied by the arms extended and dress fanning outward. The composition centers the female figure, using the surrounding ruin to emphasize vulnerability and threat. This feels like a narrative moment rather than a publicity still, given the action-oriented posture, environmental wear, and the presence of a secondary character reacting passively, reinforcing a living Hell scenario typical to the film\u2019s Halloween-night premise.",
+   "content_type": "image/jpeg",
+   "local_filename": "image_01069.jpg"
+  },
+  "status": "indexed",
+  "similarity": 0.639214653204467,
+  "reranker_score": 0.7568292617797852,
+  "diversity_score": 0.711419506072998
+ },
+ {
+  "id": "3d890602-75cc-43f5-bf84-fafc0396de18",
+  "film_id": "8947f20b-5037-4643-9383-744595c2903b",
+  "type": "scene_still",
+  "media_url": "https://cdn.flick.art/films/tt0089200/images/20260223_052808_3f36b467.jpg",
+  "metadata": {
+   "r2_key": "films/tt0089200/images/20260223_052808_3f36b467.jpg",
+   "file_size": 156903,
+   "film_info": "Ghoulies\n (1984) Directed By: Luca Bercovici. Description: A young man and his girlfriend move into his parents' old mansion, where his satanic father is buried, and immediately becomes possessed by a desire to conjure and control tiny demons.. Stars: Peter Liapis, Lisa Pelikan, Michael Des Barres. Writers: Luca Bercovici, Jefery Levy.",
+   "created_at": "2026-02-23T05:28:10.271301+00:00",
+   "source_url": "https://m.media-amazon.com/images/M/MV5BZTMwNWE1M2QtYWUxMy00MzRlLTllMTgtMzI2MDdkNTY3MjdiXkEyXkFqcGc@._V1_.jpg",
+   "techniques": {
+    "lens": "standard to short-telephoto; shallow depth",
+    "mood": "panic, claustrophobic anticipation",
+    "lighting": "warm practicals with soft falloff; high-contrast highlights on face",
+    "shot_type": "close-up to medium close-up",
+    "composition": "foreground object pairs with off-screen menace; off-balance framing enhances instability",
+    "performance": "torqued smile turning to scream; eyes wide; breath caught",
+    "camera_angle": "eye-level, slightly low to empower subject",
+    "color_palette": "warm skin tones, desaturated bg; red lips pop",
+    "production_design": "domestic setting; vintage furnishings; era-appropriate wardrobe; implied occult clutter"
+   },
+   "description": "The frame captures a moment of heightened possession-fever: a young woman with wide, terrified expression and mouth agape, mid-scream, in a dim, cluttered interior. The image foregrounds a brass bedpost and blurred silhouette on the left, suggesting a chaotic environment behind her. Her glossy red lips, tousled hair, and dark shirt contrast with warm ambient lighting, hinting at a sudden supernatural intrusion that will push the narrative toward ritual dread and demonic influence. Given Ghoulies\u2019 premise, this could be a confrontation where the heroine experiences a sudden, destabilizing shift\u2014either a direct possession cue or a dramatic reaction to an unseen force. The composition foregrounds the actress\u2019s reaction, signaling character-centered horror while maintaining a sense of confinement within a domestic space, foreshadowing the film\u2019s tonal pivot from normalcy to occult intrusion.",
+   "content_type": "image/jpeg",
+   "local_filename": "image_00797.jpg"
+  },
+  "status": "indexed",
+  "similarity": 0.618005216676651,
+  "reranker_score": 0.7047384977340698,
+  "diversity_score": 0.7047384977340698
+ },
+ {
+  "id": "029364f2-2718-46a9-ae9c-003d297c1ea9",
+  "film_id": "86887bf4-f9ab-48bd-8692-1512a3033106",
+  "type": "scene_still",
+  "media_url": "https://cdn.flick.art/films/tt13345606/images/20260221_115910_7ef0dc54.jpg",
+  "metadata": {
+   "r2_key": "films/tt13345606/images/20260221_115910_7ef0dc54.jpg",
+   "file_size": 349847,
+   "film_info": "Evil Dead Rise\n (2023) Directed By: Lee Cronin. Description: A twisted tale of two estranged sisters whose reunion is cut short by the rise of flesh-possessing demons, thrusting them into a primal battle for survival as they face the most nightmarish version of family imaginable.. Stars: Mirabai Pease, Richard Crouchley, Anna-Maree Thomas. Writers: Lee Cronin.",
+   "created_at": "2026-02-21T11:59:11.293383+00:00",
+   "source_url": "https://m.media-amazon.com/images/M/MV5BMjMyNDBiZDktNjc5Mi00NWZjLTkzOWMtZjc5ZTU3ZmE4OWRhXkEyXkFqcGc@._V1_.jpg",
+   "techniques": {
+    "lens": "Short telephoto or standard lens; shallow focus",
+    "mood": "Claustrophobic, tense, visceral horror",
+    "lighting": "Low-key, practical lighting; cool, desaturated tones; high contrast shadows",
+    "shot_type": "Close-up",
+    "composition": "Rule of thirds; foreground hand leads to face; shallow depth; off-center subject",
+    "performance": "Controlled fear; grounded reaction; restrained, creeping menace",
+    "camera_angle": "Eye-level; intimate framing; slight tilt to increase unease",
+    "color_palette": "Desaturated with cool undertones; touches of warmth from skin",
+    "production_design": "Grimy interior; makeup prosthetics; dirt, soot; naturalistic set dressing"
+   },
+   "description": "The image appears to be a true scene still from Evil Dead Rise. It depicts a close-up of a woman with a distorted, blackened/melting mouth, suggesting possession or a demon attack. The lighting is low and eerie, with a claustrophobic, grime-drenched environment in the background, hinting at an interior setting where survival horror unfolds. The character\u2019s expression is one of shock and fear, possibly mid-moment of contact or realization, reinforcing the film\u2019s primal family-survival tension. The practical makeup on the face reads as a transformed, grotesque state, characteristic of the Evil Dead franchise\u2019s demon possession sequences. The frame centers the figure with shallow depth of field, drawing immediate attention to the terrifying mouth and hand in the foreground, while the dim surroundings heighten the sense of danger and isolation. Overall, the image communicates intimate horror: a single, transformative moment anchored in physical transformation, claustrophobic space, and raw emotional response.",
+   "content_type": "image/jpeg",
+   "local_filename": "image_01282.jpg"
+  },
+  "status": "indexed",
+  "similarity": 0.558738841532215,
+  "reranker_score": 0.7860883474349976,
+  "diversity_score": 0.6917577457427978
+ },
+ {
+  "id": "1a8e29cb-e740-4359-8c6f-c9acd28ef8c2",
+  "film_id": "73959ec5-6bfa-4fb8-ba4d-90b8b73fdcc2",
+  "type": "scene_still",
+  "media_url": "https://cdn.flick.art/films/tt0093624/images/20260221_222128_a9bda3a7.jpg",
+  "metadata": {
+   "r2_key": "films/tt0093624/images/20260221_222128_a9bda3a7.jpg",
+   "file_size": 85282,
+   "film_info": "Night of the Demons\n (1988) Directed By: Kevin Tenney. Description: Ten teenagers party at an abandoned funeral parlor on Halloween night. When an evil force awakens, demonic spirits keep them from leaving and turn their gathering into a living Hell.. Stars: Cathy Podewell, Alvin Alexis, Hal Havins. Writers: Joe Augustyn.",
+   "created_at": "2026-02-21T22:21:28.754506+00:00",
+   "source_url": "https://m.media-amazon.com/images/M/MV5BYjBjNjczM2ItNjE1Ny00NDZhLThhZWItYWVlMThmMmUyNWEzXkEyXkFqcGc@._V1_.jpg",
+   "techniques": {
+    "lens": "Standard to short-telephoto; shallow depth of field emphasized on face",
+    "mood": "Claustrophobic, grotesque, unsettling",
+    "lighting": "Low-key, warm candlelight; high contrast on face; eerie color temperature",
+    "shot_type": "Close-up",
+    "composition": "Centered close-up; foreground dominates with face; background hint of candles and mask for context",
+    "performance": "Intense, trance-like stare; mouth bloodied; ritualistic menace",
+    "camera_angle": "Eye-level, intimate framing; tight head-and-shoulders crop",
+    "color_palette": "Cool pale skin contrasted by warm, amber tones; desaturated backdrop",
+    "production_design": "Gothic costume, heavy jewelry, occult backdrop, lipstick blood as prosthetic element"
+   },
+   "description": "The image appears to be a scene still from Night of the Demons (1988). A pale woman with heavy makeup and bloody mouth confronts the camera, wearing a gothic costume with cross earrings and ornate necklace. Her eyes are yellow and piercing, suggesting demonic possession or supernatural influence. The background shows faint candlelight and a mask on the wall, signaling a ritual or occult setting within a decayed, haunted space. The composition centers her face with dramatic close-up, emphasizing horror aesthetics and transformation. The practical makeup, prosthetics, and period-appropriate wardrobe reinforce the film\u2019s late-1980s urban horror vibe. The lighting is low-key with warm candle accents, creating contrast between the pale skin and dark attire, while the blood-red mouth marks a visceral, fear-inducing moment. Overall, the frame captures a pivotal, confrontational moment where the supernatural threat is visually manifested through the character\u2019s grotesque transformation.",
+   "content_type": "image/jpeg",
+   "local_filename": "image_00843.jpg"
+  },
+  "status": "indexed",
+  "similarity": 0.627821124951011,
+  "reranker_score": 0.7502502202987671,
+  "diversity_score": 0.682727700471878
+ },
+ {
+  "id": "caa6e776-71a1-4e84-b47d-56558711a955",
+  "film_id": "97853799-6cfe-4054-bd27-ecd19da05a9e",
+  "type": "scene_still",
+  "media_url": "https://cdn.flick.art/films/tt6535880/images/20260222_212700_44b1831f.jpg",
+  "metadata": {
+   "r2_key": "films/tt6535880/images/20260222_212700_44b1831f.jpg",
+   "file_size": 70569,
+   "film_info": "Haunt\n (2019) Directed By: Scott Beck, Bryan Woods. Description: On Halloween, a group of friends encounter an \"extreme\" haunted house that promises to feed on their darkest fears. The night turns deadly as they come to the horrifying realization that some nightmares are real.. Stars: Katie Stevens, Will Brittain, Lauryn Alisa McClain. Writers: Scott Beck, Bryan Woods.",
+   "created_at": "2026-02-22T21:27:00.854314+00:00",
+   "source_url": "https://m.media-amazon.com/images/M/MV5BZjc2YTg0OWYtZmIxZS00ZmUwLWFjZjktMjNjZmYxODVmY2U0XkEyXkFqcGc@._V1_.jpg",
+   "techniques": {
+    "lens": "Portrait focal length; shallow focus",
+    "mood": "Tension, claustrophobia, fear",
+    "lighting": "Low-key, blue coolness, soft key with subtle rim",
+    "shot_type": "Close-up",
+    "composition": "Close-up with off-center framing; shallow depth to isolate face",
+    "performance": "Raw, vulnerable expression; subtle teariness; controlled breathing implied",
+    "camera_angle": "Eye-level to slightly tilted, intimate POV",
+    "color_palette": "Cool desaturated blues with slight teal accents",
+    "production_design": "Concealed environment; water or condensation glow; minimal visible set pieces"
+   },
+   "description": "The frame shows a close, intimate angle of a woman\u2019s face, partially illuminated with cool blue tones and a soft, diffuse glow. Her expression conveys fear and vulnerability, eyes slightly teary, lips parted. The framing suggests she is either submerged or enveloped by a dark environment, possibly looking up toward a light source or through a reflective surface. The mood is claustrophobic and eerie, hinting at a supernatural or psychological threat within a haunted setting. The composition emphasizes vulnerability and isolation, drawing the viewer into her inner fear. The image feels like a genuine narrative moment rather than a posed or promotional still, capturing a raw emotional beat typical of the film\u2019s extreme haunted house premise.",
+   "content_type": "image/jpeg",
+   "local_filename": "image_01049.jpg"
+  },
+  "status": "indexed",
+  "similarity": 0.485190767078202,
+  "reranker_score": 0.6665758490562439,
+  "diversity_score": 0.6665758490562439
+ }
+]

@@ -1,0 +1,51 @@
+{
+  "success": true,
+  "query": "东北农村火炕屋内老照片",
+  "count": 6,
+  "ranked": true,
+  "captioned_count": 6,
+  "results": [
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/59acb22d7a9b.jpg",
+      "caption": "一家人围坐土炕吃铜火锅，墙上贴年画，老照片略模糊，含少量文字。",
+      "source": "m.newsduan.com",
+      "original_width": "2060px",
+      "original_height": "1346px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/ecd85a856563.jpeg",
+      "caption": "东北农家风格餐厅，砖砌火炕，窗贴福字，挂玉米辣椒大蒜，花布叠放，暖黄灯光。",
+      "source": "搜狐",
+      "original_width": "1280px",
+      "original_height": "720px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/c66e6e91db83.jpg",
+      "caption": "阳光照进昏暗室内，有水印：知乎 @读书文史。",
+      "source": "知乎专栏",
+      "original_width": "1222px",
+      "original_height": "710px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/cee5d8c21c4d.jpg",
+      "caption": "博物馆蜡像场景，传统服饰妇女做针线，有水印“知乎 @读书文史”。",
+      "source": "知乎专栏",
+      "original_width": "1324px",
+      "original_height": "872px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/c3e68960c5b8.jpg",
+      "caption": "充满中国传统年味装饰的室内空间。\n图片右下角有“知乎 @读书文史”水印。\n图中文字：福，知乎 @读书文史。",
+      "source": "知乎专栏",
+      "original_width": "1126px",
+      "original_height": "742px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/f394c180121b.jpg",
+      "caption": "传统火炕房间，铺三套彩色条纹被褥，有缝纫机和农耕画。图中含水印“知乎@读书文史”、“版权图片”。",
+      "source": "知乎专栏",
+      "original_width": "1200px",
+      "original_height": "801px"
+    }
+  ]
+}

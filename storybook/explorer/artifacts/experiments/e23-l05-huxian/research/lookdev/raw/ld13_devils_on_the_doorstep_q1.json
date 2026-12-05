@@ -1,0 +1,366 @@
+[
+ {
+  "id": "d9e0ab2b-8472-415e-a600-171ff4debc09",
+  "film_id": "981e5934-4ed1-4f3c-b03e-865bddaa995c",
+  "type": "scene_still",
+  "media_url": "https://pub-af51a02c20b54138b1fc89c4dac0950b.r2.dev/films/tt0032553/images/20250928_203759_552b1f0b.jpg",
+  "metadata": {
+   "film_info": "The Great Dictator\n (1940) Directed By: Charles Chaplin. Description: Dictator Adenoid Hynkel tries to expand his empire while a poor Jewish barber tries to avoid persecution from Hynkel's regime.. Stars: Charles Chaplin, Paulette Goddard, Jack Oakie. Writers: Charles Chaplin.",
+   "techniques": {
+    "lens": "Standard/50mm; shallow depth of field to keep all three figures sharp",
+    "mood": "Tension with underlying irony; impending danger; defiance",
+    "lighting": "High contrast black-and-white; hard lighting; strong shadows; rim highlights on figures",
+    "shot_type": "Medium; full-body on all three figures; establishing confrontation",
+    "composition": "Rule of thirds; barber left, soldiers center-right; diagonal line from arm to rifles; foreground wall adds depth",
+    "performance": "Barber assertive; soldiers wary; controlled staging; tension in body language",
+    "camera_angle": "Eye-level; medium shot capturing three characters and wall",
+    "color_palette": "Monochromatic; high-contrast grayscale; neutral tones",
+    "production_design": "1920s-1930s costume details; bowler hat, suits, military uniforms; period accuracy; wall texture"
+   },
+   "description": "A black-and-white frame from The Great Dictator depicting a tense street confrontation. The Barber (left) points aggressively at two soldiers in period uniforms, one with a rifle slung and the other in a helmet, against a sunlit brick wall. The composition places the barber in left third, creating a diagonal power dynamic toward the soldiers. The scene conveys precarious confrontation, humor threaded with danger, and a fleeting moment of defiance within a totalitarian milieu. The setting, costume and props establish a parallel to authoritarian regimes while keeping a human-scale, street-level perspective. Facial expressions mix bravado, concern, and uncertainty as the men size each other up. The image functions as a narrative beat signaling conflict escalation and foreshadowing impending consequences for the barber character. The high-contrast lighting emphasizes textures of clothing and wall, while maintaining recognizable silhouettes that align with Chaplin\u2019s satirical critique. A subtle line of perspective guides the viewer\u2019s eye from the barber\u2019s outstretched arm toward the soldiers, anchoring the scene in spatial tension.",
+   "scene_description": "In this pivotal scene from 'The Great Dictator,' Charlie Chaplin, portraying the Jewish barber, confronts two soldiers of the oppressive regime led by Hynkel. The barber, dressed in a classic bowler hat and a suit, stands defiantly, pointing at the soldiers, which conveys both his fearlessness and the absurdity of the situation. The soldiers, clad in military uniforms, exhibit a sense of authority and intimidation, yet their expressions hint at confusion and uncertainty. The backdrop of the scene, with its textured wall and urban setting, enhances the tension between the characters. This moment encapsulates the film's blend of comedy and social commentary, highlighting the struggle against tyranny. The use of black and white film adds a stark contrast, emphasizing the gravity of the themes while allowing Chaplin's expressive physicality to shine through. The framing of the shot, with the barber in the foreground and the soldiers slightly behind, creates a visual hierarchy that underscores the barber's bravery in the face of oppression.",
+   "filmmaking_technique": "The scene employs a medium shot to capture the characters' interactions, allowing the audience to engage with their emotions. Chaplin's use of physical comedy is evident in his exaggerated gestures, particularly the pointing, which serves to both challenge the soldiers and inject humor into a serious context. The lighting is soft yet focused, drawing attention to the characters while maintaining the gritty atmosphere of the setting. The composition is carefully balanced, with the barber's stance contrasting against the rigid postures of the soldiers, visually representing the conflict between the oppressed and the oppressors. Additionally, the depth of field is shallow, keeping the focus on the characters and blurring the background, which enhances the immediacy of the confrontation."
+  },
+  "status": "indexed",
+  "similarity": 0.414652806641699,
+  "reranker_score": 0.4018453359603882,
+  "diversity_score": 0.4018453359603882
+ },
+ {
+  "id": "dd5837d0-0e82-427f-912b-3643c665f040",
+  "film_id": "2aa4490b-ca15-4b05-b30b-fc5731edd32f",
+  "type": "scene_still",
+  "media_url": "https://cdn.flick.art/films/tt0020629/images/20260222_145016_8201d1da.jpg",
+  "metadata": {
+   "r2_key": "films/tt0020629/images/20260222_145016_8201d1da.jpg",
+   "file_size": 692496,
+   "film_info": "All Quiet on the Western Front\n (1930) Directed By: Lewis Milestone. Description: A German youth eagerly enters World War I, but his enthusiasm wanes as he gets a firsthand view of the horror.. Stars: Lew Ayres, Louis Wolheim, John Wray. Writers: Erich Maria Remarque, Maxwell Anderson, George Abbott.",
+   "created_at": "2026-02-22T14:50:17.073639+00:00",
+   "source_url": "https://m.media-amazon.com/images/M/MV5BMjMyMjQ3Nzg3OF5BMl5BanBnXkFtZTgwMTI3NDQ3MTE@._V1_.jpg",
+   "techniques": {
+    "lens": "Standard lens; shallow depth not emphasized",
+    "mood": "Tension with restraint; quiet menace",
+    "lighting": "Natural sunlight; soft shadows; high-key overall",
+    "shot_type": "Medium shot",
+    "composition": "Rule of thirds; foreground subjects balanced; archway creates depth",
+    "performance": "Controlled posture; restrained tension; implied coercion",
+    "camera_angle": "Eye-level, stable framing",
+    "color_palette": "Black-and-white; high contrast grayscale",
+    "production_design": "Period costume; rustic courtyard; ivy-covered wall; believable domestic setting"
+   },
+   "description": "This is a scene-still from All Quiet on the Western Front (1930). It shows a German officer walking two dogs on a leash while a man in a white apron is restrained with his hands behind his back. The setting appears to be a sunlit courtyard with ivy and a rustic archway, suggesting a moment of tension or interrogation rather than active combat. The composition emphasizes contrast between the figures and the textured wall, hinting at authority and captivity within a domestic space. The image captures the film\u2019s ethos of ordinary life under threat and the dehumanizing effects of war, aligning with the adolescent protagonist\u2019s experiences of coercion, discipline, and looming violence. The pets\u2019 aggressive posture injects menace into an otherwise calm domestic locale, signaling the fragility of safety. In context, this frame likely follows a scene where a character is restrained or controlled, reinforcing themes of obedience, power dynamics, and the intrusion of war into civilian spaces.",
+   "content_type": "image/jpeg",
+   "local_filename": "image_00531.jpg"
+  },
+  "status": "indexed",
+  "similarity": 0.399365730563739,
+  "reranker_score": 0.3640906512737274,
+  "diversity_score": 0.3640906512737274
+ },
+ {
+  "id": "786b6531-c287-4060-b8c8-f80b3b3a1242",
+  "film_id": "c5c13164-1b03-4e83-8826-230ceff5ac73",
+  "type": "scene_still",
+  "media_url": "https://cdn.flick.art/films/tt0023969/images/20260221_101014_8ec016d1.jpg",
+  "metadata": {
+   "r2_key": "films/tt0023969/images/20260221_101014_8ec016d1.jpg",
+   "file_size": 4146521,
+   "film_info": "Duck Soup\n (1933) Directed By: Leo McCarey. Description: Rufus T. Firefly is named the dictator of bankrupt Freedonia and declares war on neighboring Sylvania over the love of his wealthy backer Mrs. Teasdale, contending with two inept spies who can't seem to keep straight which side they're on.. Stars: Groucho Marx, Harpo Marx, Chico Marx. Writers: Bert Kalmar, Harry Ruby, Arthur Sheekman.",
+   "created_at": "2026-02-21T10:10:14.953504+00:00",
+   "source_url": "https://m.media-amazon.com/images/M/MV5BMjIzNTE2MTQ2N15BMl5BanBnXkFtZTgwNTA4NTIwMjE@._V1_.jpg",
+   "techniques": {
+    "lens": "Standard lens; shallow depth not prioritized; keeps focus on faces",
+    "mood": "Playful, satirical; sense of parade-like camaraderie amid chaos",
+    "lighting": "High-key, even lighting; minimal shadows; flat contrast",
+    "shot_type": "Medium shot capturing four characters from knees up",
+    "composition": "Central grouping; diagonal line from left to right; layered foreground rubble adds depth",
+    "performance": "Exaggerated, caricatured poses; clear character dynamics; stagey blocking",
+    "camera_angle": "Eye-level, documentary-like stance to normalize comic absurdity",
+    "color_palette": "Monochrome black-and-white with neutral tones; no color cues",
+    "production_design": "Period-accurate military and worker costumes; damaged set pieces; props signal parody"
+   },
+   "description": "Scene still from Duck Soup (1933): four characters stand in a chaotic, ruined set with rubble on the floor. The central figures\u2014the dictator Firefly (Groucho Marx), his entourage, and a pompous military figure in an ornate uniform\u2014pose in a staged, theatrical composition. The image captures a lighthearted, satirical energy, with exaggerated costumes and props suggesting a wartime parody. The lighting is bright and even, typical of studio photography, highlighting faces and costumes to emphasize character archetypes. Although clearly a constructed moment, the actors\u2019 poses convey a sense of improvised camaraderie amid absurdity, consistent with the film\u2019s rapid-fire gags and farcical mood. The setting reads as a spoof of a war room or bombed-out chamber, filled with set-dressing that signals Freedonia\u2019s grandiose but bankrupt state. The image functions as a promotional or publicity still, designed to showcase the quartet\u2019s star power and the film\u2019s comic premise while preserving the illusion of a narrative scene.",
+   "content_type": "image/jpeg",
+   "local_filename": "image_00655.jpg"
+  },
+  "status": "indexed",
+  "similarity": 0.419897062056656,
+  "reranker_score": 0.35509371757507324,
+  "diversity_score": 0.35509371757507324
+ },
+ {
+  "id": "3a2ffae4-31a2-4c52-8c3b-7a46a31f9d65",
+  "film_id": "7e1c1c61-a9a0-4459-a9ef-d52c13a680dd",
+  "type": "scene_still",
+  "media_url": "https://cdn.flick.art/films/tt0035093/images/20260221_054204_29e6317b.jpg",
+  "metadata": {
+   "r2_key": "films/tt0035093/images/20260221_054204_29e6317b.jpg",
+   "file_size": 427620,
+   "film_info": "Mrs. Miniver\n (1942) Directed By: William Wyler. Description: A British family struggles to survive the first months of World War II.. Stars: Greer Garson, Walter Pidgeon, Teresa Wright. Writers: Arthur Wimperis, George Froeschel, James Hilton.",
+   "created_at": "2026-02-21T05:42:04.655893+00:00",
+   "source_url": "https://m.media-amazon.com/images/M/MV5BY2M1YTM3OGMtMzk4Yi00ZDZkLTkzODUtZTcwNTA1ZjJjZmNiXkEyXkFqcGc@._V1_.jpg",
+   "techniques": {
+    "lens": "likely standard or mild telephoto; moderate depth of field",
+    "mood": "tension, claustrophobic resilience",
+    "lighting": "high-contrast black-and-white; practical ambience lighting, hard shadows",
+    "shot_type": "medium to full; three-quarter back view into room",
+    "composition": "diagonal debris lines create depth; three figures form a triangular focal point",
+    "performance": "calm, purposeful movement; restrained reactions; protective posture",
+    "camera_angle": "eye-level, tracking movement into damaged space",
+    "color_palette": "black and white; high contrast grayscale",
+    "production_design": "period-accurate 1940s domestic interior; destroyed timber, plaster, rubble; costumes reflect wartime wear"
+   },
+   "description": "The image appears to be a true scene still from Mrs. Miniver (1942). It shows a family inside a collapsing house, with debris and collapsed beams surrounding them. The shot centers on three figures\u2014an adult on the left, a child in the middle, and a girl on the right\u2014walking away from the camera toward a damaged doorway, suggesting a moment of tense evacuation or discovery amid war-damaged interiors. The composition emphasizes depth and chaos, with diagonal debris leading the eye through the ruined space. The lighting is stark, typical of black-and-white wartime drama, highlighting the urgency and fragility of the interior environment. The characters\u2019 postures convey a quiet, restrained urgency, consistent with the film\u2019s portrayal of civilian endurance under bombardment. Overall, the image captures a narrative beat rather than a posed portrait or promotional still, aligning with the film\u2019s documentary-like approach to family life under siege.",
+   "content_type": "image/jpeg",
+   "local_filename": "image_00333.jpg"
+  },
+  "status": "indexed",
+  "similarity": 0.372575716921097,
+  "reranker_score": 0.3515753746032715,
+  "diversity_score": 0.3515753746032715
+ },
+ {
+  "id": "bba7242e-3e3c-4d8c-8929-f697d80945b9",
+  "film_id": "981e5934-4ed1-4f3c-b03e-865bddaa995c",
+  "type": "scene_still",
+  "media_url": "https://pub-af51a02c20b54138b1fc89c4dac0950b.r2.dev/films/tt0032553/images/20251001_004428_41600ecb.jpg",
+  "metadata": {
+   "film_info": "The Great Dictator\n (1940) Directed By: Charles Chaplin. Description: Dictator Adenoid Hynkel tries to expand his empire while a poor Jewish barber tries to avoid persecution from Hynkel's regime.. Stars: Charles Chaplin, Paulette Goddard, Jack Oakie. Writers: Charles Chaplin.",
+   "techniques": {
+    "lens": "Standard/normal lens, mild depth of field",
+    "mood": "Affable, bucolic calm contrasting with looming tension",
+    "lighting": "Natural outdoor light, soft, even, subtle fill",
+    "shot_type": "Medium to wide establishing scene",
+    "composition": "Rule of thirds; foreground table, midground figures, background hills",
+    "performance": "Casual, domestic blocking; relaxed interaction with props",
+    "camera_angle": "Eye-level, static framing",
+    "color_palette": "Black-and-white, desaturated grayscale",
+    "production_design": "Period costumes, rustic set, wicker baskets, checkered cloth"
+   },
+   "description": "A black-and-white still from The Great Dictator depicting a rustic outdoor scene: a family-style picnic with a table, checkered cloth, and a seated man in a hat facing the group. A woman with a basket and another woman hold grape clusters, while a child in period dress looks on. The setting emphasizes a warm, communal moment amidst a rural backdrop that contrasts with the film\u2019s broader satirical stakes. The composition frames the group across a foreground table and bench, with vines overhead and distant hills, suggesting a pastoral interlude before narrative conflict escalates. The image captures Benign, domestic interaction that punctuates the regime\u2019s reach with human, everyday ritual. The lighting is even, outdoor-specific, and the tonal range is mid-contrast, characteristic of early Technicolor-era black-and-white photography, with careful costume detail and props (lantern, basket, wine glass) reinforcing period specificity. Overall, the frame blends humor and social texture, underscoring Chaplin\u2019s pivot between intimate humor and political critique.",
+   "scene_description": "This image captures a moment of levity and warmth in 'The Great Dictator,' showcasing a gathering of characters in a rustic setting. The scene features a young girl, a woman in a wide-brimmed hat, and another woman engaged in conversation, while an older man sits at a table, seemingly observing the interaction. The characters are dressed in period-appropriate attire, which adds authenticity to the film's historical context. The background reveals a picturesque landscape, enhancing the idyllic atmosphere. The use of natural light creates soft shadows, contributing to the overall warmth of the scene. This moment contrasts sharply with the film's darker themes, highlighting the resilience of human spirit amidst adversity.",
+   "filmmaking_technique": "The cinematography employs a deep focus technique, allowing both the foreground characters and the background landscape to remain in sharp detail, which emphasizes the connection between the characters and their environment. The composition is balanced, with the table serving as a central focal point, drawing the viewer's eye to the interaction among the characters. The use of natural lighting enhances the authenticity of the scene, creating a sense of realism. Additionally, the framing captures the characters' expressions and body language, effectively conveying their emotions and relationships. The overall aesthetic aligns with Chaplin's signature style, blending humor and poignancy."
+  },
+  "status": "indexed",
+  "similarity": 0.42271180506307,
+  "reranker_score": 0.3580000400543213,
+  "diversity_score": 0.34726003885269163
+ },
+ {
+  "id": "cb2a2781-e19e-4785-a09e-ef02e07b7b4c",
+  "film_id": "74fba685-23ae-40bb-a30e-61142e1c61a0",
+  "type": "scene_still",
+  "media_url": "https://cdn.flick.art/films/tt0066993/images/20260221_133255_c1bf875e.jpg",
+  "metadata": {
+   "r2_key": "films/tt0066993/images/20260221_133255_c1bf875e.jpg",
+   "file_size": 133877,
+   "film_info": "The Devils\n (1971) Directed By: Ken Russell. Description: In 17th-century France, Father Urbain Grandier's protection of the city of Loudun from the corrupt Cardinal Richelieu is undermined by a sexually repressed nun's accusation of witchcraft.. Stars: Vanessa Redgrave, Oliver Reed, Dudley Sutton. Writers: Ken Russell, John Whiting, Aldous Huxley.",
+   "created_at": "2026-02-21T13:32:55.868895+00:00",
+   "source_url": "https://m.media-amazon.com/images/M/MV5BNmFmODFjOTYtOWI4OS00NTI0LTg5MGMtNDFlNTQ3NTA3YzNiXkEyXkFqcGc@._V1_.jpg",
+   "techniques": {
+    "lens": "wide-angle; deep focus",
+    "mood": "grotesque grandeur; desolation; ritual tension",
+    "lighting": "high-contrast, desaturated; flat, diffuse ambient light",
+    "shot_type": "establishing",
+    "composition": "leading lines converge on the figure; vertical poles frame center",
+    "performance": "stance suggests contemplation and resolve; calm yet foreboding",
+    "camera_angle": "eye-level, wide shot",
+    "color_palette": "monochromatic/black-and-white",
+    "production_design": "ruined brickwork; stark landscape; ceremonial poles; period-appropriate costume"
+   },
+   "description": "type: scene_still. A monochrome, wide shot of a solitary figure in period dress standing atop broken brick rubble, facing a desolate, straight path that stretches to the horizon. The landscape is stark and flat, with a row of tall, circular radar-like poles lining the sides of the trench-like road, casting an eerie, ceremonial silhouette. The image exudes desolation and ritual theater; the ruined foreground foregrounds the lone figure as a focal point, suggesting a pivotal, memory-laden moment. The composition emphasizes scale, emptiness, and the ritual distance between protagonist and the world beyond the ruin, consistent with The Devils\u2019 exploration of hysteria, power, and faith under persecution. The grainy texture and high-contrast lighting contribute to a mythic, dreamlike atmosphere around a scene that feels both historical and allegorical.",
+   "content_type": "image/jpeg",
+   "local_filename": "image_00178.jpg"
+  },
+  "status": "indexed",
+  "similarity": 0.56952463263251,
+  "reranker_score": 0.34312841296195984,
+  "diversity_score": 0.34312841296195984
+ },
+ {
+  "id": "17a34ab7-c145-40db-a671-8694a9592bc2",
+  "film_id": "3b03950d-6eea-45fa-b08f-f7808158916e",
+  "type": "scene_still",
+  "media_url": "https://cdn.flick.art/films/tt0024601/images/20260222_121504_51937c55.jpg",
+  "metadata": {
+   "r2_key": "films/tt0024601/images/20260222_121504_51937c55.jpg",
+   "file_size": 80049,
+   "film_info": "Sons of the Desert\n (1933) Directed By: William A. Seiter. Description: When Stan and Ollie trick their wives into thinking that they are taking a medicinal cruise while they're actually going to a convention, the wives find out the truth the hard way.. Stars: Stan Laurel, Oliver Hardy, Charley Chase. Writers: Frank Craven.",
+   "created_at": "2026-02-22T12:15:04.564765+00:00",
+   "source_url": "https://m.media-amazon.com/images/M/MV5BZDI1N2ZmZGYtNDA0Zi00NTQyLWE1YjEtMGJmZDYwNzQ1MDY0XkEyXkFqcGc@._V1_.jpg",
+   "techniques": {
+    "lens": "Standard, shallow depth allows separation of foreground wall and figures",
+    "mood": "Tension-wue, playful anticipation; situational humor",
+    "lighting": "High-contrast, hard light with pronounced shadows",
+    "shot_type": "Medium shot framed at doorway level",
+    "composition": "Rule of thirds; doorway creates depth and a dynamic axis between characters",
+    "performance": "Controlled blocking; subtle facial cues and stance convey mischief",
+    "camera_angle": "Eye-level, two-character staging at threshold",
+    "color_palette": "Black-and-white monochrome, tonal range emphasizes contrast",
+    "production_design": "1930s interior; period costumes; props and door details reinforce era"
+   },
+   "description": "The image appears to be a black-and-white frame from a 1930s comedy. Two men in bowler hats and suits stand at a doorway inside a building, one leaning against the wall with his hand raised near the doorframe (left) and the other slightly inside the doorway, looking toward him with a cautious, surprised expression. The scene suggests a moment of misdirection or comic tension as characters exchange glances, implying a setup or reveal typical of mid-century screwball comedy. The wall features the number '2222' and a mail slot; architectural details and wardrobe signal a period-accurate urban interior. The lighting is high-contrast, with strong shadows that underscore the physical comedy and character dynamics, while framing centers the door as a threshold between characters, hinting at a potential chase or concealment moment. The composition uses the doorway to create depth and a natural line of sight between characters, reinforcing their relationship and the looming bit of deception in the plot. Overall, the frame captures a precise, small-scale comic beat that relies on timing, blocking, and visual economy to convey humor without dialogue.",
+   "content_type": "image/jpeg",
+   "local_filename": "image_01297.jpg"
+  },
+  "status": "indexed",
+  "similarity": 0.466413342453834,
+  "reranker_score": 0.33828216791152954,
+  "diversity_score": 0.33828216791152954
+ },
+ {
+  "id": "57f16fb8-473c-49e7-8817-7502eed28162",
+  "film_id": "988987b8-b291-4219-a604-1001b5ab06e1",
+  "type": "scene_still",
+  "media_url": "https://cdn.flick.art/films/tt0017813/images/20260316_183432_727f6e29.jpg",
+  "metadata": {
+   "r2_key": "films/tt0017813/images/20260316_183432_727f6e29.jpg",
+   "file_size": 259335,
+   "film_info": "Do Detectives Think?\n (1927) Directed By: Fred Guiol. Description: An escaped convict is out to kill the judge who sentenced him. Two inept detectives are hired to guard the judge.. Stars: Stan Laurel, Oliver Hardy, Chester A. Bachman. Writers: H.M. Walker, Hal Roach.",
+   "created_at": "2026-03-16T18:34:33.941942+00:00",
+   "source_url": "https://m.media-amazon.com/images/M/MV5BNGU2NGI4NWItZjU1MC00NGRkLWJlMWItNjQ4NTYwMWI2ZWQ2XkEyXkFqcGc@._V1_.jpg",
+   "techniques": {
+    "lens": "Medium focal length; shallow depth of field to separate background",
+    "mood": "Tension with comic/gaffaw undertones",
+    "lighting": "High-contrast, studio lighting; soft fills to preserve tonal range",
+    "shot_type": "Medium shot; full-body of all principals",
+    "composition": "Leading lines toward central trio; foreground action framed by doorway on right",
+    "performance": "Exaggerated expressions; physical comedy; blocking emphasizes capture",
+    "camera_angle": "Eye-level, slightly angled to emphasize actors",
+    "color_palette": "Monochrome, high-contrast black and white",
+    "production_design": "Period costumes; art-directed interior; props (blade, fur stole) signal genre"
+   },
+   "description": "This image presents a staged, comedic confrontation typical of late silent-era detective comedies. A trio of men, one supporting a woman in a white gown, are in a spacious interior with vintage furniture and patterned walls. A stern man in a suit with a bow tie stands in a doorway, gripping a large blade as if guarding or threatening the room. The composition centers the trio, with the doorway actor diagonally offset to suggest intrusion or pursuit. The scene reads as a planned, narrative moment rather than a candid or promotional still; the wardrobe, set dressing, and props (draped clothing, fur stole, and the blade) imply a constructed shot designed to convey peril, farce, and imminent action. The lighting is high-contrast, typical of black-and-white studio shoots, emphasizing facial expressions and the physical gag of the woman being carried. Overall, the image crystallizes a moment of comic tension within a larger plot about guards, a judge, and an escaping convict, likely staged to showcase ensemble dynamics and genre cues rather than a spontaneous documentary capture.",
+   "content_type": "image/jpeg",
+   "local_filename": "image_00030.jpg"
+  },
+  "status": "indexed",
+  "similarity": 0.431738199209085,
+  "reranker_score": 0.33813366293907166,
+  "diversity_score": 0.33813366293907166
+ },
+ {
+  "id": "eee9410d-32ae-45d4-821b-08cc3f83c927",
+  "film_id": "2aa4490b-ca15-4b05-b30b-fc5731edd32f",
+  "type": "scene_still",
+  "media_url": "https://cdn.flick.art/films/tt0020629/images/20260222_145010_a1017d46.jpg",
+  "metadata": {
+   "r2_key": "films/tt0020629/images/20260222_145010_a1017d46.jpg",
+   "file_size": 2386270,
+   "film_info": "All Quiet on the Western Front\n (1930) Directed By: Lewis Milestone. Description: A German youth eagerly enters World War I, but his enthusiasm wanes as he gets a firsthand view of the horror.. Stars: Lew Ayres, Louis Wolheim, John Wray. Writers: Erich Maria Remarque, Maxwell Anderson, George Abbott.",
+   "created_at": "2026-02-22T14:50:10.725884+00:00",
+   "source_url": "https://m.media-amazon.com/images/M/MV5BMTAwOTQwODMxNDheQTJeQWpwZ15BbWU4MDk5NjQ0NzEx._V1_.jpg",
+   "techniques": {
+    "lens": "Standard/normal lens; shallow depth to separate figures from background.",
+    "mood": "Tension with undercurrent of solemn camaraderie amid ruins.",
+    "lighting": "Naturalistic high-contrast noir; hard light emphasizes textures and armor.",
+    "shot_type": "Medium shot; captures upper bodies and stance.",
+    "composition": "Rule of thirds; foreground soldier anchors left, seated companion on right, doorway frames depth.",
+    "performance": "Stiff posture of standing soldier; seated man wary, attentive facial cues.",
+    "camera_angle": "Eye-level to slightly low, creating implied authority of standing soldier.",
+    "color_palette": "Black-and-white; desaturated with strong blacks and whites.",
+    "production_design": "WWI German uniform accuracy; ruined rural set with period props and debris."
+   },
+   "description": "Scene still: A German soldier with a helmet and rifle stands inside a ruined building, speaking to a seated comrade in a trench-like setting. The background shows other soldiers and debris, suggesting a moment of quiet amid chaos. The seated figure looks up, listening intently, implying a personal or moral exchange prior to or during combat. The image captures the film\u2019s early war enthusiasm turning to disillusionment, conveyed through stark lighting, mud, and exhausted postures. The composition situates the standing soldier as a looming, determined figure contrasted with the recoil and vulnerability of the seated soldier, hinting at power dynamics and camaraderie under stress. The grain, contrast, and period costumes anchor the historical realism. The frame reads as a deliberate narrative beat rather than a generic promotional still, reinforcing the film\u2019s anti-glorification stance by showing the human costs of war.",
+   "content_type": "image/jpeg",
+   "local_filename": "image_00527.jpg"
+  },
+  "status": "indexed",
+  "similarity": 0.396952819765954,
+  "reranker_score": 0.34150809049606323,
+  "diversity_score": 0.3312628477811813
+ },
+ {
+  "id": "b80bb45c-7304-4f31-9f9f-d4724cc56be4",
+  "film_id": "74fba685-23ae-40bb-a30e-61142e1c61a0",
+  "type": "scene_still",
+  "media_url": "https://cdn.flick.art/films/tt0066993/images/20260221_133344_ac4b50a8.jpg",
+  "metadata": {
+   "r2_key": "films/tt0066993/images/20260221_133344_ac4b50a8.jpg",
+   "file_size": 103654,
+   "film_info": "The Devils\n (1971) Directed By: Ken Russell. Description: In 17th-century France, Father Urbain Grandier's protection of the city of Loudun from the corrupt Cardinal Richelieu is undermined by a sexually repressed nun's accusation of witchcraft.. Stars: Vanessa Redgrave, Oliver Reed, Dudley Sutton. Writers: Ken Russell, John Whiting, Aldous Huxley.",
+   "created_at": "2026-02-21T13:33:45.547522+00:00",
+   "source_url": "https://m.media-amazon.com/images/M/MV5BOTQ0NGQ4MWMtYWIzNi00OWMwLTg2MzAtNjQ3ZmNmMzczMDQ4XkEyXkFqcGc@._V1_.jpg",
+   "techniques": {
+    "lens": "Standard to mildly telephoto; shallow depth to keep figures distinct",
+    "mood": "Tension, solemnity, impending judgment",
+    "lighting": "Natural daylight; soft key with subtle shadows; even illumination on crowd for readability",
+    "shot_type": "Medium shot; wide enough to show crowd and platform",
+    "composition": "Rule of thirds; central figure anchors crowd symmetrically; foreground objects add depth and ritual gravitas",
+    "performance": "Controlled, somber posture; restrained gesturing; stern procession dynamics",
+    "camera_angle": "Eye-level; medium shot capturing both protagonist and crowd",
+    "color_palette": "Desaturated cool tones; high-contrast blacks and pale stone",
+    "production_design": "Period-accurate robes, nun/clerical attire, architectural arches, wooden scaffold, massed crowd"
+   },
+   "description": "The image depicts Father Urbain Grandier in a black clerical robe standing before a large crowd on white stone steps, holding a manuscript as a ritualistic procession or confession scene unfolds. The architecture features tall arches and a modernist brutalist-like facade, contributing to a ceremonial atmosphere. A wooden cart and scattered props are in the foreground, with onlookers densely filling the steps, suggesting a public judgment or dramatic accusation moment central to the film\u2019s plot. The framing centers the priest, creating a sense of authority and tension; the crowd\u2019s uniform dark attire contrasts with the pale backdrop, heightening the stark, somber mood. The image implies a key narrative beat: interrogation, revelation, or indictment within a charged religious setting. The period costume, makeup, and props reinforce historical authenticity and the film\u2019s themes of repression, superstition, and power. The scene\u2019s composition and scale emphasize communal scrutiny and the protagonist\u2019s isolation amidst societal forces, aligning with the film\u2019s claustrophobic atmosphere and moral conflict.",
+   "content_type": "image/jpeg",
+   "local_filename": "image_00228.jpg"
+  },
+  "status": "indexed",
+  "similarity": 0.520431728380515,
+  "reranker_score": 0.3387064039707184,
+  "diversity_score": 0.3285452118515968
+ },
+ {
+  "id": "75b1c3e4-b252-49c4-a84c-defeeeedc9f4",
+  "film_id": "1f45aad8-8964-4b9e-9ec6-091a2f3f0ba0",
+  "type": "scene_still",
+  "media_url": "https://cdn.flick.art/films/tt0027113/images/20260316_184826_cfbaf490.jpg",
+  "metadata": {
+   "r2_key": "films/tt0027113/images/20260316_184826_cfbaf490.jpg",
+   "file_size": 366614,
+   "film_info": "Tit for Tat\n (1935) Directed By: Charley Rogers. Description: After the events in Them Thar Hills (1934), Stan and Ollie encounter their old nemesis, whose grocery shop is next to their home-appliances store. Nobody can let bygones be bygones, and a war breaks out. Will those tit-for-tat battles ever end?. Stars: Stan Laurel, Oliver Hardy, Mae Busch.",
+   "created_at": "2026-03-16T18:48:28.358086+00:00",
+   "source_url": "https://m.media-amazon.com/images/M/MV5BODgyMWY5MmYtY2Y2NS00NGFhLWJiMjctODdhYmU3ZjNhMGRkXkEyXkFqcGc@._V1_.jpg",
+   "techniques": {
+    "lens": "standard lens; shallow depth of field to separate foreground",
+    "mood": "comedic tension; anticipation",
+    "lighting": "flat, high-key; even key light on faces",
+    "shot_type": "medium",
+    "composition": "rule of thirds; characters arranged diagonally for tension",
+    "performance": "exaggerated facial expressions; blocking to emphasize conflict",
+    "camera_angle": "eye-level; medium shot",
+    "color_palette": "monochrome grayscale (historical publicity still)",
+    "production_design": "1920s-1930s shop set; period-accurate wardrobe; prop fruit basket"
+   },
+   "description": "The image is a staged publicity still from a Laurel and Hardy production, featuring Stan and Ollie (center-left and center-right) with a grocery-counter backdrop and two costumed store employees. The composition places the two leads in conversation with exaggerated eye contact, suggesting a narrative confrontation. The setting resembles a shop interior with shelves, a fruit basket in the foreground, and period-appropriate wardrobe. The image may function as a scene moment rather than a generic portrait, capturing character dynamic and comedic tension characteristic of their films. The two supporting figures flank the leads, creating balance and implying manipulation or mischief within a commercial environment. Lighting is even and high-contrast for publicity stills, ensuring clear facial expressions. The overall tone is playful, taut with impending pratfall potential, and designed to communicate the film\u2019s premise of ongoing tit-for-tat conflict.",
+   "content_type": "image/jpeg",
+   "local_filename": "image_00012.jpg"
+  },
+  "status": "indexed",
+  "similarity": 0.418395066826221,
+  "reranker_score": 0.32706525921821594,
+  "diversity_score": 0.32706525921821594
+ },
+ {
+  "id": "a5ae9e66-dc86-4232-8c04-6f0be4b2e637",
+  "film_id": "988987b8-b291-4219-a604-1001b5ab06e1",
+  "type": "scene_still",
+  "media_url": "https://cdn.flick.art/films/tt0017813/images/20260316_183430_6c4b2ea2.jpg",
+  "metadata": {
+   "r2_key": "films/tt0017813/images/20260316_183430_6c4b2ea2.jpg",
+   "file_size": 37956,
+   "film_info": "Do Detectives Think?\n (1927) Directed By: Fred Guiol. Description: An escaped convict is out to kill the judge who sentenced him. Two inept detectives are hired to guard the judge.. Stars: Stan Laurel, Oliver Hardy, Chester A. Bachman. Writers: H.M. Walker, Hal Roach.",
+   "created_at": "2026-03-16T18:34:31.919984+00:00",
+   "source_url": "https://m.media-amazon.com/images/M/MV5BMTUxZjNiMWYtZDA5OS00MzIxLWE4NTYtMzllZGM1YjYzMzI2XkEyXkFqcGc@._V1_.jpg",
+   "techniques": {
+    "lens": "Standard/slightly telephoto for compressed space",
+    "mood": "Tension with comedic undercurrent",
+    "lighting": "Low-key, practical interior light creating subtle shadows",
+    "shot_type": "Medium shot to capture both characters and gesture",
+    "composition": "Leading lines from doorway frame; depth layering with two figures",
+    "performance": "Exaggerated expressions; blocking emphasizes pursuit/guarding dynamic",
+    "camera_angle": "Eye-level, slight dolly/push suggesting movement",
+    "color_palette": "Monochrome; high contrast black-and-white",
+    "production_design": "Period costumes; interior set with doorway, plaster walls; minimal props"
+   },
+   "description": "The image appears to be a genuine scene still from a 1927 silent comedy, showing two men in period attire entering a doorway with exaggerated, uneasy expressions. The foreground figure leans forward with a tentative gesture while the second man follows, his face split between a sly grin and apprehension. The black-and-white frame, vintage costumes, and blocking suggest a moment of comic intrusion or pursuit within a dim interior, likely staged for visual gags. The composition emphasizes depth by placing the leading man closer to the camera and the second behind him, guiding the viewer\u2019s eye along the corridor edge. The performance hints at slapstick timing: the straight man\u2019s controlled pace contrasted with the accomplice\u2019s scheming mischief. The set has minimal props but uses architectural lines (doorway, wall) to frame the action and create a sense of encroaching space.",
+   "content_type": "image/jpeg",
+   "local_filename": "image_00029.jpg"
+  },
+  "status": "indexed",
+  "similarity": 0.431196953182237,
+  "reranker_score": 0.3357700705528259,
+  "diversity_score": 0.32569696843624113
+ }
+]

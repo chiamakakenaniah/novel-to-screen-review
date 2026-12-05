@@ -1,0 +1,763 @@
+{
+ "fragments": [
+  {
+   "fid": "f1",
+   "chapter": 1,
+   "scene": "S1 出生当夜·雷劈老榆树",
+   "source_chunks": [
+    "c1p1",
+    "c1p2"
+   ],
+   "covered_chunks": [
+    "c1p1",
+    "c1p2"
+   ],
+   "beats": [
+    {
+     "text": "夜。九山村“我”家院子。十九道雷接连落下，围着院子炸开，无一落上房顶。",
+     "source": "c1p1.1",
+     "role": "spine",
+     "est_sec": 3.25
+    },
+    {
+     "text": "最后一道雷劈中院中老榆树，火光黑烟腾起，半个村子都望见了。",
+     "source": "c1p2.1",
+     "role": "spine",
+     "punctuates": "雷落树劈",
+     "est_sec": 3.25
+    }
+   ],
+   "dialogue": [],
+   "sound": [
+    "滚雷连炸",
+    "老榆树爆裂声"
+   ],
+   "inventions": [],
+   "est_sec": 6.5
+  },
+  {
+   "fid": "f2",
+   "chapter": 1,
+   "scene": "S1a 插叙·后山山洞（口传回忆）",
+   "source_chunks": [
+    "c1p3",
+    "c1p4",
+    "c1p5",
+    "c1p6",
+    "c1p7"
+   ],
+   "covered_chunks": [
+    "c1p3",
+    "c1p4",
+    "c1p5",
+    "c1p6",
+    "c1p7"
+   ],
+   "beats": [
+    {
+     "text": "旁白（成年“我”）：“还有人说，我出生那天，有个老猎户避雨时在后山山洞里发现一个长着八条尾巴的绝世美女，脸色苍白，奄奄一息。”",
+     "source": "c1p3.1",
+     "role": "texture",
+     "est_sec": 3.25
+    },
+    {
+     "text": "山洞内。女人问九山村是否有一户姓吴的人家要生孩子；老猎户吓得不敢动。她叹息。",
+     "source": "c1p4.1",
+     "role": "story",
+     "merge_group": "g1",
+     "est_sec": 3.25
+    },
+    {
+     "text": "外面雷声响起，女人闭眼倒地。",
+     "source": "c1p6.1",
+     "role": "story",
+     "merge_group": "g1",
+     "est_sec": 3.25
+    },
+    {
+     "text": "老猎户再带人回山洞，尸身已不见踪影。",
+     "source": "c1p7.1",
+     "role": "story",
+     "merge_group": "g1",
+     "punctuates": "空山洞回望",
+     "est_sec": 3.25
+    }
+   ],
+   "dialogue": [
+    {
+     "speaker": "八尾美女",
+     "addressee": "老猎户",
+     "line": "九山村是不是有一户姓吴的人家要生孩子？",
+     "source": "c1p3.1"
+    },
+    {
+     "speaker": "八尾美女",
+     "addressee": "老猎户",
+     "line": "前世欠下的，看来是要还了。",
+     "source": "c1p5.1"
+    }
+   ],
+   "sound": [
+    "山洞滴水",
+    "远雷"
+   ],
+   "inventions": [],
+   "est_sec": 21.0
+  },
+  {
+   "fid": "f3",
+   "chapter": 1,
+   "scene": "S1b 同夜·屋内分娩",
+   "source_chunks": [
+    "c1p8",
+    "c1p9",
+    "c1p10"
+   ],
+   "covered_chunks": [
+    "c1p8",
+    "c1p9",
+    "c1p10"
+   ],
+   "beats": [
+    {
+     "text": "与此同时，屋内。婴儿降生，接生婆一见之下惊呼失手，险些把孩子摔了。",
+     "source": "c1p8.2",
+     "role": "spine",
+     "merge_group": "g2",
+     "est_sec": 3.25
+    },
+    {
+     "text": "婴儿特写：尖下巴，脑袋像一只狐狸，嘴里已长出细密尖牙，身上一层细细白毛。",
+     "source": "c1p9.1",
+     "role": "spine",
+     "merge_group": "g2",
+     "punctuates": "妖胎亮相",
+     "est_sec": 3.25
+    },
+    {
+     "text": "他不哭，只是看上去很饿。",
+     "source": "c1p10.2",
+     "role": "reaction",
+     "merge_group": "g2",
+     "est_sec": 3.25
+    }
+   ],
+   "dialogue": [],
+   "sound": [
+    "婴儿无声",
+    "屋外余雷"
+   ],
+   "inventions": [],
+   "est_sec": 9.75
+  },
+  {
+   "fid": "f4",
+   "chapter": 1,
+   "scene": "S1b 屋内·喂奶",
+   "source_chunks": [
+    "c1p11"
+   ],
+   "covered_chunks": [
+    "c1p11"
+   ],
+   "beats": [
+    {
+     "text": "母亲喂奶。婴儿一口咬下去，吸出来的都是血。母亲疼得一把将他推开，看刚出生的孩子的眼神里全是恐惧。",
+     "source": "c1p11.1",
+     "role": "spine",
+     "punctuates": "吸血",
+     "est_sec": 3.25
+    }
+   ],
+   "dialogue": [],
+   "sound": [
+    "婴儿吮吸声戛然而止"
+   ],
+   "inventions": [],
+   "est_sec": 3.25
+  },
+  {
+   "fid": "f5",
+   "chapter": 1,
+   "scene": "S1b 屋内·接生婆断言",
+   "source_chunks": [
+    "c1p12",
+    "c1p13"
+   ],
+   "covered_chunks": [
+    "c1p12",
+    "c1p13"
+   ],
+   "beats": [
+    {
+     "text": "接生婆看了一辈子孩子，从没见过这样的新生儿——怕是生了一个妖胎。",
+     "source": "c1p12.1",
+     "role": "story",
+     "est_sec": 3.25
+    },
+    {
+     "text": "她劝父亲把孩子丢到乱葬岗自生自灭，要不然会给家里带来灾祸。",
+     "source": "c1p13.1",
+     "role": "story",
+     "est_sec": 3.25
+    }
+   ],
+   "dialogue": [
+    {
+     "speaker": "接生婆",
+     "addressee": "父亲",
+     "line": "我干了一辈子接生的活计，十里八村至少有一大半是我接生的，从没见过这样诡异的新生儿——怕是生了一个妖胎。",
+     "source": "c1p12.1"
+    },
+    {
+     "speaker": "接生婆",
+     "addressee": "父亲",
+     "line": "这样的怪胎不能留，丢到乱葬岗自生自灭，要不然会给家里带来灾祸。",
+     "source": "c1p13.1"
+    }
+   ],
+   "sound": [],
+   "inventions": [
+    {
+     "kind": "reported_speech_to_dialogue",
+     "support": "c1p12/c1p13 原为转述语，台词为源文转写上屏",
+     "plot_relevant": false
+    }
+   ],
+   "est_sec": 27.0
+  },
+  {
+   "fid": "f6",
+   "chapter": 1,
+   "scene": "S1c 次日·堂屋",
+   "source_chunks": [
+    "c1p14",
+    "c1p16",
+    "c1p17",
+    "c1p18"
+   ],
+   "covered_chunks": [
+    "c1p14",
+    "c1p16",
+    "c1p17",
+    "c1p18"
+   ],
+   "beats": [
+    {
+     "text": "旁白：父亲知道孩子古怪，但毕竟是头一胎，做不了这个主，便把爷爷请来拿主意。奶奶去世得早，爷爷是主心骨，父亲对他一直言听计从。",
+     "source": "c1p14.2",
+     "role": "connective",
+     "est_sec": 3.25
+    },
+    {
+     "text": "爷爷看到婴儿模样，也吓得不轻，连呼造孽。",
+     "source": "c1p17.1",
+     "role": "reaction",
+     "merge_group": "g3",
+     "est_sec": 3.25
+    },
+    {
+     "text": "但要说到丢去乱葬岗，爷爷也不舍得——再怪异，也是亲孙子。",
+     "source": "c1p18.1",
+     "role": "reaction",
+     "merge_group": "g3",
+     "est_sec": 3.25
+    }
+   ],
+   "dialogue": [
+    {
+     "speaker": "爷爷",
+     "addressee": "父亲",
+     "line": "造孽啊！我上辈子是缺了什么德，才让老吴家生出这么一个怪胎！",
+     "source": "c1p17.1"
+    }
+   ],
+   "sound": [],
+   "inventions": [],
+   "est_sec": 17.0
+  },
+  {
+   "fid": "f7",
+   "chapter": 1,
+   "scene": "S1c 堂屋·拍板",
+   "source_chunks": [
+    "c1p19"
+   ],
+   "covered_chunks": [
+    "c1p19"
+   ],
+   "beats": [
+    {
+     "text": "爷爷思量再三，突然有了主意：孩子处处透着古怪，出生时天上落下十九道雷围着家门口炸了一圈，最后一道劈了院里老榆树，这事儿肯定有说道。",
+     "source": "c1p19.1",
+     "role": "spine",
+     "est_sec": 3.25
+    },
+    {
+     "text": "他让父亲去八里洼请吴半仙过来，看看这孩子到底是怎么回事儿。",
+     "source": "c1p19.1",
+     "role": "spine",
+     "est_sec": 3.25
+    }
+   ],
+   "dialogue": [
+    {
+     "speaker": "爷爷",
+     "addressee": "父亲",
+     "line": "让我爸去八里洼请一个叫吴半仙的阴阳先生过来，帮忙拿个主意，看看这孩子到底是怎么回事儿。",
+     "source": "c1p19.1"
+    }
+   ],
+   "sound": [],
+   "inventions": [],
+   "est_sec": 17.25
+  },
+  {
+   "fid": "f8",
+   "chapter": 1,
+   "scene": "S1d 夜路·八里洼",
+   "source_chunks": [
+    "c1p20",
+    "c1p21",
+    "c1p22"
+   ],
+   "covered_chunks": [
+    "c1p20",
+    "c1p21",
+    "c1p22"
+   ],
+   "beats": [
+    {
+     "text": "父亲连夜徒步赶往八里洼，几十公里山路，到时天已亮。",
+     "source": "c1p20.1",
+     "role": "connective",
+     "merge_group": "g4",
+     "est_sec": 3.25
+    },
+    {
+     "text": "一听缘由，吴半仙连连称奇，当即跟父亲回村。",
+     "source": "c1p21.1",
+     "role": "connective",
+     "merge_group": "g4",
+     "est_sec": 3.25
+    },
+    {
+     "text": "到家门口时，两人又看见一副十分怪异的景象。",
+     "source": "c1p22.1",
+     "role": "punctuation",
+     "merge_group": "g4",
+     "punctuates": "门前异象",
+     "est_sec": 3.25
+    }
+   ],
+   "dialogue": [],
+   "sound": [
+    "夜路虫鸣",
+    "晨鸡"
+   ],
+   "inventions": [],
+   "est_sec": 9.75
+  },
+  {
+   "fid": "f9",
+   "chapter": 1,
+   "scene": "S1e 家门口·兽围",
+   "source_chunks": [
+    "c1p23",
+    "c1p24",
+    "c1p25",
+    "c1p26"
+   ],
+   "covered_chunks": [
+    "c1p23",
+    "c1p24",
+    "c1p25",
+    "c1p26"
+   ],
+   "beats": [
+    {
+     "text": "家门口不知何时冒出几百只黄皮子和狐狸，密密麻麻一片，把院子围得水泄不通，叽叽喳喳叫个不停。",
+     "source": "c1p23.1",
+     "role": "spine",
+     "punctuates": "兽群围院大远景",
+     "est_sec": 3.25
+    },
+    {
+     "text": "村民远远围观，没有一个人敢靠近。",
+     "source": "c1p25.1",
+     "role": "reaction",
+     "est_sec": 3.25
+    }
+   ],
+   "dialogue": [
+    {
+     "speaker": "村民（多人嘈杂）",
+     "addressee": "彼此",
+     "line": "这家生了个怪胎，得罪了黄皮子和狐狸精，迟早折腾得他家家破人亡。",
+     "source": "c1p26.1"
+    }
+   ],
+   "sound": [
+    "群兽叽喳",
+    "人群嘈杂"
+   ],
+   "inventions": [
+    {
+     "kind": "reported_speech_to_dialogue",
+     "support": "c1p26 转述议论台词化",
+     "plot_relevant": false
+    }
+   ],
+   "est_sec": 14.25
+  },
+  {
+   "fid": "f10",
+   "chapter": 1,
+   "scene": "S1e 家门口·跪拜",
+   "source_chunks": [
+    "c1p27",
+    "c1p28"
+   ],
+   "covered_chunks": [
+    "c1p27",
+    "c1p28"
+   ],
+   "beats": [
+    {
+     "text": "父亲慌了，抄起一根粗木棍就要去赶，却被吴半仙一把拉住。",
+     "source": "c1p27.1",
+     "role": "story",
+     "est_sec": 3.25
+    },
+    {
+     "text": "话音落下，满院的黄皮子和狐狸一个个像人一样跪了下来，朝我家方向拜了三拜，随后快速散去，转眼不见踪影。",
+     "source": "c1p28.1",
+     "role": "spine",
+     "punctuates": "群兽跪拜",
+     "est_sec": 3.25
+    }
+   ],
+   "dialogue": [
+    {
+     "speaker": "吴半仙",
+     "addressee": "父亲",
+     "line": "别过去，它们没有恶意。",
+     "source": "c1p27.1"
+    }
+   ],
+   "sound": [
+    "木棍落地",
+    "群兽窸窣散去"
+   ],
+   "inventions": [],
+   "est_sec": 9.25
+  },
+  {
+   "fid": "f11",
+   "chapter": 1,
+   "scene": "S1f 屋内·看孩子",
+   "source_chunks": [
+    "c1p30",
+    "c1p31",
+    "c1p32"
+   ],
+   "covered_chunks": [
+    "c1p30",
+    "c1p31",
+    "c1p32"
+   ],
+   "beats": [
+    {
+     "text": "父亲问这是什么情况；吴半仙脸色凝重，并不回答，只说先进去看看孩子。",
+     "source": "c1p31.1",
+     "role": "connective",
+     "merge_group": "g5",
+     "est_sec": 3.25
+    },
+    {
+     "text": "进屋。爷爷把孩子抱出来，吴半仙只看了一眼便倒吸一口冷气，眼里精光闪闪，紧接着问起我的生辰。",
+     "source": "c1p32.1",
+     "role": "story",
+     "est_sec": 3.25
+    }
+   ],
+   "dialogue": [
+    {
+     "speaker": "父亲",
+     "addressee": "吴半仙",
+     "line": "吴先生，这是什么情况？",
+     "source": "c1p30.1"
+    }
+   ],
+   "sound": [],
+   "inventions": [],
+   "est_sec": 9.25
+  },
+  {
+   "fid": "f12",
+   "chapter": 1,
+   "scene": "S1f 屋内·掐算断言",
+   "source_chunks": [
+    "c1p33"
+   ],
+   "covered_chunks": [
+    "c1p33"
+   ],
+   "beats": [
+    {
+     "text": "吴半仙掐算起来，好一会儿之后才激动地开口。",
+     "source": "c1p33.1",
+     "role": "spine",
+     "punctuates": "掐算",
+     "est_sec": 3.25
+    }
+   ],
+   "dialogue": [
+    {
+     "speaker": "吴半仙",
+     "addressee": "全家",
+     "line": "这孩子不得了，果真是一个妖胎，留下恐为祸一方，后患无穷，他只食血，不能吃寻常的东西，就算是留下来，你们肯定也养不活，他早晚都是死路一条。",
+     "source": "c1p33.1"
+    }
+   ],
+   "sound": [
+    "算筹/掐指声"
+   ],
+   "inventions": [],
+   "est_sec": 20.25
+  },
+  {
+   "fid": "f13",
+   "chapter": 1,
+   "scene": "S1f 屋内·求救",
+   "source_chunks": [
+    "c1p34",
+    "c1p35"
+   ],
+   "covered_chunks": [
+    "c1p34",
+    "c1p35"
+   ],
+   "beats": [
+    {
+     "text": "此言一出，一家人都惶恐起来，父亲腿一软，差点儿跪下去。",
+     "source": "c1p34.1",
+     "role": "reaction",
+     "est_sec": 3.25
+    },
+    {
+     "text": "爷爷也激动地追问。",
+     "source": "c1p35.1",
+     "role": "reaction",
+     "merge_group": "g6",
+     "est_sec": 3.25
+    }
+   ],
+   "dialogue": [
+    {
+     "speaker": "父亲",
+     "addressee": "吴半仙",
+     "line": "吴先生，您想想办法啊，怎么说也是我媳妇身上掉下来的一块肉，不能就眼睁睁的看他死了啊。",
+     "source": "c1p34.1"
+    },
+    {
+     "speaker": "爷爷",
+     "addressee": "吴半仙",
+     "line": "吴先生，就没有什么让他活下来的法子吗？",
+     "source": "c1p35.1"
+    }
+   ],
+   "sound": [],
+   "inventions": [],
+   "est_sec": 21.75
+  },
+  {
+   "fid": "f14",
+   "chapter": 1,
+   "scene": "S1f 屋内·反问",
+   "source_chunks": [
+    "c1p36"
+   ],
+   "covered_chunks": [
+    "c1p36"
+   ],
+   "beats": [
+    {
+     "text": "吴半仙不答反问。父亲和爷爷面面相觑，答不上来。",
+     "source": "c1p36.1",
+     "role": "story",
+     "punctuates": "反问悬停",
+     "est_sec": 3.25
+    }
+   ],
+   "dialogue": [
+    {
+     "speaker": "吴半仙",
+     "addressee": "父亲与爷爷",
+     "line": "你们知道为什么这孩子生下来的时候，会有十九道天雷轰在你家院子周围吗？",
+     "source": "c1p36.1"
+    }
+   ],
+   "sound": [],
+   "inventions": [],
+   "est_sec": 11.75
+  },
+  {
+   "fid": "f15",
+   "chapter": 1,
+   "scene": "S1f 屋内·夺舍真相",
+   "source_chunks": [
+    "c1p38",
+    "c1p39"
+   ],
+   "covered_chunks": [
+    "c1p38",
+    "c1p39"
+   ],
+   "beats": [
+    {
+     "text": "吴半仙紧接着便道出实情。",
+     "source": "c1p38.1",
+     "role": "spine",
+     "est_sec": 3.25
+    },
+    {
+     "text": "他又指门口兽群作证。",
+     "source": "c1p39.1",
+     "role": "spine",
+     "punctuates": "门外空院一瞥",
+     "est_sec": 3.25
+    }
+   ],
+   "dialogue": [
+    {
+     "speaker": "吴半仙",
+     "addressee": "全家",
+     "line": "刚才老夫掐指一算，算出来这孩子乃是被妖物给灵魂夺舍了，那妖物道行颇高，眼看着就要渡劫化成人形，却遭到了天谴，怕是要魂飞湮灭，毕竟妖物成精乃是逆天而为，必招天谴。正好这时候你家孩子出生，那妖物不想被天雷打的灰飞烟灭，把将自己的神魂落在了孩子身上，如此一来，那天雷就不会落在这妖物的身上，毕竟你们家的孩子是无辜的，那十九道天雷只在你家周围炸了一圈，并没有伤人。",
+     "source": "c1p38.1"
+    },
+    {
+     "speaker": "吴半仙",
+     "addressee": "全家",
+     "line": "刚才在你们家院子门口叩拜的那些黄皮子和狐狸便是最好的证明，恐怕落在你家孩子身上的妖物，可能是一只成了气候的妖狐，那些黄皮子和狐狸都是他的亲朋好友和后代子孙。",
+     "source": "c1p39.1"
+    }
+   ],
+   "sound": [],
+   "inventions": [],
+   "est_sec": 70.5
+  },
+  {
+   "fid": "f16",
+   "chapter": 1,
+   "scene": "S1f 屋内·劫数断言",
+   "source_chunks": [
+    "c1p40",
+    "c1p41"
+   ],
+   "covered_chunks": [
+    "c1p40",
+    "c1p41"
+   ],
+   "beats": [
+    {
+     "text": "父亲听闻，差点儿哭出来，连忙又问。吴半仙叹息了一声，无奈作答。",
+     "source": "c1p41.1",
+     "role": "spine",
+     "est_sec": 3.25
+    }
+   ],
+   "dialogue": [
+    {
+     "speaker": "父亲",
+     "addressee": "吴半仙",
+     "line": "吴先生，这可咋办啊？",
+     "source": "c1p40.1"
+    },
+    {
+     "speaker": "吴半仙",
+     "addressee": "全家",
+     "line": "这种情况，老夫也是头一次见，这孩子就算是以后能活下来，也是多灾多难，命运多舛，看他的命相火天大有，火水未济，火泽聧，火雷噬啃，离为火，乃是应劫之相，平均三年便有一大劫，遇劫之时，必伤人命，不是他死就是别人死，一生至少有十八劫。",
+     "source": "c1p41.1"
+    }
+   ],
+   "sound": [],
+   "inventions": [],
+   "est_sec": 34.0
+  },
+  {
+   "fid": "f17",
+   "chapter": 1,
+   "scene": "S1f 屋内·收徒",
+   "source_chunks": [
+    "c1p42"
+   ],
+   "covered_chunks": [
+    "c1p42"
+   ],
+   "beats": [
+    {
+     "text": "吴半仙给出唯一法子。",
+     "source": "c1p42.1",
+     "role": "spine",
+     "punctuates": "方案落定",
+     "est_sec": 3.25
+    }
+   ],
+   "dialogue": [
+    {
+     "speaker": "吴半仙",
+     "addressee": "全家",
+     "line": "老夫倒是有一个法子能保全他性命，就是做我的徒弟，走玄门之道，但是一生命犯五弊三缺，却也比死了强，只是这样一来，恐怕以后他再也无法与你们相见。",
+     "source": "c1p42.1"
+    }
+   ],
+   "sound": [],
+   "inventions": [],
+   "est_sec": 20.75
+  },
+  {
+   "fid": "f18",
+   "chapter": 1,
+   "scene": "S1g 村口·暴毙",
+   "source_chunks": [
+    "c1p43"
+   ],
+   "covered_chunks": [
+    "c1p43"
+   ],
+   "beats": [
+    {
+     "text": "可谁也没想到——吴半仙就是“我”的第一个应劫之人。",
+     "source": "c1p43.1",
+     "role": "spine",
+     "est_sec": 3.25
+    },
+    {
+     "text": "他抱着“我”刚出村口，便突然暴毙，七窍流血而亡。",
+     "source": "c1p43.1",
+     "role": "spine",
+     "punctuates": "章末定格",
+     "est_sec": 3.25
+    }
+   ],
+   "dialogue": [],
+   "sound": [
+    "骤静",
+    "风声"
+   ],
+   "inventions": [],
+   "est_sec": 6.5
+  }
+ ],
+ "meta": {
+  "reader": "r1",
+  "chapter": 1,
+  "scene_count": 1,
+  "conventions": {
+   "dialogue_verbatim": true,
+   "quotes": "full-width “” only"
+  }
+ },
+ "chapter_est_sec": 329.75
+}

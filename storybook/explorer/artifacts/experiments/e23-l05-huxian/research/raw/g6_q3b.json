@@ -1,0 +1,51 @@
+{
+  "success": true,
+  "query": "东北雪乡农家院冬天雪景摄影",
+  "count": 6,
+  "ranked": true,
+  "captioned_count": 6,
+  "results": [
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/010f6b0b4ed4.jpg",
+      "caption": "雪乡木屋挂红灯笼，有水印：我的摄影我的团。",
+      "source": "旅行摄影团",
+      "original_width": "1000px",
+      "original_height": "1363px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/f5bec34cdf38.jpg",
+      "caption": "雪乡夜晚厚雪覆盖的木屋，烟花绽放，红灯笼点缀，图中含少量文字“2/22”。",
+      "source": "国际旅游摄影网",
+      "original_width": "1024px",
+      "original_height": "1648px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/0cd474ac8e4a.jpeg",
+      "caption": "雪乡木屋积雪厚重，屋檐挂红灯笼，炊烟袅袅。",
+      "source": "河南国旅",
+      "original_width": "1280px",
+      "original_height": "850px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/d3132b2b3073.jpg",
+      "caption": "雪原上黑衣人举起杯子扬起热水，呈现扇形冰雾。（图片左下角有Klook水印）",
+      "source": "Klook",
+      "original_width": "1295px",
+      "original_height": "971px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/eb7251fdad96.jpg",
+      "caption": "雪地四人合影，有汽车之家水印，图中包含大量文字信息。",
+      "source": "自驾游",
+      "original_width": "750px",
+      "original_height": "1125px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/666c28113cfb.jpg",
+      "caption": "两图拼接：雪林中泼水成冰，女子赏雪景，画面清晰。",
+      "source": "Klook",
+      "original_width": "1295px",
+      "original_height": "971px"
+    }
+  ]
+}

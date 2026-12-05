@@ -1,0 +1,374 @@
+[
+ {
+  "id": "6d4c1a54-1305-445a-a2fe-b88b3512dbf0",
+  "film_id": "826107b3-e79b-4b1c-9b4c-762cd7b0b479",
+  "type": "scene_still",
+  "media_url": "https://cdn.flick.art/films/tt0101640/images/20260223_041501_5644ccf2.jpg",
+  "metadata": {
+   "r2_key": "films/tt0101640/images/20260223_041501_5644ccf2.jpg",
+   "file_size": 415160,
+   "film_info": "Raise the Red Lantern\n (1991) Directed By: Yimou Zhang. Description: A young woman becomes the fourth concubine of a wealthy man and soon realizes there's fierce competition for his attention and the associated privileges.. Stars: Gong Li, Jingwu Ma, Saifei He. Writers: Tong Su, Ni Zhen.",
+   "created_at": "2026-02-23T04:15:01.546436+00:00",
+   "source_url": "https://m.media-amazon.com/images/M/MV5BMDNiMjJjYTctYjkyYi00NmM0LThhMzAtMjVjYmI3ZGM3YzUyXkEyXkFqcGc@._V1_.jpg",
+   "techniques": {
+    "lens": "standard to slight tele; deep perspective",
+    "mood": "ceremonial, restrained, anticipatory",
+    "lighting": "practical lanterns; warm low-key glow; dusk balance",
+    "shot_type": "establishing; wide",
+    "composition": "symmetry; central axis; leading lines from rooftops to doorway",
+    "performance": "n/a",
+    "camera_angle": "high angle; overhead, framing courtyard from above",
+    "color_palette": "warm reds/oranges with cool blues-gray backdrop",
+    "production_design": "period-accurate courtyard; lanterns; banners; tiled roofs; traditional decor"
+   },
+   "description": "The frame presents a quiet, elevated courtyard of a traditional Chinese residence at dusk, illuminated by warm red lanterns along symmetrical side corridors. The architecture, tiled roofs, and hanging banners create a formal, ceremonial mood. The perspective from above folds the space into a central axis that leads the eye toward the distant doorway, suggesting a moment of stillness before social, hierarchical movement inside. There is no visible character in this shot; the composition relies on environment to convey atmosphere and social ritual, foreshadowing the intricate intrafamily dynamics and the competition among concubines. The color temperature leans warm due to lantern light, contrasting with the cool dusk sky and stone surfaces, heightening a sense of ritual reverence and controlled tension. The image reads like a stage set within the film\u2019s world, emphasizing the claustrophobic, rules-bound environment of the household.",
+   "content_type": "image/jpeg",
+   "local_filename": "image_00595.jpg"
+  },
+  "status": "indexed",
+  "similarity": 0.515057037833316,
+  "reranker_score": 0.9079288840293884,
+  "diversity_score": 0.9079288840293884
+ },
+ {
+  "id": "514027c9-bf66-48dc-a943-2bd35efd3543",
+  "film_id": "826107b3-e79b-4b1c-9b4c-762cd7b0b479",
+  "type": "scene_still",
+  "media_url": "https://cdn.flick.art/films/tt0101640/images/20260223_041504_c926f2a8.jpg",
+  "metadata": {
+   "r2_key": "films/tt0101640/images/20260223_041504_c926f2a8.jpg",
+   "file_size": 472874,
+   "film_info": "Raise the Red Lantern\n (1991) Directed By: Yimou Zhang. Description: A young woman becomes the fourth concubine of a wealthy man and soon realizes there's fierce competition for his attention and the associated privileges.. Stars: Gong Li, Jingwu Ma, Saifei He. Writers: Tong Su, Ni Zhen.",
+   "created_at": "2026-02-23T04:15:04.594910+00:00",
+   "source_url": "https://m.media-amazon.com/images/M/MV5BZGQ4YjU0YzUtMWUyNS00YmViLWI3NmYtMjA4MTNhZjM2ZjdlXkEyXkFqcGc@._V1_.jpg",
+   "techniques": {
+    "lens": "Normal to short-telephoto; shallow depth of field softly isolates center",
+    "mood": "Intimate yet ceremonial; claustrophobic ritual atmosphere",
+    "lighting": "Low-key, warm red practical lights; chiaroscuro highlights on stone textures",
+    "shot_type": "Establishing / medium shot of corridor leading to shrine",
+    "composition": "Symmetrical corridor, leading lines to center; layered depth with foreground lanterns and background shrine",
+    "performance": "Minimal visible actors; implied presence through space and ritual foregrounds",
+    "camera_angle": "Eye-level, static framing; slight dolly toward the shrine",
+    "color_palette": "Warm red dominates; desaturated surrounding tones",
+    "production_design": "Historic Chinese courtyard; red lanterns, banners, wooden architecture, period-accurate props"
+   },
+   "description": "The image depicts a traditional Chinese courtyard with red lanterns guiding the viewer toward a central doorway and an inner shrine. The warm glow from the lanterns creates a ceremonial, intimate atmosphere within a decaying, aristocratic setting. The symmetrical composition and repeated architectural elements emphasize ritual enclosure, hierarchy, and the prospect of entering a controlled space. This frame appears to be a real cinematic moment focusing on atmosphere and setting, likely used to establish the environment of a wealthy household and its courtyards, rather than a posed publicity still. Given the film\u2019s motifs, it could be from a sequence where the protagonist navigates the house\u2019s ceremonial spaces, underscoring themes of confinement and ritual power. The lighting is low-key with a strong red cast, suggesting a scene with tension or impending confrontation in a culturally saturated environment.",
+   "content_type": "image/jpeg",
+   "local_filename": "image_00599.jpg"
+  },
+  "status": "indexed",
+  "similarity": 0.510445149633852,
+  "reranker_score": 0.9006435871124268,
+  "diversity_score": 0.873624279499054
+ },
+ {
+  "id": "0b1d7c72-2887-45af-b06c-beb78f2644e3",
+  "film_id": "826107b3-e79b-4b1c-9b4c-762cd7b0b479",
+  "type": "scene_still",
+  "media_url": "https://cdn.flick.art/films/tt0101640/images/20260223_041523_b75a9515.jpg",
+  "metadata": {
+   "r2_key": "films/tt0101640/images/20260223_041523_b75a9515.jpg",
+   "file_size": 393700,
+   "film_info": "Raise the Red Lantern\n (1991) Directed By: Yimou Zhang. Description: A young woman becomes the fourth concubine of a wealthy man and soon realizes there's fierce competition for his attention and the associated privileges.. Stars: Gong Li, Jingwu Ma, Saifei He. Writers: Tong Su, Ni Zhen.",
+   "created_at": "2026-02-23T04:15:23.461348+00:00",
+   "source_url": "https://m.media-amazon.com/images/M/MV5BYjBmZjRjMmYtYzlhMi00MjQ1LTg1ZWUtMzZjYmQxYTdlZDEyXkEyXkFqcGc@._V1_.jpg",
+   "techniques": {
+    "lens": "normal to slight telephoto, shallow depth",
+    "mood": "mysterious, restrained, ceremonial",
+    "lighting": "low-key, red lanterns, mixed tungsten hue, color-dominant",
+    "shot_type": "establishing",
+    "composition": "symmetrical corridor, leading lines to central door, layered depth",
+    "performance": "n/a",
+    "camera_angle": "eye-level, static, scene-setting",
+    "color_palette": "warm red-magenta, desaturated cool shadows",
+    "production_design": "period-accurate courtyard, lanterns, brick walls, traditional architecture"
+   },
+   "description": "Scene still: a dim, narrow courtyard-like alleyway illuminated by a row of red lanterns along both walls, leading toward a traditional door with steps and a decorative overhead. The mood is nocturnal, hushed, with saturated magenta-red tones washing the brick surfaces. The composition guides the eye to the central doorway, suggesting inquiry or arrival, while the lighting creates a sense of mystery and restrained suspense. The setting feels culturally specific, implying a domestic or ceremonial space within a larger courtyard complex. The frame foregrounds the corridor\u2019s texture and symmetry, inviting viewers to anticipate a pivotal interpersonal encounter within an enclosed social hierarchy. The color choices heighten emotional distance and ritual atmosphere, aligning with themes of surveillance, formality, and status. The absence of visible figures emphasizes structure and mood over action, a prelude to confrontations typical of the film\u2019s dynamics among wives, servants, and patrons.",
+   "content_type": "image/jpeg",
+   "local_filename": "image_00613.jpg"
+  },
+  "status": "indexed",
+  "similarity": 0.495861287558928,
+  "reranker_score": 0.8993919491767883,
+  "diversity_score": 0.845428432226181
+ },
+ {
+  "id": "b9d49bf5-5181-4a18-992a-ef83e3ba15fb",
+  "film_id": "826107b3-e79b-4b1c-9b4c-762cd7b0b479",
+  "type": "scene_still",
+  "media_url": "https://cdn.flick.art/films/tt0101640/images/20260223_041455_e2ff39b9.jpg",
+  "metadata": {
+   "r2_key": "films/tt0101640/images/20260223_041455_e2ff39b9.jpg",
+   "file_size": 485653,
+   "film_info": "Raise the Red Lantern\n (1991) Directed By: Yimou Zhang. Description: A young woman becomes the fourth concubine of a wealthy man and soon realizes there's fierce competition for his attention and the associated privileges.. Stars: Gong Li, Jingwu Ma, Saifei He. Writers: Tong Su, Ni Zhen.",
+   "created_at": "2026-02-23T04:14:55.649576+00:00",
+   "source_url": "https://m.media-amazon.com/images/M/MV5BMGE4MDZjNGItOGNiMy00YjViLWFiNmEtMjYzNGM5YWNhNTM0XkEyXkFqcGc@._V1_.jpg",
+   "techniques": {
+    "lens": "Standard to medium; shallow depth from foreground roof tiles to background doorway",
+    "mood": "Tension, ritual grandeur, claustrophobic containment",
+    "lighting": "Low-key blue gel ambient; warm red lanterns as practical accents",
+    "shot_type": "Establishing / wide interior courtyard",
+    "composition": "Symmetry; leading lines from roof edges; centered doorway creates a focal pivot",
+    "performance": "Not applicable (still frame); implied restrained movement by audience\u2019s gaze",
+    "camera_angle": "High angle, static framing; observer\u2019s vantage",
+    "color_palette": "Cool blue atmosphere with saturated red accents",
+    "production_design": "Period-accurate courtyard, lanterns, tiled roofs; ritualized architectural rhythm"
+   },
+   "description": "The image presents a vertical courtyard framed by tiled roofs, lined with red lanterns along walls, bathed in deep blue and subtle purple hues. It feels stagelike and deliberate, suggesting a night-shot sequence within the house of the man\u2019s compound. The central stairs lead to a doorway, hinting at a pivotal interior moment or a transition between spaces. The composition emphasizes symmetry, ritual space, and restrained visual poetry, aligning with the film\u2019s themes of control, status, and surveillance among concubines. The color palette (blue ambient with red lanterns) amplifies tension and ceremonial atmosphere, while the elevated vantage hints at surveillance and distance between characters. The shot\u2019s stillness implies a staged moment rather than a candid action beat, inviting interpretation of what awaits behind the doorway and who occupies the shadows. Overall, the frame reads as a potential scene still: a carefully composed, atmosphere-driven moment that could anchor a narrative beat or a ritual encounter.",
+   "content_type": "image/jpeg",
+   "local_filename": "image_00591.jpg"
+  },
+  "status": "indexed",
+  "similarity": 0.505696678110427,
+  "reranker_score": 0.894637405872345,
+  "diversity_score": 0.8141200393438339
+ },
+ {
+  "id": "cc4d77da-0d00-4492-b1a1-d00d2eb4ac3b",
+  "film_id": "826107b3-e79b-4b1c-9b4c-762cd7b0b479",
+  "type": "scene_still",
+  "media_url": "https://cdn.flick.art/films/tt0101640/images/20260223_041610_722ec80f.jpg",
+  "metadata": {
+   "r2_key": "films/tt0101640/images/20260223_041610_722ec80f.jpg",
+   "file_size": 430971,
+   "film_info": "Raise the Red Lantern\n (1991) Directed By: Yimou Zhang. Description: A young woman becomes the fourth concubine of a wealthy man and soon realizes there's fierce competition for his attention and the associated privileges.. Stars: Gong Li, Jingwu Ma, Saifei He. Writers: Tong Su, Ni Zhen.",
+   "created_at": "2026-02-23T04:16:10.221457+00:00",
+   "source_url": "https://m.media-amazon.com/images/M/MV5BMWU3Nzc3ZGYtMjMxZi00ZjBhLWI1ZDUtOGY0M2Y1NjA5YTAwXkEyXkFqcGc@._V1_.jpg",
+   "techniques": {
+    "lens": "standard/normal lens; slight depth of field",
+    "mood": "ritualistic, restrained, tense",
+    "lighting": "soft natural light with red lantern glow; warm color temperature",
+    "shot_type": "establishing",
+    "composition": "framed entrance; depth with foreground doors; leading lines toward center courtyard",
+    "performance": "calm, measured movements; subtle social tension among figures",
+    "camera_angle": "eye-level; balanced, symmetrical",
+    "color_palette": "warm, red-dominated; desaturated background",
+    "production_design": "period-accurate architecture; lattice screens; red lanterns; traditional costumes"
+   },
+   "description": "The image appears to be a true scene still from Raise the Red Lantern (1991). It presents a framed courtyard within a traditional Chinese compound, lit by red lanterns. A central corridor leads to an inner building, flanked by ornate wooden lattice doors in the foreground. A few figures move across the space, suggesting ongoing narrative action without explicit close-up emotion. The composition emphasizes ritualized space, social hierarchy, and the controlled choreography of the concubines within the manor. The color palette leans warm and red, enhancing themes of power, confinement, and ceremony. The shot feels documentary-like in its fidelity to the setting, while still serving the film\u2019s symbolic mood.",
+   "content_type": "image/jpeg",
+   "local_filename": "image_00653.jpg"
+  },
+  "status": "indexed",
+  "similarity": 0.47250873490776,
+  "reranker_score": 0.8924415707588196,
+  "diversity_score": 0.7853485822677613
+ },
+ {
+  "id": "46550042-8a83-4ae0-b6d4-f2c5663c657e",
+  "film_id": "826107b3-e79b-4b1c-9b4c-762cd7b0b479",
+  "type": "scene_still",
+  "media_url": "https://cdn.flick.art/films/tt0101640/images/20260223_041637_c7e119ea.jpg",
+  "metadata": {
+   "r2_key": "films/tt0101640/images/20260223_041637_c7e119ea.jpg",
+   "file_size": 423979,
+   "film_info": "Raise the Red Lantern\n (1991) Directed By: Yimou Zhang. Description: A young woman becomes the fourth concubine of a wealthy man and soon realizes there's fierce competition for his attention and the associated privileges.. Stars: Gong Li, Jingwu Ma, Saifei He. Writers: Tong Su, Ni Zhen.",
+   "created_at": "2026-02-23T04:16:37.681350+00:00",
+   "source_url": "https://m.media-amazon.com/images/M/MV5BMGE5NjA3MGMtZmYxYy00NDExLWI2YTgtNmYyZTU0NGQyNjQ4XkEyXkFqcGc@._V1_.jpg",
+   "techniques": {
+    "lens": "Standard to mild telephoto; deep focus across depth",
+    "mood": "Formal, restrained, claustrophobic under ceremonial order",
+    "lighting": "Low-key, blue gel wash; red lanterns as warm accents",
+    "shot_type": "Wide establishing shot",
+    "composition": "Symmetry with central doorway; leading lines from lanterns toward depth",
+    "performance": "N/A (no visible actors in frame)",
+    "camera_angle": "Eye-level, restrained framing; long shot of courtyard",
+    "color_palette": "Cool blue dominant with saturated red accents",
+    "production_design": "Period-accurate courtyard, lanterns, tiled roof, architectural symmetry"
+   },
+   "description": "The image appears to be a true scene still from Raise the Red Lantern, depicting a moonlit courtyard of a traditional Chinese mansion lined with hanging red lanterns. The shot conveys sanctioned architectural detail and a ceremonial atmosphere, suggesting a moment of quiet tension or looming ritual. The color grading emphasizes blue tones with red accents, creating a formal, restrained mood that aligns with Zhang Yimou\u2019s palette. The composition places the central doorway at the far end, with symmetrical lanterns and tiled roofs guiding the eye along the corridor, reinforcing themes of hierarchy and ritual within a constraining space. The scene reads as a controlled, cinematic snapshot rather than a candid or promotional photo, anchored by the set dressing and lighting. The absence of visible characters focuses attention on environment as a character, underscoring the oppressive social structure surrounding the concubines. Overall, the image exemplifies the film\u2019s formalism: architectural geometry, costuming implied by setting, and a deliberate, ceremonial ambiance that foreshadows interpersonal intensity.",
+   "content_type": "image/jpeg",
+   "local_filename": "image_00675.jpg"
+  },
+  "status": "indexed",
+  "similarity": 0.496176542779301,
+  "reranker_score": 0.884649395942688,
+  "diversity_score": 0.7519519865512848
+ },
+ {
+  "id": "b409f37f-460d-4afa-a607-bfaed9e94fa6",
+  "film_id": "826107b3-e79b-4b1c-9b4c-762cd7b0b479",
+  "type": "scene_still",
+  "media_url": "https://cdn.flick.art/films/tt0101640/images/20260223_041517_4dcc4ecb.jpg",
+  "metadata": {
+   "r2_key": "films/tt0101640/images/20260223_041517_4dcc4ecb.jpg",
+   "file_size": 432961,
+   "film_info": "Raise the Red Lantern\n (1991) Directed By: Yimou Zhang. Description: A young woman becomes the fourth concubine of a wealthy man and soon realizes there's fierce competition for his attention and the associated privileges.. Stars: Gong Li, Jingwu Ma, Saifei He. Writers: Tong Su, Ni Zhen.",
+   "created_at": "2026-02-23T04:15:17.173491+00:00",
+   "source_url": "https://m.media-amazon.com/images/M/MV5BZmI4ZjY0YWUtZjhlZi00NjM0LWJiY2EtZWIzOWQ2NDk1MjhlXkEyXkFqcGc@._V1_.jpg",
+   "techniques": {
+    "lens": "Likely standard to short-telephoto; shallow depth of field not dominant; balanced focus.",
+    "mood": "Tension, anticipation, claustrophobic grandeur.",
+    "lighting": "Low-key, blue exterior with warm interior glow; color contrast heightens tension.",
+    "shot_type": "Establishing",
+    "composition": "Symmetrical central axis; leading lines of the path draw viewer to doorway.",
+    "performance": "Not visible; implied human entry heightens ritual hush.",
+    "camera_angle": "High vantage, slightly tilted downward; establishes distance and protocol.",
+    "color_palette": "Cool blues outside; warm oranges inside; complementary contrast.",
+    "production_design": "Snow-covered traditional Chinese architecture, period costume hints, controlled color grading."
+   },
+   "description": "The image depicts a snow-covered traditional Chinese courtyard entry at night, viewed from above along a central path towards a doorway glowing with warm light. The scene emphasizes architectural symmetry, cold exterior tones contrasted by interior warmth, and a restrained sense of foreboding. Its composition suggests a pivotal transition moment, where characters enter a space of power, ritual, and constraint. The blue-blue exterior lighting and white snow frame a red-orange doorway, signaling danger and allure. This is a true scene still from Raise the Red Lantern, capturing the film\u2019s mood of claustrophobic hierarchy within a mansion.",
+   "content_type": "image/jpeg",
+   "local_filename": "image_00608.jpg"
+  },
+  "status": "indexed",
+  "similarity": 0.489195678552821,
+  "reranker_score": 0.8840256929397583,
+  "diversity_score": 0.7249010682106019
+ },
+ {
+  "id": "97588b89-6c9c-45c5-bc35-3f46f107b929",
+  "film_id": "826107b3-e79b-4b1c-9b4c-762cd7b0b479",
+  "type": "scene_still",
+  "media_url": "https://cdn.flick.art/films/tt0101640/images/20260223_041444_6ce14109.jpg",
+  "metadata": {
+   "r2_key": "films/tt0101640/images/20260223_041444_6ce14109.jpg",
+   "file_size": 339347,
+   "film_info": "Raise the Red Lantern\n (1991) Directed By: Yimou Zhang. Description: A young woman becomes the fourth concubine of a wealthy man and soon realizes there's fierce competition for his attention and the associated privileges.. Stars: Gong Li, Jingwu Ma, Saifei He. Writers: Tong Su, Ni Zhen.",
+   "created_at": "2026-02-23T04:14:44.470600+00:00",
+   "source_url": "https://m.media-amazon.com/images/M/MV5BNmE1YzU3NTMtNmNlYS00Y2UyLWEzOWItYTQ3YjMzMTFiOTk0XkEyXkFqcGc@._V1_.jpg",
+   "techniques": {
+    "lens": "normal; shallow depth from fabric texture",
+    "mood": "oppressive; ceremonial; controlled",
+    "lighting": "warm, diffuse; soft glow from fabric",
+    "shot_type": "establishing/medium range",
+    "composition": "repetition; symmetry; vertical lines; implied depth",
+    "performance": "N/A",
+    "camera_angle": "eye-level; static framing",
+    "color_palette": "warm red-dominant; desaturated accents",
+    "production_design": "period-accurate lanterns; interior d\u00e9cor; color symbolism"
+   },
+   "description": "The image shows a row of large red Chinese lanterns, their fabric cylinders softly glowing, with visible vertical seams and tassels at the bottom. The warm, saturated color and repetitive form create a ceremonial ambiance. The scene evokes an interior space where surveillance of private life takes place within a public, decorative world. The lanterns suggest opulence and ritual, hinting at the dynamics of control and display central to the film\u2019s concubine system. This still captures a moment that feels staged and symbolic rather than a candid moment of action, aligning with the movie\u2019s aesthetic of artificial grandeur and claustrophobic interiors. The composition emphasizes repetition and enclosed space, mirroring the protagonists\u2019 constrained choices. Although there is no action visible, the image communicates mood, setting, and social texture appropriate to Raise the Red Lantern\u2019s narrative concerns with power, ritual, and hierarchical relations.",
+   "content_type": "image/jpeg",
+   "local_filename": "image_00583.jpg"
+  },
+  "status": "indexed",
+  "similarity": 0.499259909389798,
+  "reranker_score": 0.866979718208313,
+  "diversity_score": 0.6849139773845673
+ },
+ {
+  "id": "6164f8cd-1b5c-44f4-9fe5-de0363b9cfdb",
+  "film_id": "826107b3-e79b-4b1c-9b4c-762cd7b0b479",
+  "type": "scene_still",
+  "media_url": "https://cdn.flick.art/films/tt0101640/images/20260223_041636_1f61e408.jpg",
+  "metadata": {
+   "r2_key": "films/tt0101640/images/20260223_041636_1f61e408.jpg",
+   "file_size": 412726,
+   "film_info": "Raise the Red Lantern\n (1991) Directed By: Yimou Zhang. Description: A young woman becomes the fourth concubine of a wealthy man and soon realizes there's fierce competition for his attention and the associated privileges.. Stars: Gong Li, Jingwu Ma, Saifei He. Writers: Tong Su, Ni Zhen.",
+   "created_at": "2026-02-23T04:16:37.136479+00:00",
+   "source_url": "https://m.media-amazon.com/images/M/MV5BNzRlZGUzOTItNDkzYy00MGI1LTk1OTctZWZlYWVlN2RkZjY1XkEyXkFqcGc@._V1_.jpg",
+   "techniques": {
+    "lens": "normal to short-telephoto with soft bokeh",
+    "mood": "intimate with underlying tension",
+    "lighting": "warm, low-key; practical lanterns as key sources",
+    "shot_type": "medium",
+    "composition": "framing with vertical lanterns; shallow depth; center-placement of subject",
+    "performance": "subdued, composed demeanor; controlled gaze",
+    "camera_angle": "eye-level",
+    "color_palette": "warm, saturated reds/oranges",
+    "production_design": "period costume; fragrant lacquered lanterns; intimate room setup"
+   },
+   "description": "The frame depicts a young woman in traditional Chinese attire standing among large red lanterns, bathed in warm orange-red light. Her expression is calm and controlled, suggesting internal tension beneath a composed exterior. The lanterns create soft vertical lines and a glow that envelops her, signaling a ritual or domestic scene within the concubine milieu. The image emphasizes costume detail, set dressing, and the ceremonial atmosphere rather than action, implying a moment of quiet interior drama. The composition isolates the character with lanterns as a framing device, conveying status, ritual space, and the subtle power dynamics at play in the house of the man. This is a true scene still, capturing a narrative moment rather than a behind-the-scenes or promotional image.",
+   "content_type": "image/jpeg",
+   "local_filename": "image_00676.jpg"
+  },
+  "status": "indexed",
+  "similarity": 0.49584116678796,
+  "reranker_score": 0.8621791005134583,
+  "diversity_score": 0.6552561163902283
+ },
+ {
+  "id": "7da2dd16-4445-4127-bbfa-de6baeffb03b",
+  "film_id": "826107b3-e79b-4b1c-9b4c-762cd7b0b479",
+  "type": "scene_still",
+  "media_url": "https://cdn.flick.art/films/tt0101640/images/20260223_041546_290a9ea0.jpg",
+  "metadata": {
+   "r2_key": "films/tt0101640/images/20260223_041546_290a9ea0.jpg",
+   "file_size": 345416,
+   "film_info": "Raise the Red Lantern\n (1991) Directed By: Yimou Zhang. Description: A young woman becomes the fourth concubine of a wealthy man and soon realizes there's fierce competition for his attention and the associated privileges.. Stars: Gong Li, Jingwu Ma, Saifei He. Writers: Tong Su, Ni Zhen.",
+   "created_at": "2026-02-23T04:15:46.730164+00:00",
+   "source_url": "https://m.media-amazon.com/images/M/MV5BYjcyY2IyYzMtMWM0Yi00Nzk3LTgyNmItMzZjODU5YTcyYjk5XkEyXkFqcGc@._V1_.jpg",
+   "techniques": {
+    "lens": "Medium telephoto for compression",
+    "mood": "Serenity under constraint; quiet foreboding",
+    "lighting": "Low-key, natural dusk with blue cool tone",
+    "shot_type": "Establishing",
+    "composition": "Leading lines of rooftops; layered planes create depth",
+    "performance": "null",
+    "camera_angle": "High angle, expansive establishing",
+    "color_palette": "Cool desaturated blues; monochromatic",
+    "production_design": "Traditional Qing-era architecture; snow as texture"
+   },
+   "description": "The image presents a snow-blanketed, low-contrast view of traditional Chinese rooftops and courtyards, seen from a high vantage point at dusk. The cool blue tone and blanket of snow convey a hushed, controlled atmosphere typical of late-period interiors or exteriors in Raise the Red Lantern. The framing emphasizes architectural repetition, with layered ridges and curved eaves, suggesting ritualized space and social order within a walled compound. There is no visible character or action; the frame reads as a landscape within the film\u2019s world, likely establishing setting and mood before a scene of internal power dynamics unfolds. The image foregrounds the oppressive grandeur of the mansion and the isolation of its courtyards, hinting at the themes of constraint and surveillance central to the narrative. If this is a true scene still, it would function as a establishing shot that grounds the viewer in the environment before intimate, character-driven moments. The quiet, desaturated palette aligns with the film\u2019s controlled visual language, where physical space mirrors social hierarchy and tension among the concubines.",
+   "content_type": "image/jpeg",
+   "local_filename": "image_00634.jpg"
+  },
+  "status": "indexed",
+  "similarity": 0.50813495593449,
+  "reranker_score": 0.8572810888290405,
+  "diversity_score": 0.6258151948451995
+ },
+ {
+  "id": "e05416aa-d209-4677-ae08-842cc1c7edef",
+  "film_id": "826107b3-e79b-4b1c-9b4c-762cd7b0b479",
+  "type": "scene_still",
+  "media_url": "https://cdn.flick.art/films/tt0101640/images/20260223_041606_f8e863cd.jpg",
+  "metadata": {
+   "r2_key": "films/tt0101640/images/20260223_041606_f8e863cd.jpg",
+   "file_size": 370800,
+   "film_info": "Raise the Red Lantern\n (1991) Directed By: Yimou Zhang. Description: A young woman becomes the fourth concubine of a wealthy man and soon realizes there's fierce competition for his attention and the associated privileges.. Stars: Gong Li, Jingwu Ma, Saifei He. Writers: Tong Su, Ni Zhen.",
+   "created_at": "2026-02-23T04:16:07.094399+00:00",
+   "source_url": "https://m.media-amazon.com/images/M/MV5BZmY4ZTQ5ZDUtOWYyMy00YTIxLTg2YmItZjkyNjg2MGE5MjhkXkEyXkFqcGc@._V1_.jpg",
+   "techniques": {
+    "lens": "standard/normal lens; shallow depth of field",
+    "mood": "tension, ritual seriousness, restrained authority",
+    "lighting": "low-key with warm practical light from lanterns; soft, directional",
+    "shot_type": "medium; within a room setting",
+    "composition": "leading lines from lanterns toward the man; foreground silhouette, layered depth",
+    "performance": "stoic posture; controlled gesture; implied command",
+    "camera_angle": "eye-level; steady, composed",
+    "color_palette": "warm, desaturated reds and ambers",
+    "production_design": "period-appropriate room with lanterns, drapery, furniture; cultural artifacts"
+   },
+   "description": "Scene_still: An elderly man with a white beard stands in a dimly lit room adorned with red Chinese lanterns and draped textiles. He holds a tool, poised before a ceremonial arrangement hanging from a wooden rack, suggesting a moment of ritual or performance within the household. Warm orange glow from the lanterns casts soft shadows across the room, with framed artwork and ornate furniture visible in the background. The composition centers on the lanterns as a focal point, while the man\u2019s silhouette provides a counterpoint that hints at authority and tradition within the domestic space. The image evokes a quiet, tense atmosphere, implying a private, culturally loaded activity within the larger narrative of aristocratic domestic life. The image\u2019s color palette leans toward warm reds and ambers, enhancing the sense of ritual and control over space and time. The scene feels embedded in a specific cultural moment, balancing ceremonial detail with intimate, restrained emotion. It is a true film frame, not a posed promotional still, capturing a slice of the characters\u2019 daily life and power dynamics.",
+   "content_type": "image/jpeg",
+   "local_filename": "image_00649.jpg"
+  },
+  "status": "indexed",
+  "similarity": 0.505641189660389,
+  "reranker_score": 0.8572105765342712,
+  "diversity_score": 0.6000474035739898
+ },
+ {
+  "id": "fb81dd19-8d62-4bde-9059-e329c780314f",
+  "film_id": "826107b3-e79b-4b1c-9b4c-762cd7b0b479",
+  "type": "scene_still",
+  "media_url": "https://cdn.flick.art/films/tt0101640/images/20260223_041507_f990f085.jpg",
+  "metadata": {
+   "r2_key": "films/tt0101640/images/20260223_041507_f990f085.jpg",
+   "file_size": 159163,
+   "film_info": "Raise the Red Lantern\n (1991) Directed By: Yimou Zhang. Description: A young woman becomes the fourth concubine of a wealthy man and soon realizes there's fierce competition for his attention and the associated privileges.. Stars: Gong Li, Jingwu Ma, Saifei He. Writers: Tong Su, Ni Zhen.",
+   "created_at": "2026-02-23T04:15:07.707203+00:00",
+   "source_url": "https://m.media-amazon.com/images/M/MV5BN2IxMzljNjItMjUwYy00ZGE3LTg0YzktNzRlZGM0NjBkNDQ4XkEyXkFqcGc@._V1_.jpg",
+   "techniques": {
+    "lens": "normal to short-telephoto; shallow depth of field",
+    "mood": "intimidation, restrained tension",
+    "lighting": "low-key, warm red gel; practical lanterns as key light",
+    "shot_type": "medium shot",
+    "composition": "central subject with foreground elements; use of symmetry and leading lines from lanterns",
+    "performance": "subdued, controlled posture; quiet gaze; restrained facial expression",
+    "camera_angle": "eye-level, slightly framed to left of subject",
+    "color_palette": "warm, red-dominant, desaturated otherwise",
+    "production_design": "period-accurate costume; antique furniture; ritual objects; authentic set dressing"
+   },
+   "description": "The image shows a young Chinese woman in traditional attire standing beside a ceremonial table with a vintage phonograph and red lanterns, bathed in warm red light. Her expression is calm yet wary, suggesting a moment of quiet anticipation within a tense house-setting. The frame composition isolates her at center-right, with foreground objects and glowing lanterns creating a claustrophobic, ritual atmosphere. The color palette and props evoke late imperial domestic life, while the lighting emphasizes mood over literal action, signaling underlying power dynamics among concubines. This looks like a genuine narrative moment captured during a scene in Raise the Red Lantern, where ceremony and gaze carry emotional subtext rather than overt movement.",
+   "content_type": "image/jpeg",
+   "local_filename": "image_00601.jpg"
+  },
+  "status": "indexed",
+  "similarity": 0.482697951297956,
+  "reranker_score": 0.8565089106559753,
+  "diversity_score": 0.5995562374591827
+ }
+]

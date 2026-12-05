@@ -1,0 +1,79 @@
+{
+ "scope": "e23:full-ch1-10",
+ "version": 1,
+ "arcs": [
+  {
+   "id": "A1",
+   "span": "ch1",
+   "treatment": "dramatize",
+   "title": "妖胎降世",
+   "rationale": "Premise arc of the whole range: the thunder-ring birth (十九道天雷围着家门口炸了一圈，唯第十九道劈中院中老榆树，ch1:1-3), the cave cold-open with 八尾妖狐's death-sigh “前世欠下的，看来是要还了” (ch1:5-13), 接生婆's abandon-verdict set against 爷爷's refusal (ch1:15-37), 吴半仙's diagnosis (妖狐夺舍、只食血、三年一劫、一生十八劫、唯拜师可活，ch1:63-84) and his roadside death as the first 劫 (ch1:85). Every downstream beat is authored here and the set pieces (天雷围院、兽群围院三拜、七窍流血暴毙) are the opening's highest-energy images; nothing here compresses without losing the premise. Treatment carried over unchanged from the validated pilot plan (s0-arcs@v1 A1)."
+  },
+  {
+   "id": "A2",
+   "span": "ch2",
+   "treatment": "montage",
+   "title": "三年血食",
+   "rationale": "Connective interlude: conflict dips (the feeding crisis is solved by the beasts' nightly offerings) and three years pass. The beats are repetitive by design (夜夜送野物、家里开荤、渐长如常童，ch2:63-79), so they compress into a montage whose passage-of-time is the point; the arc's one plot turn (三岁生日当天村里死了人，ch2:83) lands harder as the montage's closing cliffhanger into A3. The 师父 aside (ch2:15) rides as narrator voice-over, not a cast scene. Treatment carried over from the validated pilot plan (s0-arcs@v1 A2)."
+  },
+  {
+   "id": "A3",
+   "span": "ch3",
+   "treatment": "dramatize",
+   "title": "糖与血",
+   "rationale": "The emotional core and the second 劫: 吴劫's first friendship (a candy reciprocated with a bowl of pheasant blood, ch3:37-47), 老三媳妇's assault at the gate (ch3:51-63), the green eyes watching from the grass (ch3:53, 73), and the retribution corpse on 后山 with the kicking foot gnawed to bone (ch3:89-91). The abuse-to-retribution causality is the arc's whole engine and cannot be compressed without breaking it; dramatize in full. Carried over from the validated pilot plan (s0-arcs@v1 A3)."
+  },
+  {
+   "id": "A4",
+   "span": "ch4",
+   "treatment": "dramatize",
+   "title": "断绳之葬",
+   "rationale": "Escalation to the act-break: the funeral omens (黄纸烧不着、三长两短，ch4:23-29), the shared dream demanding 吴劫's life (ch4:53-57), 马老三's dawn confrontation with the 柴刀 (ch4:59-63), the broken coffin-rope 大凶之兆 (ch4:69-73) and the beast-ritual that alone lets the burial proceed (大黄皮子绕棺三圈、拍棺三下，ch4:79-89), ending on the empty grave (ch4:91). All beats are set pieces and the empty grave is the mid-range exit image; dramatize. Carried over from the validated pilot plan (s0-arcs@v1 A4)."
+  },
+  {
+   "id": "A5",
+   "span": "ch5",
+   "treatment": "dramatize",
+   "title": "破棺回魂",
+   "rationale": "The register shift from omens to an on-screen revenant: the buried wife herself at the window (三长一短的敲击、长满尸斑的浮肿大脸，ch5:7-19), her death-date countdown “还有四天……还有三天……” (ch5:27, 79), and the morning reveal that the grave opened from the inside (土往外翻、棺材板散落且碎，ch5:43) — played against the 盗尸 misdirection the family lets stand (ch5:51). The two night visits escalate rather than repeat (the first knife standoff ch5:29-37 deepens into the blade-through-window ch5:71-83), and the countdown is the act-clock the whole back half runs on; dread accumulation is the arc's engine, so it takes full dramatization, not compression."
+  },
+  {
+   "id": "A6",
+   "span": "ch6",
+   "treatment": "dramatize",
+   "title": "出马弟子",
+   "rationale": "The counter-move and the range's biggest character reversal: the humbling errand to 三十里铺 (最少一百块的看事儿价、好酒好烟、雇驴车相接，ch6:7-17), the arrogant 出马仙 who takes one look at a three-year-old and drops to her knees (ch6:23-47), the fee returned doubled (ch6:79-81), and the revelation that recasts everything the audience knows — a 千年道行的仙家神魂 hides wounded and sleeping in the child, which is why the beasts have worshipped the house since the birth (ch6:83-89). The kneeling reversal is a mandatory set piece; dramatize."
+  },
+  {
+   "id": "A7",
+   "span": "ch7",
+   "treatment": "montage",
+   "title": "备战头七",
+   "rationale": "Prep-and-wait: the 尸鬼 lore (怨气加横死最易尸变、头七魂魄与尸体合二为一，ch7:11-21), the requisitions (无杂毛的大黑狗、三年大公鸡三只、专程订做的寿衣，ch7:27-33), the 杀生刃 sharpening with the red-cloth binding (ch7:59, 77-79), the possible last supper (ch7:61-63) — interleaved with two empty vigils (ch7:37, 51): she never comes, because she senses the 出马弟子 in the house. The waiting is the repetitive-by-design material, so the arc plays as a preparation montage that hard-outs on the black whirlwind, every dog in the village barking at once (ch7:85-91) and 刘婆子's “她来了！” (ch7:97) into A8; the lore and requisition beats ride as 刘婆子's instruction scenes inside the montage."
+  },
+  {
+   "id": "A8",
+   "span": "ch8",
+   "treatment": "dramatize",
+   "title": "群仙登场",
+   "rationale": "The battle's first movement: the gate explosion and the death-sentence claim (“你们害死了我，我要你们全家抵命！”，ch8:1-3), the 尸鬼 unveiled (浮肿、惨白双眼、獠牙、十多厘米青黑指甲，ch8:7-9), the beast wave she tears apart and eats alive (ch8:29-43), 爷爷's strike rebounding off her stone skull (ch8:51-55), 刘婆子's red-hot 烟锅子 countering the 尸气 (ch8:61-63), and the possession — eyes turning 幽绿, a young woman's voice proclaiming “三山皆有主，此家有神灵，大胆邪祟，柳仙在此，还敢造次？！” (ch8:69-75) — until the roosters' crow turns the fight (ch8:77-81) and the arc cuts on 父亲 frozen at the gate holding the black dog (ch8:83). All set pieces; dramatize."
+  },
+  {
+   "id": "A9",
+   "span": "ch9",
+   "treatment": "dramatize",
+   "title": "八尾之影",
+   "rationale": "The climax of the range: the dog's two-meter leap that saves the frozen 父亲 without felling her (ch9:9-13), the beasts reduced to 挂件 on her 铜皮铁骨 with only 大黄皮子 able to throw her down (ch9:11-17), the battle spilling indoors — the 寿衣 as the shield that blinds her to the child (ch9:29-31, 77-81), the mother's body-block and plea (“三嫂……求求你放过我儿子吧……”，ch9:83-87) — and the payoff image the first eight arcs buy: the eight-tailed shadow on the bedroom wall (ch9:93) and the woman's “滚！” through 吴劫's mouth, the golden light that breaks the 尸鬼 (ch9:97-101). Nothing here compresses; dramatize in full."
+  },
+  {
+   "id": "A10",
+   "span": "ch10",
+   "treatment": "dramatize",
+   "title": "三敲了冤孽",
+   "rationale": "Resolution and aftermath: the three knocks that end her (“一敲离魂！”“二敲走魄！”“三敲了冤孽！”，ch10:9-15), the dawn tableau (thirty-plus beast dead buried unsold in the yard corner, ch10:69; the bloodied 大黄皮子's silent farewell answered by 爷爷's “谢谢黄大仙”，ch10:25-33; 刘婆子's scar from forehead to mouth and her lost eye, ch10:35-39), the mother's eyewitness account and the 一体双魂 explanation (ch10:59-63), and the exit pair: the hospital-cart ride's prophecy (六岁之劫她或能相助、九岁之劫最凶、九岁生日当天切勿让他出门，ch10:77-81) and the waking (“三天之后，我醒了……”，ch10:83). The prophecy is the sequel hook and the ride is the emotional payment; dramatize — only the corpse-carting logistics (ch10:67) ride as connective beats."
+  }
+ ],
+ "signed_off_by": "human:pending",
+ "signed_off_at": null,
+ "production_note": "Production run of design §3.2 (L0.6 step ①) on the full e23 scope (ch1-10); it succeeds the validated ch1-4 pilot (l06/arc-plan-ch1-4.json, s0-arcs@v1, PILOT-VALID per l06/pilot-audit.md) as the screen-time allocation of record for these chapters — A1-A4 carry the pilot's treatments, spans and titles over unchanged, and the pilot file remains the record of that validation exercise. This file is a screen-time allocation over arcs only — the synopsis of record remains the plot forest in run2/story-distillate.json; rationales justify treatments, they do not retell. The escalation spine read from the text: 妖胎降世（A1）→ 三年血食（A2）→ 马家祸起（A3-A4，第二劫从糖与血到断绳空坟）→ 破棺回魂（A5）→ 出马弟子（A6）→ 备战头七（A7）→ 群仙登场（A8）→ 八尾之影（A9，range climax）→ 三敲了冤孽（A10）. Sign-off is PENDING (human:pending): per §3.2 the arc plan signs off first, then any CUT/MERGE verdicts; this scope runs preserve-all (see l06/cast-verdicts-ch1-10.json budget_check — 14 of the 10-15 named-on-screen default), so no CUT/MERGE verdicts exist to gate. No arc is cut: ch1-10 is one escalating cause-chain (the 三年一劫 countdown plus the 尸鬼 arc it spawns) with no prunable side-plot — 删支线 has no target in this span; selectivity expresses as montage compression of A2 and A7 instead. Dependent cast verdicts reference this plan as e23-arcs@v1; any revision of this plan invalidates them by rule (design §3.2)."
+}

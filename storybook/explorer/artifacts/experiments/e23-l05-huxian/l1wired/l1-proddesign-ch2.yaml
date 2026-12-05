@@ -1,0 +1,289 @@
+meta:
+  chapter: 2
+  dialogue_budget: 60
+  kind: production-design-sidecar
+  split:
+    tool: scripts/l1_split_reader_proddesign.py (R9a, deterministic)
+    source: l1-output-ch2.yaml
+scenes:
+- setting_slug: 吴家堂屋-日
+  source_fragments:
+  - 7
+  wardrobe_note: '接上章堂屋定策的当场，白日，无人换装。吴半仙：灰蓝色旧长袍、瓜皮小帽，肩挎褪色布褡裢，衣摆沾着连日赶路的尘土。爷爷：深灰色对襟布褂、黑布鞋，灰白短发，皱纹深刻。父亲：深蓝色粗布对襟褂、黑布鞋，短黑发浓眉方脸。吴劫：白布襁褓裹身，尖下巴的狐相小脸与一层细白毛在襁褓边缘露出一角。
+
+    '
+  narrative_focus: 拜师保命的抉择在这场戏里落成一场仓促的交接——吴半仙一刻不多留地抱婴离村，把一线生机变成拦不住的既成事实。
+  dressing_intent: '雨后晌午的堂屋：麻纸窗透进洗过的白亮天光，油灯熄着；方桌条凳与土炕撑开纵深，里屋门洞黑黢黢退在最后；色彩基调是土墙灰黄与家什深褐，炕上那方白襁褓是全场最扎眼的一块白；前景兴趣点是桌上一只凉透的粗瓷碗；氛围是抉择落定后的滞重，谁也没敢道破这桩买卖的价码。
+
+    '
+  override_note:
+    changes:
+    - field: 全章角色命名（各场beats[].cast与dialogue[].speaker）
+      from: 妖胎男婴、男童吴劫、吴父、吴母、大白毛狐狸、黄皮子狐狸群
+      to: 吴劫、父亲、小娟、妖狐眷属
+      grounding: 台账为命名权威——妖胎男婴与男童吴劫同属台账吴劫的两个造型阶段，吴父、吴母命中台账父亲与小娟，大白毛狐狸与黄皮子狐狸群命中台账妖狐眷属（白毛狐狸、黄皮子皆其别名）；个体造型细节一律落action与wardrobe_note，群体以台账群体名上cast；九山村村民为无名群像，cast留空
+      provenance: 同一指代归一
+    note: null
+  beats:
+  - id: B1
+    visual_text: []
+    filler: false
+  - id: B2
+    visual_text: []
+    filler: false
+  - id: B3
+    visual_text: []
+    filler: false
+  - id: B4
+    visual_text: []
+    filler: false
+- setting_slug: 村口土路-日
+  source_fragments:
+  - 7
+  wardrobe_note: '同日紧接前场。父亲仍是那身深蓝粗布对襟褂；小娟枣红粗布斜襟褂外仓促罩了件外衣，乌发松松挽着，产后脸色苍白、脚步虚浮；吴劫仍是同一方白襁褓。吴半仙仍是灰蓝旧长袍、瓜皮小帽，已成倒毙路心的尸身。围观村人为无名群像。
+
+    '
+  narrative_focus: 一尸一婴的静场对照兑现头一道劫——救人者横死道旁、妖胎安然无恙，灾星之名在全村围观里就此落地生根。
+  dressing_intent: '日光惨白的村口土路，前夜雷雨的湿痕与车辙积水还没干透；路边老树立在田垄前，树影缩成一小团；色彩基调惨白与土黄，尸身的灰蓝长袍是路上最深的一块颜色，白襁褓是最近的一块白；前景兴趣点是路心洇开的一小片暗色；纵深顺着土路一直望到村口那头；氛围是围而远的死寂，议论全压成了气声。
+
+    '
+  override_note: null
+  beats:
+  - id: B1
+    visual_text: []
+    filler: false
+  - id: B2
+    visual_text: []
+    filler: false
+  - id: B3
+    visual_text: []
+    filler: false
+- setting_slug: 吴家宅院-日
+  source_fragments:
+  - 7
+  wardrobe_note: '同日稍晚。爷爷仍是深灰对襟布褂、黑布鞋；父亲仍是深蓝褂；爷爷捧出的是拿旧布层层包着的体己钱。上门的吴半仙家人为无名群像。
+
+    '
+  narrative_focus: 丧家寻衅被压成一桩认赔的哑巴亏——爷爷捧钱息事，把怪不得吴家的冤屈咽进肚里，也把本就见底的家底又掏去一层。
+  dressing_intent: '雨后宅院：青砖院墙湿痕未干，院心老榆树焦黑的树冠压下大片阴影，柴垛石磨堆在墙根；色彩基调砖青、木褐与焦黑，院门口是全场压力的聚焦点；前景兴趣点是爷爷手里捧出的那个旧布包；纵深自敞开的院门退到正房门口；氛围是叫骂散去之后更沉的静。
+
+    '
+  override_note: null
+  beats:
+  - id: B1
+    visual_text: []
+    filler: false
+  - id: B2
+    visual_text: []
+    filler: false
+- setting_slug: 村口土路-日
+  source_fragments:
+  - 8
+  wardrobe_note: '数日后白日。父亲仍是那身洗得发白的深蓝粗布对襟褂，鞋面沾着土；路边村人为无名群像。
+
+    '
+  narrative_focus: 让丧门星的污名从背后议论变成当面看得见的孤立——父亲在自家村口的土路上成了外人，为往后全村的凉薄预先铺底。
+  dressing_intent: '数日后的村口土路：路面晒得发白，田垄的绿意闷得发灰；村人三三两两聚在老树荫下说闲话；色彩基调土黄与灰蓝布衫，父亲那身深蓝褂子孤零零走在路中央；前景兴趣点是土墙后半探半缩的几颗脑袋；氛围是隔着一层看不见的墙的疏远。
+
+    '
+  override_note: null
+  beats:
+  - id: B1
+    visual_text: []
+    filler: false
+  - id: B2
+    visual_text: []
+    filler: false
+- setting_slug: 吴家堂屋-日
+  source_fragments:
+  - 8
+  wardrobe_note: '数日后白日，堂屋愁云惨雾。爷爷、父亲仍是各自那身对襟褂；小娟枣红斜襟褂，眼窝陷了一圈；吴劫仍是白襁褓，襁褓里一双狐狸似的眼睛饿得发绿。
+
+    '
+  narrative_focus: 断粮把又怕又疼的两难逼到绝境——满屋人守着饿得眼睛发绿的孩子束手无策，母亲的泪与男人的枯坐写尽这个家丢不下也养不活的窘局。
+  dressing_intent: '灰蒙蒙的堂屋：麻纸窗透进的天光发闷，油灯没点；桌上几样饭食早凉透了没人动一筷子；色彩基调灰黄压得极低；前景兴趣点是桌上纹丝未动的一双筷子；土炕上那方白襁褓是全场最刺眼的一块白，饿哭声一阵一阵从那里传出来；氛围是一屋子各怀心事的沉默。
+
+    '
+  override_note: null
+  beats:
+  - id: B1
+    visual_text: []
+    filler: false
+  - id: B2
+    visual_text: []
+    filler: false
+  - id: B3
+    visual_text: []
+    filler: false
+- setting_slug: 吴家宅院-夜
+  source_fragments:
+  - 9
+  - 10
+  wardrobe_note: '同夜深更，接C2S5当日深夜。父亲中夜起身，只披了件外褂、趿着布鞋；爷爷惊起仓促披衣——老爷子年轻时当过兵、打过鬼子，做过大刀队的小队长，年近七十身子依旧硬朗；他顺手从里屋抄起多年裹布收着的宽背大砍刀，老铁刀身、刀柄缠布浸着陈年汗渍，裹布都来不及解净，刃口在夜里一线寒光（此刀平日裹布收着，与后章头七夜重新启用磨亮的形态衔接）。吴劫在屋内炕上，隔着窗纸只闻哭声。
+
+    '
+  narrative_focus: 掷砖与亮刀是人这一边恐惧的两次出手，也全落了空——兽群示好被当成了冒犯，门口那堆带血的野兔当场翻案，逼爷爷重新掂量畜生的来意。
+  dressing_intent: '深夜宅院：青蓝夜色打底，正房窗纸透出油灯一点暖光，是全场唯一的人间光源；一双双兽眼在黑暗里发亮，是夜里唯一会动的光点；白狐黄鼬弓背缩颈、贴地穿行，剪影鬼鬼祟祟；前景兴趣点是窗台上那只大白毛狐狸与院里半块砖头；老榆树焦黑的枝干张在半空撑起纵深；氛围从死寂到炸裂，再落回面面相觑的余悸。
+
+    '
+  override_note: null
+  beats:
+  - id: B1
+    visual_text: []
+    filler: false
+  - id: B2
+    visual_text: []
+    filler: false
+  - id: B3
+    visual_text: []
+    filler: false
+  - id: B4
+    visual_text: []
+    filler: false
+  - id: B5
+    visual_text: []
+    filler: false
+  - id: B6
+    visual_text: []
+    filler: false
+  - id: B7
+    visual_text: []
+    filler: false
+  - id: B8
+    visual_text: []
+    filler: false
+  - id: B9
+    visual_text: []
+    filler: false
+  - id: B10
+    visual_text: []
+    filler: false
+  - id: B11
+    visual_text: []
+    filler: false
+  - id: B12
+    visual_text: []
+    filler: false
+- setting_slug: 吴家堂屋-夜
+  source_fragments:
+  - 10
+  wardrobe_note: '与C2S6同一夜的下半夜，连场无人换装；灶火燃起，桌上添了粗瓷大碗；吴劫仍是白襁褓。
+
+    '
+  narrative_focus: 一碗温热的兔血解开断粮死局——这家人头一回受用兽群的馈赠，灶火与荤香把连日的敌意炖成了过日子的实惠。
+  dressing_intent: '当夜堂屋：灶膛火光一跳一跳，把一家人的影子放大在土墙上，是全场主光源；锅里兔肉的荤香与白汽漫开，油灯退成次一等的光；色彩基调暖橘头一回压过夜蓝；前景兴趣点是灶台边接血的粗瓷碗；土炕上襁褓小小一团渐渐安稳；氛围是连日阴云里难得的一口热乎气。
+
+    '
+  override_note: null
+  beats:
+  - id: B1
+    visual_text: []
+    filler: false
+  - id: B2
+    visual_text: []
+    filler: false
+  - id: B3
+    visual_text: []
+    filler: false
+- setting_slug: 吴家宅院-夜
+  source_fragments:
+  - 11
+  wardrobe_note: '自此以后的跨季夜院蒙太奇：父亲衣裳随季节由单褂换到絮棉袄；兽群皮毛随节气由清瘦换到丰绒；屋门口一侧的野味由野鸡肥兔到两条鱼轮换；吴劫的襁褓也随月龄换成了小衣小袄。
+
+    '
+  narrative_focus: 兽群由夜袭者变成准时的供货人——一次次不动声色的交割里，这家人从惊惧滑向心照不宣，人兽之间立起一套谁也不说破的默契。
+  dressing_intent: '夜夜如此的宅院在季节里流转：雨湿的青砖、满地落叶、压实的积雪、开春化冻的泥泞，窗纸那点油灯暖光始终不变；兽群眼睛次第亮起又退入黑暗，屋门口一侧一次次码上野味；老榆树的影子随季节疏了又密；前景兴趣点是雪地上兽群一串浅浅的爪印；氛围由诡秘渐渐过成日常。
+
+    '
+  override_note: null
+  beats:
+  - id: B1
+    visual_text: []
+    filler: false
+  - id: B2
+    visual_text: []
+    filler: false
+  - id: B3
+    visual_text: []
+    filler: false
+- setting_slug: 集市-日
+  source_fragments:
+  - 11
+  wardrobe_note: '集市白日。父亲仍是家常那身深蓝对襟褂，袖口挽起，面前支着简易木架；赶集的村人为无名群像。
+
+    '
+  narrative_focus: 把吴家的转运亮到全村眼前——摊前的荤腥与馋眼让这怪胎户头一回尝到被羡慕的滋味，村人的目光里从此掺进了嫉妒。
+  dressing_intent: '尘土飞扬的乡集：摊棚挨着摊棚，人声牲口声混作一片；色彩基调是灰扑扑的土黄与蓝布，父亲的野味摊是全场唯一挂荤腥的一角，野鸡的毛色在灰底里扎出一点艳；前景兴趣点是摊前攒动的人头与直咽口水的喉结；氛围是热闹底下裹着一层酸溜溜的馋。
+
+    '
+  override_note: null
+  beats:
+  - id: B1
+    visual_text: []
+    filler: false
+  - id: B2
+    visual_text: []
+    filler: false
+- setting_slug: 吴家堂屋-日
+  source_fragments:
+  - 12
+  wardrobe_note: '跨三年的蒙太奇：吴劫从襁褓到学步再到三岁，白毛一年年褪净、狐相一年年收敛，专有一件不合身的旧白布小褂常年罩身，满屋灰黑衣色里独他一身白；爷爷、父亲的衣褂浆洗得旧而干净；父亲与小娟肉眼可见地胖了一圈。
+
+    '
+  narrative_focus: 三年的饭桌把灾星养成了越长越秀气的孩子——吐饭的细节守住他永远的不正常，俊美与怪胎的反差为三岁这道劫坎攒足悬念。
+  dressing_intent: '三年流转的堂屋：麻纸窗的天光随季节换着冷暖角度，饭桌上的荤腥一年比一年厚实；色彩基调从灰黄渐渐润出油光；前景兴趣点是桌上一碗永远归吴劫的血与小娟递到一半的饭勺；纵深退向炕上一年年长高的那一小只；氛围是日子过起来的松快，底下压着数到三岁就绷紧的那根弦。
+
+    '
+  override_note:
+    changes:
+    - field: wardrobe_note（吴劫造型）
+      from: 小红花棉袄与虎头棉鞋
+      to: 常年一件不合身的旧白布小褂，冬日内絮棉、满屋灰黑他独一身白
+      grounding: 视觉参考方向优先于阶段稿造型——吴劫专有一件不合身的旧白布小褂，与后章素白寿衣同色系暗扣；台账对其着装无约束；与ch7章同名覆盖保持一致
+      provenance: 场景库覆盖
+    note: null
+  beats:
+  - id: B1
+    visual_text: []
+    filler: false
+  - id: B2
+    visual_text: []
+    filler: false
+  - id: B3
+    visual_text: []
+    filler: false
+  - id: B4
+    visual_text: []
+    filler: false
+  - id: B5
+    visual_text: []
+    filler: false
+- setting_slug: 吴家宅院-夜
+  source_fragments:
+  - 12
+  wardrobe_note: '三岁生日前夜，盛夏旱象已显：夜行的兽群皮毛清瘦发暗；屋里的吴劫贴身那件旧白布小褂，睡熟的小影映在窗纸上。
+
+    '
+  narrative_focus: 以夜供仪式的如常反衬劫数的将临——当年惊悚的窗台白狐如今成了守望的剪影，一句追叙把三岁生日钉成悬在全村头顶的日子。
+  dressing_intent: '闷热无风的旱夜宅院：夜空发浑，月亮蒙着黄晕；老榆树焦黑的枝叶纹丝不动，院里一丝风也没有；窗纸透着油灯一点暖光，兽眼次第亮起又次第隐去；色彩基调浑黄与青黑；前景兴趣点是窗台上大白毛狐狸回头一望又悄然跃下的剪影；氛围是如常底下透着不对劲的静，像在等什么落地。
+
+    '
+  override_note:
+    changes:
+    - field: 本场时序设定
+      from: 片段12止于追叙（三岁生日那一天果真应了劫），未给收束场景与时点
+      to: 设为三岁生日前夜的旱夜宅院，兽群夜供如常
+      grounding: ch3片段13明言三岁生日当天正逢村中大旱、大人一早下地浇地；本场只承载既定的夜供仪式与原文追叙旁白，不搬演任何后章事件
+      provenance: 时段推定
+    note: null
+  beats:
+  - id: B1
+    visual_text: []
+    filler: false
+  - id: B2
+    visual_text: []
+    filler: false
+  - id: B3
+    visual_text: []
+    filler: false
+beat_ledger: []

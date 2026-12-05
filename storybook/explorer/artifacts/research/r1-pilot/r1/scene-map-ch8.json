@@ -1,0 +1,42 @@
+{
+ "chapter": 8,
+ "scenes": [
+  {
+   "setting": "九山村“我”家院子（头七夜，决战：尸鬼破门→群兽扑尸→爷爷砍头→刘婆子招仙缠斗→公鸡放门→尸鬼欲逃）",
+   "time": "头七夜，接上章“她来了！”之后连续进行",
+   "ids": ["c8p1", "c8p2", "c8p3", "c8p4", "c8p5", "c8p6", "c8p7", "c8p8", "c8p9", "c8p10", "c8p11", "c8p12", "c8p13", "c8p14", "c8p15", "c8p16", "c8p17", "c8p18", "c8p19", "c8p20", "c8p21", "c8p22", "c8p23", "c8p24", "c8p25", "c8p26", "c8p27", "c8p28", "c8p29", "c8p30", "c8p31", "c8p32", "c8p33", "c8p34", "c8p35", "c8p36", "c8p37", "c8p38", "c8p39", "c8p40", "c8p41", "c8p42"],
+   "premise_ids": ["c8p1", "c8p4", "c8p7", "c8p15"],
+   "turn_at": "c8p37"
+  }
+ ],
+ "spine_refs": [
+  "尸鬼正式现身：门板飞碎+索命宣言（要全家抵命/杀吴劫）",
+  "兽群扑尸：白毛黄皮子率群围攻，反被尸鬼撕兽吞吃",
+  "爷爷砍颅刀震回（尸鬼头硬如石），尸鬼惧刀（杀生刃应验）",
+  "刘婆子烟锅子化解尸气、招仙（柳仙上身，腔调变年轻女声）以火光敲尸",
+  "大公鸡啼鸣惊尸欲逃，爸持物堵门口"
+ ],
+ "plants": [
+  {"plant_ref": "尸鬼开口索命“把吴劫那小子叫出来”（点名“我”）", "state": "planted", "chunk": "c8p8"},
+  {"plant_ref": "c7p14 备器三样 → 大公鸡实战惊尸（payoff）", "state": "payoff_same_chapter", "chunk": "c8p41"},
+  {"plant_ref": "c7p40 杀生刃 → 尸鬼惧刀（payoff）", "state": "payoff_same_chapter", "chunk": "c8p28"},
+  {"plant_ref": "c4p40 背白毛大黄皮子 → 率兽扑尸再战（payoff）", "state": "payoff_same_chapter", "chunk": "c8p16"},
+  {"plant_ref": "c6p42 千年神魂/柳仙仙家体系（刘婆子招仙之“柳仙”）", "state": "planted", "chunk": "c8p37"},
+  {"plant_ref": "尸鬼惧公鸡/啼鸣克尸（规则确立）", "state": "planted", "chunk": "c8p41"}
+ ],
+ "episode_hook": {
+  "ends_on_hook": true,
+  "internal_hooks": [
+   "爸拿什么堵门？能否拦住欲逃的尸鬼？（c8p42 章末定格）",
+   "尸鬼为何点名要杀吴劫而非全家？",
+   "柳仙火光能收了这邪物吗？（c8p38 未决）"
+  ]
+ },
+ "source_defects": [
+  {"chunk": "c8p7", "defect": "“让进尽快进入地府投胎”——“让进”衍字/错字，语义应为“让你”"},
+  {"chunk": "c8p21", "defect": "“鲜血顺着他的嘴角滑落”——主语为尸鬼（她），代词性别错位"},
+  {"chunk": "c8p12", "defect": "“完美化身”应为“完美结合/合体”之误用（语境为魂魄+僵尸合体）"}
+ ],
+ "confidence": "high",
+ "flags": ["battle_chapter", "payoff_heavy_chapter", "summoning_scene"]
+}

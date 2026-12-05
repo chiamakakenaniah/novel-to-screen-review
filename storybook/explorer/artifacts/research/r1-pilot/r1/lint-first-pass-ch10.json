@@ -1,0 +1,31 @@
+{
+ "ok": false,
+ "fails": 4,
+ "reports": 0,
+ "issues": [
+  {
+   "level": "FAIL",
+   "code": "JOIN",
+   "where": "c10p11",
+   "detail": "surviving 行未被任何片段的 source_chunks 引用"
+  },
+  {
+   "level": "FAIL",
+   "code": "JOIN",
+   "where": "c10p15",
+   "detail": "surviving 行未被任何片段的 source_chunks 引用"
+  },
+  {
+   "level": "FAIL",
+   "code": "JOIN",
+   "where": "c10p24",
+   "detail": "surviving 行未被任何片段的 source_chunks 引用"
+  },
+  {
+   "level": "FAIL",
+   "code": "JOIN",
+   "where": "c10p25",
+   "detail": "surviving 行未被任何片段的 source_chunks 引用"
+  }
+ ]
+}

@@ -1,0 +1,51 @@
+{
+  "success": true,
+  "query": "黄鼬黄鼠狼回头张望特写照片",
+  "count": 6,
+  "ranked": true,
+  "captioned_count": 6,
+  "results": [
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/e84756aa2160.jpg",
+      "caption": "一只棕色白腹的黄鼬在绿草地间，画面清晰。",
+      "source": "wapbaike.baidu.com",
+      "original_width": "664px",
+      "original_height": "396px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/1c255bffcb35.jpg",
+      "caption": "雪地中的黄鼬，棕黄色毛发，蓬松大尾巴，画面清晰。",
+      "source": "wapbaike.baidu.com",
+      "original_width": "692px",
+      "original_height": "429px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/1ab5ecc80850.jpg",
+      "caption": "草地上的黄鼬，有水印和logo，含文字：图。",
+      "source": "699pic.com",
+      "original_width": "450px",
+      "original_height": "300px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/944d26a9933c.jpg",
+      "caption": "黄鼬立于开满黄花的草地，画面有水印。",
+      "source": "699pic.com",
+      "original_width": "450px",
+      "original_height": "300px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/0556b17c8ec3.jpg",
+      "caption": "拼接图展示黄鼠狼与白鼬，文字：黄鼠狼、白鼬。",
+      "source": "k.sina.cn",
+      "original_width": "576px",
+      "original_height": "337px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/2414153e2749.jpg",
+      "caption": "一只憔悴的黄鼬站在美国国旗前，画面带文字：“惹不起的黄鼬 实力高深莫测”。",
+      "source": "v.qq.com",
+      "original_width": "Nonepx",
+      "original_height": "Nonepx"
+    }
+  ]
+}

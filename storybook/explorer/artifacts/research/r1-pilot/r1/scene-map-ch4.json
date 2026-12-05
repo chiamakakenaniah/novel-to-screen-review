@@ -1,0 +1,35 @@
+{
+  "chapter": 4,
+  "scenes": [
+    {
+      "setting": "九山村：马老三家（夜/停灵/下葬）、“我”家（夜梦/晨间对峙）、后山",
+      "time": "死亡次日→停灵三日→下葬日→安葬次日",
+      "ids": ["c4p1", "c4p2", "c4p3", "c4p4", "c4p5", "c4p6", "c4p7", "c4p8", "c4p9", "c4p10", "c4p11", "c4p12", "c4p13", "c4p14", "c4p15", "c4p16", "c4p17", "c4p18", "c4p19", "c4p20", "c4p21", "c4p22", "c4p23", "c4p24", "c4p25", "c4p26", "c4p27", "c4p28", "c4p29", "c4p30", "c4p31", "c4p32", "c4p33", "c4p34", "c4p35", "c4p36", "c4p37", "c4p38", "c4p39", "c4p40", "c4p41", "c4p42", "c4p43", "c4p44", "c4p45", "c4p46"],
+      "premise_ids": ["c4p1", "c4p4", "c4p6"],
+      "turn_at": "c4p31"
+    }
+  ],
+  "spine_refs": ["烧纸不燃三长两短（死者怨气指向我家）", "全家同夜托梦讨命", "爷爷推“我”出面逼退马老三", "白毛大黄皮子拍棺三下放行下葬", "坟被掘尸身失踪"],
+  "plants": [
+    {"plant_ref": "尸体嘴角诡异笑容、眼睁着（死不安息）", "state": "planted_open", "chunk": "c4p6"},
+    {"plant_ref": "我爸的纸烧不着/三长两短（供香纸钱不收）", "state": "payoff_same_chapter", "chunk": "c4p12"},
+    {"plant_ref": "全家（除“我”）同夜同梦：讨命/杀“我”否则老吴家陪葬", "state": "payoff_same_chapter", "chunk": "c4p28"},
+    {"plant_ref": "抬棺绳断（棺不出门不落地之大忌）", "state": "payoff_same_chapter", "chunk": "c4p35"},
+    {"plant_ref": "背有白毛的巨大黄皮子", "state": "planted_open", "chunk": "c4p40"},
+    {"plant_ref": "墓被掘、尸体不翼而飞", "state": "planted_open", "chunk": "c4p46"}
+  ],
+  "episode_hook": {
+    "ends_on_hook": true,
+    "internal_hooks": [
+      "尸身去向何方？谁掘的坟？（c4p46 章末开放）",
+      "白毛大黄皮子是何身份？（c4p40-42 与兽群供养线相连）",
+      "马老三是否会再来寻仇？（c4p32 灰溜溜离开）"
+    ]
+  },
+  "source_defects": [
+    {"chunk": "c4p2", "defect": "人称混乱：隐约中好像有人喊“她老婆”的名字（应为马老三媳妇之名），口语代词交错"},
+    {"chunk": "c4p36", "defect": "长句连排无断句，风俗解释混叙述"}
+  ],
+  "confidence": "high",
+  "flags": ["funeral_customs_chapter", "dual_dream_sequence"]
+}

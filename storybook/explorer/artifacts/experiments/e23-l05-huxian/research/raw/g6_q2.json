@@ -1,0 +1,37 @@
+{
+  "success": true,
+  "query": "八十年代中国东北农村贫穷村庄的老照片，土坯房泥墙院子里的农家生活",
+  "count": 4,
+  "ranked": true,
+  "captioned_count": 4,
+  "results": [
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/95e6f8818307.jpg",
+      "caption": "航拍地坑院村落，黄土地带冬景。",
+      "source": "百度百科",
+      "original_width": "973px",
+      "original_height": "973px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/b3eb4f66fc8d.jpg",
+      "caption": "三联生活周刊封面，乡村老人孩子与狗走过木屋菜地，包含文字：三联生活周刊、民宿、乡愁与精神之根、到乡村去、2016.12.19、2016年第51期、www.lifeweek.com.cn、917、ISSN1005-1803、邮发代号82-20、定价15元及条形码。",
+      "source": "Scribd",
+      "original_width": "768px",
+      "original_height": "1024px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/9d2f95694a39.jpg",
+      "caption": "错落有致的传统黑瓦白墙古村落，适合做背景图。",
+      "source": "知乎专栏",
+      "original_width": "1080px",
+      "original_height": "752px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/f60ddd98bfbe.jpg",
+      "caption": "徽派古村落，白墙黛瓦沿小溪而建，墙上挂红灯笼。",
+      "source": "北欧绿色邮报网-GREENPOST.SE",
+      "original_width": "3264px",
+      "original_height": "2448px"
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "success": true,
+  "query": "煤油灯昏暗灯光老照片",
+  "count": 6,
+  "ranked": true,
+  "captioned_count": 5,
+  "results": [
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/ad76422f1964.jpeg",
+      "caption": "",
+      "source": "潮新闻",
+      "original_width": "3744px",
+      "original_height": "4480px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/456080cce2e4.jpeg",
+      "caption": "水墨画：屋内一家三口围坐用餐，左下角有红色印章。",
+      "source": "搜狐",
+      "original_width": "1240px",
+      "original_height": "1233px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/9d9bb8980d10.jpg",
+      "caption": "银色复古煤油灯商品图，文字：复古煤油灯-银色、24CM/9.4in、11.5CM/4.5in、15.5CM/6.1in、7235-07-净重约0.43kg。",
+      "source": "淘宝好物网- Taobao",
+      "original_width": "1024px",
+      "original_height": "1024px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/483ab2fd1b9f.png",
+      "caption": "复古怀旧书桌，摆放着旧照片、书籍与收音机。适合做背景图",
+      "source": "稿定AI",
+      "original_width": "1536px",
+      "original_height": "2048px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/8a86f26ae800.jpg",
+      "caption": "露营照明灯广告，三脚架强光灯照亮营地。图中文字：德国品质、高亮白光、营地照得更清楚、户外露营充电照明灯、强光照明、充电便携、超长续航。",
+      "source": "淘宝好物网- Taobao",
+      "original_width": "1254px",
+      "original_height": "1254px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/f6c301f07b3a.jpg",
+      "caption": "黑白老照片，人群在“丰石油商”店前排队长，含文字“北京市石油公司海…”，画面颗粒感强，右下角有水印“WWW.CPANET.ORG.CN”。",
+      "source": "中国摄影家协会",
+      "original_width": "1181px",
+      "original_height": "765px"
+    }
+  ]
+}

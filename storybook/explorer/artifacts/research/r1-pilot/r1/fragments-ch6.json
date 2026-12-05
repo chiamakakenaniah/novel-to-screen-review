@@ -1,0 +1,524 @@
+{
+ "fragments": [
+  {
+   "fid": "f1",
+   "chapter": 6,
+   "scene": "S1 清晨·守夜之后（“我”家）",
+   "source_chunks": [
+    "c6p1",
+    "c6p3",
+    "c6p4"
+   ],
+   "covered_chunks": [
+    "c6p1",
+    "c6p3",
+    "c6p4"
+   ],
+   "beats": [
+    {
+     "text": "旁白：马老三媳妇已经连着来我家两天了，每次过来只留下一句话——全家人前所未有的恐慌。",
+     "source": "c6p1.1",
+     "role": "spine",
+     "est_sec": 3.25
+    },
+    {
+     "text": "一晚上，一家人都没有睡——只有三岁的“我”睡得很香。",
+     "source": "c6p3.1",
+     "role": "image",
+     "punctuates": "全家失眠/孩子酣睡对比",
+     "est_sec": 3.25
+    },
+    {
+     "text": "第二天一早，爷爷做了一个决定：让我爸去三十里铺，找一个叫刘婆子的出马仙，帮忙解决家里的事情。",
+     "source": "c6p4.1",
+     "role": "spine",
+     "punctuates": "晨间决定",
+     "est_sec": 3.25
+    }
+   ],
+   "dialogue": [],
+   "sound": [
+    "鸡鸣"
+   ],
+   "inventions": [],
+   "est_sec": 9.75
+  },
+  {
+   "fid": "f2",
+   "chapter": 6,
+   "scene": "S2 日·请仙（三十里铺→家，旁白+驴车蒙太奇）",
+   "source_chunks": [
+    "c6p5",
+    "c6p6",
+    "c6p7",
+    "c6p8",
+    "c6p9",
+    "c6p10",
+    "c6p11"
+   ],
+   "covered_chunks": [
+    "c6p5",
+    "c6p6",
+    "c6p7",
+    "c6p8",
+    "c6p9",
+    "c6p10",
+    "c6p11"
+   ],
+   "beats": [
+    {
+     "text": "旁白：这刘婆子开价很贵——帮人看事儿最少一百块钱，还要好酒好烟地伺候着。那时候普通工人一天才一块多钱的工资，一百块对“我家”是一笔不小的开支。可钱哪有孙子的命重要？何况那马老三媳妇还要对全家不利。",
+     "source": "c6p5.1",
+     "role": "world",
+     "merge_group": "g1",
+     "est_sec": 3.25
+    },
+    {
+     "text": "爸一大早带着俩黑眼圈跑到了三十里铺，带够了钱和礼品去请。",
+     "source": "c6p8.1",
+     "role": "story",
+     "punctuates": "黑眼圈赶路",
+     "est_sec": 3.25
+    },
+    {
+     "text": "刘婆子架子很大，一般人很难请得动——爸好说歹说她才答应来一趟，而且还不能走着来，必须坐驴车。爸只好又花了几块钱雇了一辆驴车，把她从三十里铺请到家里。",
+     "source": "c6p9.1",
+     "role": "story",
+     "punctuates": "驴车进村",
+     "est_sec": 3.25
+    },
+    {
+     "text": "刘婆子六十多岁，裹着小脚，手里拿着一杆烟袋锅子，说话总是仰着头，好像将所有人都不放在眼里。爷爷看了她也十分客气——主要是听说这老婆子道行很高，帮人看事儿从来没有失手的时候。",
+     "source": "c6p10.1",
+     "role": "texture",
+     "punctuates": "烟袋锅子仰头亮相",
+     "est_sec": 3.25
+    }
+   ],
+   "dialogue": [],
+   "sound": [
+    "驴车铃",
+    "烟袋锅子吧嗒"
+   ],
+   "inventions": [],
+   "est_sec": 13.0
+  },
+  {
+   "fid": "f3",
+   "chapter": 6,
+   "scene": "S3 院中·初见跪拜（转折）",
+   "source_chunks": [
+    "c6p12",
+    "c6p13",
+    "c6p14",
+    "c6p15",
+    "c6p16",
+    "c6p17",
+    "c6p18"
+   ],
+   "covered_chunks": [
+    "c6p12",
+    "c6p13",
+    "c6p14",
+    "c6p15",
+    "c6p16",
+    "c6p17",
+    "c6p18"
+   ],
+   "beats": [
+    {
+     "text": "刘婆子抽了一口烟，从鼻孔里哼出几个字。爷爷听闻，连忙让母亲将“我”从屋子里领了出来。",
+     "source": "c6p12.1",
+     "role": "story",
+     "est_sec": 3.25
+    },
+    {
+     "text": "刘婆子低头扫了“我”一眼——没曾想只是一眼，她顿时脸色大变，像是看到了什么十分可怕的东西一样，竟直接“噗通”一下跪在“我”面前，浑身瑟瑟发抖。",
+     "source": "c6p14.1",
+     "role": "spine",
+     "punctuates": "噗通跪地",
+     "est_sec": 3.25
+    },
+    {
+     "text": "说着，就朝着“我”连磕了几个响头。这一幕把全家人都看愣了——好容易大老远请来的刘婆子，一进门就给三岁孩子磕头，这是咋回事？",
+     "source": "c6p15.1",
+     "role": "reaction",
+     "merge_group": "g2",
+     "est_sec": 3.25
+    },
+    {
+     "text": "而懵懂无知的“我”，看着刘婆子朝自己磕头，只是笑了笑，觉得很好玩。",
+     "source": "c6p18.1",
+     "role": "reaction",
+     "punctuates": "孩子觉得好玩",
+     "est_sec": 3.25
+    }
+   ],
+   "dialogue": [
+    {
+     "speaker": "刘婆子",
+     "addressee": "爸/爷爷",
+     "line": "孩子呢？带出来给我瞧瞧。",
+     "source": "c6p12.1",
+     "delivery": "鼻孔哼出，仰头不看人"
+    },
+    {
+     "speaker": "刘婆子",
+     "addressee": "“我”（仙家）",
+     "line": "晚辈三十里铺出马弟子刘氏，家中供奉常仙四十年，惊扰仙家法架，还望仙家勿要怪罪。",
+     "source": "c6p14.1",
+     "delivery": "跪地发抖"
+    }
+   ],
+   "sound": [
+    "磕头闷响"
+   ],
+   "inventions": [],
+   "est_sec": 25.75
+  },
+  {
+   "fid": "f4",
+   "chapter": 6,
+   "scene": "S3 院中·仙家不开口（三轮对白）",
+   "source_chunks": [
+    "c6p20",
+    "c6p21",
+    "c6p22",
+    "c6p23",
+    "c6p24"
+   ],
+   "covered_chunks": [
+    "c6p20",
+    "c6p21",
+    "c6p22",
+    "c6p23",
+    "c6p24"
+   ],
+   "beats": [
+    {
+     "text": "爷爷愣了一下，连忙过去搀扶刘婆子。刘婆子跪在地上，都不敢抬头看“我”一眼。",
+     "source": "c6p20.1",
+     "role": "story",
+     "est_sec": 3.25
+    },
+    {
+     "text": "刘婆婆如蒙大赦，这才战战兢兢地起身，退到了一旁。",
+     "source": "c6p24.1",
+     "role": "story",
+     "punctuates": "如蒙大赦起身",
+     "est_sec": 3.25
+    }
+   ],
+   "dialogue": [
+    {
+     "speaker": "爷爷",
+     "addressee": "刘婆子",
+     "line": "您这也太客气了，怎么给小孩子磕起头来，赶紧起来。",
+     "source": "c6p20.1"
+    },
+    {
+     "speaker": "刘婆子",
+     "addressee": "爷爷",
+     "line": "仙家不开口，弟子不敢起身。",
+     "source": "c6p21.1"
+    },
+    {
+     "speaker": "爷爷",
+     "addressee": "“我”（小劫）",
+     "line": "小劫，还不快让刘婆婆起来。",
+     "source": "c6p22.1"
+    },
+    {
+     "speaker": "“我”（三岁）",
+     "addressee": "刘婆子",
+     "line": "起来吧。",
+     "source": "c6p23.1",
+     "delivery": "奶声奶气"
+    }
+   ],
+   "sound": [],
+   "inventions": [],
+   "est_sec": 20.0
+  },
+  {
+   "fid": "f5",
+   "chapter": 6,
+   "scene": "S3 院中·班门弄斧之问",
+   "source_chunks": [
+    "c6p26",
+    "c6p27",
+    "c6p28",
+    "c6p29",
+    "c6p30"
+   ],
+   "covered_chunks": [
+    "c6p26",
+    "c6p27",
+    "c6p28",
+    "c6p29",
+    "c6p30"
+   ],
+   "beats": [],
+   "dialogue": [
+    {
+     "speaker": "刘婆子",
+     "addressee": "爷爷/爸",
+     "line": "我说二位，你们家里供奉着这么一位厉害的仙家，怎么还要请我老婆子出手，这不是让我老婆子班门弄斧吗？",
+     "source": "c6p26.1",
+     "delivery": "松气后带怨怪"
+    },
+    {
+     "speaker": "爷爷",
+     "addressee": "刘婆子",
+     "line": "仙家……什么仙家，我们家里根本没立堂口，也不认识什么仙家，刘婆婆这话什么意思？",
+     "source": "c6p27.1",
+     "delivery": "对出马仙事略懂，困惑"
+    },
+    {
+     "speaker": "刘婆子",
+     "addressee": "爷爷",
+     "line": "你孙子身上就有一位很厉害的仙家，比我认识的所有仙家都厉害百倍。老婆子我这点道行，跟那仙家相比简直不堪一提，我看我还是走吧，就不要留在这里出丑了。",
+     "source": "c6p28.1",
+     "delivery": "摇头叹息"
+    },
+    {
+     "speaker": "爸",
+     "addressee": "刘婆子",
+     "line": "可他才是个三岁的孩子，什么都不会啊，要不然我们也不会大老远将您给请过来。",
+     "source": "c6p29.1",
+     "delivery": "焦急"
+    },
+    {
+     "speaker": "刘婆子",
+     "addressee": "爸/爷爷",
+     "line": "我能不能再看看孩子？",
+     "source": "c6p30.1",
+     "delivery": "沉吟后狐疑"
+    }
+   ],
+   "sound": [],
+   "inventions": [],
+   "est_sec": 51.25
+  },
+  {
+   "fid": "f6",
+   "chapter": 6,
+   "scene": "S4 屋内·探魂（复检）",
+   "source_chunks": [
+    "c6p32",
+    "c6p33",
+    "c6p34",
+    "c6p35",
+    "c6p36",
+    "c6p37",
+    "c6p38",
+    "c6p39"
+   ],
+   "covered_chunks": [
+    "c6p32",
+    "c6p33",
+    "c6p34",
+    "c6p35",
+    "c6p36",
+    "c6p37",
+    "c6p38",
+    "c6p39"
+   ],
+   "beats": [
+    {
+     "text": "爸说罢就要喊“我”出来，刘婆子却突然拦住了他。说着，刘婆婆迈着三寸金莲，直接进了屋。",
+     "source": "c6p34.1",
+     "role": "story",
+     "merge_group": "g3",
+     "est_sec": 3.25
+    },
+    {
+     "text": "再次看到“我”，刘婆子依旧毕恭毕敬，脸上的皱纹都笑成了一朵花。她突然伸出一只手来，直接放在了“我”的天灵盖上，然后闭上眼睛，嘴里念念叨叨——然后浑身就哆嗦了起来。",
+     "source": "c6p36.1",
+     "role": "spine",
+     "punctuates": "手搭天灵盖",
+     "est_sec": 3.25
+    },
+    {
+     "text": "只是过了片刻，刘婆子突然睁开眼睛，连着后退了好几步，再次跪在了地上，朝着“我”磕了三个响头。随后，她有些惊慌地出了屋子，爸和爷爷赶紧跟了出去。",
+     "source": "c6p37.1",
+     "role": "spine",
+     "merge_group": "g4",
+     "punctuates": "退步再跪三响头",
+     "est_sec": 3.25
+    }
+   ],
+   "dialogue": [
+    {
+     "speaker": "刘婆子",
+     "addressee": "爸",
+     "line": "别，还是我进去瞧吧，别惊扰了仙家。",
+     "source": "c6p33.1",
+     "delivery": "小心翼翼"
+    },
+    {
+     "speaker": "刘婆子",
+     "addressee": "“我”（仙家）",
+     "line": "仙家，弟子帮您瞧瞧，勿要怪罪。",
+     "source": "c6p35.1",
+     "delivery": "皱纹笑成花"
+    },
+    {
+     "speaker": "刘婆子",
+     "addressee": "“我”（上仙）",
+     "line": "上仙勿怪，弟子无意冒犯。",
+     "source": "c6p37.1",
+     "delivery": "掷地有声"
+    }
+   ],
+   "sound": [
+    "念叨低语",
+    "磕头三响"
+   ],
+   "inventions": [],
+   "est_sec": 20.75
+  },
+  {
+   "fid": "f7",
+   "chapter": 6,
+   "scene": "S5 院中·退钱与管定",
+   "source_chunks": [
+    "c6p40",
+    "c6p41",
+    "c6p43"
+   ],
+   "covered_chunks": [
+    "c6p40",
+    "c6p41",
+    "c6p43"
+   ],
+   "beats": [
+    {
+     "text": "一走到院子里，刘婆婆就将爸之前给她的那一百块钱又掏了出来，自己又加了一百，递给了爸。",
+     "source": "c6p40.1",
+     "role": "spine",
+     "punctuates": "双倍退钱",
+     "est_sec": 3.25
+    },
+    {
+     "text": "旁白：身为出马弟子的刘婆婆，自然知道“我”体内这个神魂有多厉害，所以不敢有半分怠慢，更不敢收钱办事儿。",
+     "source": "c6p43.1",
+     "role": "connective",
+     "est_sec": 3.25
+    }
+   ],
+   "dialogue": [
+    {
+     "speaker": "刘婆子",
+     "addressee": "爸（大兄弟）",
+     "line": "大兄弟，这钱您拿好。",
+     "source": "c6p40.1"
+    },
+    {
+     "speaker": "爷爷",
+     "addressee": "刘婆子",
+     "line": "刘婆婆这是什么意思，我们家的事情您不管了吗？",
+     "source": "c6p41.1",
+     "delivery": "以为她撒手不管"
+    },
+    {
+     "speaker": "刘婆子",
+     "addressee": "爷爷",
+     "line": "不是不管，是不敢收您家钱。能够为上仙做事，是我刘婆子八辈子修来的福分，哪里还敢收钱。这钱您拿回去，就当是我刘婆子的一点儿心意。",
+     "source": "c6p41.1",
+     "delivery": "毕恭毕敬，再无半分傲慢"
+    }
+   ],
+   "sound": [],
+   "inventions": [
+    {
+     "kind": "segment_split",
+     "support": "c6p41 同一段挤排爷爷问与刘婆子答两句引语（源缺陷：连排），拆为两轮对话分置，内容逐字依源",
+     "plot_relevant": false
+    }
+   ],
+   "est_sec": 30.25
+  },
+  {
+   "fid": "f8",
+   "chapter": 6,
+   "scene": "S5 屋内→院中·神魂真相（揭底长台词）",
+   "source_chunks": [
+    "c6p42"
+   ],
+   "covered_chunks": [
+    "c6p42"
+   ],
+   "beats": [],
+   "dialogue": [
+    {
+     "speaker": "刘婆子",
+     "addressee": "爷爷/爸",
+     "line": "从一开始看到这孩子，我就从他身上感受到一股十分浓郁的仙家气息，还当你们家也是出马弟子。后来仔细感应才发现——这孩子身上隐藏着一个强大的仙家神魂，至少千年道行。只是这神魂在他体内十分微弱，显然是之前遭受了重创，意识并未苏醒。",
+     "source": "c6p42.1",
+     "delivery": "在爷爷追问下道出详情"
+    }
+   ],
+   "sound": [],
+   "inventions": [
+    {
+     "kind": "reported_speech_to_dialogue",
+     "support": "c6p42“后来在我爷爷的追问之下，刘婆婆才道出了详情……”整段转述拆为刘婆子直接对白（人称依源位移：我→这孩子/他），内容依源无新增",
+     "plot_relevant": false
+    }
+   ],
+   "est_sec": 27.75
+  },
+  {
+   "fid": "f9",
+   "chapter": 6,
+   "scene": "S5 章末·豁命保证与顿悟",
+   "source_chunks": [
+    "c6p44",
+    "c6p45"
+   ],
+   "covered_chunks": [
+    "c6p44",
+    "c6p45"
+   ],
+   "beats": [
+    {
+     "text": "旁白：家里人这才明白，为什么“我”一出生，就有那么多黄皮子和狐狸朝着我家磕头。",
+     "source": "c6p45.1",
+     "role": "spine",
+     "punctuates": "叩拜之谜回扣",
+     "est_sec": 3.25
+    }
+   ],
+   "dialogue": [
+    {
+     "speaker": "刘婆子",
+     "addressee": "爷爷/爸（老吴家）",
+     "line": "钱虽然不收，但是你们老吴家的事情我管定了——以后你们家的事情就是我的事情，就算豁出我这条老命，也要保证孩子平安无虞。",
+     "source": "c6p44.1",
+     "delivery": "拍着胸脯"
+    }
+   ],
+   "sound": [],
+   "inventions": [
+    {
+     "kind": "reported_speech_to_dialogue",
+     "support": "c6p44“拍着胸脯保证，我们老吴家的事情她管定了……就算豁出她这条老命出去，也要保证我平安无虞”转述拆出台词（人称依源位移：我们老吴家→你们老吴家，我→孩子），内容依源",
+     "plot_relevant": false
+    }
+   ],
+   "est_sec": 17.75
+  }
+ ],
+ "meta": {
+  "reader": "r1",
+  "chapter": 6,
+  "scene_count": 5,
+  "conventions": {
+   "dialogue_verbatim": true,
+   "quotes": "full-width “” only",
+   "notes": "c6p2/c6p19/c6p25/c6p31 skipped: 概叹/状态半句/过渡/应答填充；c6p6+p7、c6p16+p17、c6p38+p39 compress；c6p42/c6p44 转述拆台词（reported_speech_to_dialogue 发明登记）；c6p41 源缺陷连排两轮引语拆 segment_split；台词全部逐字（源引号内文不动，只转全角）"
+  }
+ },
+ "chapter_est_sec": 216.25
+}

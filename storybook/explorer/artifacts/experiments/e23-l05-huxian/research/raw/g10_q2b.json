@@ -1,0 +1,51 @@
+{
+  "success": true,
+  "query": "农村坟头烧纸上坟老照片",
+  "count": 6,
+  "ranked": true,
+  "captioned_count": 6,
+  "results": [
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/c057c758d5b4.jpg",
+      "caption": "人们在草地上焚烧纸钱祭拜，烟雾缭绕，含文字“知乎 @简食记”（有水印）。",
+      "source": "知乎专栏",
+      "original_width": "1146px",
+      "original_height": "760px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/7a431d8646a5.jpg",
+      "caption": "大型公墓，成排灰黑色墓碑刻金字，碑文多为“在天享富贵 先灵佑后人”等。",
+      "source": "隆宝山公墓",
+      "original_width": "1280px",
+      "original_height": "720px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/86cd50958c08.jpg",
+      "caption": "短发女子端茶杯微笑，背景为寺庙香炉。图中文字：“烧香不许三愿，上坟不说三话”。",
+      "source": "爱奇艺",
+      "original_width": "1248px",
+      "original_height": "720px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/4a4aa7e6de00.jpg",
+      "caption": "中国传统祭奠时间介绍，图中包含文字：中国传统祭奠的时间、三大冥内节、清明节、七月十五、十月初一、重大民俗节日或宗教活动日、如除夕、人过世纪念、祭日、头七、周年等、其它送鬼病还愿等时间。图片有水印：百家号/老高818。",
+      "source": "百度百科",
+      "original_width": "2000px",
+      "original_height": "1438px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/623aa591e364.jpg",
+      "caption": "图中包含大量文字信息，人物眼睛模糊，有UI。",
+      "source": "极目新闻",
+      "original_width": "640px",
+      "original_height": "1387px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/f3489e4cf04f.jpg",
+      "caption": "供奉金塔的传统中式祭坛，两侧摆放青花瓷瓶。\n图片中心有“LT 老谭木业”Logo及数字水印。\n图中文字：匾额文字为“有应”，Logo及水印文字为“LT 老谭木",
+      "source": "Taobao",
+      "original_width": "1440px",
+      "original_height": "1440px"
+    }
+  ]
+}

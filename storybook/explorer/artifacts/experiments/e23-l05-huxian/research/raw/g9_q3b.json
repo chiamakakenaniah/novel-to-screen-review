@@ -1,0 +1,51 @@
+{
+  "success": true,
+  "query": "农村木格窗户糊窗纸老照片",
+  "count": 6,
+  "ranked": true,
+  "captioned_count": 6,
+  "results": [
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/016225e2ac57.jpeg",
+      "caption": "具有中式传统木雕窗棂的古建筑，右下角有水印。",
+      "source": "搜狐",
+      "original_width": "1280px",
+      "original_height": "870px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/0e22cbefa72f.jpeg",
+      "caption": "破损的中式木质窗棂，右下角有水印。\n图中文字：搜狐号@一更历史",
+      "source": "搜狐",
+      "original_width": "1280px",
+      "original_height": "874px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/82654f7d128c.jpg",
+      "caption": "古色古香的中式木质庭院建筑。室内挂轴文字：文。适合做背景图。",
+      "source": "wenhui.whb.cn",
+      "original_width": "1499px",
+      "original_height": "999px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/4c0ecc5eaa56.jpeg",
+      "caption": "男子戴黑帽趴窗偷看，神情紧张，有水印“搜狐号@一更历史”。",
+      "source": "搜狐",
+      "original_width": "1280px",
+      "original_height": "718px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/779070a53fda.jpg",
+      "caption": "图片为乱码文本截图，包含大量无法识别的方块字符，文字信息已损坏无法完整输出，无水印logo。",
+      "source": "Scribd",
+      "original_width": "768px",
+      "original_height": "1024px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/7f3e52b440f9.jpg",
+      "caption": "人教版七年级上册语文教科书封面，含“语文”“七年级上册”等文字。",
+      "source": "Scribd",
+      "original_width": "768px",
+      "original_height": "1024px"
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "success": true,
+  "query": "老式生锈大砍刀刀刃特写照片",
+  "count": 6,
+  "ranked": true,
+  "captioned_count": 6,
+  "results": [
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/69850676911a.jpg",
+      "caption": "戴黑手套的手持锈蚀大砍刀，中间露出镜面反光。图中文字：解压修复、废旧、大砍刀。",
+      "source": "bilibili.com > 麦克斯的修复领域",
+      "original_width": "1920px",
+      "original_height": "1080px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/1c3f899ee4bb.jpg",
+      "caption": "锈蚀锯齿状金属刀刃，黑背景特写",
+      "source": "cgmodel.com",
+      "original_width": "400px",
+      "original_height": "285px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/81f85823a844.png",
+      "caption": "锈迹3D砍刀模型，含大量文字信息及摩尔网水印。",
+      "source": "cgmol.com",
+      "original_width": "1280px",
+      "original_height": "636px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/201e01766f1c.jpg",
+      "caption": "瓷砖地面上的一把生锈旧菜刀。图片底部有水印，文字为：编号: 4995244 红动中国 (www.redocn.com) wanyywj",
+      "source": "sucai.redocn.com",
+      "original_width": "700px",
+      "original_height": "1080px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/b5e48e929476.jpg",
+      "caption": "手持一把砍骨刀，含大量文字信息。",
+      "source": "www.taobao.com",
+      "original_width": "800px",
+      "original_height": "800px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/c14a540600c7.jpg",
+      "caption": "锈桶上的旧手锯。有水印：摄图网 699pic.com",
+      "source": "699pic.com",
+      "original_width": "860px",
+      "original_height": "573px"
+    }
+  ]
+}

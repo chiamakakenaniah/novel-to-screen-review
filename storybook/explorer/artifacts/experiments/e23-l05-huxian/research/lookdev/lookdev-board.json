@@ -1,0 +1,2348 @@
+[
+ {
+  "group": "夜色村庄·民俗恐怖氛围",
+  "group_en": "night rural village folk-horror atmosphere",
+  "kind": "lookdev-project",
+  "queries": [
+   "chinese rural village night folk horror atmosphere",
+   "countryside village lantern night menace"
+  ],
+  "results": [
+   {
+    "url": "https://cdn.flick.art/films/tt0368447/images/20260221_144005_a70ef30d.jpg",
+    "film": "The Village",
+    "film_year": "2004",
+    "techniques": {
+     "lens": "normal to short telephoto; shallow depth of field",
+     "mood": "tension, secrecy",
+     "lighting": "warm practical lanterns; low-key, amber color temperature",
+     "shot_type": "medium shot",
+     "composition": "rule of thirds; foreground grasses frame subject",
+     "performance": " restrained, formal posture; quiet dialogue implication",
+     "camera_angle": "eye-level slightly off-center",
+     "color_palette": "warm, desaturated; amber-and-earth tones",
+     "production_design": " period costume; rustic outdoor set; lantern-prop lighting"
+    },
+    "description": "The image appears to be a still from the film The Village (2004). It shows a woman in period attire standing in a grassy outdoor setting at night, illuminated by warm lantern light. She holds a cane and looks toward a man whose back is to the camera, creating a confrontation or intimate exchange.…",
+    "similarity": 0.512714988768475,
+    "reranker_score": 0.8392863273620605,
+    "note": "提灯夜行的核心参考：暖黄提灯作为唯一实用光源，人物半没入夜色，正是“头七”夜里村道巡行的光影语法。"
+   },
+   {
+    "url": "https://cdn.flick.art/films/tt0368447/images/20260221_143954_240185cd.jpg",
+    "film": "The Village",
+    "film_year": "2004",
+    "techniques": {
+     "lens": "Standard, shallow depth of field; foreground texture emphasized",
+     "mood": "Isolation, quiet tension, looming mystery",
+     "lighting": "Low-key, practical porch light with moonlight; warm glow vs cool night",
+     "shot_type": "Medium to long establishing; porch as frame",
+     "composition": "Rule of thirds; chair off-center, leading lines from porch planks toward darkness",
+     "performance": "Non-action frame; implied idle presence; viewer's anticipation",
+     "camera_angle": "Eye-level, stable, static",
+     "color_palette": "Desaturated, cool tones with warm wood highlight",
+     "production_design": "Period-accurate porch, stone wall, rocking chair, weathered wood, subtle fog"
+    },
+    "description": "The image appears to be a true scene still from The Village (2004). It shows a dimly lit, moonlit porch of a stone house, with a solitary wooden rocking chair center-right, casting long shadows along a weathered plank deck. The open night sky and distant foggy field create a quiet, uneasy…",
+    "similarity": 0.45935070769565,
+    "reranker_score": 0.807106077671051,
+    "note": "门廊暖光对冷蓝夜色的内外对比，可直接移植到院门口“望灯”镜头：暖光只照亮门框内一小块。"
+   },
+   {
+    "url": "https://cdn.flick.art/films/tt0368447/images/20260221_143931_6473556b.jpg",
+    "film": "The Village",
+    "film_year": "2004",
+    "techniques": {
+     "lens": "mid to telephoto, shallow depth of field",
+     "mood": "tension, isolation, foreboding",
+     "lighting": "low-key, practical torches, warm amber contrast",
+     "shot_type": "medium long shot",
+     "composition": "rule of thirds, depth from foreground torches, framing with trees",
+     "performance": "stoic, guarded posture, direct gaze",
+     "camera_angle": "eye-level, slight lateral turn",
+     "color_palette": "warm amber, desaturated dark greens/browns",
+     "production_design": "period-appropriate clothing, torch props, rustic set dressing"
+    },
+    "description": "Scene still from The Village (2004): a solitary male figure stands at night along a wooded path, lit by torches. The dim, amber light creates a jagged, chiaroscuro silhouette with bare trees behind, suggesting solitude, foreboding, and a moment of quiet vigilance. The actor’s posture and gaze imply…",
+    "similarity": 0.497949223709952,
+    "reranker_score": 0.7892420887947083,
+    "note": "火把列队的巡逻队形与逆光剪影，适合百鬼围村时村口火把人墙的群像调度。"
+   },
+   {
+    "url": "https://cdn.flick.art/films/tt0082782/images/20260221_090844_564f3aa6.jpg",
+    "film": "My Bloody Valentine",
+    "film_year": "1981",
+    "techniques": {
+     "lens": "normal to short-telephoto; intimate depth",
+     "mood": "tonal mix of warmth and creeping dread",
+     "lighting": "practical lantern light; low-key; warm color temperature",
+     "shot_type": "medium shot",
+     "composition": "central figures with lantern; shallow depth; foreground lighting enhances faces",
+     "performance": "smiling, inviting posture; underlying tension via body language",
+     "camera_angle": "eye-level; slight low angle on faces",
+     "color_palette": "warm, desaturated tones; amber glow",
+     "production_design": "period-accurate 1980s costumes; lantern as key prop; rustic setting"
+    },
+    "description": "The image shows a smiling woman holding a glowing lantern aloft, accompanied by a man in the background, both in a dark setting. The woman’s vintage floral blouse and light cardigan, along with the lantern’s warm glow, create a nostalgic, folk-horror vibe. The framing emphasizes their faces and the…",
+    "similarity": 0.469390377934227,
+    "reranker_score": 0.5927014946937561,
+    "note": "1981年的年代质感+灯笼作主光源，女性举灯的构图几乎就是“提灯引魂”的现成模板。"
+   },
+   {
+    "url": "https://cdn.flick.art/films/tt8296030/images/20260221_214451_12abd838.jpg",
+    "film": "You Won't Be Alone",
+    "film_year": "2022",
+    "techniques": {
+     "lens": "standard focal length; shallow depth from mid-ground to background",
+     "mood": "isolation, quiet foreboding, rural mystique",
+     "lighting": "soft, diffuse natural light; overcast feel; low contrast",
+     "shot_type": "medium to full (figure in foreground, landscape in background)",
+     "composition": "natural framing with trees; leading lines toward figure and hut; depth via foreground trees",
+     "performance": "body language suggests stillness, hesitant movement; back-facing, introspective stance",
+     "camera_angle": "eye-level, rear view of character",
+     "color_palette": "desaturated greens and browns; cool, earthy",
+     "production_design": "period-appropriate rural village; handmade hut; natural surroundings; authentic costume tones"
+    },
+    "description": "The image shows a young girl with long dark hair seen from behind, standing in a lush, green mountainous setting framed by dark tree trunks. A small cottage or hut sits in the mid-ground, suggesting a rural 19th-century village. The composition uses natural framing to draw the viewer’s eye toward…",
+    "similarity": 0.480041382480709,
+    "reranker_score": 0.5914212465286255,
+    "note": "民俗怪谈的绿色山野低饱和基调，把我们锚定在“土地的怪谈”而非都市恐怖。"
+   },
+   {
+    "url": "https://cdn.flick.art/films/tt2251281/images/20260223_063204_219ac970.jpg",
+    "film": "Dark Was the Night",
+    "film_year": "2014",
+    "techniques": {
+     "lens": "Standard zoom; shallow depth of field to separate figures",
+     "mood": "Tension and unease; quiet foreboding",
+     "lighting": "Low-key blue-tinted practicals; cold, desaturated atmosphere",
+     "shot_type": "Medium establishing scene",
+     "composition": "Rule of thirds; foreground officer left, others mid-ground, fence leading depth",
+     "performance": "Controlled, wary stance; restrained dialogue implied by posture",
+     "camera_angle": "Eye-level; medium shot capturing group dynamics",
+     "color_palette": "Cool desaturated blue; minimal warm accents",
+     "production_design": "Rural police wardrobe; rustic fence, bare trees; wintery set dressing"
+    },
+    "description": "Scene still: A rural, frost-lit yard and split-rail fence frame a tense moment as two officers approach an older man in a wide-brimmed hat. The blue-tinted lighting suggests night-for-night or early dawn, with bare trees and a distant log cabin evoking a small-town woodland setting. The officers…",
+    "similarity": 0.504644495470498,
+    "reranker_score": 0.5719978213310242,
+    "note": "寒夜农院+栅栏的冷蓝调“空镜”：安静、低温、无事件发生也发毛，村子“不对劲”的总氛围。"
+   },
+   {
+    "url": "https://cdn.flick.art/films/tt5635086/images/20260222_020804_12897e3f.jpg",
+    "film": "God's Own Country",
+    "film_year": "2017",
+    "techniques": {
+     "lens": "Normal to slight telephoto for compression of the farmstead",
+     "mood": "Isolation, stillness, impending change",
+     "lighting": "Low-key, natural dusk with a single warm interior light for contrast",
+     "shot_type": "Establishing",
+     "composition": "Rule of thirds; the cottage sits off-center with foreground hill leading to the building",
+     "performance": "N/A (frame focuses on environment; no actors present)",
+     "camera_angle": "Eye-level to slightly low, expansive rural vista",
+     "color_palette": "Cool desaturated blues with a warm amber interior glow",
+     "production_design": "Rural Yorkshire farm: stone cottage, barn, stone walls, thatch/rooflines, utilitarian props"
+    },
+    "description": "A moody, dusk-lit rural farmstead in Yorkshire: a stone cottage with a warmly lit interior peeks through a doorway, set against a darkening blue sky and surrounding bare trees and fields. The quiet landscape and restrained farm buildings evoke isolation and the encroaching night, hinting at a…",
+    "similarity": 0.459235988918551,
+    "reranker_score": 0.531840443611145,
+    "note": "黄昏农舍一扇暖窗对蓝调暮色，是入夜前村庄建立镜头的色温模板。"
+   }
+  ],
+  "note": {
+   "direction": "整村夜景以“实用光源单点化”为纲：灯笼、火把、窗光是仅有的暖源，环境整体压进冷蓝黑；恐怖感来自“村子太安静”，而不是怪物现身。",
+   "borrow": "提灯半脸照明、门廊内外冷暖对切、火把人墙剪影、低饱和土色+琥珀点缀、黄昏暖窗对蓝调的建立镜头。",
+   "avoid": "不要现代路灯与大面积冷白月光棚拍感；避免雾机滥用和现代恐怖惯用的青绿数字调色。"
+  }
+ },
+ {
+  "group": "油灯暖光内景",
+  "group_en": "oil-lamp warm interior period night",
+  "kind": "lookdev-project",
+  "queries": [
+   "warm oil lamp interior night period drama family",
+   "candlelit rural home interior shadows"
+  ],
+  "results": [
+   {
+    "url": "https://cdn.flick.art/films/tt0023293/images/20260222_005415_dad8b2b9.jpg",
+    "film": "The Old Dark House",
+    "film_year": "1932",
+    "techniques": {
+     "lens": "Standard to short-telephoto; shallow depth of field for crisp faces against dark background.",
+     "mood": "Tension and claustrophobia; restrained menace through posture and gaze.",
+     "lighting": "Chiaroscuro; candle as key light; deep shadows create mystery and menace.",
+     "shot_type": "Medium shot; torso-to-head framing for interaction and tension.",
+     "composition": "Rule of thirds; two strong profiles anchored left and right; shallow depth emphasizes intimacy.",
+     "performance": "Formal, disciplined stance; stern expression; protective touch signifying alliance.",
+     "camera_angle": "Eye-level with slight lateral tilt; intimate, confrontational framing.",
+     "color_palette": "Monochromatic grayscale; high contrast black-and-white.",
+     "production_design": "Period-accurate 1930s suits; candle, textured wall; practical lighting and set textures heighten realism."
+    },
+    "description": "Scene still: Two men stand close together in a dim, confined interior, lit by a single candle. The older man on the left wears a dark suit with a crisp white shirt and pocket square, gazing intently with a stern, weathered face. The younger man on the right, in a striped suit, leans in slightly,…",
+    "similarity": 0.401120049474515,
+    "reranker_score": 0.724967896938324,
+    "note": "单烛照明的极致：人脸只留一小块亮部，其余交给黑暗——油灯内景的明暗比值参考。"
+   },
+   {
+    "url": "https://cdn.flick.art/films/tt1077368/images/20260221_160613_8e989f41.jpg",
+    "film": "Dark Shadows",
+    "film_year": "2012",
+    "techniques": {
+     "lens": "Standard to short-telephoto, shallow depth of field",
+     "mood": "Mystery, tension, cloistered grandeur",
+     "lighting": "Low-key, practical lights, warm candle-like highlights",
+     "shot_type": "Medium to close-up within a larger frame",
+     "composition": "Rule of thirds; foreground woman, architectural depth behind",
+     "performance": "Calm, intent posture; restrained, cautious movement",
+     "camera_angle": "Eye-level, angled slightly from left to right",
+     "color_palette": "Desaturated, warm neutrals with amber accents",
+     "production_design": "Period-accurate gown, carved furniture, candleholders, wooden bucket"
+    },
+    "description": "The image presents a moment within a dim, ornate interior, where a woman crouches near a wooden bucket, eyes directed toward the camera. The setting resembles a grand, historical mansion interior with candleholders and carved furniture, suggesting a narrative cue of discovery or tension. The…",
+    "similarity": 0.485447009578013,
+    "reranker_score": 0.7194459438323975,
+    "note": "烛台+粗陶木桶的年代陈设与琥珀调，道具语言可直接换成土灶、粗瓷碗、炕桌。"
+   },
+   {
+    "url": "https://cdn.flick.art/films/tt9764362/images/20260221_165228_70299e97.jpg",
+    "film": "The Menu",
+    "film_year": "2022",
+    "techniques": {
+     "lens": "standard portrait focal length, shallow depth of field",
+     "mood": "tension, claustrophobia",
+     "lighting": "low-key, warm tungsten, practical firelight",
+     "shot_type": "medium",
+     "composition": "foreground subject off-center, circular table as anchor, depth via background hearth",
+     "performance": "stoic, guarded posture; restrained anxiety",
+     "camera_angle": "eye-level, medium shot",
+     "color_palette": "warm, desaturated with amber highlights",
+     "production_design": "polished modern dining set, luxe foods, visible wine glass, hearth backdrop"
+    },
+    "description": "A tense, candlelit dining room on a remote island reveals a young woman seated at a round table with a man in the background. The woman grips a chair backs, eyes wary and distant, as a decadent spread sits center-stage: cake domes, wine, and a dramatic fire-lit hearth behind them. The composition…",
+    "similarity": 0.520055808484073,
+    "reranker_score": 0.6843474507331848,
+    "note": "烛光主光+冷背景的冷暖对切，让“家的温暖”里始终留一层不安。"
+   },
+   {
+    "url": "https://cdn.flick.art/films/tt5952138/images/20260222_071817_31efc13c.jpg",
+    "film": "We Have Always Lived in the Castle",
+    "film_year": "2018",
+    "techniques": {
+     "lens": "Standard/50mm; shallow depth of field",
+     "mood": "Intimacy with undercurrent of tension and social performance",
+     "lighting": "Warm tungsten; soft key; subtle rim from candle; intimate, flattering",
+     "shot_type": "Medium close-up",
+     "composition": "Center-framed subject; shallow depth; foreground candle hints at warmth and distraction",
+     "performance": "Casual, conversational; controlled facial expressivity; poised posture",
+     "camera_angle": "Eye-level; medium close-up",
+     "color_palette": "Warm amber; desaturated skin tones; muted background",
+     "production_design": "Period-appropriate suit; ornate chair; candlelit parlor; rich textures; vintage decor"
+    },
+    "description": "The image shows a man in a light gray suit seated in a richly carved chair, indoors with warm candlelight and ornate decor blurred in the background. He gazes slightly off-camera with a relaxed, conversational expression. The lighting is soft and amber, suggesting an intimate or social setting…",
+    "similarity": 0.451963637220618,
+    "reranker_score": 0.6448844075202942,
+    "note": "蜡烛柔光下的旧屋人物肖像，坐姿+烛光轮廓，适合“守灵夜”围坐构图。"
+   },
+   {
+    "url": "https://cdn.flick.art/films/tt0036855/images/20260222_180524_4f6ded01.jpg",
+    "film": "Gaslicht",
+    "film_year": "1944",
+    "techniques": {
+     "lens": "Standard to short-telephoto, shallow depth of field",
+     "mood": "Intimacy, tension, impending manipulation",
+     "lighting": "Low-key, practical lamp light, high contrast shadows",
+     "shot_type": "Close-up",
+     "composition": "Close-up, foreground action, depth through lamp and hand, negative space framing",
+     "performance": "Concentrated, deliberate motion; restrained expression",
+     "camera_angle": "Eye-level, handheld feel with intimate proximity",
+     "color_palette": "Monochromatic grayscale, high contrast",
+     "production_design": "Period-accurate lamp, attire, set texture, attention to interior menace"
+    },
+    "description": "A close-up of a man lighting a lamp, his face partially in shadow as he concentrates on the action. The composition centers the hand and flame, with the lamp’s glass globe providing a soft halo. The scene conveys a claustrophobic interior moment, suggesting a ritual or ignition pivotal to the…",
+    "similarity": 0.533095007836989,
+    "reranker_score": 0.6341301202774048,
+    "note": "男子俯身点灯的特写：点灯动作本身作为“入夜仪式”的镜头语言。"
+   },
+   {
+    "url": "https://cdn.flick.art/films/tt0036855/images/20260222_180535_50cd7c2d.jpg",
+    "film": "Gaslicht",
+    "film_year": "1944",
+    "techniques": {
+     "lens": "Standard/normal lens; shallow depth of field to isolate lamp",
+     "mood": "Claustrophobic, ominous, foreboding",
+     "lighting": "Low-key, moody backlight; high contrast shadows",
+     "shot_type": "Medium close-up of lamp with surrounding silhouette",
+     "composition": "Foreground lamp as central motif; negative space around heightens isolation",
+     "performance": "Non-existent in frame; implied observer watching the lamp",
+     "camera_angle": "Eye-level, slightly upward toward lamp",
+     "color_palette": "Monochromatic grayscale; desaturated tones",
+     "production_design": "Period-accurate lamp, wrought-iron mounting, frosted glass shade; Victorian interior cues"
+    },
+    "description": "This image appears to be a true scene still from Gaslight (1944): a close, moody shot of a decorative lamp against a dark, shadow-filled background, suggesting interior spaces and a moment of intimate tension. The lamp’s design and the soft backlight imply a Victorian/Edwardian setting, aligning…",
+    "similarity": 0.545578820293143,
+    "reranker_score": 0.6144906878471375,
+    "note": "灯罩逆光的纯灯具静物，研究灯罩光晕与墙面渐晕的材质表现。"
+   },
+   {
+    "url": "https://cdn.flick.art/films/tt5952138/images/20260222_071722_a5f352d9.jpg",
+    "film": "We Have Always Lived in the Castle",
+    "film_year": "2018",
+    "techniques": {
+     "lens": "Standard to wide lens; deep depth of field",
+     "mood": "Isolation, mystery, foreboding calm",
+     "lighting": "Low key exterior; warm interior light; blue dusk sky for contrast",
+     "shot_type": "Establishing",
+     "composition": "Framed by dark foliage; central mansion balances symmetry; window light acts as focal points",
+     "performance": "Not applicable in still image",
+     "camera_angle": "Eye-level to slightly low, wide shot",
+     "color_palette": "Cool blues with warm amber/yellow window light",
+     "production_design": "Period house, Victorian/Edwardian cues; curtains, visible furniture through windows; period accuracy suggested"
+    },
+    "description": "The image shows a large mansion at dusk, lit windows glow through curtains, surrounding foliage silhouettes frame the house. The scene conveys isolation and mystery, suggesting a quiet, ominous domestic space where secrets may unfold. The warm interior light contrasts with the cool exterior,…",
+    "similarity": 0.456654204841432,
+    "reranker_score": 0.6444039344787598,
+    "note": "暮色中亮窗的老屋外观，是室内油灯戏与室外夜戏之间的过渡镜参考。"
+   }
+  ],
+  "note": {
+   "direction": "室内油灯戏=单点暖光+大暗部，人脸只保局部亮；材质要“吸光”（粗陶、土布、烟熏墙），光源永远在画内。",
+   "borrow": "单烛明暗比、点灯动作作为入夜仪式、暖烛对冷窗的过渡镜头、旧屋道具密度与做旧层次。",
+   "avoid": "避免均匀补光把夜屋拍亮；烛光色不过橙不过饱（保持低饱和琥珀），拒绝暖黄滤镜式的“温馨感”。"
+  }
+ },
+ {
+  "group": "1990年代华北乡村日景",
+  "group_en": "1990s rural north-China daytime look",
+  "kind": "lookdev-project",
+  "queries": [
+   "1990s rural china village courtyard daily life",
+   "north china countryside daytime farmland"
+  ],
+  "results": [
+   {
+    "url": "https://pub-af51a02c20b54138b1fc89c4dac0950b.r2.dev/films/tt0102587/images/20251002_010319_ea753c00.jpg",
+    "film": "Only Yesterday",
+    "film_year": "1991",
+    "techniques": {
+     "lens": "standard/normal lens; shallow depth of field to keep foreground clear",
+     "mood": "serenity; nostalgia; domestic tranquility",
+     "lighting": "soft, ambient dusk light; muted shadows; warm interior glow",
+     "shot_type": "establishing",
+     "composition": "foreground action; three characters form depth; table as anchor; background landscape creates horizon line",
+     "performance": "subtle, naturalistic; gentle smiles; relaxed posture; domestic choreography",
+     "camera_angle": "eye-level; wide shot capturing multiple figures and setting",
+     "color_palette": "desaturated pastels; cool twilight with warm skin tones",
+     "production_design": "period-appropriate, modest furnishings; ceramic teaware; milk carton; apron; hat; fan; outdoor kitchen setting"
+    },
+    "description": "Scene still from Only Yesterday (1991): a family moment at dusk in a rustic outdoor area. A young woman is washing dishes at a table laden with a milk carton, teapots, bowls, and condiments while an older woman or man sits nearby with a gentle smile. A fan and a wooden building backdrop, hills in…",
+    "similarity": 0.375899428980019,
+    "reranker_score": 0.7098233103752136,
+    "note": "高畑勋的手绘乡村黄昏：洗衣、炊事等日常动作的表演节奏+柔和暮色，是动画化农村日常的调性母版。"
+   },
+   {
+    "url": "https://pub-af51a02c20b54138b1fc89c4dac0950b.r2.dev/films/tt0102587/images/20251002_010416_6e8915ff.jpg",
+    "film": "Only Yesterday",
+    "film_year": "1991",
+    "techniques": {
+     "lens": "standard, medium focal length",
+     "mood": "serenity with quiet tension",
+     "lighting": "naturalistic, soft, even daylight",
+     "shot_type": "medium",
+     "composition": "rule of thirds, foreground characters, depth from background",
+     "performance": "subdued, attentive facial expressions, restrained gestures",
+     "camera_angle": "eye-level, medium shot",
+     "color_palette": "desaturated yet warm, pastel tones",
+     "production_design": "period-appropriate rural attire, baskets, village backdrop"
+    },
+    "description": "The image presents an illustrated, still frame from the film, showing two young women in a village setting with baskets, suggesting a moment of dialogue or action3 about daily life. The style and color palette hint at the film's introspective mood as the character in the foreground contemplates or…",
+    "similarity": 0.39062502045773,
+    "reranker_score": 0.7053576707839966,
+    "note": "村道、背篓、旧衣的日间群像，去戏剧化的生活流构图，直接对应“村里闲话”的街景。"
+   },
+   {
+    "url": "https://pub-af51a02c20b54138b1fc89c4dac0950b.r2.dev/films/tt0102587/images/20251002_010233_f7ca0789.jpg",
+    "film": "Only Yesterday",
+    "film_year": "1991",
+    "techniques": {
+     "lens": "n/A (animation: cel shading rather than real lens)",
+     "mood": "nostalgic, intimate, domestic",
+     "lighting": "warm practical light; low-key ambient glow",
+     "shot_type": "medium; three characters centered",
+     "composition": "rule of thirds; foreground tools, mid-ground figures, background textures",
+     "performance": "calm, focused; gentle gestures, quiet work",
+     "camera_angle": "eye-level; static, as if framed like a painting",
+     "color_palette": "desaturated warm tones; muted reds and creams",
+     "production_design": "period-evocative kitchen; aprons, scale, bowls, baskets, wooden floor"
+    },
+    "description": "Scene_still? The image appears to be a still from a film, but it resembles a stylized, possibly translated or promotional animation sequence rather than a live-action frame. The composition shows three figures kneeling on a striped mat, sorting red circular objects on a wooden floor, with…",
+    "similarity": 0.364323522388786,
+    "reranker_score": 0.6261911392211914,
+    "note": "灶间暖光+器物质感，90年代农家厨房的道具密度参考。"
+   },
+   {
+    "url": "https://cdn.flick.art/films/tt8185182/images/20260221_054930_4182d834.jpg",
+    "film": "Long Day's Journey Into Night",
+    "film_year": "2018",
+    "techniques": {
+     "lens": "Standard lens; moderate depth of field",
+     "mood": "Intimacy and quiet tension; domestic nostalgia",
+     "lighting": "Natural window light; cool color temperature with warm interior accents",
+     "shot_type": "Medium shot",
+     "composition": "Leading lines from staircase and beams; foreground column frames seated figure",
+     "performance": "Contained, subdued blocking; restrained gaze suggests memory recall",
+     "camera_angle": "Eye-level; stable framing, minimal movement",
+     "color_palette": "Desaturated cool tones with warm highlights",
+     "production_design": "Aging kitchen set; period-accurate appliances; worn wooden structures"
+    },
+    "description": "Scene still: A pair of men in a dim, retro kitchen with exposed wooden beams and a wooden staircase dominates the frame. One man sits in a metal chair near a table, the other stands by the refrigerator, both absorbed in a quiet, domestic moment. Light seeps through a window, casting cool hues…",
+    "similarity": 0.532179740121256,
+    "reranker_score": 0.5690445899963379,
+    "note": "中式旧厨房的木梁、老电器与青灰调，比日本片更接近我们华北屋里的物证。"
+   },
+   {
+    "url": "https://cdn.flick.art/films/tt8185182/images/20260221_054834_aac57209.jpg",
+    "film": "Long Day's Journey Into Night",
+    "film_year": "2018",
+    "techniques": {
+     "lens": "Standard to mild telephoto; shallow depth of field",
+     "mood": "Intimacy within desolation; memory-tinged",
+     "lighting": "Low-key grayscale; natural ambient light; contrast to outline figures",
+     "shot_type": "Medium shot",
+     "composition": "Rule of thirds; central trio; foreground layer; architectural grid as background lines",
+     "performance": "Quiet, warm interaction; restrained smiles; natural blocking",
+     "camera_angle": "Eye-level; static framing; balanced within space",
+     "color_palette": "Monochromatic black-and-white",
+     "production_design": "Rundown courtyard; aged brick; weathered doors; utilitarian clothing"
+    },
+    "description": "A black-and-white street dialogue frame: three figures in heavy coats stand in front of a dilapidated brick building with broken windows and hanging wires. The central woman smiles, engaging with an older man on the left while a younger man leans in from the right, all in subdued winter attire. The…",
+    "similarity": 0.525125680596572,
+    "reranker_score": 0.5684484243392944,
+    "note": "黑白残破巷道的砖墙层次，可直接当“村里闲话”街景的美术蓝本。"
+   },
+   {
+    "url": "https://cdn.flick.art/films/tt0093206/images/20260221_150554_f348ccbe.jpg",
+    "film": "Red Sorghum",
+    "film_year": "1988",
+    "techniques": {
+     "lens": "Standard to short-telephoto, shallow depth of field",
+     "mood": "Tension mixed with levity, human resilience",
+     "lighting": "Natural sunlight, warm color temperature, soft shadows",
+     "shot_type": "Medium close-up",
+     "composition": "Rule of thirds; foreground subject with background activity creates depth",
+     "performance": "Dynamic smile, open body language, engaged with scene",
+     "camera_angle": "Eye-level, slight tilt to keep subject dominant",
+     "color_palette": "Warm, earthy tones with subtle desaturation",
+     "production_design": "Period costume; dusty rural set; background extras in modest attire"
+    },
+    "description": "The image presents a mid-action frame of a young woman in period costume, smiling amid a dusty, tense crowd in a rural setting. The lighting is warm, suggesting a sunlit outdoor scene with people in the background. The composition centers the actress with a shallow depth of field that separates her…",
+    "similarity": 0.47170595680568,
+    "reranker_score": 0.556635856628418,
+    "note": "黄土地的尘土色与人群衣着的做旧层次，华北日景的色板与群众戏质感。"
+   },
+   {
+    "url": "https://pub-af51a02c20b54138b1fc89c4dac0950b.r2.dev/films/tt0120630/images/20251001_052752_78cb0ec8.jpg",
+    "film": "Chicken Run",
+    "film_year": "2000",
+    "techniques": {
+     "lens": "Standard/wide focal length for broad view",
+     "mood": "Serene yet anticipatory; quiet before action",
+     "lighting": "Natural daylight with even exposure; soft shadows",
+     "shot_type": "Establishing",
+     "composition": "Leading lines from huts to central chicken statues; layered foreground/background for depth",
+     "performance": "N/A",
+     "camera_angle": "Eye-level, wide to establish environment",
+     "color_palette": "Desaturated earth tones with cool blue sky",
+     "production_design": "Rundown chicken huts, weathered wood, numeric markings, rustic props"
+    },
+    "description": "The image depicts a desolate chicken farm yard with weathered wooden huts labeled with numbers, scattered debris, and stylized poultry statues peering from doorways. The sky is clear blue, suggesting daytime. The overall palette is earthy browns and muted greens, giving a rustic,…",
+    "similarity": 0.359590879536361,
+    "reranker_score": 0.5820603370666504,
+    "note": "定格动画的旧木农舍与做旧材质，为3D资产提供“手工感、非数码洁净”的表面处理方向。"
+   }
+  ],
+  "note": {
+   "direction": "日景用“尘土色+柔和顶光”的纪实基调，让90年代从道具与衣着里自己长出来，不加怀旧滤镜；日间的安静是夜里恐怖的抵押。",
+   "borrow": "做旧木器与农具的手工感、生活流站位、灰绿/土黄/土棕色板、群众戏的衣料层次、动画化的低饱和田园光。",
+   "avoid": "不要明信片式的饱和田园风光，不要干净发亮的“新农村”质感；也避免把日景拍成广告高调。"
+  }
+ },
+ {
+  "group": "雷暴凶兆·冷开场",
+  "group_en": "thunderstorm omen cold open",
+  "kind": "lookdev-project",
+  "queries": [
+   "thunderstorm lightning night rooftops village",
+   "lightning strike old tree night storm"
+  ],
+  "results": [
+   {
+    "url": "https://cdn.flick.art/films/tt4574334/images/20260318_020324_68fd45b8.jpg",
+    "film": "Stranger Things",
+    "film_year": "2016",
+    "techniques": {
+     "lens": "wide-angle, deep space, fore/mid/background layers",
+     "mood": "grandiose danger, dread, awe",
+     "lighting": "high-contrast, warm firelight, backlit silhouette",
+     "shot_type": "establishing",
+     "composition": "central silhouette, horizon line, foreground trees, diagonal lightning",
+     "performance": "not applicable (creature silhouette); implied threat and scale",
+     "camera_angle": "eye-level to slightly low, expansive wide view",
+     "color_palette": "desaturated orange/red, high contrast",
+     "production_design": "industrial rural setting, fire effects, supernatural silhouette, period-accurate landscape"
+    },
+    "description": "A dramatic frame from Stranger Things depicting a fiery landscape at night with a large, shadowy creature-like silhouette suspended above the trees as lightning splits the sky. The glow from the flames illuminates smoke and bare branches, while a barbed-wire fence runs horizontally across the…",
+    "similarity": 0.455515613946778,
+    "reranker_score": 0.6568146347999573,
+    "note": "火光剪影+天际异象的构图，凶兆之夜“天有异象”的总镜模板。"
+   },
+   {
+    "url": "https://cdn.flick.art/films/tt4574334/images/20260318_023747_355bf7f1.jpg",
+    "film": "Stranger Things",
+    "film_year": "2016",
+    "techniques": {
+     "lens": "likely standard to short-telephoto; compressed depth",
+     "mood": "tension, impending threat, awe",
+     "lighting": "high-contrast, practical firelight; backlit silhouette; warm orange tones",
+     "shot_type": "wide establishing with foreground silhouettes",
+     "composition": "central silhouette; foreground silhouettes; vertical lightning line; contrast between fire and night",
+     "performance": "n/a (non-human creature; implied menace through stance and framing)",
+     "camera_angle": "eye-level to slightly low, immersive scale",
+     "color_palette": "hot, desaturated oranges and deep blues",
+     "production_design": "period-appropriate rural setting; practical effects for fire and creature silhouette"
+    },
+    "description": "The image presents a dramatic, atmospheric frame likely from a Stranger Things scene: a large, dark creature with multiple limbs looms above a blazing landscape, illuminated by a bright vertical lightning bolt that cuts through smoke and fire. The frame conveys a moment of supernatural intrusion…",
+    "similarity": 0.449708832395149,
+    "reranker_score": 0.5759361386299133,
+    "note": "怪物剪影对暖橙火光的逆光关系，雷雨夜“看见不该看的”一瞥。"
+   },
+   {
+    "url": "https://pub-af51a02c20b54138b1fc89c4dac0950b.r2.dev/films/tt0092991/images/20251002_194617_d3f9726d.jpg",
+    "film": "Evil Dead II",
+    "film_year": "1987",
+    "techniques": {
+     "lens": "likely standard to short-telephoto; shallow depth enhances texture",
+     "mood": "isolation, foreboding, claustrophobic",
+     "lighting": "blue-tinted practical/fill light; high contrast with deep shadows",
+     "shot_type": "establishing/scene-transition cue",
+     "composition": "vertical emphasis; foreground trunk as barrier; off-center negative space invites off-frame threat",
+     "performance": "no visible performance; actor presence implied off-frame",
+     "camera_angle": "low-angle upward look; partial enclosure via trunk",
+     "color_palette": "cool blue dominant; desaturated greens",
+     "production_design": "slick, wet bark textures; jungle undergrowth; fog/smoke atmosphere"
+    },
+    "description": "This frame appears to be a true scene-still from Evil Dead II, capturing a night-time exterior moment where the camera peers up a wet, textured tree trunk with blue-tinted smoke or fog in the background. The shot emphasizes the claustrophobic forest environment and the supernatural menace looming…",
+    "similarity": 0.352022415417671,
+    "reranker_score": 0.5581761002540588,
+    "note": "蓝调夜林+湿树皮+雾，古树雷击段落的直接质感参考。"
+   },
+   {
+    "url": "https://cdn.flick.art/films/tt1288558/images/20260221_095354_e0bf3f84.jpg",
+    "film": "Evil Dead",
+    "film_year": "2013",
+    "techniques": {
+     "lens": "standard to short-telephoto, shallow depth of field",
+     "mood": "tension, claustrophobia, dread",
+     "lighting": "low-key, red practicals, high contrast, silhouette hints",
+     "shot_type": "full or medium, foreground tree framing",
+     "composition": "centered figure, vertical tree lines, diagonal arm, foreground/background depth",
+     "performance": "intense scream, strained posture, arm reach as threat cue",
+     "camera_angle": "eye-level, slightly low to empower distress",
+     "color_palette": "monochromatic red with dark greens/browns",
+     "production_design": "muddy forest, drenched clothing, rustic cabin backdrop, supernatural cues"
+    },
+    "description": "The image is a true scene still from Evil Dead (2013). A female character is in a forest at night, drenched and screaming with an outstretched arm, illuminated by a red-tinted light that suggests demonic presence or danger. The background reveals a cabin silhouette, enhancing isolation and threat.…",
+    "similarity": 0.538728543714873,
+    "reranker_score": 0.47056278586387634,
+    "note": "红色单色调暴雨夜的极简处理，情绪最强时的减法参考。"
+   },
+   {
+    "url": "https://cdn.flick.art/films/tt0083907/images/20260223_062938_340a72dd.jpg",
+    "film": "The Evil Dead",
+    "film_year": "1981",
+    "techniques": {
+     "lens": "Normal to short-telephoto; shallow depth of field; soft background",
+     "mood": "Tension; isolation; impending danger",
+     "lighting": "Low-key; practical moonlight effect; cool color temperature; directional key on face",
+     "shot_type": "Medium close-up; waist-up",
+     "composition": "Rule of thirds; subject off-center; foreground branches implied; shallow depth; environmental framing",
+     "performance": "Subdued emotional discharge; alert, wary; body language ready to move",
+     "camera_angle": "Eye-level; slight tilt of head suggests unease; static framing",
+     "color_palette": "Cool, desaturated tones with pale skin highlight",
+     "production_design": "Period-appropriate coat; natural forest setting; atmospheric fog/faint mist"
+    },
+    "description": "The image shows a woman with shoulder-length red hair wrapped in a light coat, standing outdoors at night with a worried expression. The scene feels staged as a suspenseful moment from a horror film, with low-key lighting and a sense of isolation. Given the composition, limited depth, and the…",
+    "similarity": 0.347902373449894,
+    "reranker_score": 0.476662278175354,
+    "note": "月光下人脸的惨白高光与冷蓝环境，人被夜色“看住”的感觉。"
+   },
+   {
+    "url": "https://cdn.flick.art/films/tt28066777/images/20260221_104804_919f4100.jpg",
+    "film": "Orion and the Dark",
+    "film_year": "2024",
+    "techniques": {
+     "lens": "wide-angle for expansive scope",
+     "mood": "grand, ominous, awe-inspiring",
+     "lighting": "soft, cool, low-key; diffused moonlight",
+     "shot_type": "establishing",
+     "composition": "aerial view; layered planes; leading line to central chasm",
+     "performance": "not applicable (frame-only scene)",
+     "camera_angle": "high/overhead establishing",
+     "color_palette": "cool, desaturated; blue-gray tones",
+     "production_design": "stylized village set; synthetic fog; painted rooftops; imagined geography"
+    },
+    "description": "This image appears to be a scene still from the narrative, depicting a sprawling hillside town seen from above with a dramatic dark river or chasm carving through the center, framed by low-hanging clouds and mist. The composition emphasizes scale and foreboding atmosphere, suggesting a moment of…",
+    "similarity": 0.463326230160068,
+    "reranker_score": 0.5440261960029602,
+    "note": "动画夜景村庄的俯瞰大关系：整片屋顶读得清、光点极少的“暗村”布光思路。"
+   }
+  ],
+  "note": {
+   "direction": "凶兆夜=极端天气的单色化：蓝夜+一道火或一道白闪；镜头少、静、低机位，异象只给一瞥。",
+   "borrow": "剪影逆火、湿树皮+雾的古树质感、红/蓝单色调减法、动画俯瞰“暗村”布光。",
+   "avoid": "不要满屏连闪的闪电与CG云海翻滚；避免现代飓风灾难片的大场面语法。"
+  }
+ },
+ {
+  "group": "民俗仪式·神婆",
+  "group_en": "folk ritual / shamaness",
+  "kind": "lookdev-project",
+  "queries": [
+   "folk ritual night fire ceremony",
+   "old woman shaman ritual smoke"
+  ],
+  "results": [
+   {
+    "url": "https://cdn.flick.art/films/tt13446168/images/20260222_025308_844b25be.jpg",
+    "film": "The Medium",
+    "film_year": "2021",
+    "techniques": {
+     "lens": "Standard or short-telephoto; shallow depth of field to separate foreground from black backdrop",
+     "mood": "Ritualistic, contemplative, claustrophobic within open night",
+     "lighting": "Low-key, warm candlelight; minimal practical sources; chiaroscuro shaping faces",
+     "shot_type": "Medium to wide establishing; group vista",
+     "composition": "Radial symmetry with central fire; leading lines from candles draw eye to altar; foreground figures anchor frame",
+     "performance": "Calm, meditative postures; attentive group dynamics; restrained gestures",
+     "camera_angle": "Eye-level, fixed vantage; intimate gathering feel",
+     "color_palette": "Warm amber tones; desaturated darkness; subtle contrast between fire and night",
+     "production_design": "Minimal set; simple ritual altar; candles, ropes, and organic offerings; period-neutral attire"
+    },
+    "description": "A nocturnal ritual in a remote clearing: five figures sit in a rough circle around a small fire, candlelit poles radiating outward. At the center, a ceremonial arrangement with stacked offerings and an altar-like monument anchors the composition. The surrounding darkness isolates the group,…",
+    "similarity": 0.319918716422343,
+    "reranker_score": 0.6913770437240601,
+    "note": "韩国巫俗夜祭：围圈、烛阵、法器散落的地面调度，是刘婆子作法最接近的整套仪式参考。"
+   },
+   {
+    "url": "https://cdn.flick.art/films/tt0070917/images/20260222_202906_ca75ef20.jpg",
+    "film": "The Wicker Man",
+    "film_year": "1973",
+    "techniques": {
+     "lens": "Standard to short telephoto; shallow depth via distance from crowd",
+     "mood": "Grandeur and menace; ritual solemnity; awe and fear",
+     "lighting": "Practical fire light; strong backlight; high contrast silhouettes",
+     "shot_type": "Wide establishing with foreground crowd",
+     "composition": "Rule of thirds; central effigy on a raised pyre; crowd as foreground framing",
+     "performance": "Stoic, ritualistic posture; anonymous crowd; controlled, ceremonial movement",
+     "camera_angle": "Eye-level; stable framing; slight low angle toward figure",
+     "color_palette": "Warm, saturated oranges and yellows; cool shadows",
+     "production_design": "Period-appropriate quarry/rock setting; crude pyre; ersatz island ritual costumes"
+    },
+    "description": "Scene still. A figure, bound and torched, rises on a pyre as a crowd of villagers stands in silhouette, their backs to the camera. The shot is lit by the flames, casting an orange glow and long shadows across the barren landscape. A jagged rock formation frames the left, foregrounding the eruption…",
+    "similarity": 0.415852082166837,
+    "reranker_score": 0.6897310614585876,
+    "note": "火刑人群剪影的仪式庄严感，借其“群体围观+中心火光”的对称构图。"
+   },
+   {
+    "url": "https://cdn.flick.art/films/tt18968540/images/20260221_052712_4c501bce.jpg",
+    "film": "Incantation",
+    "film_year": "2022",
+    "techniques": {
+     "lens": "normal to short-telephoto; shallow depth of field",
+     "mood": "tension, ritual gravity, foreboding",
+     "lighting": "practical firelight; warm tungsten-like hues; high contrast",
+     "shot_type": "full/medium-wide establishing",
+     "composition": "foreground object; central flame beacon; background reeds create depth",
+     "performance": "n/a (no performers visible)",
+     "camera_angle": "eye-level; static framing",
+     "color_palette": "warm, desaturated with orange/yellow dominance",
+     "production_design": "ritual vessel, bowl with egg, rustic scaffold; utilitarian prop setup; nighttime outdoor locale"
+    },
+    "description": "A single ceremonial ritual scene set outdoors at night. A burning cauldron emits large flames, casting warm light on a small table with a bowl and egg in the foreground. Dense reeds frame the composition, suggesting a secluded, sacred space. The shot emphasizes ritual repetition and foreboding…",
+    "similarity": 0.402158417822904,
+    "reranker_score": 0.686707079410553,
+    "note": "燃烧釜锅+器物道具的近景，香火、纸钱燃烧的火光质感。"
+   },
+   {
+    "url": "https://cdn.flick.art/films/tt1731697/images/20260221_154017_745a3a7a.jpg",
+    "film": "The Lords of Salem",
+    "film_year": "2012",
+    "techniques": {
+     "lens": "wide to standard; deep enough for landscape of ritual",
+     "mood": "tension, ritual gravity, claustrophobic encroaching danger",
+     "lighting": "low-key, warm, practical torches; high contrast shadows",
+     "shot_type": "full shot; medium-wide establishing ritual space",
+     "composition": "central fire and circle of figures; foreground silhouettes; framing through branches",
+     "performance": "stiff, ceremonial posture; collective focus on ritual space",
+     "camera_angle": "eye-level or slightly elevated, steady viewing angle",
+     "color_palette": "desaturated warm oranges and browns; muted overall",
+     "production_design": "primitive pyres, draped robes, makeshift ritual implements, night wilderness"
+    },
+    "description": "Scene still from The Lords of Salem: a nighttime ritual outdoors with hooded figures circling a central fire, torches and makeshift effigies, embers and smoke creating a hazy, orange glow. The composition centers the flame-lit circle, silhouettes framed by gnarled branches, suggesting ancient;…",
+    "similarity": 0.455995505223716,
+    "reranker_score": 0.6759816408157349,
+    "note": "罩袍人环火夜仪，斗篷/旧衣匿名的群像处理。"
+   },
+   {
+    "url": "https://cdn.flick.art/films/tt2963254/images/20260318_051248_328b2441.jpg",
+    "film": "Salem",
+    "film_year": "2014",
+    "techniques": {
+     "lens": "normal to short-telephoto; shallow depth of field isolates figures from background",
+     "mood": "tension; ritual; claustrophobic eeriness",
+     "lighting": "practical fire; moonlit ambient; cool color temperature; soft, directional",
+     "shot_type": "medium-wide establishing-like tableau",
+     "composition": "central fire anchor; figures form semicircle; depth via foreground and background layers",
+     "performance": "stylized, ceremonial posture; restrained expressiveness; synchronized movement",
+     "camera_angle": "eye-level; stable framing; static tableau feel",
+     "color_palette": "cool desaturated blues; warm fire contrast",
+     "production_design": "period-accurate white dresses; forest setting; improvised circle of stones; campfire props"
+    },
+    "description": "This image appears to be a genuine scene still from Salem (2014). It shows four women in white dresses kneeling or bending around a small campfire in a moonlit forest, with one figure standing in the distance and another with arms raised. The lighting is practical, coming from the fire and the soft…",
+    "similarity": 0.423309752984557,
+    "reranker_score": 0.6280211806297302,
+    "note": "白衣女子跪火夜林，白衣在夜色中的曝光控制。"
+   },
+   {
+    "url": "https://cdn.flick.art/films/tt4285496/images/20260223_101940_40c20d57.jpg",
+    "film": "O Abraço da Serpente",
+    "film_year": "2015",
+    "techniques": {
+     "lens": "likely standard to short telephoto; shallow depth of field",
+     "mood": "mystery, reverence, unease",
+     "lighting": "low-key, high-contrast chiaroscuro; stark shadows",
+     "shot_type": "close-up",
+     "composition": "close crop; head-and-shoulders, off-center face; negative space surrounds",
+     "performance": "stoic, restrained expression; ceremonial gravitas",
+     "camera_angle": "eye-level; slight upward tilt implied by framing",
+     "color_palette": "monochromatic black-and-white",
+     "production_design": "traditional shamanic appearance; aged costume and makeup; raw, naturalistic look"
+    },
+    "description": "The frame shows a close, eerie grayscale portrait of an elderly Amazonian shaman-like figure emerging from darkness. The high contrast lighting casts heavy shadows, revealing weathered skin lines while the silhouette hints at a ceremonial presence. The composition isolates the face, creating an…",
+    "similarity": 0.367055147848017,
+    "reranker_score": 0.5793719291687012,
+    "note": "老萨满面部从黑暗中浮现的黑白肖像——刘婆子特写的皱纹、烟锅、眼神光参考。"
+   },
+   {
+    "url": "https://cdn.flick.art/films/tt4285496/images/20260223_101954_74c24c8a.jpg",
+    "film": "O Abraço da Serpente",
+    "film_year": "2015",
+    "techniques": {
+     "lens": "standard to mild telephoto; shallow depth from foreground silhouettes",
+     "mood": "mysterious; ceremonial; tense",
+     "lighting": "low-key; single flame provides warm key light; high contrast silhouettes",
+     "shot_type": "medium to wide; establishing sense of ritual space",
+     "composition": "central torch as visual anchor; circular group framing; negative space isolates lone figure",
+     "performance": "stoic, restrained posture; ritual distance; stillness in motion",
+     "camera_angle": "eye-level; static framing; broader depth of field across group",
+     "color_palette": "monochromatic grayscale; desaturated with strong tonal range",
+     "production_design": "primitive robes; torch; sparse set; nocturnal ambience; ritualistic props"
+    },
+    "description": "The frame shows a nighttime ritual scene: a group of figures in dark clothing circle around a central figure holding a lit torch, while a solitary figure in light robes stands apart to the right, facing the group. The composition emphasizes contrast between light and shadow, with the torch…",
+    "similarity": 0.385640417713916,
+    "reranker_score": 0.5732192993164062,
+    "note": "单火炬照明的夜间围圈仪式，烟与逆光的体积光。"
+   },
+   {
+    "url": "https://cdn.flick.art/films/tt3387542/images/20260222_062512_982b780e.jpg",
+    "film": "The Forest",
+    "film_year": "2016",
+    "techniques": {
+     "lens": "normal to short-telephoto, shallow depth",
+     "mood": "isolation, eeriness, somber reverie",
+     "lighting": "low-key, practical firelight, cool color temperature, minimal fill",
+     "shot_type": "medium to full, group portrait within environment",
+     "composition": "central trio, fire as anchor, negative space of dark forest, subtle foreground rim light",
+     "performance": "stilted, ceremonial posture, restrained motion, collective stillness",
+     "camera_angle": "eye-level, static framing",
+     "color_palette": "cool desaturated blues with warm orange fire",
+     "production_design": "white robes, natural forest setting, visible ritual fire, minimal props"
+    },
+    "description": "Scene still from The Forest (2016): three pale figures in white robes stand around a small campfire in a dark, dense forest. The low light pools at their feet, with the flames providing the only warm contrast against the cool blue-green ambience. The central figure is slightly taller, flanked by…",
+    "similarity": 0.415557323362866,
+    "reranker_score": 0.48276400566101074,
+    "note": "白衣+小火堆的极简夜仪，低成本大氛围的布光方案。"
+   }
+  ],
+  "note": {
+   "direction": "仪式戏以“地面调度”为核心：圈、火、法器、围观人群构成画面秩序；刘婆子的权威来自她占据火光中心，而不是法术特效。",
+   "borrow": "烛阵/火堆环形构图、老萨满面部与烟锅的眼神光、罩袍匿名的群像、白衣在夜里的曝光控制、香烟与火堆的体积光。",
+   "avoid": "不要奇幻化的法术光效（火球、发光法阵）；不要把巫仪拍成MV式快切；仪式的恐怖在于所有人都信。"
+  }
+ },
+ {
+  "group": "金光神迹",
+  "group_en": "golden divine apparition",
+  "kind": "lookdev-project",
+  "queries": [
+   "golden divine light apparition night",
+   "supernatural golden glow figure night"
+  ],
+  "results": [
+   {
+    "url": "https://pub-af51a02c20b54138b1fc89c4dac0950b.r2.dev/films/tt22248376/images/20251001_204858_d6f9ad80.jpg",
+    "film": "Frieren: Beyond Journey's End",
+    "film_year": "2023",
+    "techniques": {
+     "lens": "Standard to mildly telephoto; shallow depth of field to separate foreground silhouettes from monument",
+     "mood": "Serenity, reverence, solemn ceremony",
+     "lighting": "Low-key, cool blue wash; backlit figure with soft halo; high contrast between warm central outline and blue surroundings",
+     "shot_type": "Wide establishing with foreground silhouettes",
+     "composition": "Central horizon, leading lines to monument; layered foreground silhouettes; vertical symmetry around sculpture",
+     "performance": "Muted, ceremonial posture; restrained gesturing; distant gaze toward monument",
+     "camera_angle": "Eye-level to slightly low, placing viewer at participants' eye line",
+     "color_palette": "Cool desaturated blues with a golden halo for the central figure",
+     "production_design": "Minimalist set; monumental sculptural monument; stark, otherworldly environment; ceremonial robes"
+    },
+    "description": "The image presents a single, ethereal frame likely from Frieren: Beyond Journey's End where a luminous figure stands atop steps or a pedestal, bathed in pale blue light. Silhouetted companions—five figures in shadow—stand at varying distances, facing the central monument, suggesting a ceremonial or…",
+    "similarity": 0.474555674680335,
+    "reranker_score": 0.705369234085083,
+    "note": "发光人形+金环背光的“神性显形”构图：神迹必须克制，一个发光轮廓，不露细节。"
+   },
+   {
+    "url": "https://cdn.flick.art/films/tt10234724/images/20260317_035604_020f3814.jpg",
+    "film": "Moon Knight",
+    "film_year": "2022",
+    "techniques": {
+     "lens": "Standard to telephoto for compression and isolation of subject.",
+     "mood": "Grandeur and tension; looming confrontation.",
+     "lighting": "High-contrast, warm firelight; cool street lighting; rim light on cape.",
+     "shot_type": "Wide to full body, establishing the scene.",
+     "composition": "Centered figure; foreground focus with bus as background layer; leading lines from bus windows.",
+     "performance": "Stance bold; cape drape suggests power; glowing eyes imply magic.",
+     "camera_angle": "Eye-level to slightly low, amplifying stature.",
+     "color_palette": "Warm ambers and golds against cool night blues.",
+     "production_design": "Heroic costume with weathered metallics; realistic bus set; urban debris and smoke."
+    },
+    "description": "Scene still. A moon-empowered figure stands in front of a red double-decker bus at night, with flames near a car and onlookers visible through the bus windows. The costume is ornate and mythic, suggesting a heroic or antagonistic moment. The lighting emphasizes warm fire tones against cool night…",
+    "similarity": 0.521134552198071,
+    "reranker_score": 0.6885688304901123,
+    "note": "暖火/冷夜对切中的“被照亮者”，金光入世时的对比度参考。"
+   },
+   {
+    "url": "https://cdn.flick.art/films/tt10234724/images/20260317_035436_dea4279b.jpg",
+    "film": "Moon Knight",
+    "film_year": "2022",
+    "techniques": {
+     "lens": "standard to mildly telephoto for compression",
+     "mood": "grandiose, transformative, ceremonial",
+     "lighting": "warm, directional, chiaroscuro, rim glow on edges",
+     "shot_type": "full",
+     "composition": "low angle, center-framed, negative space, vertical emphasis",
+     "performance": "heroic, statuesque stance, gaze upward, controlled tension",
+     "camera_angle": "low angle",
+     "color_palette": "warm palette, golds and earth tones",
+     "production_design": "Armored suit with central emblem, ancient-cosmology set pieces, dim warm environment"
+    },
+    "description": "A dramatic, vertically framed shot of a male figure (Moon Knight) standing with arms open in a dim, ceremonial chamber. The character wears an elaborate, textured suit with a circular sun/eye emblem at the chest, suggesting awakening power. The lighting is warm and directional, casting strong…",
+    "similarity": 0.519317844908005,
+    "reranker_score": 0.668005108833313,
+    "note": "竖构图、张臂、暖调逆光的显圣体态，狐仙显形的定格姿势。"
+   },
+   {
+    "url": "https://cdn.flick.art/films/tt10234724/images/20260317_035159_b4ee55ba.jpg",
+    "film": "Moon Knight",
+    "film_year": "2022",
+    "techniques": {
+     "lens": "likely standard to short-tele for compression and focus",
+     "mood": "mysterious; tense; ominous",
+     "lighting": "low-key; warm background bokeh; practical glow on eyes",
+     "shot_type": "close-up",
+     "composition": "close-up; framing centers head/shoulders; low contrast with dark edges",
+     "performance": "facial features obscured; body language suggests menace/power",
+     "camera_angle": "slightly low, head-on; intimate perspective",
+     "color_palette": "cool shadows with warm tungsten accents; desaturated overall",
+     "production_design": "wrapped fabric suit; glowing eyes as supernatural cue; dark costume texture"
+    },
+    "description": "The frame shows a close-up of a wrapped figure with glowing eyes peering from its hood, suggesting an armored or mummified persona. The lighting is moody and low-key, with warm bokeh in the distant background, implying a nighttime action or suspenseful moment. The composition centers the head and…",
+    "similarity": 0.520434753809026,
+    "reranker_score": 0.7052469849586487,
+    "note": "兜帽下发光双眼的特写——神明只露一双金瞳的克制方案。"
+   },
+   {
+    "url": "https://cdn.flick.art/films/tt1751634/images/20260318_033349_e2be9943.jpg",
+    "film": "The Sandman",
+    "film_year": "2022",
+    "techniques": {
+     "lens": "Standard to short-telephoto; shallow depth of field emphasizes silhouette while background blurs",
+     "mood": "Grandeur, tension, ritualistic confrontation; mythic atmosphere",
+     "lighting": "Low-key, warm candlelight; chiaroscuro shadows; practical lights shaping silhouettes",
+     "shot_type": "Medium to establishing; figures framed against grand backdrop",
+     "composition": "Central framing; foreground figure with back to camera; background vignettes and murals; depth via layered lighting",
+     "performance": "Contained, deliberate gesture; restrained menace; implied power struggle",
+     "camera_angle": "Eye-level to slightly low, immersive; suggests confrontation and scale",
+     "color_palette": "Warm golden tones; desaturated midtones; subtle color in murals",
+     "production_design": "Lavish set dressing; chandeliers, tapestries, sculpture; periodized fantasy aesthetics"
+    },
+    "description": "The image shows a dim, candlelit interior with grand murals and ornate columns, likely a throne room or chapel. A central figure, back to camera, raises an arm in a dramatic gesture while another figure stands in the blurred background. Warm, flickering light from chandeliers creates long shadows…",
+    "similarity": 0.440109128756884,
+    "reranker_score": 0.6387066841125488,
+    "note": "烛光恢弘内景的“神殿感”，显圣空间的美术规模参考。"
+   },
+   {
+    "url": "https://cdn.flick.art/films/tt1751634/images/20260318_033206_32f4fb74.jpg",
+    "film": "The Sandman",
+    "film_year": "2022",
+    "techniques": {
+     "lens": "likely standard to short-telephoto with shallow depth of field",
+     "mood": "tension, grandeur, otherworldly aura",
+     "lighting": "high-contrast backlight; warm, hazy; practical feel",
+     "shot_type": "medium to full; characters in foreground with background glow",
+     "composition": "symmetrical columns frame characters; backlight creates depth and halo",
+     "performance": "standoffish posture; direct gaze; restrained, formal blocking",
+     "camera_angle": "eye-level to slightly low; intimate confrontation",
+     "color_palette": "warm amber/golden tones; desaturated shadows",
+     "production_design": "mythic-costume for Dream; contemporary attire for other; marble-like columns; foggy atmosphere"
+    },
+    "description": "This image appears to be a true scene still from The Sandman (2022). It shows Dream (left, cloaked) and a figure in a defined interior space with dramatic backlighting, suggesting a narrative confrontation or exchange. The composition emphasizes symmetry of vertical columns and a central light…",
+    "similarity": 0.43859318238029,
+    "reranker_score": 0.6215887069702148,
+    "note": "逆光披风人物+暖雾，神仙立于光雾中的轮廓处理。"
+   },
+   {
+    "url": "https://cdn.flick.art/films/tt10098448/images/20260222_034833_7c52664b.jpg",
+    "film": "Movimento de Jesus",
+    "film_year": "2023",
+    "techniques": {
+     "lens": "moderate telephoto; shallow depth of field",
+     "mood": "intimate, contemplative, slightly enigmatic",
+     "lighting": "soft key, warm skin tones; edge/rim from background; high contrast with shadows",
+     "shot_type": "close to medium close-up",
+     "composition": "rule of thirds; subject off-center; negative space in darkness",
+     "performance": "subtle smile; relaxed posture; direct but gentle gaze",
+     "camera_angle": "eye-level; intimate framing",
+     "color_palette": "warm skin tones; cool ambient shadows; restrained palette",
+     "production_design": "period-ambiguous interior; soft furnishings; understated backdrop"
+    },
+    "description": "The image presents a luminous, smiling woman in a softly lit interior, with dark surroundings creating a spotlight-like focus on her face. The composition suggests a frame from a narrative moment: the subject appears aware of the camera, engaged in a personal or revelatory scene, while the…",
+    "similarity": 0.383477392875192,
+    "reranker_score": 0.42513322830200195,
+    "note": "暗背景中一张被暖光照亮的脸——神迹最终要落在“人脸”上收束。"
+   }
+  ],
+  "note": {
+   "direction": "神迹=克制：只给一个发光轮廓、一双金瞳或一张被照亮的脸；金光是全片唯一比夜更亮的东西，出现即终局。",
+   "borrow": "金环逆光轮廓、竖构图张臂定格、暖雾中的披风剪影、落在人脸上的收束光。",
+   "avoid": "不要漫天金光、粒子特效、神明全貌直给——那是仙侠剧不是民俗恐怖；金光饱和度要压，避免“圣光滤镜”。"
+  }
+ },
+ {
+  "group": "院门对峙",
+  "group_en": "gate standoff at the farmyard",
+  "kind": "lookdev-micro",
+  "queries": [
+   "standoff at wooden gate night farmyard tension"
+  ],
+  "results": [
+   {
+    "url": "https://cdn.flick.art/films/tt6214928/images/20260221_222809_d1de24e4.jpg",
+    "film": "1922",
+    "film_year": "2017",
+    "techniques": {
+     "lens": "likely standard to short-telephoto; compresses depth and emphasizes foreground",
+     "mood": "tension; claustrophobic ascent; impending discovery",
+     "lighting": "natural daylight; high-contrast; hard shadows under the rock surface",
+     "shot_type": "medium establishing; subject framed within a deep opening",
+     "composition": "leading lines from rock walls direct gaze to gate; low-angle perspective exaggerates scale",
+     "performance": "measured, cautious expression; careful grip on rock; restrained physicality",
+     "camera_angle": "low angle; looking up into opening; sense of vulnerability",
+     "color_palette": "cool blues with warm earth tones; desaturated, period-appropriate",
+     "production_design": "rugged stone, weathered timber gate, period costume; authentic rural setting"
+    },
+    "description": "The image shows a man leaning into a rocky opening from below, peering up at a weathered wooden gate bracketed in the stone. The sun casts harsh shadows, revealing rough textures of the rock and the aged timber. The high-contrast viewpoint implies a moment of tension or discovery as the character…",
+    "similarity": 0.45299347456487,
+    "reranker_score": 0.7042430639266968,
+    "note": "老木门+俯身窥视的低角度，院门对峙的构图与做旧木材质感直接可用。"
+   },
+   {
+    "url": "https://cdn.flick.art/films/tt2752772/images/20260221_053347_70214ab4.jpg",
+    "film": "Sinister 2",
+    "film_year": "2015",
+    "techniques": {
+     "lens": "Standard lens; shallow depth of field to separate subjects from background.",
+     "mood": "Tension and isolation; quiet, eerie domestic unease.",
+     "lighting": "Natural daylight; warm, soft shadows; practical feel with slight chiaroscuro.",
+     "shot_type": "Medium shot; two characters in frame with environment.",
+     "composition": "Rule of thirds; figures offset, barn recedes left; depth via road and trees.",
+     "performance": "Measured, restrained exchange; cautious posture; implied conflict.",
+     "camera_angle": "Eye-level; steady, static two-shot framing.",
+     "color_palette": "Muted earth tones; warm browns and greens; desaturated slightly.",
+     "production_design": "Weathered barn, rural yard, period-appropriate apparel; suggests poverty and neglect."
+    },
+    "description": "The image shows a rural driveway scene with a man in a jacket facing a woman wearing an apron and plaid shirt, near an old wooden barn. Their body language suggests a tense exchange; the lighting is natural afternoon sun, casting warm tones and soft shadows. The setting communicates isolation and…",
+    "similarity": 0.516568886402155,
+    "reranker_score": 0.555292546749115,
+    "note": "农院车道上两人对峙的日景调度，乡村“来者不善”的站位参考。"
+   },
+   {
+    "url": "https://cdn.flick.art/films/tt0999913/images/20260221_060058_52cc5cc4.jpg",
+    "film": "Straw Dogs",
+    "film_year": "2011",
+    "techniques": {
+     "lens": "Medium telephoto; compresses crowding, keeps faces legible, isolates subject from background.",
+     "mood": "Tension, menace, unease; impending conflict suggested.",
+     "lighting": "High-contrast night lighting; practical headlights create rim highlights and spill; warm tones vs shadows.",
+     "shot_type": "Medium shot; group ensemble with central focal point.",
+     "composition": "Rule of thirds; foreground figures create diagonal tension; depth via truck and figures behind; layered foreground/background.",
+     "performance": "Stiff, alert posture; gloved grip; wary gaze; clashing dynamics between leader and followers.",
+     "camera_angle": "Eye-level with slight low-angle lean on central figure; steady framing.",
+     "color_palette": "Desaturated earth tones; warm lamp-like highlights; cool night shadows.",
+     "production_design": "Western rural outpost vibe; denim shirts, hats, weathered truck; practical props (guns) heighten realism."
+    },
+    "description": "Scene still: A tense nighttime confrontation in a rural setting. A young man in a pink shirt brandishes a rifle, flanked by rugged men with guns, spotlighted by truck headlights. The composition places the central figure slightly off-center, with others arranged in a diagonal line to his left and a…",
+    "similarity": 0.444694082848569,
+    "reranker_score": 0.5355846285820007,
+    "note": "夜里持械对峙的车灯硬光，暴力一触即发时的光源戏剧化。"
+   },
+   {
+    "url": "https://cdn.flick.art/films/tt2251281/images/20260223_063204_219ac970.jpg",
+    "film": "Dark Was the Night",
+    "film_year": "2014",
+    "techniques": {
+     "lens": "Standard zoom; shallow depth of field to separate figures",
+     "mood": "Tension and unease; quiet foreboding",
+     "lighting": "Low-key blue-tinted practicals; cold, desaturated atmosphere",
+     "shot_type": "Medium establishing scene",
+     "composition": "Rule of thirds; foreground officer left, others mid-ground, fence leading depth",
+     "performance": "Controlled, wary stance; restrained dialogue implied by posture",
+     "camera_angle": "Eye-level; medium shot capturing group dynamics",
+     "color_palette": "Cool desaturated blue; minimal warm accents",
+     "production_design": "Rural police wardrobe; rustic fence, bare trees; wintery set dressing"
+    },
+    "description": "Scene still: A rural, frost-lit yard and split-rail fence frame a tense moment as two officers approach an older man in a wide-brimmed hat. The blue-tinted lighting suggests night-for-night or early dawn, with bare trees and a distant log cabin evoking a small-town woodland setting. The officers…",
+    "similarity": 0.556977331551544,
+    "reranker_score": 0.5284109115600586,
+    "note": "栅栏院落+冷蓝实用光的“守夜”空镜。"
+   },
+   {
+    "url": "https://cdn.flick.art/films/tt0093605/images/20260221_094840_1e1853e4.jpg",
+    "film": "Near Dark",
+    "film_year": "1987",
+    "techniques": {
+     "lens": "Moderate telephoto feel; shallow focus",
+     "mood": "Intimacy with tension; isolation; latent danger",
+     "lighting": "Harsh, directional key light; high contrast; somber color tilt",
+     "shot_type": "Medium shot; two-person framing",
+     "composition": "Centering of figures; shallow depth; foreground/background separation",
+     "performance": "Tense stance; protective/confrontational posture; wary gaze",
+     "camera_angle": "Eye-level framing; intimate proximity",
+     "color_palette": "Desaturated with warm skin tones; cool shadows",
+     "production_design": "Casual rural attire; practical night-time set; dirt ground; period-ambiguous"
+    },
+    "description": "A night exterior scene shows a woman standing over a kneeling man at close distance. The woman looks toward the camera with a stern, luminous face, while the man, in a light shirt, is seen from behind. Lighting is harsh and directional, creating strong shadows and a moody, intimate tension. The…",
+    "similarity": 0.517814729163051,
+    "reranker_score": 0.5281789898872375,
+    "note": "夜外两人一站一跪的近距对峙，压迫感来自距离而非动作。"
+   },
+   {
+    "url": "https://pub-af51a02c20b54138b1fc89c4dac0950b.r2.dev/films/tt0414853/images/20251002_024208_b6f215cb.jpg",
+    "film": "Barnyard",
+    "film_year": "2006",
+    "techniques": {
+     "lens": "Telephoto-like compression; shallow depth of field to separate foreground",
+     "mood": "Tension, foreboding, isolation",
+     "lighting": "Low-key, rainy night; selective illumination on barn; high contrast shadows",
+     "shot_type": "Establishing / wide",
+     "composition": "Foreground grasses create depth; leading line to distant barn; rule of thirds with barn off-center",
+     "performance": "Not applicable (non-human scene); implied narrative movement toward barn",
+     "camera_angle": "Low angle from grass level, slight tilt for dynamism",
+     "color_palette": "Cool blues and greens with warm barn highlight; desaturated overall",
+     "production_design": "Rural farm environment; weathered fence, tall grass, barn with lit windows; stylized rain effects"
+    },
+    "description": "The image presents a stylized, high-contrast rural night scene with tall grass in the foreground, a fence slat on the left, and a distant red barn under rain-lit sky. The composition emphasizes depth with foreground layers leading to the barn, suggesting a cinematic moment rather than a still from…",
+    "similarity": 0.546869124426175,
+    "reranker_score": 0.605388343334198,
+    "note": "雨夜畜棚亮窗的高对比动画夜景，院子被“盯上”的空镜，可直接做3D灯光预演。"
+   },
+   {
+    "url": "https://pub-af51a02c20b54138b1fc89c4dac0950b.r2.dev/films/tt0414853/images/20251002_024134_ea895902.jpg",
+    "film": "Barnyard",
+    "film_year": "2006",
+    "techniques": {
+     "lens": "standard to short-telephoto; shallow-ish depth for subject separation",
+     "mood": "tension and chaos with comedic undertone",
+     "lighting": "artificial, warm amber; strong directional headlights; back/side fill from truck lights",
+     "shot_type": "establishing / medium-wide; captures action in open space",
+     "composition": "diagonal motion lines; central action framed by vehicles and debris; foreground/background layering",
+     "performance": "Otis mid-leap with exaggerated cartoony pose; other animals implied off-frame",
+     "camera_angle": "high-angle aerial; establishes scale and urgency",
+     "color_palette": "warm, desaturated; earthy browns with blue truck accent",
+     "production_design": "rusty farmyard set; worn tires; dusty ground; makeshift barriers; practical vehicle in chase"
+    },
+    "description": "The image depicts a nighttime farmyard scene from Barnyard, viewed from above. A blue-truck with headlights on charges forward, while Otis (a cow) leaps into the air in the foreground. The ground is muddy and illuminated with warm, directional light, with scattered tires and debris around,…",
+    "similarity": 0.541593202504831,
+    "reranker_score": 0.6175108551979065,
+    "note": "俯瞰农场+车灯扫院的光束调度，百鬼围院时灯笼/手电光束的运动参考。"
+   }
+  ],
+  "note": {
+   "direction": "门=对峙的舞台：低机位+木框做旧，光源只来自门内一线或手持火把；压迫感靠距离与站位，不靠运动。",
+   "borrow": "木门窥视构图、一站一跪的近距站位、车灯/灯笼扫院的光束调度、雨夜亮窗空镜。",
+   "avoid": "避免现代动作片的手持晃动+快切；不要把对峙拍成枪战节奏；不出现任何现代制式武器。"
+  }
+ },
+ {
+  "group": "夜里发亮的兽瞳",
+  "group_en": "glowing animal eyes in the dark",
+  "kind": "lookdev-micro",
+  "queries": [
+   "animal eyes glowing in darkness horror night"
+  ],
+  "results": [
+   {
+    "url": "https://cdn.flick.art/films/tt1270761/images/20260222_131617_4cab71a5.jpg",
+    "film": "Don't Be Afraid of the Dark",
+    "film_year": "2010",
+    "techniques": {
+     "lens": "Macro/short telephoto; shallow focus; textural detail emphasized",
+     "mood": "Claustrophobia; menace; visceral unease",
+     "lighting": "Low-key; muted greens; practical light spill; high contrast on eyes",
+     "shot_type": "Close-up",
+     "composition": "Close-up; foreground fills frame; off-center eye detail; shallow depth creates isolation",
+     "performance": "Creature is static but menacing; implied movement; texture reads as corrupted life",
+     "camera_angle": "Eye-level to slightly elevated; intimate tension",
+     "color_palette": "Cool, desaturated; damp basement hues",
+     "production_design": "Prop creature with fur/skin prosthetics; grime and decay; dim basement setting"
+    },
+    "description": "This is a scene still from a horror sequence in Don't Be Afraid of the Dark (2010). A grotesque, ratty creature’s face fills the frame in near-darkness, its bulging pale eyes and cracked, decayed mouth catching the viewer’s focus. The texture reads as torn fur and coarse skin, suggesting a…",
+    "similarity": 0.608099876715599,
+    "reranker_score": 0.5660234689712524,
+    "note": "暗处生物只给两点眼位高光——黄皮子露真容前的标准镜头。"
+   },
+   {
+    "url": "https://cdn.flick.art/films/tt3387520/images/20260221_211717_33e08551.jpg",
+    "film": "Scary Stories to Tell in the Dark",
+    "film_year": "2019",
+    "techniques": {
+     "lens": "telephoto or medium lens; shallow depth of field",
+     "mood": "tension; claustrophobia; foreboding",
+     "lighting": "low-key; somber blue-green tint; subtle practical light",
+     "shot_type": "close-up",
+     "composition": "rule of thirds; off-center subject; foreground/background layering",
+     "performance": "dog's alert expression; stillness implying listening/anticipation",
+     "camera_angle": "eye-level to slightly upward tilt",
+     "color_palette": "cool; desaturated; monochromatic with blue/green lean",
+     "production_design": "domestic interior; period-appropriate decor; muted textures; emphasis on shadow"
+    },
+    "description": "A close-up of a black dog with a collar in a dim, ominous interior. The dog's eyes reflect fear or alertness as its head tilts upward, suggesting unseen threat or attention drawn to a source of danger. The frame is moody, with low-key lighting and shallow depth of field that isolates the animal…",
+    "similarity": 0.579101496695495,
+    "reranker_score": 0.6020270586013794,
+    "note": "黑狗在昏暗屋内的眼白与姿态，犬类“不对劲”的表演参考。"
+   },
+   {
+    "url": "https://cdn.flick.art/films/tt0089200/images/20260223_052537_086e88c7.jpg",
+    "film": "Ghoulies",
+    "film_year": "1984",
+    "techniques": {
+     "lens": "Standard to slight telephoto for compressed facial features",
+     "mood": "Tension, claustrophobia, horror overwhelm",
+     "lighting": "Chiaroscuro with harsh fill; high-contrast skin tones; green iris glow",
+     "shot_type": "Close-up",
+     "composition": "Close-up foreground dominance; off-center gaze line; shallow depth of field",
+     "performance": "Overt shock expression; mouth open; eyes wide; body tensed",
+     "camera_angle": "Low-angle shot intensifying threat",
+     "color_palette": "Desaturated skin, lime-green eyes, warm background tones",
+     "production_design": "1980s horror makeup; pale skin; green contact lenses; metallic earrings; costuming dark"
+    },
+    "description": "This image appears to be a genuine frame from a horror film, showing a character with a wide-eyed, pallid face, glowing green eyes, and an open mouth in a scream. The composition places the head and expression in the foreground with soft, out-of-focus background hints, suggesting a dramatic,…",
+    "similarity": 0.555335162157524,
+    "reranker_score": 0.6171062588691711,
+    "note": "绿瞳特写的瞳孔发光做法，妖异眼色的美术方案。"
+   },
+   {
+    "url": "https://cdn.flick.art/films/tt11252440/images/20260221_114850_d3a62e68.jpg",
+    "film": "Psycho Goreman",
+    "film_year": "2020",
+    "techniques": {
+     "lens": "Medium zoom, shallow depth of field to isolate face",
+     "mood": "Tension, menace, claustrophobic dread",
+     "lighting": "Low-key, cool blue accents, subtle rim light, practical glow",
+     "shot_type": "Close-up to medium close-up",
+     "composition": "Rule of thirds with foreground creature and energy glow as counterbalance",
+     "performance": "Silhouette-like menace, restrained menace; eyes imply threat",
+     "camera_angle": "Eye-level to slightly lower, intimate confrontation feel",
+     "color_palette": "Cool, desaturated with neon pink/purple highlights",
+     "production_design": "Rugged creature texture, glowing prosthetic eyes, cavern backdrop, wet surfaces"
+    },
+    "description": "The image appears to be a true scene still from Psycho Goreman, capturing a close encounter with the monster in a dark cavern. The glow from its eyes and the blue energy near the creature’s head imply a moment of confrontation or power use, consistent with the film’s sci‑fi fantasy aesthetic. The…",
+    "similarity": 0.547420494598863,
+    "reranker_score": 0.6778632402420044,
+    "note": "眼窝发光的剪影处理，发光眼作为唯一光源的极端用法。"
+   },
+   {
+    "url": "https://cdn.flick.art/films/tt3427252/images/20260221_162237_5c7ae333.jpg",
+    "film": "The Boogeyman",
+    "film_year": "2023",
+    "techniques": {
+     "lens": "Standard to short-telephoto; shallow depth of field keeps face in focus while background recedes.",
+     "mood": "Tension and claustrophobic dread; quietude punctured by a lurking presence.",
+     "lighting": "Low-key, cool blue; practical bedside glow minimal, backlit doorway creates silhouette and menace.",
+     "shot_type": "Medium close-up on the sleeping/alert figure with visible doorway reveal.",
+     "composition": "Leading lines from bed and door guide gaze to eyes; depth via foreground subject and background doorway.",
+     "performance": "Subtle vigilance; tense stillness, half-hidden glance toward the doorway implies fear without overt action.",
+     "camera_angle": "Eye-level/slightly above; intimate POV that places viewer in the bed with the character.",
+     "color_palette": "Desaturated blue tones; cool contrast with warm eyes in darkness.",
+     "production_design": "Bedscape with striped blanket, dim room, partially visible wall art; doorway prop creates the haunting doorway reveal."
+    },
+    "description": "The image is a scene still from a horror feature. A dark, blue-tinged bedroom at night shows a woman lying in bed, eyes open and alert, partially covered by a striped blanket. An ajar door in the background reveals a black hallway with two glowing yellow eyes, signaling a supernatural presence. The…",
+    "similarity": 0.578411285261659,
+    "reranker_score": 0.7360618114471436,
+    "note": "卧室门缝逆光中的凝视，夜里“它在看你”的空间布局。"
+   },
+   {
+    "url": "https://cdn.flick.art/films/tt26736843/images/20260222_065525_47aa3eeb.jpg",
+    "film": "The Watchers",
+    "film_year": "2024",
+    "techniques": {
+     "lens": "macro/shallow depth of field",
+     "mood": "tension, isolation, foreboding",
+     "lighting": "low-key, warm, artificial heat-lamp feel",
+     "shot_type": "close-up",
+     "composition": "rule of thirds; subject on branch; foreground texture dominates",
+     "performance": "n/a (non-human subject)",
+     "camera_angle": "eye-level to slightly below; intimate framing",
+     "color_palette": "warm, amber/orange tonality",
+     "production_design": "terrarium setting with rock, branch, reptile prop"
+    },
+    "description": "The image presents a close-up, warm-toned shot of a lizard perched on a rock inside a dark enclosure. Its textured skin reads as a deliberate creature design element, with controlled lighting emphasizing surface detail and a shallow depth of field that isolates the animal from a blurred background.…",
+    "similarity": 0.467923991628773,
+    "reranker_score": 0.5733402371406555,
+    "note": "暖光下爬行动物的竖瞳+鳞片质感，柳仙（蛇仙）的材质与打光参考。"
+   },
+   {
+    "url": "https://cdn.flick.art/films/tt3387542/images/20260222_062615_e9557eac.jpg",
+    "film": "The Forest",
+    "film_year": "2016",
+    "techniques": {
+     "lens": "standard to short-telephoto for flat but intimate perspective",
+     "mood": "terror and claustrophobia",
+     "lighting": "low-key; minimal frontal fill; cool, desaturated tones",
+     "shot_type": "close-up",
+     "composition": "tight head-and-shoulders; negative space around frame emphasizes isolation",
+     "performance": "intense, predatory gaze; controlled, unnerving smile",
+     "camera_angle": "slightly low, eye-line with eerie proximity",
+     "color_palette": "cool desaturated; green eyes as accent",
+     "production_design": "grim makeup; cracked mask-like skin; undead/haunted look"
+    },
+    "description": "The frame shows a close, chilling portrait of a young woman with a haunted, corpse-like visage emerging from darkness. Her green eyes blaze with unsettling intensity, and her cracked, pale skin is smeared with shadow and minor red marks, suggesting transformation or possession. The scene feels…",
+    "similarity": 0.483173242247511,
+    "reranker_score": 0.6182137727737427,
+    "note": "灰白尸脸+绿眼点缀，尸鬼眼中残光的处理。"
+   }
+  ],
+  "note": {
+   "direction": "兽瞳是“出场即恐怖”的信号：黑场只留两粒光点，发光必须冷（绿/黄）且短，永远不给全貌。",
+   "borrow": "眼位高光作唯一光源、犬类姿态的不安表演、竖瞳与鳞片材质、门缝逆光凝视。",
+   "avoid": "不要LED式大亮长给的兽眼特写；不要把动物拍萌——妖瞳必须先让人背凉；避免红眼（太靠近西式恶魔）。"
+  }
+ },
+ {
+  "group": "夜掘坟",
+  "group_en": "digging a grave at night",
+  "kind": "lookdev-micro",
+  "queries": [
+   "digging grave at night rural horror"
+  ],
+  "results": [
+   {
+    "url": "https://cdn.flick.art/films/tt0082242/images/20260222_032440_26050a53.jpg",
+    "film": "Dead & Buried",
+    "film_year": "1981",
+    "techniques": {
+     "lens": "standard to short-telephoto; shallow depth of field",
+     "mood": "tension, claustrophobic in graveyard context",
+     "lighting": "natural overcast; soft, diffuse; practical set lighting",
+     "shot_type": "medium; mid-action capture",
+     "composition": "foreground action with secondary figure; depth via background gravestones and trees",
+     "performance": "gritty, hurried body language; restrained facial expressions",
+     "camera_angle": "eye-level with slight tilt for urgency",
+     "color_palette": "desaturated earth tones; cool greens and grays",
+     "production_design": "weathered gravestones, rope apparatus, dirt; period-accurate props"
+    },
+    "description": "This image reads as a genuine scene still from the film, capturing a moment of action in a cemetery setup. Two men work near gravestones and a rough wooden structure, suggesting a tense, covert operation or a grave-site confrontation. The palette is muted, with overcast lighting and practical set…",
+    "similarity": 0.531033233895029,
+    "reranker_score": 0.7481774687767029,
+    "note": "墓园挖土的白昼平光，工具、绳具、土层的做旧细节。"
+   },
+   {
+    "url": "https://cdn.flick.art/films/tt0837563/images/20260222_161753_6c2904fc.jpg",
+    "film": "Pet Sematary",
+    "film_year": "2019",
+    "techniques": {
+     "lens": "normal to short-telephoto, shallow depth of field",
+     "mood": "tension, claustrophobia",
+     "lighting": "low-key, soft, subterranean / overcast feel",
+     "shot_type": "close-up",
+     "composition": "ground-level, foreground hands, central focal point, depth from soil to hands",
+     "performance": "silent, physical effort, restrained expression via posture",
+     "camera_angle": "low angle, eye-to-ground perspective",
+     "color_palette": "cool, desaturated with earthy browns and greens",
+     "production_design": "mud, soil, decay, grimy textures, implied burial ground"
+    },
+    "description": "This image appears to be a scene still from a film, showing a close, ground-level view of hands pressing into soil over a gruesome, exposed corpse. The framing emphasizes tactile detail and direct contact with the earth, implying a moment of discovery or recovery. The dark, muted palette and muddy…",
+    "similarity": 0.569554720116713,
+    "reranker_score": 0.7257521748542786,
+    "note": "手按进湿泥的特写，挖坟的体感镜头：贴地、手部、泥屑。"
+   },
+   {
+    "url": "https://cdn.flick.art/films/tt0902290/images/20260221_100430_e385fecc.jpg",
+    "film": "I Sell the Dead",
+    "film_year": "2008",
+    "techniques": {
+     "lens": "standard/normal lens; shallow focus; selective focus on faces",
+     "mood": "tension; menace; claustrophobic intuition",
+     "lighting": "low-key; blue night ambience; practical light hints; high contrast shadows",
+     "shot_type": "close-up; medium close-up",
+     "composition": "rule of thirds; foreground chaos; shallow depth of field; framing around hands and faces",
+     "performance": "intense; restrained horror; forced grip; distressed expression",
+     "camera_angle": "eye-level; close-up; slight dutch tilt implied by off-kilter framing",
+     "color_palette": "cool blue; desaturated; subtle desaturated skin tones",
+     "production_design": "period-appropriate costume; masked figure; gloves; nighttime outdoor setting; grimy textures"
+    },
+    "description": "The image appears to be a true scene still from I Sell the Dead (2008). It shows a masked figure grabbing a screaming man’s head in a close, tense moment that reads as a narrative beat rather than a promotional or behind-the-scenes shot. The lighting is moody and low-key, with blue-tinted night…",
+    "similarity": 0.520742429618164,
+    "reranker_score": 0.6777238845825195,
+    "note": "年代夜掘+蒙面人物，夜间偷坟的调度与装束参考。"
+   },
+   {
+    "url": "https://cdn.flick.art/films/tt0902290/images/20260221_100412_c16e116a.jpg",
+    "film": "I Sell the Dead",
+    "film_year": "2008",
+    "techniques": {
+     "lens": "standard/normal lens; shallow focus; subtle bokeh",
+     "mood": "tension; secrecy; somber; eerie",
+     "lighting": "low-key; practical/haze glow; cool blue rim light; controlled falloff",
+     "shot_type": "medium; full-body; over entire scene",
+     "composition": "rule of thirds; foreground figures anchor left/right; shallow depth; foreground massing around subject",
+     "performance": "stoic, tense; cautious proximity; restrained facial expressions; careful, deliberate movements",
+     "camera_angle": "eye-level; slight downward tilt on subjects; intimate perspective",
+     "color_palette": "desaturated earth tones with blue-grey accents; muted contrast",
+     "production_design": "period-appropriate clothing; makeup; prosthetics; muddy ground; smoky ambience; dim set dressing"
+    },
+    "description": "This image appears to be a true scene still from the film, capturing a moment of grave-robberly activity: two men in dark coats kneel over a woman lying on the ground, with a foggy, moody exterior set and a dim, cinematic lighting that suggests a narrative beat rather than a posed stock photo. The…",
+    "similarity": 0.532251426577356,
+    "reranker_score": 0.6456089615821838,
+    "note": "双人掘墓的烟火气与蓝灰雾调，合作挖土的节奏参考。"
+   },
+   {
+    "url": "https://cdn.flick.art/films/tt0111149/images/20260222_073736_6b3bc2bd.jpg",
+    "film": "Shallow Grave",
+    "film_year": "1994",
+    "techniques": {
+     "lens": "standard/normal lens; minimal depth-of-field",
+     "mood": "mysterious, ominous, tense",
+     "lighting": "rim/backlit; cool blue tonality; high contrast",
+     "shot_type": "establishing-like poster frame; can read as a symbolic close-up",
+     "composition": "central vertical element; foreground darkness; negative space frames mound",
+     "performance": "none (no characters); implied action through object symbolism",
+     "camera_angle": "eye-level (though implied by poster composition); static shot",
+     "color_palette": "cool, desaturated; blue highlight with red title",
+     "production_design": "earth mound, shovel; practical prop; period-ambiguous rural setting"
+    },
+    "description": "The image presents a stark, vertical shovel propped in a mound of earth, backlit by a cool, almost theatrical beam. The composition emphasizes isolation and the unknown, with the shovel acting as a vertical protagonist against a dark, unresolved foreground. The lower foreground shows disturbed…",
+    "similarity": 0.516447542781953,
+    "reranker_score": 0.6584839820861816,
+    "note": "铁锹插在土堆上的逆光静物，“挖过了”的悬念空镜。"
+   },
+   {
+    "url": "https://cdn.flick.art/films/tt14145436/images/20260222_001451_4c2cbd56.jpg",
+    "film": "Cemitério Maldito: A Origem",
+    "film_year": "2023",
+    "techniques": {
+     "lens": "Medium focal length; shallow depth of field",
+     "mood": "Tension with a somber, resilient mood",
+     "lighting": "Natural daylight; soft, warm; subtle fill from side",
+     "shot_type": "Medium full shot",
+     "composition": "Rule of thirds; subject off-center; foreground shovel adds diagonal leading line",
+     "performance": "Stoic resolve; cautious stance; weight bearing through body",
+     "camera_angle": "Eye-level, slightly low to empower silhouette",
+     "color_palette": "Warm earth tones; desaturated greens and browns",
+     "production_design": "Plaid shirt, worn jeans, weathered shovel; period-accurate rural setting; rustic building in background"
+    },
+    "description": "The image appears to be a frame from the film’s narrative content. It shows a rugged man with a beard and flannel shirt, holding a shovel over his shoulder in an outdoor rural setting. The background hints at a small town or farm, with a wooden building and distant hills. The lighting is natural…",
+    "similarity": 0.579852015899393,
+    "reranker_score": 0.6589695811271667,
+    "note": "白日持锹人物肖像，汗、土、粗布的写实质感。"
+   },
+   {
+    "url": "https://cdn.flick.art/films/tt2071550/images/20260221_195837_6f6cc467.jpg",
+    "film": "Open Grave",
+    "film_year": "2013",
+    "techniques": {
+     "lens": "Telephoto-like compression; shallow depth of field to isolate subject",
+     "mood": "Tension, isolation, menace",
+     "lighting": "Low-key with practical car headlights; warm spill contrasts cool forest edge; selective highlights on face",
+     "shot_type": "Medium shot",
+     "composition": "Rule of thirds; protagonist off-center; vehicle as secondary anchor; foreground dust particles add depth",
+     "performance": "Relaxed but alert; tense grip on shotgun; wary gaze; slight shoulder lean",
+     "camera_angle": "Eye-level to slightly low; intimate, confrontational stance",
+     "color_palette": "Desaturated earth tones; warm headlights; blood-stain accent",
+     "production_design": "Forest set; dirt road; bloodied shirt; rugged jacket; old pickup; smoky atmosphere"
+    },
+    "description": "The image shows a rugged man with a blood-stained shirt and a shotgun standing in front of a dimly lit red pickup in a forest at night. Headlights pierce the darkness, casting a harsh frontal glow and long shadows across the dirt road. A sense of isolation and danger pervades as the character’s…",
+    "similarity": 0.561270006463182,
+    "reranker_score": 0.6261385679244995,
+    "note": "车灯照坟地森林的夜外打光，坟场夜戏的实用光源方案。"
+   }
+  ],
+  "note": {
+   "direction": "挖坟要“脏得真实”：湿泥、汗、粗布、磨损工具；镜头以贴地与手部特写为主，仪式感来自体力，不来自配乐。",
+   "borrow": "贴地手部特写、铁锹逆光静物、蓝灰雾夜的双人节奏、白昼平光下的做旧细节。",
+   "avoid": "不要“盗墓笔记”式机关奇观与地下宫殿；坟就是土、汗、布，越朴素越瘆人。"
+  }
+ },
+ {
+  "group": "寿衣与尸身",
+  "group_en": "burial clothes / corpse preparation",
+  "kind": "lookdev-micro",
+  "queries": [
+   "burial clothes corpse funeral preparation"
+  ],
+  "results": [
+   {
+    "url": "https://cdn.flick.art/films/tt0109592/images/20260221_213546_be17de36.jpg",
+    "film": "Cemetery Man",
+    "film_year": "1994",
+    "techniques": {
+     "lens": "normal to short-telephoto; shallow depth of field",
+     "mood": "gritty, claustrophobic, macabre humor",
+     "lighting": "low-key, warm desaturated; practical warm key",
+     "shot_type": "close-up",
+     "composition": "frontal close-up; implied depth through folds and cloth layering",
+     "performance": "non-specific; props-driven hauntingness; implied life/death tension",
+     "camera_angle": "eye-level, intimate framing",
+     "color_palette": "desaturated warm tones; earth colors",
+     "production_design": "prosthetic corpse; linen shroud; realistic decay textures; cemetery atmosphere"
+    },
+    "description": "This frame appears to be a true scene still from Cemetery Man (1994), depicting a shrouded, corpse-like form in a gritty, dim environment. The cloth texture and contorted folds indicate a practical effect or makeup-heavy prop, typical of the film’s undead sequences. The close cropping emphasizes…",
+    "similarity": 0.60824152959102,
+    "reranker_score": 0.5978891849517822,
+    "note": "白布裹尸+殓布质感的近景，尸身筹备的主参考。"
+   },
+   {
+    "url": "https://cdn.flick.art/films/tt0056983/images/20260222_124252_8258bb39.jpg",
+    "film": "Dementia 13",
+    "film_year": "1963",
+    "techniques": {
+     "lens": "Standard to slight telephoto; flat perspective preserves readability of text while isolating subject.",
+     "mood": "Grim, somber, foreboding; clinical yet theatrical with stark lighting.",
+     "lighting": "High-contrast, low-key; hard light accentuates textures of rock and shroud, stark shadows.",
+     "shot_type": "Medium shot framed to include foreground rock and corpse under text.",
+     "composition": "Rule of thirds; subject anchored by corpse near lower left; text overlays centered, creating depth and cross-reference.",
+     "performance": "Not applicable; a still image of a body; non-acting presentation conveys finality.",
+     "camera_angle": "Eye-level to slightly elevated; stable frame that emphasizes a documentary-like, detached view.",
+     "color_palette": "Black-and-white; high contrast monochrome with pronounced grays.",
+     "production_design": "Period-appropriate corpse shroud; rugged natural setting; practical makeup suggests recent death; text overlay indicates cinema-era credits."
+    },
+    "description": "The frame shows a sharp, high-contrast black-and-white shot of a corpse covered with a sheet in a rugged, rocky setting. Overlaid white credits read Director of Photography Charles Hanawalt, mid-frame, suggesting the end of a scene or a title/credit montage. The surrounding environment is stark,…",
+    "similarity": 0.455268831155808,
+    "reranker_score": 0.6104428768157959,
+    "note": "高反差黑白下的覆尸布与碎石地，殓尸的形体概括。"
+   },
+   {
+    "url": "https://cdn.flick.art/films/tt0795368/images/20260222_063034_14e0bff0.jpg",
+    "film": "Death at a Funeral",
+    "film_year": "2007",
+    "techniques": {
+     "lens": "normal to short-telephoto; shallow focus",
+     "mood": "somber, restrained; quiet tension",
+     "lighting": "soft, diffused; low-key shadows; naturalistic indoor light",
+     "shot_type": "close-up / medium close-up",
+     "composition": "centered subject; coffin framing; shallow depth for isolation",
+     "performance": "stoic stillness; hands folded; closed eyes imply repose",
+     "camera_angle": "eye-level; close framing",
+     "color_palette": "desaturated cool tones; pale coffin lining",
+     "production_design": "formal funeral attire; coffin interior; ritualized setting"
+    },
+    "description": "The image is a true scene still from Death at a Funeral (2007). It depicts a deceased patriarch laid in a coffin, with a solemn, almost serene expression, hands resting on chest in a formal suit and tie. The frame focuses tightly on the corpse, capturing a quiet, intimate moment amid the…",
+    "similarity": 0.591693151406613,
+    "reranker_score": 0.5738049149513245,
+    "note": "棺内老人遗容的庄重构图，死者面容的打光：柔、冷、平。"
+   },
+   {
+    "url": "https://cdn.flick.art/films/tt1321509/images/20260223_041255_211f3961.jpg",
+    "film": "Death at a Funeral",
+    "film_year": "2010",
+    "techniques": {
+     "lens": "standard to short-telephoto; shallow depth",
+     "mood": "somber, restrained, ominous undercurrent",
+     "lighting": "soft, directional; low-key with gentle fill",
+     "shot_type": "medium close-up to full shot interior of coffin",
+     "composition": "rule of thirds; foreground coffin edge; depth via diagonals",
+     "performance": "expressionless, staged repose; quiet tension",
+     "camera_angle": "eye-level to slightly high; restrained",
+     "color_palette": "cool neutrals; black, white, muted wood tones",
+     "production_design": "coffin interior white quilted; ornate coffin exterior; formal attire"
+    },
+    "description": "The image shows a man lying in an open casket, eyes closed, dressed in dark clothing. The framing centers the deceased head and upper torso, with the white interior of the coffin providing contrast. There is a sense of stillness and finality, but the moment is loaded with underlying tension as a…",
+    "similarity": 0.55709713527364,
+    "reranker_score": 0.5108180642127991,
+    "note": "开棺视角，棺内衬布与绸缎材质。"
+   },
+   {
+    "url": "https://cdn.flick.art/films/tt0109592/images/20260221_213719_ab818464.jpg",
+    "film": "Cemetery Man",
+    "film_year": "1994",
+    "techniques": {
+     "lens": "standard, shallow depth for subject isolation",
+     "mood": "isolation, tension, macabre humor",
+     "lighting": "low-key, green-teal tint, practical light accents",
+     "shot_type": "full to medium, room-scale",
+     "composition": "central figures, foreground depth, mirrored element for depth",
+     "performance": "staged undead stance, wary, restrained menace",
+     "camera_angle": "eye-level, slightly wide framing",
+     "color_palette": "cool, desaturated with teal/cyan bias",
+     "production_design": "dilapidated interior, ragged costumes, corpse makeup, weathered props"
+    },
+    "description": "This image appears to be a true scene still from Cemetery Man (1994). It shows two undead men in a dim interior, one slightly forward, with ghastly makeup and ragged clothing, suggesting a moment in-between actions within a tomb-like setting. The composition centers the figures in a shallow room,…",
+    "similarity": 0.583331178814371,
+    "reranker_score": 0.5255717039108276,
+    "note": "两个“活尸”在破屋的青绿调，尸鬼起身的室内光参考。"
+   },
+   {
+    "url": "https://cdn.flick.art/films/tt0069341/images/20260221_102134_43fd0b47.jpg",
+    "film": "Tales from the Crypt",
+    "film_year": "1972",
+    "techniques": {
+     "lens": "normal to short-telephoto, shallow depth from lighting",
+     "mood": "isolation, dread, hush",
+     "lighting": "low-key, cool, directional rim light highlighting face",
+     "shot_type": "full shot",
+     "composition": "centered subject, natural framing by cave walls, depth via foreground/background layers",
+     "performance": "stoic, ceremonial posture, steady gaze",
+     "camera_angle": "eye-level, static framing",
+     "color_palette": "cool desaturated tones, gothic contrast",
+     "production_design": "monastic robes, rough stone crypt, rope belt, period-appropriate costume"
+    },
+    "description": "A solitary figure in a dark hooded robe sits within a rocky crypt. The character’s pale face is lit by cold, moonlike light, creating a stark contrast with surrounding shadows. The setting reads as a cavernous, ancient burial space; rough stone walls enclose the figure, who gazes outward with a…",
+    "similarity": 0.460031407764839,
+    "reranker_score": 0.5321021676063538,
+    "note": "长袍+石穴的守尸构图，油灯照尸的轮廓光。"
+   }
+  ],
+  "note": {
+   "direction": "寿衣与尸身=庄重的冷：柔平冷光、白布与绸缎的高光控制、死者的“静”由对称构图给出。",
+   "borrow": "白布裹尸的形体概括、棺内衬绸材质、开棺仰角、活尸的青绿调与轮廓光。",
+   "avoid": "不要血浆与跳吓式尸体特写；恐怖来自“他看起来像要坐起来”，不是烂妆；殓尸过程要克制、有敬意。"
+  }
+ },
+ {
+  "group": "被附身的女人",
+  "group_en": "possessed woman",
+  "kind": "lookdev-micro",
+  "queries": [
+   "possessed woman eerie face night horror"
+  ],
+  "results": [
+   {
+    "url": "https://cdn.flick.art/films/tt13345606/images/20260221_120050_0f32c95e.jpg",
+    "film": "Evil Dead Rise",
+    "film_year": "2023",
+    "techniques": {
+     "lens": "Standard to short-telephoto; shallow depth of field",
+     "mood": "Tension, claustrophobia, grotesque intensity",
+     "lighting": "Low-key, practical flicker; high contrast with cold tones",
+     "shot_type": "Close-up to medium close-up",
+     "composition": "Rule of thirds; off-center figure; foreground arm creates depth and framing",
+     "performance": "Intense, unhinged expression; restrained body language exaggerates threat",
+     "camera_angle": "Eye-level to slightly downward; intimate, claustrophobic",
+     "color_palette": "Desaturated with cool blues and sickly flesh tones",
+     "production_design": "Grimy interior, bloodied makeup, distressed costume, plausible demonic possession aesthetic"
+    },
+    "description": "Scene still: A close, dimly lit frame of a possessed woman (or girl) with a wide, unsettling grin and blood-streaked face; her arm is raised in a claustrophobic, interior setting. The image emphasizes a primal, horror-infused moment, suggesting a character moment of attack or threat within a…",
+    "similarity": 0.55233702282766,
+    "reranker_score": 0.8321144580841064,
+    "note": "附身狞笑的近距离构图，嘴部与眼神的恐怖表演颗粒度。"
+   },
+   {
+    "url": "https://cdn.flick.art/films/tt13345606/images/20260221_115727_57eaebc2.jpg",
+    "film": "Evil Dead Rise",
+    "film_year": "2023",
+    "techniques": {
+     "lens": "telephoto-like compression, shallow depth of field",
+     "mood": "intense, claustrophobic, threatening",
+     "lighting": "low-key, cool color temperature, subtle rim, underlit face",
+     "shot_type": "close-up",
+     "composition": "close-up, off-center, overlapping foreground feel, depth via dark surroundings",
+     "performance": "extreme grimace, feral eyes, aggressive mouth, restrained body",
+     "camera_angle": "slightly low angle, dolly-in feel, pushing toward viewer",
+     "color_palette": "cool teal/blue tints, desaturated skin tones",
+     "production_design": "makeup-heavy prosthetics, dark damp setting, practical effects"
+    },
+    "description": "Scene still: A close-up of a possessed woman (bloodied, pale) with a crazed expression and bared teeth, pressed to the camera from a low angle, evoking claustrophobic danger. Subtle blue-green backlight suggests a damp, underground space; the face shows pronounced makeup effects (cuts, swollen…",
+    "similarity": 0.552668280815093,
+    "reranker_score": 0.8192387819290161,
+    "note": "蓝冷调下的惨白脸+底光，附身面光的方向参考。"
+   },
+   {
+    "url": "https://cdn.flick.art/films/tt0093624/images/20260221_222632_be67b8a8.jpg",
+    "film": "Night of the Demons",
+    "film_year": "1988",
+    "techniques": {
+     "lens": "Standard to short-telephoto; shallow depth of field",
+     "mood": "Claustrophobia, horror, shock",
+     "lighting": "Low-key, hard key with stark shadows; practical/side lighting to reveal textures",
+     "shot_type": "Close-up",
+     "composition": "Center-framed face; tight crop; dark negative space amplifies threat",
+     "performance": "Agonized scream; distorted features; chaotic physicality",
+     "camera_angle": "Close-up; eye line level with subject",
+     "color_palette": "Desaturated with sickly skin tones; subtle pink from blouse",
+     "production_design": "Practical makeup effects; torn flesh; period-appropriate 80s wardrobe hints"
+    },
+    "description": "Scene still capturing a demonic possession moment from Night of the Demons (1988): a young woman with a mutilated, screaming face illuminated against a dark background, wearing a pink blouse with lace. The frame conveys horror intensity and immediacy, suggesting a confrontation in a dim interior…",
+    "similarity": 0.646325944050813,
+    "reranker_score": 0.7795918583869934,
+    "note": "80年代实体化妆的撕裂感，妖邪上脸的质感边界。"
+   },
+   {
+    "url": "https://cdn.flick.art/films/tt0093624/images/20260221_222625_71c7fd4d.jpg",
+    "film": "Night of the Demons",
+    "film_year": "1988",
+    "techniques": {
+     "lens": "short focal length for distortion, shallow focus",
+     "mood": "intense, claustrophobic, visceral",
+     "lighting": "high-contrast, low-key with red/pink practical glow",
+     "shot_type": "extreme close-up",
+     "composition": "close-up dominates, depth of field shallow, foreground emphasis on face",
+     "performance": "unrestrained scream, wide-eyed, possessed expression",
+     "camera_angle": "eye-level, extreme close-up",
+     "color_palette": "warm, desaturated pink-red tones",
+     "production_design": "smeared makeup, blood, distressed hair, uncanny prosthetics"
+    },
+    "description": "This is a true scene still from Night of the Demons (1988). It captures a demonic possession moment: a close-up of a female character with wide mouth, bloodied, distorted features, and glowing eyes, conveying frenetic horror. The frame emphasizes physical transformation, raw distress, and the…",
+    "similarity": 0.648777634457008,
+    "reranker_score": 0.7618815302848816,
+    "note": "粉红单色+惨白皮肤，附身时刻的极简配色。"
+   },
+   {
+    "url": "https://cdn.flick.art/films/tt0093624/images/20260221_222128_a9bda3a7.jpg",
+    "film": "Night of the Demons",
+    "film_year": "1988",
+    "techniques": {
+     "lens": "Standard to short-telephoto; shallow depth of field emphasized on face",
+     "mood": "Claustrophobic, grotesque, unsettling",
+     "lighting": "Low-key, warm candlelight; high contrast on face; eerie color temperature",
+     "shot_type": "Close-up",
+     "composition": "Centered close-up; foreground dominates with face; background hint of candles and mask for context",
+     "performance": "Intense, trance-like stare; mouth bloodied; ritualistic menace",
+     "camera_angle": "Eye-level, intimate framing; tight head-and-shoulders crop",
+     "color_palette": "Cool pale skin contrasted by warm, amber tones; desaturated backdrop",
+     "production_design": "Gothic costume, heavy jewelry, occult backdrop, lipstick blood as prosthetic element"
+    },
+    "description": "The image appears to be a scene still from Night of the Demons (1988). A pale woman with heavy makeup and bloody mouth confronts the camera, wearing a gothic costume with cross earrings and ornate necklace. Her eyes are yellow and piercing, suggesting demonic possession or supernatural influence.…",
+    "similarity": 0.627821124951011,
+    "reranker_score": 0.7502502202987671,
+    "note": "烛光哥特装的附身女，最接近我们年代戏的一张：烛光+旧衣+血唇。"
+   },
+   {
+    "url": "https://cdn.flick.art/films/tt0093624/images/20260221_222635_b21e315b.jpg",
+    "film": "Night of the Demons",
+    "film_year": "1988",
+    "techniques": {
+     "lens": "standard, shallow depth of field to isolate subject",
+     "mood": "claustrophobic, impending threat, supernatural tension",
+     "lighting": "low-key with warm practicals, stark highlights on face",
+     "shot_type": "medium shot capturing pose and environment",
+     "composition": "central figure, foreground action, cluttered background adds depth",
+     "performance": "intense, controlled physicality, restrained facial expression",
+     "camera_angle": "eye-level with slight tilt to heighten unease",
+     "color_palette": "desaturated earth tones with pale skin highlight",
+     "production_design": "ragged interior, candles, debris, period-appropriate costumes"
+    },
+    "description": "The image appears to be a frame from Night of the Demons (1988): a woman in a dark, voluminous dress raises her hands in a defensive or possessed stance, while a man sits in the background along a dim, gritty corridor of an abandoned interior. Spooky practical lighting and cluttered set…",
+    "similarity": 0.639214653204467,
+    "reranker_score": 0.7568292617797852,
+    "note": "举臂过头的仪式化肢体，附身肢体的“非人”动势。"
+   },
+   {
+    "url": "https://cdn.flick.art/films/tt0431021/images/20260221_154048_c4beb333.jpg",
+    "film": "The Possession",
+    "film_year": "2012",
+    "techniques": {
+     "lens": "Standard to short-telephoto, shallow depth of field",
+     "mood": "Tension, claustrophobia, horror shock",
+     "lighting": "Low-key, directional, cool tones, subtle practical glow",
+     "shot_type": "Close-up to extreme close-up",
+     "composition": "Centered face, low angle, face fills frame, foreground darkness edges",
+     "performance": "Dramatic, distressed expression, mouth open, eyes wide",
+     "camera_angle": "High-contrast overhead/tilted orientation, slight dutch feel",
+     "color_palette": "Desaturated with cool blues, pale skin contrasted by red blood",
+     "production_design": "Minimal set visible; makeup emphasizes pallor and wounds, blood detail"
+    },
+    "description": "The image depicts a woman (likely a possessed or distressed character) lying on her back with an open mouth, blood at the lips and chin, pale skin, and wide, frightened eyes. The lighting is moody and dim, emphasizing a sense of menace and immediacy. The composition centers the face, rotated due to…",
+    "similarity": 0.631384338763464,
+    "reranker_score": 0.7489283680915833,
+    "note": "仰卧张口的构图，灵异压制下的身体表现。"
+   }
+  ],
+  "note": {
+   "direction": "附身表演以面部微表情为主：底光或侧光、瞳孔与嘴的失控；身体只在关键一瞬“非人”一下。",
+   "borrow": "狞笑近景的表演颗粒度、烛光+旧衣+血唇的年代化附身、举臂的仪式化动势、底光方向。",
+   "avoid": "避免现代附身片的满墙爬行与CG骨骼扭曲；不要浓妆堆砌——妖气在眼神不在妆；农村被附身者仍是“村里的一个人”。"
+  }
+ },
+ {
+  "group": "残破院子·清晨",
+  "group_en": "wrecked courtyard aftermath, morning",
+  "kind": "lookdev-micro",
+  "queries": [
+   "wrecked courtyard aftermath debris morning"
+  ],
+  "results": [
+   {
+    "url": "https://cdn.flick.art/films/tt4266076/images/20260221_074025_7b95831e.jpg",
+    "film": "The Night Eats the World",
+    "film_year": "2018",
+    "techniques": {
+     "lens": "wide-angle/dolly-friendly, depth of field across foreground and background",
+     "mood": "isolation, quiet aftermath, impending threat",
+     "lighting": "natural daylight, flat/soft diffuse, minimal contrast, desaturated shadows",
+     "shot_type": "establishing",
+     "composition": "top-down, establishing urban vista, leading lines from street edges toward rooftop center",
+     "performance": "N/A (image without characters), implied human presence through debris",
+     "camera_angle": "high-angle drone/steadicam orbit, aerial overview",
+     "color_palette": "cool desaturated, muted grays and greens, subtle earth tones",
+     "production_design": "post-apocalyptic cityscape, scattered debris, intact architecture, realistic scale"
+    },
+    "description": "This image appears to be a true scene still from The Night Eats the World. It shows an aerial, top-down composition of a Parisian street and rooftop, with scattered debris and abandoned cars, suggesting the aftermath of a zombie outbreak. The framing isolates the urban environment, emphasizing…",
+    "similarity": 0.422179125262887,
+    "reranker_score": 0.6501066088676453,
+    "note": "俯拍满地狼藉的平光，战后清晨“清点残局”的总览镜。"
+   },
+   {
+    "url": "https://cdn.flick.art/films/tt0088993/images/20260221_194415_517c24ef.jpg",
+    "film": "Day of the Dead",
+    "film_year": "1985",
+    "techniques": {
+     "lens": "wide-angle for expansive cityscape",
+     "mood": "isolation, claustrophobia, chaos",
+     "lighting": "natural daylight, even exposure across scene",
+     "shot_type": "establishing",
+     "composition": "wide, elevated, leading lines toward crowd; foreground architecture frames depth",
+     "performance": "collective panic, scattered attention, blocking shows fragmentation",
+     "camera_angle": "high-angle, establishing",
+     "color_palette": "desaturated cool tones with muted browns",
+     "production_design": "1980s urban Florida, ruined street, props, makeup"
+    },
+    "description": "This image appears to be a frame from Day of the Dead (1985), showing a downtown street scene littered with debris and scattered zombies or civilians amid a ruined urban environment. The shot is taken high above the street between buildings, with a wide arc of action filling the frame. Distant…",
+    "similarity": 0.380374696075049,
+    "reranker_score": 0.6437881588935852,
+    "note": "日光废街的散落道具层次，把残骸换成灯笼、农具、门板即可。"
+   },
+   {
+    "url": "https://cdn.flick.art/films/tt4266076/images/20260221_074119_a5752ffc.jpg",
+    "film": "The Night Eats the World",
+    "film_year": "2018",
+    "techniques": {
+     "lens": "likely standard or slight telephoto with circular mask",
+     "mood": "isolation, tension, unease",
+     "lighting": "natural daylight, soft, slightly overcast",
+     "shot_type": "medium shot",
+     "composition": "subject centered, shallow depth, foreground vignette",
+     "performance": "panicked expression, ragged gait, body language suggests distress",
+     "camera_angle": "eye-level, handheld feel",
+     "color_palette": "desaturated, cool with warm accents",
+     "production_design": "construction site backdrop, debris, bloodstains, improvised setting"
+    },
+    "description": "The frame shows a bloodied woman in a pale sweater and pink skirt, standing near a construction barrier and debris along a waterfront, shot through a circular aperture suggesting a helmet or viewer’s lens. Her mouth is open in an expression of shock or calling, and the background features a bright…",
+    "similarity": 0.404805673591888,
+    "reranker_score": 0.6275044679641724,
+    "note": "血渍人物立于废墟旁的晨光，幸存者的疲惫状态参考。"
+   },
+   {
+    "url": "https://cdn.flick.art/films/tt30955489/images/20260223_052407_e4907239.jpg",
+    "film": "Until Dawn",
+    "film_year": "2025",
+    "techniques": {
+     "lens": "normal to short-telephoto for intimate yet expansive feel; shallow depth of field",
+     "mood": "tension; isolation; aftermath of danger",
+     "lighting": "low-key, natural moon/ambient light; cool blue cast; subtle sidelighting",
+     "shot_type": "medium close-up to full-body in frame",
+     "composition": "rule of thirds; foreground grass textures; off-center face; overlapping figure limbs for depth",
+     "performance": "fear-wrought expression; limp body language; subdued, vulnerable blocking",
+     "camera_angle": "eye-level; slightly tilted to enhance unease",
+     "color_palette": "cool desaturated; hints of teal blues; low saturation overall",
+     "production_design": "gritty costume; dirt-smudged makeup; realistic grass; wrecked outdoor setting; practical effects"
+    },
+    "description": "Scene still: A young woman lies on grass, bloodied and traumatized, wearing a dark jacket, while a partially visible figure lies beside her under a blue garment. The framing suggests a late-abyss moment in a tense sequence, with muted cool tones and dim, natural light, emphasizing vulnerability and…",
+    "similarity": 0.348431543566471,
+    "reranker_score": 0.6016352772712708,
+    "note": "草地上倒卧受伤者的晨雾冷调，人还活着的“余悸”镜头。"
+   },
+   {
+    "url": "https://cdn.flick.art/films/tt7949218/images/20260318_042835_8828f009.jpg",
+    "film": "See",
+    "film_year": "2019",
+    "techniques": {
+     "lens": "normal to short-telephoto, shallow depth of field",
+     "mood": "gritty, somber, to-be-continued tension",
+     "lighting": "soft, diffuse, low-contrast; desaturated color",
+     "shot_type": "medium",
+     "composition": "rule of thirds, foreground layering, leading lines toward the face",
+     "performance": "stoic, exhausted pose; restrained physicality",
+     "camera_angle": "eye-level, slight low-angle tilt",
+     "color_palette": "desaturated, cool tones with earthy neutrals",
+     "production_design": "ragged blankets, rubble, worn fabric, post-conflict setting"
+    },
+    "description": "This frame appears to be a true scene still from See (2019), showing a wounded person cradled on a rough, improvised bedding in a desolate outdoor setting. The character’s battered face, torn clothing, and the surrounding debris imply a post-disaster or conflict scenario. The shallow depth of field…",
+    "similarity": 0.50084874088815,
+    "reranker_score": 0.5520623326301575,
+    "note": "碎布、瓦砾与受伤者的暖冷混合，人群疗伤的场面调度。"
+   },
+   {
+    "url": "https://pub-af51a02c20b54138b1fc89c4dac0950b.r2.dev/films/tt0472033/images/20251001_093443_3c40be64.jpg",
+    "film": "9",
+    "film_year": "2009",
+    "techniques": {
+     "lens": "Moderate telephoto or standard lens; shallow depth from foreground to background",
+     "mood": "Desolation, tension, solemnity",
+     "lighting": "Soft, diffused, cool tones; overcast sky; low-key contrast",
+     "shot_type": "Establishing",
+     "composition": "Leading lines along fence toward horizon; depth via foreground debris and mid-ground undulations",
+     "performance": "N/A (no actors present)",
+     "camera_angle": "Eye-level; panoramic depth; static framing",
+     "color_palette": "Desaturated cool with hints of brown; monochromatic slate",
+     "production_design": "Ruined fencing, sand terrain, scattered debris; world-building through material wear and weathering"
+    },
+    "description": "Scene still from 9 (2009): a desolate post-apocalyptic landscape with bent barbed wire fences, scattered debris, and a moody, stormy sky. The frame emphasizes vast emptiness and ruined terrain, implying a moment of stillness amid danger. The muted color palette and soft, diffused lighting create a…",
+    "similarity": 0.491258136675779,
+    "reranker_score": 0.5192722678184509,
+    "note": "动画废土的铁丝网与残骸排布，3D大场景道具叙事的参考。"
+   }
+  ],
+  "note": {
+   "direction": "战后清晨=平静的残忍：平光、机位不动，让道具讲述昨晚发生了什么；色调回到尘土色但更灰一层。",
+   "borrow": "俯拍残局总览、散落道具的叙事排布、受伤幸存者的晨雾状态、暖冷混合的疗伤场面。",
+   "avoid": "不要英雄式的逆光晨光大团圆；残局要“收拾”不要“胜利”；避免把早晨拍得过于明亮洁净。"
+  }
+ },
+ {
+  "group": "电影锚点",
+  "group_en": "film anchors",
+  "kind": "lookdev-film",
+  "queries": [
+   "The Wailing 2016 Korean folk horror mountain village shaman ritual night",
+   "Raise the Red Lantern 1991 Chinese courtyard red lanterns night",
+   "A Chinese Ghost Story 1987 Hong Kong ghost romance candlelit temple night",
+   "To Live 1994 Zhang Yimou Chinese family decades hardship rural",
+   "Devils on the Doorstep 2000 Chinese village black and white war dark comedy",
+   "Yellow Earth 1984 Chinese loess plateau yellow river folk song peasant landscape",
+   "Platform 2000 Jia Zhangke Chinese provincial town 1980s",
+   "Mr. Vampire 1985 Hong Kong hopping vampire jiangshi horror comedy"
+  ],
+  "results": [
+   {
+    "url": "https://cdn.flick.art/films/tt5215952/images/20260221_090336_189d0184.jpg",
+    "film": "The Wailing",
+    "film_year": "2016",
+    "techniques": {
+     "lens": "Standard to short telephoto, shallow background depth.",
+     "mood": "Tension, ritual intensity, communal anxiety.",
+     "lighting": "Natural daylight with harsh shadows from fire, high contrast.",
+     "shot_type": "Medium to full shot capturing action and audience.",
+     "composition": "Centered subject, leading lines from roof and onlookers, depth via foreground flames.",
+     "performance": "Dynamic physicality, ceremonial posture, controlled menace.",
+     "camera_angle": "Eye-level, slightly tilted to accent motion.",
+     "color_palette": "Warm dominated by orange flames, cool tones in clothing and walls.",
+     "production_design": "Traditional village architecture, period costume, fire effects, prop tables."
+    },
+    "description": "The image shows a man in traditional Korean hanbok-like attire (multi-colored sleeves) performing a ritualistic or folkloric act in a village square. Flames rage in the foreground, and onlookers stand near a traditional building with tiled roof and wooden signage. The composition centers the…",
+    "similarity": null,
+    "relevance_score": 43.5,
+    "source": "local:techniques_index",
+    "note": "巫师火祭的日戏大场面：人群围观、地面法器、火光投影，刘婆子作法的整体调度母版。"
+   },
+   {
+    "url": "https://cdn.flick.art/films/tt5215952/images/20260221_090303_aa71ab57.jpg",
+    "film": "The Wailing",
+    "film_year": "2016",
+    "techniques": {
+     "lens": "Standard focal length; shallow depth of field to isolate subject",
+     "mood": "Tension, introspection, ritual atmosphere",
+     "lighting": "Low-key, warm candlelight; controlled shadows; chiaroscuro hints",
+     "shot_type": "Medium shot",
+     "composition": "Center-framed subject; foreground objects trail off; candles create horizontal rhythm",
+     "performance": "Calm yet alert posture; focused expression; subtle tension in hands",
+     "camera_angle": "Eye-level, slightly off-center to emphasize gaze",
+     "color_palette": "Warm, desaturated; earthy tones with red-brown backdrop",
+     "production_design": "Traditional white robe; candle-lit shrine-like background; ceremonial props"
+    },
+    "description": "The image depicts a man in a white robe seated indoors, with dim warm lighting and candles visible in the background. The setting feels intimate and ceremonial, suggesting a moment of conversation or contemplation rather than a high-action sequence. The actor’s gaze is directed off-camera, implying…",
+    "similarity": null,
+    "relevance_score": 37.0,
+    "source": "local:techniques_index",
+    "note": "白袍+烛阵的室内作法，烛阵节奏与暖暗比，作法内景的直接参考。"
+   },
+   {
+    "url": "https://cdn.flick.art/films/tt5215952/images/20260221_090152_107d1e98.jpg",
+    "film": "The Wailing",
+    "film_year": "2016",
+    "techniques": {
+     "lens": "Standard lens; shallow depth of field keeps subject in focus",
+     "mood": "Tension, isolation, foreboding",
+     "lighting": "Low-key, blue-tinted; rim light on subject, high contrast with shadows",
+     "shot_type": "Medium",
+     "composition": "Central figure under arch; leading lines from gate and wall converge on character",
+     "performance": "Calm, wary stance; posture suggests listening before action",
+     "camera_angle": "Eye-level, stable framing",
+     "color_palette": "Cool blue desaturation; monochromatic with slight warm accents",
+     "production_design": "Traditional village gate, wet ground, period-appropriate attire, subdued props"
+    },
+    "description": "The image presents a moody, blue-tinted city gate at dusk with a lone man standing in a narrow, wet alley. The composition centers the character under a traditional archway, framed by tall trees and a dark, ominous sky. The Korean title text floats above, while the person holds an object,…",
+    "similarity": null,
+    "relevance_score": 36.5,
+    "source": "local:techniques_index",
+    "note": "冷蓝村门夜巷+湿地反光，百鬼入村的“门”意象与巷道光位。"
+   },
+   {
+    "url": "https://cdn.flick.art/films/tt5215952/images/20260221_090310_a46a184a.jpg",
+    "film": "The Wailing",
+    "film_year": "2016",
+    "techniques": {
+     "lens": "Standard to short-telephoto; shallow depth of field to separate subject from background",
+     "mood": "Tension, mystery, isolation; foreboding calm before revelation",
+     "lighting": "Low-key blue exterior with warm interior light; practical pickup on subject",
+     "shot_type": "Medium establishing in a restrictive doorway",
+     "composition": "Leading lines from the gate frame; foreground branches create depth; rule of thirds places figure off-center",
+     "performance": "Calm, alert posture; cautious grip on object; controlled facial expression",
+     "camera_angle": "Eye-level medium shot; slight downward tilt implied by architectural framing",
+     "color_palette": "Cool desaturated blues with warm amber accents; restrained, moody contrast",
+     "production_design": "Traditional Korean village setting; period-accurate architecture; wet surfaces imply rain"
+    },
+    "description": "A film frame from The Wailing (2016) depicting a nighttime village entrance with a man standing in a doorway holding an object. The blue-tinted exterior contrasts with a warm interior glow, suggesting a moment of reconnaissance or tension as the investigator moves through a quiet, drenched alley.…",
+    "similarity": null,
+    "relevance_score": 31.5,
+    "source": "local:techniques_index",
+    "note": "夜里村口一人执灯立于门洞，冷暖对比的门户镜头。"
+   },
+   {
+    "url": "https://cdn.flick.art/films/tt5215952/images/20260221_090146_ca2397be.jpg",
+    "film": "The Wailing",
+    "film_year": "2016",
+    "techniques": {
+     "lens": "Standard to short-telephoto for natural perspective with moderate separation.",
+     "mood": "Isolation and quiet tension, hinting at looming conflict.",
+     "lighting": "Low-key, cool blue night light; practical ambience enhances mood and separation.",
+     "shot_type": "Medium shot establishing context and character stance.",
+     "composition": "Leading lines from gate frames converge on the character; depth created by foreground darkness and distant blue light.",
+     "performance": "Calm, purposeful posture; restrained facial expression suggesting resolve and inquiry.",
+     "camera_angle": "Eye-level to slightly below, centered on the subject for confrontation.",
+     "color_palette": "Cool blue dominance with warm skin tones for contrast.",
+     "production_design": "Rural-village setting; tiled roofs, wooden gate, scattered debris; period-ambiguous contemporary wardrobe."
+    },
+    "description": "Scene still. A man stands in a dim, moonlit alley framed by a traditional village gate. He holds an object close, eyes fixed forward, suggesting a pivotal moment of investigation or discovery. The blue-tinted night atmosphere heightens mystery and foreboding, while the narrow corridor of walls and…",
+    "similarity": null,
+    "relevance_score": 28.0,
+    "source": "local:techniques_index",
+    "note": "月光窄巷+木门框景，村巷夜巡的光位参考。"
+   },
+   {
+    "url": "https://cdn.flick.art/films/tt0101640/images/20260223_041615_5990662d.jpg",
+    "film": "Raise the Red Lantern",
+    "film_year": "1991",
+    "techniques": {
+     "lens": "Standard lens; shallow depth of field keeps lanterns in focal prominence.",
+     "mood": "Tension, isolation, impending consequence within ritual context.",
+     "lighting": "Naturalistic firelight mixed with pale ambient light; low-key shadows.",
+     "shot_type": "Medium to full; distant figure anchors within a ceremonial space.",
+     "composition": "Leading lines from alley walls; foreground flames frame central figure.",
+     "performance": "Calm, observant posture; restrained body language suggesting surveillance and compliance.",
+     "camera_angle": "Eye-level, static framing emphasizing distance and ritual.",
+     "color_palette": "Cool whites and grays with warm orange-red from flames.",
+     "production_design": "Period-appropriate alley, traditional lanterns, snow, stone walls; ritualized setting."
+    },
+    "description": "The still shows a quiet, snow-covered alley with a young woman standing at a distance, looking toward three burning red lanterns piled in a circle on the ground. The composition centers the flames and lanterns as a foreground echo, with the figure isolated and calmly observing from a short…",
+    "similarity": null,
+    "relevance_score": 44.5,
+    "source": "local:techniques_index",
+    "note": "雪巷灯笼火光与灰白环境色，灯笼作为画面唯一饱和红的环境叙事。"
+   },
+   {
+    "url": "https://cdn.flick.art/films/tt0101640/images/20260223_041504_c926f2a8.jpg",
+    "film": "Raise the Red Lantern",
+    "film_year": "1991",
+    "techniques": {
+     "lens": "Normal to short-telephoto; shallow depth of field softly isolates center",
+     "mood": "Intimate yet ceremonial; claustrophobic ritual atmosphere",
+     "lighting": "Low-key, warm red practical lights; chiaroscuro highlights on stone textures",
+     "shot_type": "Establishing / medium shot of corridor leading to shrine",
+     "composition": "Symmetrical corridor, leading lines to center; layered depth with foreground lanterns and background shrine",
+     "performance": "Minimal visible actors; implied presence through space and ritual foregrounds",
+     "camera_angle": "Eye-level, static framing; slight dolly toward the shrine",
+     "color_palette": "Warm red dominates; desaturated surrounding tones",
+     "production_design": "Historic Chinese courtyard; red lanterns, banners, wooden architecture, period-accurate props"
+    },
+    "description": "The image depicts a traditional Chinese courtyard with red lanterns guiding the viewer toward a central doorway and an inner shrine. The warm glow from the lanterns creates a ceremonial, intimate atmosphere within a decaying, aristocratic setting. The symmetrical composition and repeated…",
+    "similarity": null,
+    "relevance_score": 42.5,
+    "source": "local:techniques_index",
+    "note": "红灯笼列阵的中式院巷纵深，院落“灯笼阵”的直接美术参考。"
+   },
+   {
+    "url": "https://cdn.flick.art/films/tt0101640/images/20260223_041501_5644ccf2.jpg",
+    "film": "Raise the Red Lantern",
+    "film_year": "1991",
+    "techniques": {
+     "lens": "standard to slight tele; deep perspective",
+     "mood": "ceremonial, restrained, anticipatory",
+     "lighting": "practical lanterns; warm low-key glow; dusk balance",
+     "shot_type": "establishing; wide",
+     "composition": "symmetry; central axis; leading lines from rooftops to doorway",
+     "performance": "n/a",
+     "camera_angle": "high angle; overhead, framing courtyard from above",
+     "color_palette": "warm reds/oranges with cool blues-gray backdrop",
+     "production_design": "period-accurate courtyard; lanterns; banners; tiled roofs; traditional decor"
+    },
+    "description": "The frame presents a quiet, elevated courtyard of a traditional Chinese residence at dusk, illuminated by warm red lanterns along symmetrical side corridors. The architecture, tiled roofs, and hanging banners create a formal, ceremonial mood. The perspective from above folds the space into a…",
+    "similarity": null,
+    "relevance_score": 38.0,
+    "source": "local:techniques_index",
+    "note": "暮色屋顶+灯笼暖光的俯瞰，头七夜院子的总光影图。"
+   },
+   {
+    "url": "https://cdn.flick.art/films/tt0101640/images/20260223_041554_0505cfe5.jpg",
+    "film": "Raise the Red Lantern",
+    "film_year": "1991",
+    "techniques": {
+     "lens": "standard, shallow depth of field to isolate figures",
+     "mood": "tension, ritual seriousness, claustrophobic",
+     "lighting": "low-key, warm practical lanterns, chiaroscuro shadows",
+     "shot_type": "medium",
+     "composition": "centered subject, vertical hierarchy lines, foreground kneeler frames central figure",
+     "performance": "controlled, formal postures, subtle gaze shifts imply power dynamics",
+     "camera_angle": "eye-level, slightly frontal, stable",
+     "color_palette": "warm reds and ochres, desaturated surroundings",
+     "production_design": "period costumes, lacquered wood, carved bed, traditional screens, ceremonial setting"
+    },
+    "description": "The image shows a tense interior moment in Raise the Red Lantern: a central concubine sits on a carved wooden bed, facing slightly downward, with a man kneeling before her and another woman standing to the left. Warm red lantern light fills the scene, emphasizing ritual atmosphere and hierarchical…",
+    "similarity": null,
+    "relevance_score": 41.0,
+    "source": "local:techniques_index",
+    "note": "低光烛光室内人物构图，暖红主光+暗部层次，灵堂内景参考。"
+   },
+   {
+    "url": "https://cdn.flick.art/films/tt0101640/images/20260223_041455_e2ff39b9.jpg",
+    "film": "Raise the Red Lantern",
+    "film_year": "1991",
+    "techniques": {
+     "lens": "Standard to medium; shallow depth from foreground roof tiles to background doorway",
+     "mood": "Tension, ritual grandeur, claustrophobic containment",
+     "lighting": "Low-key blue gel ambient; warm red lanterns as practical accents",
+     "shot_type": "Establishing / wide interior courtyard",
+     "composition": "Symmetry; leading lines from roof edges; centered doorway creates a focal pivot",
+     "performance": "Not applicable (still frame); implied restrained movement by audience’s gaze",
+     "camera_angle": "High angle, static framing; observer’s vantage",
+     "color_palette": "Cool blue atmosphere with saturated red accents",
+     "production_design": "Period-accurate courtyard, lanterns, tiled roofs; ritualized architectural rhythm"
+    },
+    "description": "The image presents a vertical courtyard framed by tiled roofs, lined with red lanterns along walls, bathed in deep blue and subtle purple hues. It feels stagelike and deliberate, suggesting a night-shot sequence within the house of the man’s compound. The central stairs lead to a doorway, hinting…",
+    "similarity": null,
+    "relevance_score": 36.0,
+    "source": "local:techniques_index",
+    "note": "蓝调院落+红灯笼点缀的冷暖对切，灯笼阵夜景的色温方案。"
+   },
+   {
+    "url": "https://cdn.flick.art/films/tt0093978/images/20260221_185319_f9cca517.jpg",
+    "film": "A Chinese Ghost Story",
+    "film_year": "1987",
+    "techniques": {
+     "lens": "normal to short-telephoto; shallow depth via close foreground",
+     "mood": "mysterious, sacred, tense",
+     "lighting": "warm, candle-lit, low-key; soft shadows",
+     "shot_type": "establishing with ritual emphasis",
+     "composition": "central altar framed by candles; layered offerings create depth",
+     "performance": "n/a",
+     "camera_angle": "eye-level, static framing",
+     "color_palette": "warm reds and ambers; desaturated background",
+     "production_design": "ritual offerings, incense, temple candles, fabric backdrop, period-accurate props"
+    },
+    "description": "The image presents a staged altar with stacked pastries, candles, and ritual incense, bathed in warm orange light. The arrangement resembles an offering table from a temple or shrine, suggesting a ceremonial or supernatural setting consistent with A Chinese Ghost Story’s atmosphere. The candles’…",
+    "similarity": null,
+    "relevance_score": 47.5,
+    "source": "local:techniques_index",
+    "note": "供桌、蜡烛、线香的暖橙近景，法坛陈设与香火光的质感。"
+   },
+   {
+    "url": "https://cdn.flick.art/films/tt0093978/images/20260221_185322_0dadb4d0.jpg",
+    "film": "A Chinese Ghost Story",
+    "film_year": "1987",
+    "techniques": {
+     "lens": "standard/normal lens; shallow depth toward figure",
+     "mood": "tension, mysticism, claustrophobic ritual",
+     "lighting": "low-key candlelight; warm tungsten glow; haze for atmosphere",
+     "shot_type": "medium shot",
+     "composition": "foreground candles frame mid-ground figure; depth layered with textured wall behind",
+     "performance": "stoic, poised posture; silent tension between figure and unseen force",
+     "camera_angle": "slightly low, eye-to-mid level with the figure",
+     "color_palette": "warm, amber/orange hues; desaturated background",
+     "production_design": "temple interior; traditional costume; incense/candles; carved backdrop; period-fantasy elements"
+    },
+    "description": "The image appears to be a frame from A Chinese Ghost Story (1987): a character with a traditional headdress stands among tall lit candles, with a textured wall of skull-like shapes in the background. The warm candlelight creates atmospheric haze and a sense of ritual or danger, suggesting a pivotal…",
+    "similarity": null,
+    "relevance_score": 46.0,
+    "source": "local:techniques_index",
+    "note": "烛雾中的神龛人物，香烟体积光的直接参考。"
+   },
+   {
+    "url": "https://cdn.flick.art/films/tt0093978/images/20260221_185338_8c6acbd4.jpg",
+    "film": "A Chinese Ghost Story",
+    "film_year": "1987",
+    "techniques": {
+     "lens": "Normal to short-telephoto with shallow depth of field",
+     "mood": "Tension and foreboding; imminent confrontation",
+     "lighting": "Chiaroscuro-like warm practicals; backlit highlights define silhouette",
+     "shot_type": "Medium close-up capturing facial tension and props",
+     "composition": "Rule of thirds; subject off-center with weapons crossing frame for dynamism",
+     "performance": "Controlled, wary expression; weaponry and stance imply readiness",
+     "camera_angle": "Eye-level to slightly low angle for presence",
+     "color_palette": "Warm amber/orange hues with desaturation in background",
+     "production_design": "Historical costume with layered fabrics, rope ties, and ritual weapons; temple interior with lanterns"
+    },
+    "description": "The image appears to be a scene still from A Chinese Ghost Story (1987): a rugged male warrior with a beard, topknot, and weapons strapped to his chest stands in a dim, flame-lit interior. His wary gaze suggests narrative tension as he contends with supernatural danger, possibly within the haunted…",
+    "similarity": null,
+    "relevance_score": 41.0,
+    "source": "local:techniques_index",
+    "note": "明暗强烈的老庙对峙，妖物夜斗的光比与构图。"
+   },
+   {
+    "url": "https://cdn.flick.art/films/tt0093978/images/20260221_185324_8b8cdab5.jpg",
+    "film": "A Chinese Ghost Story",
+    "film_year": "1987",
+    "techniques": {
+     "lens": "standard to short-telephoto; shallow depth to isolate subject",
+     "mood": "tension, ritual gravity, isolation",
+     "lighting": "low-key, blue-tinted silhouette lighting; backlit haze for depth",
+     "shot_type": "medium to full shot; establishing indoor space",
+     "composition": "symmetrical framing; central subject; two flanking figures create a triadic balance",
+     "performance": "stoic, formal blocking; restrained gesture; weaponized calm",
+     "camera_angle": "eye-level, static framing",
+     "color_palette": "cool blue desaturation; monochromatic mood with smoky tonality",
+     "production_design": "temple ruin aesthetic; robes, headgear, fog effects; debris on floor; period-appropriate props"
+    },
+    "description": "The image shows a dim, bluish-lit scene inside a temple or cavern, with a central figure in flowing robes flanked by two others holding long swords tethered across the frame. Smoke and debris on the ground create a sacred, eerie atmosphere. The central figure faces forward, suggesting a…",
+    "similarity": null,
+    "relevance_score": 31.0,
+    "source": "local:techniques_index",
+    "note": "废庙蓝调+雾气的三人对称，鬼域空间的空气感。"
+   },
+   {
+    "url": "https://cdn.flick.art/films/tt0093978/images/20260221_185254_ddac5c8e.jpg",
+    "film": "A Chinese Ghost Story",
+    "film_year": "1987",
+    "techniques": {
+     "lens": "Standard to short-telephoto; shallow depth of field",
+     "mood": "Tension, mystery, supernatural undertone",
+     "lighting": "Low-key, blue backlight; rim light defines silhouette",
+     "shot_type": "Close-up",
+     "composition": "Close-up; headroom minimal; off-center gaze creates unease",
+     "performance": "Intense, alert expression; restrained fear and resolve",
+     "camera_angle": "Eye-level, static frame to heighten realism",
+     "color_palette": "Cool blue desaturation with warm lips for contrast",
+     "production_design": "Traditional costume with ornate headdress; subtle fog/soft focus in background"
+    },
+    "description": "The image shows a close-up of a woman with dramatic makeup and a traditional black headdress, lit from the side with blue-toned backlight, eyes wide and lips slightly pursed. The expression suggests tension or fear, consistent with a moment of supernatural or emotional conflict in a haunted…",
+    "similarity": null,
+    "relevance_score": 30.0,
+    "source": "local:techniques_index",
+    "note": "蓝逆光下的女妖特写，妖异面光与眼神位置。"
+   },
+   {
+    "url": "https://cdn.flick.art/films/tt0110081/images/20260223_041832_17fa53a7.jpg",
+    "film": "Huo zhe",
+    "film_year": "1994",
+    "techniques": {
+     "lens": "normal to short-telephoto, shallow focus",
+     "mood": "intimacy, resilience, quiet tension",
+     "lighting": "warm, soft key light, low-key shadow, amber tint",
+     "shot_type": "medium",
+     "composition": "rule of thirds, framing with railing, shallow depth",
+     "performance": "calm, protective stance, subtle gaze, restrained emotion",
+     "camera_angle": "eye-level",
+     "color_palette": "desaturated warm tones, red accents",
+     "production_design": "period costumes, traditional cheongsam, set hints of 1940s-60s interior"
+    },
+    "description": "This is a scene still from To Live (1994). A woman in a dark cheongsam with circular red patterns stands on a dim, warm-toned interior staircase, her gaze directed past the camera. A younger girl in a pink cheongsam clings to her, partially turned away, creating a protective, intimate dynamic. The…",
+    "similarity": null,
+    "relevance_score": 24.5,
+    "source": "local:techniques_index",
+    "note": "40-60年代中式内景的暖调低光，旧屋+旧衣的年代质感（库里此片仅6帧，择优）。"
+   },
+   {
+    "url": "https://cdn.flick.art/films/tt0110081/images/20260223_041839_af717d4c.jpg",
+    "film": "Huo zhe",
+    "film_year": "1994",
+    "techniques": {
+     "lens": "Standard/normal focal length, shallow depth of field",
+     "mood": "Intimacy, quiet resilience",
+     "lighting": "Natural, diffuse daylight, soft shadows",
+     "shot_type": "Medium wide",
+     "composition": "Centered mother with two children; foreground clarity, background blur; leading line from street to subjects",
+     "performance": "Calm, restrained expressions; subtle gestures of care and burden",
+     "camera_angle": "Eye-level",
+     "color_palette": "Monochromatic grayscale",
+     "production_design": "Period-accurate clothing; baby carrier; street setting; props (bags, cart) imply era and economy"
+    },
+    "description": "Scene still: A woman stands center frame on a sunlit street, holding a baby in her arms and a large cloth bundle slung over her shoulder, while a young girl clutches a patterned bag beside her. The trio faces forward with subdued, contemplative expressions, suggesting displacement and endurance…",
+    "similarity": null,
+    "relevance_score": 7.0,
+    "source": "local:techniques_index",
+    "note": "白昼街上携子赶路的纪实构图，灾变中“人还过日子”的调性。"
+   },
+   {
+    "url": "https://cdn.flick.art/films/tt0110081/images/20260223_041840_fbb930f4.jpg",
+    "film": "Huo zhe",
+    "film_year": "1994",
+    "techniques": {
+     "lens": "Standard/normal lens; subtle depth",
+     "mood": "Resilience; quiet tension",
+     "lighting": "Natural diffused light; high-key background; soft contrast",
+     "shot_type": "Medium; full-body of subjects",
+     "composition": "Central trio; foreground focus; shallow depth; leading lines from street edge",
+     "performance": "Contained, somber; maternal protectiveness; child’s wary stance",
+     "camera_angle": "Eye-level",
+     "color_palette": "Monochrome; desaturated tones",
+     "production_design": "Period-accurate clothing; simple cart; large travel sack; urban set"
+    },
+    "description": "Scene still. A black-and-white frame showing a mother with two children on a street: the older girl stands with a patterned bag, the mother holds a baby and a large cloth sack, backlit by a cart and blurred passersby. The composition centers the trio, conveying displacement and quiet endurance amid…",
+    "similarity": null,
+    "relevance_score": 6.0,
+    "source": "local:techniques_index",
+    "note": "极简高调黑白+旧式小车，乱世流离的道具与站位。"
+   },
+   {
+    "url": "https://cdn.flick.art/films/tt8185182/images/20260221_055435_cf42fab6.jpg",
+    "film": "Long Day's Journey Into Night",
+    "film_year": "2018",
+    "techniques": {
+     "lens": "Standard to short-telephoto, shallow depth of field",
+     "mood": "Intimacy and melancholy; memory-oriented tension",
+     "lighting": "Low-key, warm tungsten spill; rim light on hair; rain adds texture and reflects light",
+     "shot_type": "Medium to full shot, doorway as portal",
+     "composition": "Leading lines from door frames; verticals frame subject; shallow depth narrows focus to figure",
+     "performance": "Subtle, restrained posture; aloof, solitary presence; cautious movement",
+     "camera_angle": "Eye-level, slightly off-center to emphasize isolation",
+     "color_palette": "Desaturated warm tones with muted reds and greens",
+     "production_design": "Period-ambiguous modern setting; worn doors, Chinese signage; rain-slick surface"
+    },
+    "description": "A lone woman in a dark dress stands at the threshold of a dim, rain-sheened doorway in a Chinese town at night. She holds a cigarette lighter or match, her back to the camera, as rain glistens on the pavement and the crimson doors frame her silhouette. Subtitles in Chinese and English appear at the…",
+    "similarity": 0.533834345085584,
+    "reranker_score": 0.5008938908576965,
+    "note": "《站台》不在库：以毕赣《地球最后的夜晚》的小镇雨夜门口作替身——90年代华北“衰败但有人气”的街景质感。"
+   },
+   {
+    "url": "https://cdn.flick.art/films/tt8185182/images/20260221_054926_8531dc6d.jpg",
+    "film": "Long Day's Journey Into Night",
+    "film_year": "2018",
+    "techniques": {
+     "lens": "Standard or slight telephoto; shallow depth of field to separate subjects",
+     "mood": "Isolation, somber reflection, looming past",
+     "lighting": "Low-key blue-hour; cool color temperature; subtle practical glow",
+     "shot_type": "Establishing; medium",
+     "composition": "Leading lines from walls; central figures; depth via foreground rubble",
+     "performance": "Measured, restrained; tentative reunion; subdued dialogue delivery",
+     "camera_angle": "Eye-level; medium shot establishing setting",
+     "color_palette": "Cool, desaturated; blue-dominant with isolated red accent",
+     "production_design": "Ruined industrial setting; period-accurate debris; weathered walls; authentic costumes"
+    },
+    "description": "The frame captures two characters standing amid the ruins of a sunken factory or village, with desolate walls on both sides and rubble strewn across the ground. The late-afternoon/blue-hour lighting casts a cold, somber wash over the scene, while a red doorway in the background provides a stark…",
+    "similarity": 0.559375505111844,
+    "reranker_score": 0.4830336570739746,
+    "note": "蓝调时刻的厂区废墟，乡镇空间“被时代落下”的空气感替身参考。"
+   },
+   {
+    "url": "https://cdn.flick.art/films/tt0089175/images/20260221_190757_a65187b6.jpg",
+    "film": "Fright Night",
+    "film_year": "1985",
+    "techniques": {
+     "lens": "Standard, shallow depth of field to flatten background",
+     "mood": "Tension, menace, eerie charisma",
+     "lighting": "Low-key, practical warm backlight; subtle spill on face",
+     "shot_type": "Medium close-up",
+     "composition": "Foreground subject dominates; off-center framing with background hints for context",
+     "performance": "Smiling yet feral; controlled menace via eyes and mouth",
+     "camera_angle": "Eye-level, slightly tilted to heighten unease",
+     "color_palette": "Desaturated with warm skin tones and cool background contrast",
+     "production_design": "Late-80s domestic setting; vampire makeup; practical effects for fangs"
+    },
+    "description": "The frame shows a pale, pale-faced vampire with exaggerated fangs and a feral smile, standing indoors in a dimly lit room. The goblin-like mouth and slicked-back hair suggest a costumed transfer of horror onto a teen character. The background features a doorway, framed pictures, and a soft wall…",
+    "similarity": 0.591696603408113,
+    "reranker_score": 0.4397968649864197,
+    "note": "《僵尸先生》不在库：以80年代《狼人就在你身边》的实体特效妖怪脸光作替身——旧式妆造+室内暗光的做派。"
+   },
+   {
+    "url": "https://pub-af51a02c20b54138b1fc89c4dac0950b.r2.dev/films/tt0032553/images/20250928_203759_552b1f0b.jpg",
+    "film": "The Great Dictator",
+    "film_year": "1940",
+    "techniques": {
+     "lens": "Standard/50mm; shallow depth of field to keep all three figures sharp",
+     "mood": "Tension with underlying irony; impending danger; defiance",
+     "lighting": "High contrast black-and-white; hard lighting; strong shadows; rim highlights on figures",
+     "shot_type": "Medium; full-body on all three figures; establishing confrontation",
+     "composition": "Rule of thirds; barber left, soldiers center-right; diagonal line from arm to rifles; foreground wall adds depth",
+     "performance": "Barber assertive; soldiers wary; controlled staging; tension in body language",
+     "camera_angle": "Eye-level; medium shot capturing three characters and wall",
+     "color_palette": "Monochromatic; high-contrast grayscale; neutral tones",
+     "production_design": "1920s-1930s costume details; bowler hat, suits, military uniforms; period accuracy; wall texture"
+    },
+    "description": "A black-and-white frame from The Great Dictator depicting a tense street confrontation. The Barber (left) points aggressively at two soldiers in period uniforms, one with a rifle slung and the other in a helmet, against a sunlit brick wall. The composition places the barber in left third, creating…",
+    "similarity": 0.414652806641699,
+    "reranker_score": 0.4018453359603882,
+    "note": "《鬼子来了》不在库：以卓别林式黑白街头对峙作替身——反讽+乡村年代的调度语感。"
+   },
+   {
+    "url": "https://pub-af51a02c20b54138b1fc89c4dac0950b.r2.dev/films/tt0032553/images/20251001_004428_41600ecb.jpg",
+    "film": "The Great Dictator",
+    "film_year": "1940",
+    "techniques": {
+     "lens": "Standard/normal lens, mild depth of field",
+     "mood": "Affable, bucolic calm contrasting with looming tension",
+     "lighting": "Natural outdoor light, soft, even, subtle fill",
+     "shot_type": "Medium to wide establishing scene",
+     "composition": "Rule of thirds; foreground table, midground figures, background hills",
+     "performance": "Casual, domestic blocking; relaxed interaction with props",
+     "camera_angle": "Eye-level, static framing",
+     "color_palette": "Black-and-white, desaturated grayscale",
+     "production_design": "Period costumes, rustic set, wicker baskets, checkered cloth"
+    },
+    "description": "A black-and-white still from The Great Dictator depicting a rustic outdoor scene: a family-style picnic with a table, checkered cloth, and a seated man in a hat facing the group. A woman with a basket and another woman hold grape clusters, while a child in period dress looks on. The setting…",
+    "similarity": 0.42271180506307,
+    "reranker_score": 0.3580000400543213,
+    "note": "黑白田园野餐的“表面平静+将至之事”，姜文式黑幽默的乡村气氛替身。"
+   },
+   {
+    "url": "https://cdn.flick.art/films/tt4769824/images/20260221_054529_f0c50edb.jpg",
+    "film": "In This Corner of the World",
+    "film_year": "2016",
+    "techniques": {
+     "lens": "mid/standard; medium depth of field for background clarity",
+     "mood": "serenity, quiet domesticity, lyrical nostalgia",
+     "lighting": "soft, diffused; natural daylight simulating a serene afternoon",
+     "shot_type": "establishing/medium",
+     "composition": "leading lines from path; central female focal point; foreground flowers add depth",
+     "performance": "subdued, contemplative posture; gentle, routine task focus",
+     "camera_angle": "slightly elevated eye-level",
+     "color_palette": "pastel, warm greens and yellows; desaturated overall",
+     "production_design": "period-accurate rural attire; basket, tools, and flowers; hand-painted background animation"
+    },
+    "description": "Scene still: A wide, sunlit hillside garden with lush greenery dominates the frame. A woman sits on the grass near dandelions and flowers, weaving or sorting small blossoms from a basket. In the background, two figures—a man and a child—walk along a stone path that cuts through terraced steps,…",
+    "similarity": 0.42252605523921,
+    "reranker_score": 0.38550034165382385,
+    "note": "《黄土地》不在库：以《在这世界的角落》的手绘日光田园作日景替身——柔和正光下的乡村大关系。"
+   }
+  ],
+  "note": {
+   "direction": "以四部在库影片作DNA母版：《哭声》给“巫俗仪式+村门夜巷”，《大红灯笼高高挂》给“灯笼阵的红色秩序”，《倩女幽魂》给“烛烟神鬼美学”，《活着》给“年代灰调的日常坚韧”。",
+   "borrow": "灯笼作环境色的叙事法、香火与烛雾的体积光、冷蓝巷道+暖窗对比、废墟蓝调、黑白的年代抽离感。",
+   "avoid": "《大红灯笼》的对称构图是“制度压迫”符号，只借光影不抄构图；《倩女》的武打浪漫要减半落地到恐怖；《活着》的苦难正剧感只取质感，不取史诗跨度。"
+  }
+ }
+]

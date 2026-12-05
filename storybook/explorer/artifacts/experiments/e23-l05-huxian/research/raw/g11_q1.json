@@ -1,0 +1,51 @@
+{
+  "success": true,
+  "query": "老式中国农村大砍刀菜刀铁刀",
+  "count": 6,
+  "ranked": true,
+  "captioned_count": 6,
+  "results": [
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/d041a1559a5c.jpg",
+      "caption": "德力西户外野营斧头宣传图，斧身有DELIXI字样。",
+      "source": "淘宝逛一逛",
+      "original_width": "1440px",
+      "original_height": "1440px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/ef9ab2ed09c8.jpg",
+      "caption": "蔡骏作品《最漫长的那一夜》书封面，蓝色雨夜人物剪影，包含文字：蔡骏、最漫长的那一夜、中国出版集团、现代出版社等。",
+      "source": "Scribd",
+      "original_width": "768px",
+      "original_height": "1024px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/e5e6da410005.jpg",
+      "caption": "书籍《北洋夜行记3》封面，文字：魔宙夜行者系列小说、金醉·著、花城出版社。",
+      "source": "Scribd",
+      "original_width": "768px",
+      "original_height": "1024px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/d4bdf21626b4.jpg",
+      "caption": "伍迪·艾伦自传书封面，含眼镜插画及文字：APROPOS OF NOTHING、毫无意义、伍迪·艾伦、WOODY ALLEN、NEW STAR PRESS、btr。",
+      "source": "Scribd",
+      "original_width": "768px",
+      "original_height": "1024px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/bf4846f41233.jpg",
+      "caption": "邓家刀镰刀广告，含文字：邓家刀、SINCE 1898、砍割两用用途广泛等。",
+      "source": "淘宝逛一逛",
+      "original_width": "1440px",
+      "original_height": "1440px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/119d3cbba019.jpg",
+      "caption": "砍骨刀商品图，文字：大骨斧、轻松砍骨、1.1斤砍斧。",
+      "source": "Taobao",
+      "original_width": "1152px",
+      "original_height": "1152px"
+    }
+  ]
+}

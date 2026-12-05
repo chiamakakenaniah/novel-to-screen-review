@@ -1,0 +1,51 @@
+{
+  "success": true,
+  "query": "香港僵尸片里穿清代服装的女鬼女尸恐怖剧照",
+  "count": 6,
+  "ranked": true,
+  "captioned_count": 5,
+  "results": [
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/687eb17cea18.jpg",
+      "caption": "图片为社交媒体文章截图，标题“港独暴徒钳断香港警察手指，这是CIA惯用手段”，原创：一线小警、警魂。文中含大量文字，配图为一只手指受伤流血的手（画面血腥），底部红笔画线文字提及@崔紫剑及“钳断手指，是CIA的手段”。",
+      "source": "文三娃- WordPress.com",
+      "original_width": "834px",
+      "original_height": "2048px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/9ce08bbca883.jpg",
+      "caption": "图片为文档截图，部分文字显示为方框乱码，包含大量文字信息。可见文字：《HSK》、8066、13.62%、《HSK》93.19%、《HSK》589、6.81%，以及数字表格：992、3699613、1862、869117、2058、713187、3194、454679、51141、1969853、1.61、48.01、3.14、11.28、3.48、9.25、5.39、5.90、86.38、25.56。",
+      "source": "Scribd",
+      "original_width": "768px",
+      "original_height": "1024px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/f4540ebb9399.jpg",
+      "caption": "",
+      "source": "文三娃- WordPress.com",
+      "original_width": "1118px",
+      "original_height": "1900px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/d3c84213ac4e.jpg",
+      "caption": "微博截图，含关于环球时报、王洪光台海战争的文字及一张男子发言照，图片模糊且有折痕。",
+      "source": "文三娃- WordPress.com",
+      "original_width": "813px",
+      "original_height": "1096px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/b39067ece5bc.png",
+      "caption": "图中包含大量文字信息，显示Windows服务管理界面。",
+      "source": "velog.io",
+      "original_width": "1124px",
+      "original_height": "769px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/ba4744a4b3f0.png",
+      "caption": "图中包含大量文字信息，展示了KJC品牌促销活动。",
+      "source": "appkjc.com",
+      "original_width": "2000px",
+      "original_height": "700px"
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "success": true,
+  "query": "东北雪后农村冬天的农家院落，柴垛篱笆和冒着烟的烟囱",
+  "count": 6,
+  "ranked": true,
+  "captioned_count": 6,
+  "results": [
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/5a2208c61907.jpg",
+      "caption": "书籍封面排版异常错乱，文字重叠包括：“2019年”、“中国精短美文精选”，及乱码文字“垂重电重事气”、小字“R4 mtgmnm”，图片模糊有拼贴感。",
+      "source": "Scribd",
+      "original_width": "768px",
+      "original_height": "1024px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/cf64c2c38476.jpg",
+      "caption": "莫言《奇奇怪怪故事集》书封，绿色背景老虎插画，含文字“莫言的奇奇怪怪故事集”“或许只有莫言这么大的脑洞，才能带你去人性深幽处探险！”“莫言 著”“莫言的想象力超越了人类存在本身。——诺贝尔文学奖授奖词”“翻开本书，莫言带你去人性深幽处探险！”“中国首位诺奖得主作品”“江苏凤凰文艺出版社”，右上角有读客logo。",
+      "source": "Scribd",
+      "original_width": "768px",
+      "original_height": "1024px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/66c7b78ad571.jpg",
+      "caption": "书籍《万里无云》介绍页，含封面、作者书云简介及目录。",
+      "source": "Scribd",
+      "original_width": "768px",
+      "original_height": "1024px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/fc01a8127ab8.jpg",
+      "caption": "书籍封面，蓝裙女子手托橙鸟，文字：世界上所有的夜晚、迟子建。",
+      "source": "Scribd",
+      "original_width": "768px",
+      "original_height": "1024px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/09a92fb794dc.jpg",
+      "caption": "图片为2014年语文中考试卷文本，大量文字无法正常显示为方框乱码，可辨识文字包括：2014、（一）（12—14题）（共14分）、12、13、14、(3分)、(4分)、140、(7分)、(3分)、①②③等。图片存在大量乱码，文字信息无法完整读取。",
+      "source": "Scribd",
+      "original_width": "768px",
+      "original_height": "1024px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/de86bf8573d1.jpg",
+      "caption": "普通话水平测试词语表，含大量拼音文字",
+      "source": "Scribd",
+      "original_width": "768px",
+      "original_height": "1024px"
+    }
+  ]
+}

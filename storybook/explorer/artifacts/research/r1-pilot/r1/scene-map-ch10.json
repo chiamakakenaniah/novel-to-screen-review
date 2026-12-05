@@ -1,0 +1,43 @@
+{
+ "chapter": 10,
+ "scenes": [
+  {
+   "setting": "九山村“我”家院中→屋内→后山/村东头/驴车上→（时间收束）",
+   "time": "头七夜后段（尸鬼被逐出屋后）→ 清晨收尸/送医（天亮）→ 驴车去镇医院 → 三天后“我”醒",
+   "ids": ["c10p1", "c10p2", "c10p3", "c10p4", "c10p5", "c10p6", "c10p7", "c10p8", "c10p9", "c10p10", "c10p11", "c10p12", "c10p13", "c10p14", "c10p15", "c10p16", "c10p17", "c10p18", "c10p19", "c10p20", "c10p21", "c10p22", "c10p23", "c10p24", "c10p25", "c10p26", "c10p27", "c10p28", "c10p29", "c10p30", "c10p31", "c10p32", "c10p33", "c10p34", "c10p35", "c10p36", "c10p37", "c10p38", "c10p39", "c10p40", "c10p41", "c10p42"],
+   "premise_ids": ["c10p1", "c10p4", "c10p12", "c10p32"],
+   "turn_at": "c10p32"
+  }
+ ],
+ "spine_refs": [
+  "刘婆子三敲收尸鬼（一敲离魂/二敲走魄/三敲了冤孽），魂魄打散尸成死物",
+  "兽群伤亡结算：满院兽尸+黑狗被剖腹，白毛黄皮子带伤引众离去（爷爷谢黄大仙）",
+  "刘婆子破相（额至嘴角伤疤+瞎一目）——豁命代价",
+  "谜底揭出：体内仙家元神出体驱尸重创之，一体双魂、三至七天醒",
+  "尾声：兽尸收敛埋葬、尸还后山、送医；驴车上九岁之劫预言（生日勿出门）；三天后“我”醒"
+ ],
+ "plants": [
+  {"plant_ref": "九岁之劫最大（扛过或有大转机，抗不过命没了；生日当天勿出门）", "state": "planted_open", "chunk": "c10p39"},
+  {"plant_ref": "六岁一劫刘婆子或能帮上（下一劫预告）", "state": "planted_open", "chunk": "c10p41"},
+  {"plant_ref": "一体双魂（仙家与“我”一体，元神出体后更弱）", "state": "planted", "chunk": "c10p32"},
+  {"plant_ref": "c9p50 八尾影金光 → 元神出体驱尸重创（payoff 揭底）", "state": "payoff_same_chapter", "chunk": "c10p32"},
+  {"plant_ref": "c6p44 刘婆子豁命保“我” → 破相瞎目兑现（payoff）", "state": "payoff_same_chapter", "chunk": "c10p18"},
+  {"plant_ref": "c2p2 三劫之难九岁最厉害 → 驴车预言回扣（payoff_cross_chapter）", "state": "payoff_cross_chapter", "chunk": "c10p39"},
+  {"plant_ref": "三天后“我”醒（章末收束句）", "state": "payoff_same_chapter", "chunk": "c10p42"}
+ ],
+ "episode_hook": {
+  "ends_on_hook": true,
+  "internal_hooks": [
+   "九岁生日那劫到底是什么？（勿出门的禁令，远期）",
+   "六岁劫刘婆子怎么帮？（中期）",
+   "“我”醒来后体内神魂状态如何？（章末即答：醒了，但神魂更弱）"
+  ]
+ },
+ "source_defects": [
+  {"chunk": "c10p4", "defect": "“他左脚踩在地面上”——主语为刘婆子（她），代词性别错位"},
+  {"chunk": "c10p13", "defect": "“他先是朝着爷爷的方向看了一眼”——主语为黄鼠狼，代词他/它混用"},
+  {"chunk": "c10p27", "defect": "“小劫他不行了”——口语中“他”指小劫，语义为病危式呼救（非死亡），按源保留"}
+ ],
+ "confidence": "high",
+ "flags": ["resolution_chapter", "prophecy_epilogue", "gratitude_and_burial_scene"]
+}

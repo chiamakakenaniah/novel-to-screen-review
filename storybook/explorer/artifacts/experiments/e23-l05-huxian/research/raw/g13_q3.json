@@ -1,0 +1,51 @@
+{
+  "success": true,
+  "query": "大红公鸡特写照片",
+  "count": 6,
+  "ranked": true,
+  "captioned_count": 6,
+  "results": [
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/e03aa6c30934.jpg",
+      "caption": "无毛粉色鸡的特写，黑背景，翅膀抬起。",
+      "source": "Bilibili",
+      "original_width": "1280px",
+      "original_height": "720px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/3546fcba1c0e.jpeg",
+      "caption": "一只被人手抓住的野鸡（雉鸡），羽毛色彩斑斓，红色脸部，背景为绿色塑料网格。",
+      "source": "一亩田",
+      "original_width": "1536px",
+      "original_height": "1536px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/ce4c4683dc9f.jpg",
+      "caption": "一群粉红火烈鸟在水中低头觅食，倒影清晰。",
+      "source": "www.2008php.com",
+      "original_width": "1400px",
+      "original_height": "788px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/bafbe93a46a5.jpg",
+      "caption": "公鸡特写，含文字“科普这点事儿”、“雄性化”、“比如长出鸡冠”，有科普栏目标识。",
+      "source": "YouTube",
+      "original_width": "1280px",
+      "original_height": "720px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/7747a04c54f1.jpg",
+      "caption": "一只黄色小鸡闭眼蜷缩睡觉，背景黑暗。",
+      "source": "一亩田",
+      "original_width": "776px",
+      "original_height": "1048px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/a0f9120fccf1.jpeg",
+      "caption": "一人双手捧着一只红冠斗鸡，羽毛红黑相间，画面左下角有水印文字“BeautyCam”。",
+      "source": "一亩田",
+      "original_width": "1080px",
+      "original_height": "1440px"
+    }
+  ]
+}

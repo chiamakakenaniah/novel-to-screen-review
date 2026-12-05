@@ -1,0 +1,51 @@
+{
+  "success": true,
+  "query": "1980年代中国东北农村小男孩穿着棉袄戴棉帽的老照片",
+  "count": 6,
+  "ranked": true,
+  "captioned_count": 6,
+  "results": [
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/48c3fbbd3956.jpg",
+      "caption": "儿童背影，戴棕色针织帽，黑色外套印有\"FIGHTING\"字样及卡通小狗图案，手拿棕色玩偶。",
+      "source": "服装",
+      "original_width": "1284px",
+      "original_height": "1274px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/a86e868798e9.png",
+      "caption": "越南小镇街景、披萨拉丝特写、夜晚民俗表演拼图，含路牌文字\"NGUYỄN TRÃI\"，右侧图片有水印。",
+      "source": "Mika出走美食日誌",
+      "original_width": "1280px",
+      "original_height": "640px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/4019ba0c08a7.jpg",
+      "caption": "男子室内接受采访，穿深色羽绒服，字幕：我想就特别契合我们这个戏在100多年前",
+      "source": "新蓝网",
+      "original_width": "1920px",
+      "original_height": "1080px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/7ae9d3d84d4e.jpeg",
+      "caption": "新疆民族街区中舞者穿艾德莱斯绸服饰起舞，右上角有红色“渝帆”水印，含“路白工作室”等文字。",
+      "source": "凯迪网",
+      "original_width": "1500px",
+      "original_height": "1000px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/6cc569cfdc67.jpeg",
+      "caption": "图书封面《湖北纪行》，峡谷江河船只，文字：湖北纪行、路易·艾黎著、赵昌汉译、Hubei Documentary Travel、TEP logo。",
+      "source": "Issuu",
+      "original_width": "2009px",
+      "original_height": "2836px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/dd70df9c1983.jpg",
+      "caption": "两张拼接图：白发老人低头穿深色衣，手腕戴手串与红绳。",
+      "source": "爱奇艺",
+      "original_width": "1280px",
+      "original_height": "720px"
+    }
+  ]
+}

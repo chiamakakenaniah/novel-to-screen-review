@@ -1,0 +1,13 @@
+{
+ "ok": false,
+ "fails": 1,
+ "reports": 0,
+ "issues": [
+  {
+   "level": "FAIL",
+   "code": "JOIN",
+   "where": "c8p24",
+   "detail": "surviving 行未被任何片段的 source_chunks 引用"
+  }
+ ]
+}

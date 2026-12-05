@@ -1,0 +1,13 @@
+{
+ "ok": true,
+ "fails": 0,
+ "reports": 1,
+ "issues": [
+  {
+   "level": "REPORT",
+   "code": "TRIM_ACK_LOST",
+   "where": "c5p26",
+   "detail": "trim-only 行的 ack 声称 lost≠none: 盗尸具体用途的作者留白（源文自己掐断）（疑似噪声）"
+  }
+ ]
+}

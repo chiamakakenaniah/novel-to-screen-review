@@ -1,0 +1,51 @@
+{
+  "success": true,
+  "query": "老式寿衣店纸扎店内部老照片",
+  "count": 6,
+  "ranked": true,
+  "captioned_count": 6,
+  "results": [
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/e42aeeadb852.jpg",
+      "caption": "多款祭祀纸钱袋展示，含文字：老入冥中要用、冥中会用托化生天等，底部广告语“款式全/张张好纸/品质佳”。",
+      "source": "Taobao",
+      "original_width": "1072px",
+      "original_height": "1072px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/e31244ec7a6f.jpg",
+      "caption": "红色和黑色龙凤图案纸箱，文字：超大号龙凤箱、折叠款拉开成型、纯木浆白色硬卡纸制作、人丁兴旺、富贵吉祥、尺寸：51cm×29.5cm×26.5cm。",
+      "source": "Taobao",
+      "original_width": "1072px",
+      "original_height": "1072px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/b0e3d5b197a4.jpg",
+      "caption": "六根金色“黄金万两”装饰条，文字：高亮加厚、路路通、9999、尺寸23.5*4.2。",
+      "source": "Taobao",
+      "original_width": "1440px",
+      "original_height": "1440px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/42f82c186ce6.jpg",
+      "caption": "蓝色抽象画封面书籍，包含文字：Eileen Chang、张爱玲、倾城之恋、02——小说。",
+      "source": "Scribd",
+      "original_width": "768px",
+      "original_height": "1024px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/51199392338d.jpg",
+      "caption": "王威廉《未来症》书籍封面，文字：余华推荐、中信出版集团",
+      "source": "Scribd",
+      "original_width": "768px",
+      "original_height": "1024px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/21f09962d1d8.jpg",
+      "caption": "五色祭祀彩纸展示，文字：带图 五色纸 寒衣纸、尺寸:40/60厘米、黑黄蓝粉绿、盗图必究、拍下是五色均分、五色纸分薄款和厚款两种款式、薄款的是可以直接烧的 厚款的是裁衣服的款（有“盗图必究”水印）",
+      "source": "淘宝逛一逛",
+      "original_width": "1200px",
+      "original_height": "1200px"
+    }
+  ]
+}

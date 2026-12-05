@@ -1,0 +1,51 @@
+{
+  "success": true,
+  "query": "北方荒山野岭后山夜晚荒凉",
+  "count": 6,
+  "ranked": true,
+  "captioned_count": 6,
+  "results": [
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/73bfa98bf887.jpeg",
+      "caption": "峡谷间仰望蓝天白云，山体呈剪影，有水印\"©TENG\"。",
+      "source": "InfoQ 写作社区",
+      "original_width": "864px",
+      "original_height": "1152px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/3ffc61c7ca5b.jpeg",
+      "caption": "山顶乱石坡上黑衣人站立远眺，蓝天苍茫，有水印“©JRU”。",
+      "source": "InfoQ 写作社区",
+      "original_width": "864px",
+      "original_height": "1151px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/93b19f4acd5d.jpg",
+      "caption": "京津冀三界碑及残破长城山岭风光，图中文字：天津、河北、北京、三界碑、111213T、国务院、1996年。",
+      "source": "携程",
+      "original_width": "640px",
+      "original_height": "2177px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/b551a700be6f.jpg",
+      "caption": "航拍雪山群峰标注图，含桑浪贡玛等山峰名称及海拔。",
+      "source": "知乎专栏",
+      "original_width": "3500px",
+      "original_height": "2334px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/85a776e6daf9.jpg",
+      "caption": "五张长城风景图，山峦叠翠，有彩虹与日出景象。",
+      "source": "携程",
+      "original_width": "640px",
+      "original_height": "2121px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/3b57adb87cb5.jpg",
+      "caption": "老年作家齐邦媛持麦克风谈话，画面模糊。文字：作家齊邦媛、談《巨流河》的寫作、齊邦媛、林文月 回顧百年對望河山、番報新聞Antw.com（logo水印）。",
+      "source": "文学城",
+      "original_width": "1280px",
+      "original_height": "720px"
+    }
+  ]
+}

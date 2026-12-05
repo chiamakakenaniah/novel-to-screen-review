@@ -1,0 +1,533 @@
+{
+ "fragments": [
+  {
+   "fid": "f1",
+   "chapter": 5,
+   "scene": "S1 旁白引子·下葬当晚（画外）",
+   "source_chunks": [
+    "c5p1",
+    "c5p2"
+   ],
+   "covered_chunks": [
+    "c5p1",
+    "c5p2"
+   ],
+   "beats": [
+    {
+     "text": "旁白：在马老三媳妇下葬的当天晚上，其实那尸体就已经破棺而出——因为午夜子时的时候，她曾经来过我家。",
+     "source": "c5p1.1",
+     "role": "spine",
+     "est_sec": 3.25
+    },
+    {
+     "text": "旁白：那时候的九山村十分贫穷，还没有通电，家家都点蜡烛和煤油灯——油灯照不亮几步远的地方，天一黑全村就沉进黑暗里。",
+     "source": "c5p2.1",
+     "role": "texture",
+     "punctuates": "油灯空镜",
+     "est_sec": 3.25
+    }
+   ],
+   "dialogue": [],
+   "sound": [
+    "夜虫声渐弱"
+   ],
+   "inventions": [],
+   "est_sec": 6.5
+  },
+  {
+   "fid": "f2",
+   "chapter": 5,
+   "scene": "S2 第一夜·敲窗（爸妈卧室）",
+   "source_chunks": [
+    "c5p4",
+    "c5p5",
+    "c5p6",
+    "c5p7"
+   ],
+   "covered_chunks": [
+    "c5p4",
+    "c5p5",
+    "c5p6",
+    "c5p7"
+   ],
+   "beats": [
+    {
+     "text": "半夜，爸妈睡得正香，卧室的窗户突然传来“砰砰”的敲击声——十分有节奏，三长一短。",
+     "source": "c5p4.1",
+     "role": "spine",
+     "punctuates": "三长一短敲窗声",
+     "est_sec": 3.25
+    },
+    {
+     "text": "白天农活忙了一天的两人一开始没放在心上，只当是风吹的，或者是蝙蝠撞窗户。",
+     "source": "c5p5.1",
+     "role": "story",
+     "est_sec": 3.25
+    },
+    {
+     "text": "可过了一会儿，那敲击声还在，而且越来越急促——仍旧是三长一短。",
+     "source": "c5p6.1",
+     "role": "story",
+     "punctuates": "敲声渐急",
+     "est_sec": 3.25
+    },
+    {
+     "text": "爸迷迷糊糊爬了起来，打开了窗户，想看看外面到底是什么东西在敲。",
+     "source": "c5p7.1",
+     "role": "story",
+     "est_sec": 3.25
+    }
+   ],
+   "dialogue": [],
+   "sound": [
+    "三长一短敲窗声（渐急）",
+    "木窗轴吱呀"
+   ],
+   "inventions": [],
+   "est_sec": 13.0
+  },
+  {
+   "fid": "f3",
+   "chapter": 5,
+   "scene": "S2 第一夜·开窗见尸",
+   "source_chunks": [
+    "c5p8",
+    "c5p10",
+    "c5p11",
+    "c5p13"
+   ],
+   "covered_chunks": [
+    "c5p8",
+    "c5p10",
+    "c5p11",
+    "c5p13"
+   ],
+   "beats": [
+    {
+     "text": "万万没想到，窗户一打开，首先是一股腐臭的气息迎面扑来——然后就看到了一张长满了尸斑的浮肿大脸，正是死去的马老三媳妇。",
+     "source": "c5p8.1",
+     "role": "spine",
+     "punctuates": "尸斑大脸特写",
+     "est_sec": 3.25
+    },
+    {
+     "text": "一看到这张大脸，爸瞬间清醒了，吓得发出一声惊恐至极的惨叫，一屁股跌坐在了地上。",
+     "source": "c5p10.1",
+     "role": "spine",
+     "punctuates": "惨叫跌坐",
+     "est_sec": 3.25
+    },
+    {
+     "text": "惨叫声惊醒了熟睡中的母亲和“我”。",
+     "source": "c5p11.1",
+     "role": "story",
+     "est_sec": 3.25
+    },
+    {
+     "text": "母亲看到马老三媳妇之后，吓得根本发不出声音来，只是紧紧地抱住了“我”，浑身发抖。",
+     "source": "c5p13.1",
+     "role": "reaction",
+     "punctuates": "抱子发抖",
+     "est_sec": 3.25
+    }
+   ],
+   "dialogue": [],
+   "sound": [
+    "腐臭风扑窗（音效示意）",
+    "惊恐惨叫",
+    "骤静"
+   ],
+   "inventions": [],
+   "est_sec": 13.0
+  },
+  {
+   "fid": "f4",
+   "chapter": 5,
+   "scene": "S2 第一夜·尸语（还有四天）",
+   "source_chunks": [
+    "c5p14",
+    "c5p15"
+   ],
+   "covered_chunks": [
+    "c5p14",
+    "c5p15"
+   ],
+   "beats": [
+    {
+     "text": "这时候，马老三媳妇突然开口了——她先是发出一阵儿渗人的笑声，目光直直地看向了“我”。",
+     "source": "c5p14.1",
+     "role": "spine",
+     "punctuates": "尸目直视",
+     "est_sec": 3.25
+    },
+    {
+     "text": "父亲的惨叫声惊醒了睡在东厢房的爷爷——他提着一把雪亮的大刀就冲了进来，看了一眼瘫坐在地上的父亲和浑身发抖的母亲，又顺着他们的目光朝窗口看去，这一眼也把他吓得浑身一哆嗦。",
+     "source": "c5p15.1",
+     "role": "spine",
+     "punctuates": "提刀冲入",
+     "est_sec": 3.25
+    }
+   ],
+   "dialogue": [
+    {
+     "speaker": "马老三媳妇（尸）",
+     "addressee": "“我”（及全家）",
+     "line": "还有四天，还有四天……",
+     "source": "c5p14.1",
+     "delivery": "尖利渗人，配笑声"
+    }
+   ],
+   "sound": [
+    "渗人笑声"
+   ],
+   "inventions": [],
+   "est_sec": 9.25
+  },
+  {
+   "fid": "f5",
+   "chapter": 5,
+   "scene": "S2 第一夜·爷爷亮刀镇退",
+   "source_chunks": [
+    "c5p17",
+    "c5p18",
+    "c5p19",
+    "c5p20",
+    "c5p21"
+   ],
+   "covered_chunks": [
+    "c5p17",
+    "c5p18",
+    "c5p19",
+    "c5p20",
+    "c5p21"
+   ],
+   "beats": [
+    {
+     "text": "爷爷晃了晃手中雪亮的大刀片——这把大刀是他当兵时留下的念想，平时没事就拿出来擦拭，亮得能照出人影来。",
+     "source": "c5p18.1",
+     "role": "texture",
+     "merge_group": "g1",
+     "punctuates": "大刀特写",
+     "est_sec": 3.25
+    },
+    {
+     "text": "不知道是不是亮出大刀的缘故，马老三媳妇竟转身一瘸一拐地走了，走的时候还发出一阵儿渗人的笑声，嘴里仍旧是那句话——“还有四天，还有四天……”",
+     "source": "c5p19.1",
+     "role": "spine",
+     "punctuates": "一瘸一拐退场",
+     "est_sec": 3.25
+    },
+    {
+     "text": "尸走后，一家人吓得不敢睡觉了，全挤在堂屋里守着灯坐到天亮——心里都在想：她说的“还有四天”，到底是什么意思？",
+     "source": "c5p21.1",
+     "role": "story",
+     "merge_group": "g2",
+     "punctuates": "守夜到天亮",
+     "est_sec": 3.25
+    }
+   ],
+   "dialogue": [
+    {
+     "speaker": "爷爷",
+     "addressee": "马老三媳妇（尸）",
+     "line": "老三媳妇儿，我知道你心里有怨气，这都是命，怪不得别人。老头子我劝你赶紧走，要不然我手中这把大刀可对你不客气——死在这把刀下的日本鬼子不知道多少，你还能比那小鬼子凶？也不在乎多你一个。",
+     "source": "c5p17.1",
+     "delivery": "压着慌的镇定"
+    }
+   ],
+   "sound": [
+    "刀片晃动轻响",
+    "渗人笑声远去"
+   ],
+   "inventions": [],
+   "est_sec": 32.5
+  },
+  {
+   "fid": "f6",
+   "chapter": 5,
+   "scene": "S3 次日·空坟（新坟被掘）",
+   "source_chunks": [
+    "c5p22",
+    "c5p24"
+   ],
+   "covered_chunks": [
+    "c5p22",
+    "c5p24"
+   ],
+   "beats": [
+    {
+     "text": "第二天一早，村子里放羊的老汉发现：马老三老婆的新坟被掘开了。可等马老三带着人亲自去瞧——那土都是往外翻的，棺材板子散落在四周，全都碎了，怎么看都像是老三媳妇自己从坟里爬出来的一样。",
+     "source": "c5p22.1",
+     "role": "spine",
+     "punctuates": "外翻土+碎棺板",
+     "est_sec": 3.25
+    },
+    {
+     "text": "（闪回）深更半夜，坟头突然裂开——已经死了三天的马老三媳妇从坟里爬了出来，拍拍坟土，晃晃悠悠地朝着老吴家的方向走去……",
+     "source": "c5p24.1",
+     "role": "expansion",
+     "punctuates": "爬坟闪回",
+     "est_sec": 3.25
+    }
+   ],
+   "dialogue": [],
+   "sound": [
+    "坟土崩裂",
+    "拖行脚步声"
+   ],
+   "inventions": [
+    {
+     "kind": "visual_gap_scene",
+     "support": "c5p22“怎么看都像是老三媳妇自己从坟里爬出来的一样”（推测句）+c5p24 叙述（坟头裂开/爬出/走向老吴家/还敲人家窗户）合成确定性闪回实拍；源仅叙述带过，未以此画面时序直呈",
+     "plot_relevant": false
+    }
+   ],
+   "est_sec": 6.5
+  },
+  {
+   "fid": "f7",
+   "chapter": 5,
+   "scene": "S3 村中·隐瞒与误判（旁白）",
+   "source_chunks": [
+    "c5p25",
+    "c5p26",
+    "c5p28"
+   ],
+   "covered_chunks": [
+    "c5p25",
+    "c5p26",
+    "c5p28"
+   ],
+   "beats": [
+    {
+     "text": "旁白：马老三并不知道他媳妇半夜去了我家——爷爷和父亲也没有声张。本来跟马老三家的关系就闹得很僵，我们家更不想节外生枝。",
+     "source": "c5p25.1",
+     "role": "story",
+     "est_sec": 3.25
+    },
+    {
+     "text": "旁白：马老三只当自己媳妇的尸体是被人盗走了——那年月盗尸的很多，年轻的女尸最抢手。",
+     "source": "c5p26.1",
+     "role": "story",
+     "est_sec": 3.25
+    },
+    {
+     "text": "旁白：如果尸体真是被人偷走了，那倒也好了——只可惜并没有。因为在第二天晚上，她又跑到我家里去了。",
+     "source": "c5p28.1",
+     "role": "spine",
+     "punctuates": "倒计时第二夜",
+     "est_sec": 3.25
+    }
+   ],
+   "dialogue": [],
+   "sound": [],
+   "inventions": [],
+   "est_sec": 9.75
+  },
+  {
+   "fid": "f8",
+   "chapter": 5,
+   "scene": "S4 第二夜·布防（堂屋）",
+   "source_chunks": [
+    "c5p29",
+    "c5p30"
+   ],
+   "covered_chunks": [
+    "c5p29",
+    "c5p30"
+   ],
+   "beats": [
+    {
+     "text": "吓得不轻的妈妈直接安排爷爷在堂屋里睡——一旦听到什么动静，就让爷爷拿着刀过来。",
+     "source": "c5p30.1",
+     "role": "story",
+     "punctuates": "堂屋布防",
+     "est_sec": 3.25
+    }
+   ],
+   "dialogue": [
+    {
+     "speaker": "爸",
+     "addressee": "妈",
+     "line": "不用害怕，老三他媳妇的尸体是被人盗走了，不会再来了。",
+     "source": "c5p29.1",
+     "delivery": "宽慰，藏着自己也在怕"
+    }
+   ],
+   "sound": [],
+   "inventions": [
+    {
+     "kind": "line",
+     "support": "c5p29“我爸还宽慰我妈不用害怕，说老三他媳妇的尸体被盗走了”——源为转述，拆出爸的直接宽慰对白（内容依源，无新增信息）",
+     "plot_relevant": false
+    }
+   ],
+   "est_sec": 9.75
+  },
+  {
+   "fid": "f9",
+   "chapter": 5,
+   "scene": "S5 第二夜·敲窗再现（爸妈卧室）",
+   "source_chunks": [
+    "c5p32",
+    "c5p33",
+    "c5p34",
+    "c5p35",
+    "c5p36"
+   ],
+   "covered_chunks": [
+    "c5p32",
+    "c5p33",
+    "c5p34",
+    "c5p35",
+    "c5p36"
+   ],
+   "beats": [
+    {
+     "text": "没曾想，半夜的时候，二人正睡得香，还是被一阵儿敲窗户的声音给吵醒了。",
+     "source": "c5p32.1",
+     "role": "spine",
+     "punctuates": "二次敲窗声",
+     "est_sec": 3.25
+    },
+    {
+     "text": "听到这动静，爸瞬间精神了，猛地从床上坐了起来——借着窗外皎洁的月光，看到一个黑乎乎的人影站在外面，正有节奏地敲击着窗户。",
+     "source": "c5p33.1",
+     "role": "spine",
+     "punctuates": "月下人影",
+     "est_sec": 3.25
+    },
+    {
+     "text": "妈已经吓哭了，抱着“我”缩在被子里瑟瑟发抖。爸手里攥着一根棍子，连床都不敢下，只是死死地护着身后的老婆孩子。",
+     "source": "c5p34.1",
+     "role": "reaction",
+     "est_sec": 3.25
+    },
+    {
+     "text": "要说还是杀过小鬼子的爷爷——听到动静直接就冲了进来，手里依旧提着那把雪亮的大砍刀。",
+     "source": "c5p36.1",
+     "role": "spine",
+     "punctuates": "爷爷二次冲入",
+     "est_sec": 3.25
+    }
+   ],
+   "dialogue": [
+    {
+     "speaker": "爸",
+     "addressee": "爷爷",
+     "line": "爹……又来了……",
+     "source": "c5p35.1",
+     "delivery": "压低的恐惧"
+    }
+   ],
+   "sound": [
+    "敲窗声再起",
+    "被中啜泣"
+   ],
+   "inventions": [],
+   "est_sec": 15.0
+  },
+  {
+   "fid": "f10",
+   "chapter": 5,
+   "scene": "S5 第二夜·豁命对峙与尸语二",
+   "source_chunks": [
+    "c5p38",
+    "c5p39",
+    "c5p40",
+    "c5p42"
+   ],
+   "covered_chunks": [
+    "c5p38",
+    "c5p39",
+    "c5p40",
+    "c5p42"
+   ],
+   "beats": [
+    {
+     "text": "说着，爷爷直接用手中的大刀捅开了窗户——窗户外面就站着马老三媳妇：嘴角挂着诡异的笑容，一双眼睛白惨惨的。",
+     "source": "c5p39.1",
+     "role": "spine",
+     "merge_group": "g3",
+     "punctuates": "刀捅开窗",
+     "est_sec": 3.25
+    },
+    {
+     "text": "好在她说完了这句话之后，便踹着那只只剩下白森森骨头的脚，朝着门口的方向走去，只一会儿的功夫就不见了踪影。",
+     "source": "c5p42.1",
+     "role": "spine",
+     "punctuates": "白骨脚离去",
+     "est_sec": 3.25
+    }
+   ],
+   "dialogue": [
+    {
+     "speaker": "爷爷",
+     "addressee": "马老三媳妇（尸）",
+     "line": "老三媳妇，你特么没完了是吧？老头子我这一大把年纪，早就活够本了——你有能耐就弄死我，等我变成了鬼，你也好过不了。",
+     "source": "c5p38.1",
+     "delivery": "豁命式的狠"
+    },
+    {
+     "speaker": "马老三媳妇（尸）",
+     "addressee": "爷爷（及全家）",
+     "line": "还有三天……还有三天……嘻嘻嘻……",
+     "source": "c5p40.1",
+     "delivery": "十分尖利"
+    }
+   ],
+   "sound": [
+    "大刀捅窗木裂声",
+    "尸语尖利回声"
+   ],
+   "inventions": [],
+   "est_sec": 24.75
+  },
+  {
+   "fid": "f11",
+   "chapter": 5,
+   "scene": "S5 章末·倒计时之问（定格）",
+   "source_chunks": [
+    "c5p43"
+   ],
+   "covered_chunks": [
+    "c5p43"
+   ],
+   "beats": [
+    {
+     "text": "爸突然想到了什么，惊恐地望向爷爷——夜又静了下来，一家人在油灯下谁也不敢先开口。",
+     "source": "c5p43.1",
+     "role": "punctuation",
+     "punctuates": "悬念定格",
+     "est_sec": 3.25
+    }
+   ],
+   "dialogue": [
+    {
+     "speaker": "爸",
+     "addressee": "爷爷",
+     "line": "爹……马老三媳妇昨天说还有四天，今天说还有三天——是不是三天之后，咱们一家人都要被她害死？",
+     "source": "c5p43.1",
+     "delivery": "惊恐，声音发颤"
+    }
+   ],
+   "sound": [
+    "油灯噼啪",
+    "骤静"
+   ],
+   "inventions": [],
+   "est_sec": 14.5
+  }
+ ],
+ "meta": {
+  "reader": "r1",
+  "chapter": 5,
+  "scene_count": 5,
+  "conventions": {
+   "dialogue_verbatim": true,
+   "quotes": "full-width “” only",
+   "notes": "c5p3/c5p9/c5p12/c5p16/c5p23/c5p27/c5p31/c5p37/c5p41 skipped: 均为同拍已含信息的复述/心理重述/一般化铺垫（recap/narrator_restate/interiority_restate 类）；c5p24 expand=空坟爬出闪回实拍（源仅叙述带过）；c5p29 爸宽慰台词由转述拆出（invention kind:line）；c5p26 盗尸“用途”作者掐断（source_defect）记 risk_ack"
+  }
+ },
+ "chapter_est_sec": 154.5
+}

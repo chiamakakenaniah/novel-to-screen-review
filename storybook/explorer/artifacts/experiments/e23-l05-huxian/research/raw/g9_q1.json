@@ -1,0 +1,51 @@
+{
+  "success": true,
+  "query": "老式农村堂屋屋内土炕油灯老照片",
+  "count": 6,
+  "ranked": true,
+  "captioned_count": 6,
+  "results": [
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/755be91f4b34.jpg",
+      "caption": "《北洋夜行记2》书籍封面，含老虎、哪吒等插画，文字：魔宙夜行者系列小说、北洋夜行记2、旧案城南、金醉·著、中国友谊出版公司。",
+      "source": "Scribd",
+      "original_width": "768px",
+      "original_height": "1024px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/5a2208c61907.jpg",
+      "caption": "书籍封面设计稿，文字重叠排版混乱，包含文字：2019年、中国精短美文精选、mtgnmm、R4，版式异常疑为排版错误，图片模糊。",
+      "source": "Scribd",
+      "original_width": "768px",
+      "original_height": "1024px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/3c75638e6876.jpg",
+      "caption": "《白银时代 诗歌卷》书籍封面，含雪景油画，周启超主编，中国文联出版社。",
+      "source": "Scribd",
+      "original_width": "768px",
+      "original_height": "1024px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/7443616e4957.jpg",
+      "caption": "图片为乱码文字文档，含文字：richardwagner、splendour、melancholy，大量文字无法正常显示。",
+      "source": "Scribd",
+      "original_width": "768px",
+      "original_height": "1024px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/2dfd3407f3fb.jpg",
+      "caption": "《白鹿原》图书封面，陈忠实著，包含文字：白鹿原、陈忠实著、20周年、1993年原始版本、累计印数1383350册、茅盾文学奖、电影《白鹿原》美术设计插图首次面世。",
+      "source": "Scribd",
+      "original_width": "768px",
+      "original_height": "1024px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/2de3acbe396a.jpg",
+      "caption": "图片为文档，包含大量文字但均已乱码显示为方框，文字内容无法识别，无水印logo。",
+      "source": "Scribd",
+      "original_width": "768px",
+      "original_height": "1024px"
+    }
+  ]
+}

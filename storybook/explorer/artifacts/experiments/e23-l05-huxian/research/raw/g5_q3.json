@@ -1,0 +1,51 @@
+{
+  "success": true,
+  "query": "夜晚森林里眼睛发着绿光的狐狸，幽暗蓝调野生动物摄影",
+  "count": 6,
+  "ranked": true,
+  "captioned_count": 4,
+  "results": [
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/1ee6f2bf0ef6.jpg",
+      "caption": "两位女士室内合影，一人比剪刀手，帽子有文字\"ELEPHANT AND GIRAFFE\"。",
+      "source": "荔枝FM",
+      "original_width": "3000px",
+      "original_height": "4500px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/24af151ef514.jpg",
+      "caption": "书籍《草中鸽》封面，鸽群飞过建筑。文字：“草中鸽”、“[德]沃尔夫冈·克彭著 庄亦男译”、“WOLFGANG KOEPPEN”、“Tauben im Gras”、“游荡在虚无中的人类，不过就是草地上盲目打转的鸽子”、“文明崩溃、阶级动荡、种族隔阂”、“群魔之都慕尼黑的一个白昼”、“一代人在精神废墟中的迷茫游走”、“诺奖得主君特·格拉斯、纳丁·戈迪默激赏 战后德国的《尤利西斯》”、“德语文学最高奖项‘毕希纳奖’得主沃尔夫冈·克彭‘战后三部曲’开篇之作”。",
+      "source": "Scribd",
+      "original_width": "768px",
+      "original_height": "1024px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/2d4c79c80a0e.png",
+      "caption": "男子戴红色耳机敲击铜磬，面前有麦克风与颂钵。",
+      "source": "荔枝FM",
+      "original_width": "1156px",
+      "original_height": "1550px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/a5c8d5c7ef05.jpg",
+      "caption": "",
+      "source": "荔枝FM",
+      "original_width": "3600px",
+      "original_height": "4800px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/5ea25534cc16.jpg",
+      "caption": "游戏《绝区零》角色冯·莱卡恩属性界面，等级01，生命值677。",
+      "source": "消费保",
+      "original_width": "1403px",
+      "original_height": "1051px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/291d5cfd38a5.jpg",
+      "caption": "",
+      "source": "消费保",
+      "original_width": "2732px",
+      "original_height": "2732px"
+    }
+  ]
+}

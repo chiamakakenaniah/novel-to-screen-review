@@ -1,0 +1,51 @@
+{
+  "success": true,
+  "query": "二十九军大刀队士兵的老照片",
+  "count": 6,
+  "ranked": true,
+  "captioned_count": 6,
+  "results": [
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/9e0c2c06db31.jpeg",
+      "caption": "黑白历史战争照片，士兵持刺刀冲锋，画面模糊。",
+      "source": "太行英雄网",
+      "original_width": "1080px",
+      "original_height": "854px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/083df30fbbfb.jpg",
+      "caption": "两位老人身着军装敬礼合影，背景含文字“海凌馆”。",
+      "source": "东坡文化网",
+      "original_width": "1145px",
+      "original_height": "1280px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/98ab8fda9c0e.jpg",
+      "caption": "士兵进行战术训练，包括持枪、持盾和匍匐通过低桩网场景。",
+      "source": "国防部",
+      "original_width": "1200px",
+      "original_height": "675px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/cc3dceadae8f.jpg",
+      "caption": "一群身着迷彩服的士兵围坐，右上角有中国军网水印。文字：铁军 全面示范连。",
+      "source": "国防部",
+      "original_width": "1200px",
+      "original_height": "675px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/d3d61bf13cef.jpg",
+      "caption": "黑白历史照片：一群士兵扛白旗与英国国旗行走，图片略模糊。",
+      "source": "Singapore Federation of Chinese Clan Associations",
+      "original_width": "2560px",
+      "original_height": "2021px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/6c4d34f9c367.jpg",
+      "caption": "骑马的将领与士兵，有Artron.Net水印。",
+      "source": "历史- 凤凰网",
+      "original_width": "1080px",
+      "original_height": "769px"
+    }
+  ]
+}

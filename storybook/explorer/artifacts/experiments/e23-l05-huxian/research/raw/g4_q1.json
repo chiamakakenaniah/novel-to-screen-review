@@ -1,0 +1,51 @@
+{
+  "success": true,
+  "query": "中国传统葬礼里给逝者穿的寿衣，深色缎面传统殓服",
+  "count": 6,
+  "ranked": true,
+  "captioned_count": 5,
+  "results": [
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/f967600ecefe.jpg",
+      "caption": "韩国民俗大百科全书，含韩国民俗大百科全书文字，有logo。",
+      "source": "Scribd",
+      "original_width": "768px",
+      "original_height": "1024px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/5b5db505e6e4.jpg",
+      "caption": "书籍《山居杂忆》封面，高诵芬、徐家祯著，含大量文字。",
+      "source": "Scribd",
+      "original_width": "768px",
+      "original_height": "1024px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/f84a036f0a87.jpg",
+      "caption": "",
+      "source": "Scribd",
+      "original_width": "768px",
+      "original_height": "1024px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/5a024f95f227.jpg",
+      "caption": "图片显示大量乱码方块字符，文字无法识别，仅可见英文标题“Memoirs of a Disappearing China: A Century of a Traditional Chinese Clan's Daily Life”及“Stirling”字样，中文内容因字体缺失显示为乱码，图片模糊不可读。",
+      "source": "Scribd",
+      "original_width": "768px",
+      "original_height": "1024px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/b775b5682fa3.jpg",
+      "caption": "书籍版权页扫描件，图中包含大量文字信息。",
+      "source": "Scribd",
+      "original_width": "768px",
+      "original_height": "1024px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/7f4a2df37f6c.jpg",
+      "caption": "图片为书籍页面，标题“炸裂志”，作者“阎连科”，中央是破碎撕裂的黑白画面，包含大量文字信息。",
+      "source": "Scribd",
+      "original_width": "768px",
+      "original_height": "1024px"
+    }
+  ]
+}

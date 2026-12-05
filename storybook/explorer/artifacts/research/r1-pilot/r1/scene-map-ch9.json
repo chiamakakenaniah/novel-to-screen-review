@@ -1,0 +1,42 @@
+{
+ "chapter": 9,
+ "scenes": [
+  {
+   "setting": "九山村“我”家院中→屋内（头七夜决战下半场：黑狗扑尸→爸呆立→屋内寿衣→尸鬼破窗入屋→抓母→八尾狐影金光驱尸→“我”昏厥）",
+   "time": "头七夜，接上章“我爸出现在门口”之后连续进行",
+   "ids": ["c9p1", "c9p2", "c9p3", "c9p4", "c9p5", "c9p6", "c9p7", "c9p8", "c9p9", "c9p10", "c9p11", "c9p12", "c9p13", "c9p14", "c9p15", "c9p16", "c9p17", "c9p18", "c9p19", "c9p20", "c9p21", "c9p22", "c9p23", "c9p24", "c9p25", "c9p26", "c9p27", "c9p28", "c9p29", "c9p30", "c9p31", "c9p32", "c9p33", "c9p34", "c9p35", "c9p36", "c9p37", "c9p38", "c9p39", "c9p40", "c9p41", "c9p42", "c9p43", "c9p44", "c9p45", "c9p46", "c9p47", "c9p48", "c9p49", "c9p50", "c9p51", "c9p52", "c9p53"],
+   "premise_ids": ["c9p1", "c9p5", "c9p30", "c9p47"],
+   "turn_at": "c9p49"
+  }
+ ],
+ "spine_refs": [
+  "大黑狗扑尸（爸呆立被救），群兽再扑只当挂件，白毛大兽掀翻尸鬼",
+  "刘婆子烟锅砸头逼尸嚎，全家退入屋",
+  "屋内线：妈给“我”穿寿衣（屏生气之用揭出）",
+  "尸鬼破窗入屋：抓刀踹飞爷爷，抓妈脖索“我”",
+  "章末大转折：八尾狐影现+女声“滚！”+金光出体驱尸，“我”昏厥"
+ ],
+ "plants": [
+  {"plant_ref": "八尾狐影+女声“滚”+金光（体内神魂首次显形救场）", "state": "payoff_same_chapter", "chunk": "c9p47"},
+  {"plant_ref": "c6p42 千年仙家神魂（受创未苏醒）→金光/女声显形（首个部分payoff）", "state": "payoff_same_chapter", "chunk": "c9p50"},
+  {"plant_ref": "c7p14 寿衣保命 → 实为屏生气使尸鬼寻不到“我”（payoff+功能揭底）", "state": "payoff_same_chapter", "chunk": "c9p40"},
+  {"plant_ref": "c7p33 黑狗待牵堵门 → 扑尸救爸（payoff）", "state": "payoff_same_chapter", "chunk": "c9p5"},
+  {"plant_ref": "尸鬼寻生气之能/太阳照尸化脓血（规则确立）", "state": "planted", "chunk": "c9p39"},
+  {"plant_ref": "刘婆子屋外闷哼（伤势未明，悬念）", "state": "planted_open", "chunk": "c9p29"}
+ ],
+ "episode_hook": {
+  "ends_on_hook": true,
+  "internal_hooks": [
+   "“我”口吐女声金光后昏厥——神魂是苏醒了一瞬还是借体发作？（c9p52 章末开放）",
+   "屋外刘婆子的闷哼是怎么回事？（c9p29 未答）",
+   "尸鬼被金光打出窗外，是退是灭？（c9p51 未答）"
+  ]
+ },
+ "source_defects": [
+  {"chunk": "c9p19", "defect": "“将那那尸鬼”叠字（衍字）"},
+  {"chunk": "c9p12", "defect": "句末句号误用（“发抖。”应为逗号连排，标点错位）"},
+  {"chunk": "c9p20", "defect": "“只要被太阳一照，那尸鬼就会很快化作一摊脓血”与前句“必须要找个阴暗地方躲起来”存在冗余强调"}
+ ],
+ "confidence": "high",
+ "flags": ["climax_chapter", "first_manifestation", "dual_line_battle_indoor_outdoor"]
+}

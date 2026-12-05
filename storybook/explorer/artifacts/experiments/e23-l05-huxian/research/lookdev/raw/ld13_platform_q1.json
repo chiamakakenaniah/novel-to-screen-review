@@ -1,0 +1,374 @@
+[
+ {
+  "id": "b11778c1-b05b-4169-9e66-1f0c3d706322",
+  "film_id": "eecc8939-523d-4d75-8432-5733dc1629f7",
+  "type": "scene_still",
+  "media_url": "https://cdn.flick.art/films/tt8185182/images/20260221_055303_9d2dd826.jpg",
+  "metadata": {
+   "r2_key": "films/tt8185182/images/20260221_055303_9d2dd826.jpg",
+   "file_size": 1917250,
+   "film_info": "Long Day's Journey Into Night\n (2018) Directed By: Bi Gan. Description: A man went back to Guizhou, found the tracks of a mysterious woman. He recalls the summer he spent with her twenty years ago.. Stars: Tang Wei, Jue Huang, Sylvia Chang. Writers: Bi Gan.",
+   "created_at": "2026-02-21T05:53:03.902065+00:00",
+   "source_url": "https://m.media-amazon.com/images/M/MV5BM2MwNmMwZGQtZDA3Mi00NjNjLTg2MDItMWU4ZTNjODhjNjM1XkEyXkFqcGc@._V1_.jpg",
+   "techniques": {
+    "lens": "Standard/normal lens; shallow depth via foreground elements.",
+    "mood": "Intimate, nostalgic, tense undercurrent",
+    "lighting": "Natural daylight; soft fill; subtle shadows on face for mood.",
+    "shot_type": "Medium; driver interior as primary frame",
+    "composition": "Framing centers arm; leading lines from arm to visor; depth with background street.",
+    "performance": "Calm yet wary expression; restrained body language; subtle tension",
+    "camera_angle": "Eye-level",
+    "color_palette": "Warm desaturated tones; slight green-blue tint.",
+    "production_design": "Worn vehicle interior; casual shirt; rural town backdrop; period-ambiguous styling"
+   },
+   "description": "The image shows a man seated in the driver\u2019s seat of a weathered vehicle, his left arm stretched to grasp the sun visor. His gaze is outward, partially shadowed by his hair, suggesting introspection or tension. The background reveals a quiet rural town with a parked car and a distant figure, creating a sense of memory or past encounter intruding on the present. The frame emphasizes claustrophobic interior space contrasted with a hint of exterior world, implying a character returning to a place and reexperiencing a former summer. The color palette feels warm but slightly desaturated, with natural light filtering through the window, suggesting realism and a documentary tone. The composition centers the driver\u2019s profile and outstretched arm, guiding the viewer\u2019s eye along the arm to the visor and into the background street, implying a link between memory and environment. This is a true scene still from the narrative, capturing a moment of internal reflection and potential pursuit of a memory tied to the mysterious woman. It functions as a character-driven, momentary bridge between past and present within the film\u2019s quiet, observational style.",
+   "content_type": "image/jpeg",
+   "local_filename": "image_00516.jpg"
+  },
+  "status": "indexed",
+  "similarity": 0.554885102152297,
+  "reranker_score": 0.5274989604949951,
+  "diversity_score": 0.5274989604949951
+ },
+ {
+  "id": "7f4befcc-80f4-4b8a-a2c1-9cc034b0871a",
+  "film_id": "eecc8939-523d-4d75-8432-5733dc1629f7",
+  "type": "scene_still",
+  "media_url": "https://cdn.flick.art/films/tt8185182/images/20260221_055435_cf42fab6.jpg",
+  "metadata": {
+   "r2_key": "films/tt8185182/images/20260221_055435_cf42fab6.jpg",
+   "file_size": 263549,
+   "film_info": "Long Day's Journey Into Night\n (2018) Directed By: Bi Gan. Description: A man went back to Guizhou, found the tracks of a mysterious woman. He recalls the summer he spent with her twenty years ago.. Stars: Tang Wei, Jue Huang, Sylvia Chang. Writers: Bi Gan.",
+   "created_at": "2026-02-21T05:54:35.532444+00:00",
+   "source_url": "https://m.media-amazon.com/images/M/MV5BNWYxOTdiZjMtNGY5NC00YmNjLTk5NmEtN2IxOGI3MDgzN2NiXkEyXkFqcGc@._V1_.jpg",
+   "techniques": {
+    "lens": "Standard to short-telephoto, shallow depth of field",
+    "mood": "Intimacy and melancholy; memory-oriented tension",
+    "lighting": "Low-key, warm tungsten spill; rim light on hair; rain adds texture and reflects light",
+    "shot_type": "Medium to full shot, doorway as portal",
+    "composition": "Leading lines from door frames; verticals frame subject; shallow depth narrows focus to figure",
+    "performance": "Subtle, restrained posture; aloof, solitary presence; cautious movement",
+    "camera_angle": "Eye-level, slightly off-center to emphasize isolation",
+    "color_palette": "Desaturated warm tones with muted reds and greens",
+    "production_design": "Period-ambiguous modern setting; worn doors, Chinese signage; rain-slick surface"
+   },
+   "description": "A lone woman in a dark dress stands at the threshold of a dim, rain-sheened doorway in a Chinese town at night. She holds a cigarette lighter or match, her back to the camera, as rain glistens on the pavement and the crimson doors frame her silhouette. Subtitles in Chinese and English appear at the bottom, delivering a reflective line about cinema and memory. The shot blends interior darkness with a sliver of exterior glow, suggesting a liminal space between past and present, memory and reality. The mood is contemplative, with a hint of melancholy, and the composition channels themes of distance and longing within a quiet, nocturnal cityscape.",
+   "content_type": "image/jpeg",
+   "local_filename": "image_00587.jpg"
+  },
+  "status": "indexed",
+  "similarity": 0.533834345085584,
+  "reranker_score": 0.5008938908576965,
+  "diversity_score": 0.4858670741319656
+ },
+ {
+  "id": "3f4cefcc-c6a4-4c3a-bdf7-c8de5dd79f81",
+  "film_id": "eecc8939-523d-4d75-8432-5733dc1629f7",
+  "type": "scene_still",
+  "media_url": "https://cdn.flick.art/films/tt8185182/images/20260221_055417_8e8d57f9.jpg",
+  "metadata": {
+   "r2_key": "films/tt8185182/images/20260221_055417_8e8d57f9.jpg",
+   "file_size": 1056990,
+   "film_info": "Long Day's Journey Into Night\n (2018) Directed By: Bi Gan. Description: A man went back to Guizhou, found the tracks of a mysterious woman. He recalls the summer he spent with her twenty years ago.. Stars: Tang Wei, Jue Huang, Sylvia Chang. Writers: Bi Gan.",
+   "created_at": "2026-02-21T05:54:17.819069+00:00",
+   "source_url": "https://m.media-amazon.com/images/M/MV5BNjE0YTNlYWItNjBmNS00MDNmLWFhZjEtOWZhNDJiMzgzMTM3XkEyXkFqcGc@._V1_.jpg",
+   "techniques": {
+    "lens": "wide to capture expansive courtyard; shallow depth to isolate crowd clusters",
+    "mood": "nostalgic, contemplative, slightly surreal",
+    "lighting": "mixed practicals; neon cools vs. warm string lights; nighttime ambience",
+    "shot_type": "establishing / wide",
+    "composition": "high-angle, diagonals from roofline; foreground dark edge framing the plaza",
+    "performance": "crowd acts as ambient texture; few focal figures suggest memory gates",
+    "camera_angle": "high-angle, birds-eye view, slight tilt",
+    "color_palette": "cool neon with warm amber; desaturated surroundings",
+    "production_design": "festive market setup; string lights, stalls, umbrellas, period-appropriate decor; rooftop texture contrasts courtyard"
+   },
+   "description": "A nighttime aerial view of a festive courtyard lit with strings of lights, stalls, and people seated on benches. The shot reveals a high-angle perspective over a town square, with neon and warm lighting creating a dreamlike atmosphere. The left edge shows a dark, sloped rooftop, suggesting a vertical frame that contrasts architecture with the plaza below. The scene feels staged as a cinematic composition, with deliberate color contrast between cool neon and warm amber lights, guiding the eye toward the center where activity concentrates. The overall mood hints at nostalgia or revelation within a public space, potentially serving as a memory fragment or a pivotal encounter in a long-ago summer. The framing and color palette imply a memory-recollection device, while the crowded, carnival-like setup foregrounds human interactions beneath a tapestry of lights. The image communicates surveillance and distance, inviting viewers to infer a relationship between the protagonist and the mysterious past. If this is a film still, it likely captures a moment of reflection, memory, or a turning point set against a communal backdrop.",
+   "content_type": "image/jpeg",
+   "local_filename": "image_00571.jpg"
+  },
+  "status": "indexed",
+  "similarity": 0.583251103752626,
+  "reranker_score": 0.48427456617355347,
+  "diversity_score": 0.45521809220314025
+ },
+ {
+  "id": "02ed135e-3179-4fd8-9345-ed4cc14a3c9e",
+  "film_id": "eecc8939-523d-4d75-8432-5733dc1629f7",
+  "type": "scene_still",
+  "media_url": "https://cdn.flick.art/films/tt8185182/images/20260221_054926_8531dc6d.jpg",
+  "metadata": {
+   "r2_key": "films/tt8185182/images/20260221_054926_8531dc6d.jpg",
+   "file_size": 596892,
+   "film_info": "Long Day's Journey Into Night\n (2018) Directed By: Bi Gan. Description: A man went back to Guizhou, found the tracks of a mysterious woman. He recalls the summer he spent with her twenty years ago.. Stars: Tang Wei, Jue Huang, Sylvia Chang. Writers: Bi Gan.",
+   "created_at": "2026-02-21T05:49:27.002798+00:00",
+   "source_url": "https://m.media-amazon.com/images/M/MV5BODdmOTNkMTYtNWVlZS00YzZmLTg5NGEtYzJlYTBjMWViNTZmXkEyXkFqcGc@._V1_.jpg",
+   "techniques": {
+    "lens": "Standard or slight telephoto; shallow depth of field to separate subjects",
+    "mood": "Isolation, somber reflection, looming past",
+    "lighting": "Low-key blue-hour; cool color temperature; subtle practical glow",
+    "shot_type": "Establishing; medium",
+    "composition": "Leading lines from walls; central figures; depth via foreground rubble",
+    "performance": "Measured, restrained; tentative reunion; subdued dialogue delivery",
+    "camera_angle": "Eye-level; medium shot establishing setting",
+    "color_palette": "Cool, desaturated; blue-dominant with isolated red accent",
+    "production_design": "Ruined industrial setting; period-accurate debris; weathered walls; authentic costumes"
+   },
+   "description": "The frame captures two characters standing amid the ruins of a sunken factory or village, with desolate walls on both sides and rubble strewn across the ground. The late-afternoon/blue-hour lighting casts a cold, somber wash over the scene, while a red doorway in the background provides a stark color anchor. The composition centers the figures in the mid-ground, framed by the long, receding lines of the dilapidated buildings, creating a sense of depth and abandonment. Subtitles run along the bottom, indicating dialogue, which reinforces a narrative breath between memory and present tension. The mood suggests a search or reconnection\u2014an older wound reopened through a present encounter, heightened by the stark, industrial ruins and the palpable hush around them. The two figures\u2019 body language\u2014slightly turned toward each other with cautious posture\u2014implies a careful reconnection amid a haunted landscape. The practical costume choices and the weathered surroundings reinforce a sense of realism, grounding the moment in a specific, lived-in world.",
+   "content_type": "image/jpeg",
+   "local_filename": "image_00349.jpg"
+  },
+  "status": "indexed",
+  "similarity": 0.559375505111844,
+  "reranker_score": 0.4830336570739746,
+  "diversity_score": 0.43956062793731693
+ },
+ {
+  "id": "2ab9daf6-660d-4bae-a157-073962ce60eb",
+  "film_id": "eecc8939-523d-4d75-8432-5733dc1629f7",
+  "type": "scene_still",
+  "media_url": "https://cdn.flick.art/films/tt8185182/images/20260221_055131_89cf9c24.jpg",
+  "metadata": {
+   "r2_key": "films/tt8185182/images/20260221_055131_89cf9c24.jpg",
+   "file_size": 112011,
+   "film_info": "Long Day's Journey Into Night\n (2018) Directed By: Bi Gan. Description: A man went back to Guizhou, found the tracks of a mysterious woman. He recalls the summer he spent with her twenty years ago.. Stars: Tang Wei, Jue Huang, Sylvia Chang. Writers: Bi Gan.",
+   "created_at": "2026-02-21T05:51:32.045341+00:00",
+   "source_url": "https://m.media-amazon.com/images/M/MV5BOGI5ODU3MDUtNmZhZS00ZmZiLTkwMTgtODhiMWU4OGJiMzQzXkEyXkFqcGc@._V1_.jpg",
+   "techniques": {
+    "lens": "standard to slight telephoto; shallow depth for subject-background separation",
+    "mood": "isolation, nostalgia, tension, mystery",
+    "lighting": "low-key, blue-hour natural light; soft, diffuse with subtle rim from horizon",
+    "shot_type": "medium shot from behind, establishing environment",
+    "composition": "leading lines toward ruin; rule of thirds with figure in foreground right",
+    "performance": "stagelike stillness; figure observes others, internal tension implied",
+    "camera_angle": "eye-level, slightly behind subject; expansive background",
+    "color_palette": "cool desaturated blues; small warm accents (red cabinet)",
+    "production_design": "ruined industrial complex; debris, makeshift seating; period-ambiguous wardrobe"
+   },
+   "description": "The frame shows a man with his back to the camera standing in a desolate, partially ruined industrial courtyard at dusk. Crumbling concrete structures line a muddy, debris-strewn path. A cluster of young people sits on discarded tires to the left, conversing, while the man surveys the scene. The overall palette is cool and muted, with a faint blue hour glow; a solitary red cabinet at the far end provides a pocket of color. The composition directs the viewer\u2019s gaze from the man toward the group and the ruin beyond, creating a sense of distance between the observer and the past. The setting feels dreamlike yet grounded in tangible ruin, implying memory, distance, and mystery surrounding the woman\u2019s traces years later. The blocking emphasizes isolation of the central figure, while the background humanity hints at a return to a long-ago summer and the echo of a shared history.",
+   "content_type": "image/jpeg",
+   "local_filename": "image_00444.jpg"
+  },
+  "status": "indexed",
+  "similarity": 0.55764922222285,
+  "reranker_score": 0.48120906949043274,
+  "diversity_score": 0.4234639811515808
+ },
+ {
+  "id": "b9751891-7a19-4907-8e47-919c2d231223",
+  "film_id": "eecc8939-523d-4d75-8432-5733dc1629f7",
+  "type": "scene_still",
+  "media_url": "https://cdn.flick.art/films/tt8185182/images/20260221_055235_0621496e.jpg",
+  "metadata": {
+   "r2_key": "films/tt8185182/images/20260221_055235_0621496e.jpg",
+   "file_size": 554748,
+   "film_info": "Long Day's Journey Into Night\n (2018) Directed By: Bi Gan. Description: A man went back to Guizhou, found the tracks of a mysterious woman. He recalls the summer he spent with her twenty years ago.. Stars: Tang Wei, Jue Huang, Sylvia Chang. Writers: Bi Gan.",
+   "created_at": "2026-02-21T05:52:35.488064+00:00",
+   "source_url": "https://m.media-amazon.com/images/M/MV5BMWYyMDM2NjYtN2U5NS00ZDVjLThlOGUtODRmYjA4ZTFmMTI1XkEyXkFqcGc@._V1_.jpg",
+   "techniques": {
+    "lens": "Standard to short telephoto for compact depth",
+    "mood": "Intimate, contemplative, uneasy",
+    "lighting": "Low-key, practical lights from site; cool overall tone",
+    "shot_type": "Medium to wide establishing mood",
+    "composition": "Leading lines toward lit site; foreground silhouettes anchor depth",
+    "performance": "Subtle blocking; restrained, nonverbal tension between figures",
+    "camera_angle": "Eye-level to slightly low, intimate distance",
+    "color_palette": "Cool, desaturated with warm accent from lights",
+    "production_design": "Rugged camp/industrial set; utilitarian props; weathered textures"
+   },
+   "description": "The image appears to be a true scene still from Long Day's Journey Into Night (2018): a nighttime exterior shot showing a suspended crane or cable car with two silhouetted figures in the foreground, angled toward a lit industrial or camp-like site below. The composition suggests a climactic moment of distance and memory, with the silhouettes framing a complex foreground of vegetation and a dim, breathy light behind. The scene conveys loneliness and a sense of descent into a remembered past, as the night glosses the terrain with a cool, desaturated palette. The lighting is low-key, relying on practicals and ambient color from the illuminated structures, creating depth through shadow. The location feels intimate yet alien, underscoring the protagonist\u2019s introspection and the haunting resonance of a long-ago summer. The image balance between darkness and a warm glimmer in the distance hints at memory\u2019s warmth against present unease. The mood is contemplative, with a thread of tension as the two figures move within the frame, suggesting pursuit or reunion within a secluded landscape. The production design reads as rugged, with makeshift facilities and a utilitarian aesthetic that anchors the film\u2019s mood of longing and memory in a specific regional realism.",
+   "content_type": "image/jpeg",
+   "local_filename": "image_00494.jpg"
+  },
+  "status": "indexed",
+  "similarity": 0.553325869927627,
+  "reranker_score": 0.47097259759902954,
+  "diversity_score": 0.4003267079591751
+ },
+ {
+  "id": "2a382343-3ede-4b44-940b-00cdaf230ca4",
+  "film_id": "639bfe05-2872-4759-b360-23ee7c886806",
+  "type": "scene_still",
+  "media_url": "https://cdn.flick.art/films/tt9586294/images/20260221_094146_463cb70c.jpg",
+  "metadata": {
+   "r2_key": "films/tt9586294/images/20260221_094146_463cb70c.jpg",
+   "file_size": 454944,
+   "film_info": "Better Days\n (2019) Directed By: Derek Tsang. Description: While she copes with the pressures of her final examinations, a bullied teenage girl forms an unlikely friendship with a mysterious young man who protects her from her assailants.. Stars: Dongyu Zhou, Jackson Yee, Fang Yin. Writers: Wing-Sum Lam, Yuan Li, Yimeng Xu.",
+   "created_at": "2026-02-21T09:41:46.842319+00:00",
+   "source_url": "https://m.media-amazon.com/images/M/MV5BYmM5NzM1YzYtNzZiOC00ZDJkLTlkZTgtNGQzMjRiNDFiNTNmXkEyXkFqcGc@._V1_.jpg",
+   "techniques": {
+    "lens": "standard wide zoom; deep framing for multiple panes",
+    "mood": "claustrophobia, surveillance, quiet tension",
+    "lighting": "practical interior lighting through windows; night exterior with ambient spill",
+    "shot_type": "establishing",
+    "composition": "symmetrical building facade, horizontal banners anchor foreground midlines",
+    "performance": "no visible actors in focus; silhouettes and edges suggest movement within rooms",
+    "camera_angle": "external eye-level wide establishing",
+    "color_palette": "cool with warm interior accents; desaturated overall",
+    "production_design": "institutional dormitory look; banners, uniform rooms, metal railings"
+   },
+   "description": "The image shows a wide shot of a multi-story dormitory or barracks building at night. Each floor features rows of lit windows with people visible inside, and long red banners with Chinese text run horizontally across the fa\u00e7ade. The shot appears to be taken from an exterior vantage point, possibly through a barrier or railing, suggesting an observational or voyeuristic framing. The environment feels tense and crowded, with a sense of institutional surveillance or collective routine in a pressured setting, aligning with the film\u2019s themes of adolescence under duress and communal spaces as sites of control and vulnerability. The composition emphasizes repetition, symmetry, and the glow of interiors against a dark exterior, contributing to a mood of confinement and quiet intensity. If used as a scene still, it would serve as an establishing shot establishing setting, social dynamics, and tone prior to folio events.",
+   "content_type": "image/jpeg",
+   "local_filename": "image_00184.jpg"
+  },
+  "status": "indexed",
+  "similarity": 0.46136880762624,
+  "reranker_score": 0.38815826177597046,
+  "diversity_score": 0.38815826177597046
+ },
+ {
+  "id": "940bf57f-bf0d-412a-acb8-e534e97ab0e8",
+  "film_id": "eecc8939-523d-4d75-8432-5733dc1629f7",
+  "type": "scene_still",
+  "media_url": "https://cdn.flick.art/films/tt8185182/images/20260221_054744_f5054b32.jpg",
+  "metadata": {
+   "r2_key": "films/tt8185182/images/20260221_054744_f5054b32.jpg",
+   "file_size": 749694,
+   "film_info": "Long Day's Journey Into Night\n (2018) Directed By: Bi Gan. Description: A man went back to Guizhou, found the tracks of a mysterious woman. He recalls the summer he spent with her twenty years ago.. Stars: Tang Wei, Jue Huang, Sylvia Chang. Writers: Bi Gan.",
+   "created_at": "2026-02-21T05:47:45.013914+00:00",
+   "source_url": "https://m.media-amazon.com/images/M/MV5BM2MyNGFlNmUtZWQ0Yi00ODhhLTkyMTItZDRjODRiZTVkYzY2XkEyXkFqcGc@._V1_.jpg",
+   "techniques": {
+    "lens": "Standard to slight normal lens; shallow depth maintains focus on torched figure.",
+    "mood": "Intimate yet isolating; suspenseful calm with foreshadowing.",
+    "lighting": "Low-key with practical torch; warm glow combats cool ambient shadows; high contrast chiaroscuro.",
+    "shot_type": "Medium to wide establishing of alley and characters.",
+    "composition": "Leading lines and vertical walls guide gaze to torchbearer; foreground silhouette adds depth.",
+    "performance": "Subtle, restrained body language; distant confrontation implied rather than shown.",
+    "camera_angle": "Eye-level with a slight rear tilt to emphasize distance and enclosure.",
+    "color_palette": "Muted cool tones with warm amber accents from torchlight.",
+    "production_design": "Rough, utilitarian set; worn walls, uneven ground, sparse urban furnishings; period-appropriate lighting"
+   },
+   "description": "A night-time alley scene in Guizhou. A solitary man in a dark jacket walks along a narrow path between high walls, his silhouette merging with the dim, washed-out ambient glow. In the middle distance, a figure carries a lit torch, casting a warm spill of firelight that slices through the darkness and reveals a small group approaching. Distant windows glow a muted amber, suggesting a secluded, nocturnal world. The composition foregrounds the man as a quiet observer, while the torched figure acts as a beacon and narrative anchor, implying a search or return. Textures of rough concrete, stone, and uneven ground convey a harsh, intimate environment. The scene\u2019s pacing feels deliberate, with minimal movement and a focus on atmosphere over action, inviting reflection on memory and distance between characters.",
+   "content_type": "image/jpeg",
+   "local_filename": "image_00267.jpg"
+  },
+  "status": "indexed",
+  "similarity": 0.549470243139276,
+  "reranker_score": 0.4692395031452179,
+  "diversity_score": 0.3847763925790787
+ },
+ {
+  "id": "5e0ea67d-832c-4af6-a595-081fd2b6aedf",
+  "film_id": "eecc8939-523d-4d75-8432-5733dc1629f7",
+  "type": "scene_still",
+  "media_url": "https://cdn.flick.art/films/tt8185182/images/20260221_054853_bccd7554.jpg",
+  "metadata": {
+   "r2_key": "films/tt8185182/images/20260221_054853_bccd7554.jpg",
+   "file_size": 796946,
+   "film_info": "Long Day's Journey Into Night\n (2018) Directed By: Bi Gan. Description: A man went back to Guizhou, found the tracks of a mysterious woman. He recalls the summer he spent with her twenty years ago.. Stars: Tang Wei, Jue Huang, Sylvia Chang. Writers: Bi Gan.",
+   "created_at": "2026-02-21T05:48:53.218921+00:00",
+   "source_url": "https://m.media-amazon.com/images/M/MV5BMjEzZDIxZGYtNDFlOC00MmUxLTg1MDgtYjIzYTk3MDllMDkzXkEyXkFqcGc@._V1_.jpg",
+   "techniques": {
+    "lens": "moderate telephoto feel; shallow depth of field keeps subject crisp",
+    "mood": "isolation and tension; memory-tinged nostalgia",
+    "lighting": "warm practical light; window/door backlight creates depth",
+    "shot_type": "full to medium; figure in doorway, action behind",
+    "composition": "rule of thirds; doorway frame as ledger, foreground/back layer with figures in motion",
+    "performance": "calm, contemplative stance; background figures in hurried motion",
+    "camera_angle": "eye-level; slight lateral tracking implied by background movement",
+    "color_palette": "desaturated warm tones; red/brown doors, green walls",
+    "production_design": "period feel; worn set; Chinese signage; authentic doorway architecture"
+   },
+   "description": "Scene still: A woman stands in a doorway smoking, while two men run through a dim, open-air corridor beyond. Subtitles read, \u201cthey appear and vanish before our eyes.\u201d The frame centers the woman at the left third, creating a quiet, uneasy stillness, contrasted by the kinetic movement of the men in the background. The setting feels worn, with red wooden doors and weathered green walls giving a sense of memory and place. The composition juxtaposes stillness and motion, hinting at memory\u2019s fragility and unraveling reality. The lighting is warm, with practical light hitting the doorway, suggesting an interior-outside threshold and a soft, nostalgic glow. The scene emphasizes mood, human friction, and a breach between perceived truth and time. The woman\u2019s calm posture and gaze away from the camera imply distance or contemplation, while the chase-like motion behind injects suspense. The subtitle anchors a thematic idea about appearance and disappearance, aligning with the film\u2019s exploration of memory and longing.",
+   "content_type": "image/jpeg",
+   "local_filename": "image_00320.jpg"
+  },
+  "status": "indexed",
+  "similarity": 0.554410613957138,
+  "reranker_score": 0.4683505594730377,
+  "diversity_score": 0.3699969419836998
+ },
+ {
+  "id": "23a614a4-d663-46ab-84a4-f8253c1cfe0c",
+  "film_id": "2b639193-249d-4755-91cc-51f43f263b29",
+  "type": "scene_still",
+  "media_url": "https://cdn.flick.art/films/tt0083929/images/20260221_174000_9dda4796.jpg",
+  "metadata": {
+   "r2_key": "films/tt0083929/images/20260221_174000_9dda4796.jpg",
+   "file_size": 288920,
+   "film_info": "Fast Times at Ridgemont High\n (1982) Directed By: Amy Heckerling. Description: A group of SoCal high school students would rather ignore their studies and instead indulge in their teenage distractions.. Stars: Sean Penn, Jennifer Jason Leigh, Judge Reinhold. Writers: Cameron Crowe.",
+   "created_at": "2026-02-21T17:40:01.114975+00:00",
+   "source_url": "https://m.media-amazon.com/images/M/MV5BNjBiZjAyMmItNjI4ZS00ODc4LWE2NmEtZDMzM2Y5ZmFiMTRkXkEyXkFqcGc@._V1_.jpg",
+   "techniques": {
+    "lens": "Standard/normal lens; balanced perspective",
+    "mood": "Casual, intimate; observational slice-of-life",
+    "lighting": "Naturalistic, soft, even fill; warm store lights",
+    "shot_type": "Medium; two characters in frame, interaction centered",
+    "composition": "Rule of thirds; foreground cash register, background shelves create depth",
+    "performance": "Casual body language; conversation-driven blocking; relaxed facial expressions",
+    "camera_angle": "Eye-level, static framing with slight human-scale tilt",
+    "color_palette": "Warm indoors; saturated reds/oranges with neutral tones",
+    "production_design": "80s convenience store; counter setup; vintage register; food display; posters and shelves"
+   },
+   "description": "Scene still: A handheld-framed, mid-conversation moment inside a retro 1980s convenience store. Two young men stand at the counter near a cash register, a pizza sits on the counter, and shelves with everyday items fill the background. The left figure in dark long-sleeve shirt converses with the right figure in a light open shirt over a graphic tee, suggesting casual, spontaneous blocking and a shared objective within a mundane setting. The warm, slightly cluttered set reads as a snapshot of everyday teen life, emphasizing texture, color, and the lived-in feel of small-town commerce. The image captures a moment of interaction that feels integral to a scene about adolescence, social dynamics, and a slice-of-life narrative. The composition hints at a shallow depth of field through foreground activity and a busy background, foregrounding character exchange amid ordinary surroundings. The lighting appears naturalistic with no dramatic contrast, aligning with a laid-back, observational tone. Overall, the frame seems to be a genuine film scene capturing a real exchange rather than a posed promotional still.",
+   "content_type": "image/jpeg",
+   "local_filename": "image_00520.jpg"
+  },
+  "status": "indexed",
+  "similarity": 0.449583118560423,
+  "reranker_score": 0.3616395890712738,
+  "diversity_score": 0.3616395890712738
+ },
+ {
+  "id": "3be52c83-5094-454f-8462-b2261eb04854",
+  "film_id": "eecc8939-523d-4d75-8432-5733dc1629f7",
+  "type": "scene_still",
+  "media_url": "https://cdn.flick.art/films/tt8185182/images/20260221_055002_7738f92b.jpg",
+  "metadata": {
+   "r2_key": "films/tt8185182/images/20260221_055002_7738f92b.jpg",
+   "file_size": 268670,
+   "film_info": "Long Day's Journey Into Night\n (2018) Directed By: Bi Gan. Description: A man went back to Guizhou, found the tracks of a mysterious woman. He recalls the summer he spent with her twenty years ago.. Stars: Tang Wei, Jue Huang, Sylvia Chang. Writers: Bi Gan.",
+   "created_at": "2026-02-21T05:50:06.772716+00:00",
+   "source_url": "https://m.media-amazon.com/images/M/MV5BODBhZWE2MTUtNTZlMy00MzY0LTgwZmQtNTc1NTgzNTllNmQxXkEyXkFqcGc@._V1_.jpg",
+   "techniques": {
+    "lens": "Moderate focal length; shallow depth of field keeps table edge slightly soft",
+    "mood": "Intimate, introspective, with undercurrent of secrecy",
+    "lighting": "Low-key, warm tungsten; practical light hints from kitchen; soft shadows add depth",
+    "shot_type": "Medium shot; waist-to-head framing including table and surroundings",
+    "composition": "Rule of thirds; subject left-of-center; foreground table as leading line toward character",
+    "performance": "Neutral, reserved posture; attentive gaze; restrained gesture suggesting memory recall",
+    "camera_angle": "Eye-level, slightly angled; stable framing, no motion blur",
+    "color_palette": "Warm, earth-toned with desaturated greens and blues",
+    "production_design": "Rough-hewn stone walls; vintage kitchen props; period-appropriate fridge; improvised set dressing"
+   },
+   "description": "The image shows a young man in a blue track jacket standing at a table in a dim, rustic interior. He grips a wooden object and looks off-frame with a calm, focused expression. The setting appears to be a kitchen-like space with stone walls, a green fridge, and pottery on a counter, illuminated by warm, low-key light from an unseen source. The atmosphere suggests a private, intimate moment within a secretive or introspective sequence, possibly a domestic or workshop scene that anchors memory and investigation in the film\u2019s narrative about a man returning to Guizhou and revisiting a past summer with a mysterious woman.",
+   "content_type": "image/jpeg",
+   "local_filename": "image_00377.jpg"
+  },
+  "status": "indexed",
+  "similarity": 0.5368562492524,
+  "reranker_score": 0.4680178165435791,
+  "diversity_score": 0.35569354057312014
+ },
+ {
+  "id": "38d1f0df-684a-4662-8b72-6eec59fe7f8c",
+  "film_id": "639bfe05-2872-4759-b360-23ee7c886806",
+  "type": "scene_still",
+  "media_url": "https://cdn.flick.art/films/tt9586294/images/20260221_093524_3917a86d.jpg",
+  "metadata": {
+   "r2_key": "films/tt9586294/images/20260221_093524_3917a86d.jpg",
+   "file_size": 454529,
+   "film_info": "Better Days\n (2019) Directed By: Derek Tsang. Description: While she copes with the pressures of her final examinations, a bullied teenage girl forms an unlikely friendship with a mysterious young man who protects her from her assailants.. Stars: Dongyu Zhou, Jackson Yee, Fang Yin. Writers: Wing-Sum Lam, Yuan Li, Yimeng Xu.",
+   "created_at": "2026-02-21T09:35:25.343539+00:00",
+   "source_url": "https://m.media-amazon.com/images/M/MV5BOGI0YTAxMTktZTI3Yy00MGZiLWJjMmMtZjZhMzhmYjE0ZGM2XkEyXkFqcGc@._V1_.jpg",
+   "techniques": {
+    "lens": "wide-angle for scale",
+    "mood": "tension, urgency, isolation",
+    "lighting": "natural light, high-contrast, warm tones",
+    "shot_type": "wide, establishing",
+    "composition": "wide-angle, leading lines from rubble converge to figures",
+    "performance": "body language of escape, hurried motion, wary interaction",
+    "camera_angle": "eye-level, tracking movement",
+    "color_palette": "desaturated, warm earth tones",
+    "production_design": "post-apocalyptic ruins, improvised shelter, debris-rich set"
+   },
+   "description": " scene_still  The frame captures two figures running through a vast, derelict interior space strewn with rubble and broken tiles. Natural light filters through a shattered roof, casting geometric shadows on crumbling brick walls and woven walls. The composition foregrounds chaos and scale, with the protagonists small against a ruined architecture that hints at a past life. The mood is tense and urgent, suggesting escape or pursuit, while the sparse color palette\u2014dusty browns, yellows, and muted greens\u2014emphasizes decay. The setting functions as a crucible where the characters\u2019 vulnerability and resilience are tested, mirroring the film\u2019s themes of danger, shelter, and unlikely alliances.",
+   "content_type": "image/jpeg",
+   "local_filename": "image_00100.jpg"
+  },
+  "status": "indexed",
+  "similarity": 0.461194222761519,
+  "reranker_score": 0.354889839887619,
+  "diversity_score": 0.34424314469099043
+ }
+]

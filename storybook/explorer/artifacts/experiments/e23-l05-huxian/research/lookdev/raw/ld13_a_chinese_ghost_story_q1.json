@@ -1,0 +1,374 @@
+[
+ {
+  "id": "cf846b34-2ab6-4bd2-9780-c5814e79b9a7",
+  "film_id": "ccb8cf0c-ebfe-4d21-b370-718eef4db2d5",
+  "type": "scene_still",
+  "media_url": "https://cdn.flick.art/films/tt0093978/images/20260221_185354_779f359d.jpg",
+  "metadata": {
+   "r2_key": "films/tt0093978/images/20260221_185354_779f359d.jpg",
+   "file_size": 393480,
+   "film_info": "A Chinese Ghost Story\n (1987) Directed By: Siu-Tung Ching. Description: A debt collector has no other choice than to spend the night in a haunted temple, where he encounters a female ghost, whom he falls in love with. To save her soul he must work with a monk to defeat the tree demon who owns her spirit.. Stars: Leslie Cheung, Joey Wang, Wu Ma. Writers: Songling Pu, Kai-Chi Yuen.",
+   "created_at": "2026-02-21T18:53:54.200911+00:00",
+   "source_url": "https://m.media-amazon.com/images/M/MV5BOGFkNTg1MTQtMDQ3YS00YmRiLTkyMjctNTM5ZTgzYTUyOWMwXkEyXkFqcGc@._V1_.jpg",
+   "techniques": {
+    "lens": "Normal to short-telephoto; shallow focus",
+    "mood": "Intimacy, tension, yearning; hush of secrecy",
+    "lighting": "Soft warm key; cool surrounding shadows; practical-looking light adds mood",
+    "shot_type": "Close-up to medium; torso-to-head framing",
+    "composition": "Close crop; frontal couple; shallow depth; foreground hands anchor frame",
+    "performance": "Gentle, constrained embrace; facial tenderness, tentative gaze",
+    "camera_angle": "Eye-level, intimate; slight dolly feel implied by proximity",
+    "color_palette": "Muted cool blues with warm skin tones; desaturated overall",
+    "production_design": "Period costumes; delicate jewelry; muted set dressing suggesting a temple/night setting"
+   },
+   "description": "The image shows a close, intimate moment between a man and a woman in period costume, likely from A Chinese Ghost Story (1987). They are in a dimly lit, possibly moonlit or candlelit setting, with the man holding the woman by the shoulders/neck as they lean into a near-kiss. The framing is tight, focusing on their faces and upper bodies, suggesting a narrative beat of emotional connection or tension within the ghostly romance. The woman wears traditional hair ornaments and a light robe; the man wears a loose, layered tunic. The background is dark and ambiguous, heightening the sense of isolation or secrecy. The scene reads as a narrative construct from the film rather than a casual, unrelated still or promotional image. The lighting emphasizes warm skin tones against cool shadows, enhancing the romantic/tragic mood typical of wuxia/fantasy romance hybrids. The composition centers the couple and uses negative space to hint at a larger, unseen environment (temple, forest, or night). Overall, this is a genuine scene still capturing an intimate moment between lead characters.",
+   "content_type": "image/jpeg",
+   "local_filename": "image_00228.jpg"
+  },
+  "status": "indexed",
+  "similarity": 0.787532587842956,
+  "reranker_score": 0.9267812967300415,
+  "diversity_score": 0.9267812967300415
+ },
+ {
+  "id": "9218ff01-98f8-43c8-b591-b73c3707846e",
+  "film_id": "ccb8cf0c-ebfe-4d21-b370-718eef4db2d5",
+  "type": "scene_still",
+  "media_url": "https://cdn.flick.art/films/tt0093978/images/20260221_185322_0dadb4d0.jpg",
+  "metadata": {
+   "r2_key": "films/tt0093978/images/20260221_185322_0dadb4d0.jpg",
+   "file_size": 498440,
+   "film_info": "A Chinese Ghost Story\n (1987) Directed By: Siu-Tung Ching. Description: A debt collector has no other choice than to spend the night in a haunted temple, where he encounters a female ghost, whom he falls in love with. To save her soul he must work with a monk to defeat the tree demon who owns her spirit.. Stars: Leslie Cheung, Joey Wang, Wu Ma. Writers: Songling Pu, Kai-Chi Yuen.",
+   "created_at": "2026-02-21T18:53:22.293017+00:00",
+   "source_url": "https://m.media-amazon.com/images/M/MV5BMmQ2OGNhOTYtZWU0MS00M2NkLWE5MWItNDViMjVlOTQyNDdiXkEyXkFqcGc@._V1_.jpg",
+   "techniques": {
+    "lens": "standard/normal lens; shallow depth toward figure",
+    "mood": "tension, mysticism, claustrophobic ritual",
+    "lighting": "low-key candlelight; warm tungsten glow; haze for atmosphere",
+    "shot_type": "medium shot",
+    "composition": "foreground candles frame mid-ground figure; depth layered with textured wall behind",
+    "performance": "stoic, poised posture; silent tension between figure and unseen force",
+    "camera_angle": "slightly low, eye-to-mid level with the figure",
+    "color_palette": "warm, amber/orange hues; desaturated background",
+    "production_design": "temple interior; traditional costume; incense/candles; carved backdrop; period-fantasy elements"
+   },
+   "description": "The image appears to be a frame from A Chinese Ghost Story (1987): a character with a traditional headdress stands among tall lit candles, with a textured wall of skull-like shapes in the background. The warm candlelight creates atmospheric haze and a sense of ritual or danger, suggesting a pivotal interior scene inside a haunted temple or shrine. The composition centers the figure, framed by foreground candles which guide the eye toward the character and the ominous backdrop. The lighting is low-key, candlelit, with color warmth predominating and soft haze softening edges, implying supernatural tension and reverence. The fabric of the costume and the architectural textures hint at period fantasy production design. This is likely a scene still capturing a moment of confrontation or revelation within the film\u2019s ghostly world, rather than a posed promotional shot or behind-the-scenes image.",
+   "content_type": "image/jpeg",
+   "local_filename": "image_00201.jpg"
+  },
+  "status": "indexed",
+  "similarity": 0.771023934889917,
+  "reranker_score": 0.9219231009483337,
+  "diversity_score": 0.8942654079198837
+ },
+ {
+  "id": "ae8b199d-d274-49ff-a0e9-0c4859de8f6d",
+  "film_id": "ccb8cf0c-ebfe-4d21-b370-718eef4db2d5",
+  "type": "scene_still",
+  "media_url": "https://cdn.flick.art/films/tt0093978/images/20260221_185319_f9cca517.jpg",
+  "metadata": {
+   "r2_key": "films/tt0093978/images/20260221_185319_f9cca517.jpg",
+   "file_size": 519968,
+   "film_info": "A Chinese Ghost Story\n (1987) Directed By: Siu-Tung Ching. Description: A debt collector has no other choice than to spend the night in a haunted temple, where he encounters a female ghost, whom he falls in love with. To save her soul he must work with a monk to defeat the tree demon who owns her spirit.. Stars: Leslie Cheung, Joey Wang, Wu Ma. Writers: Songling Pu, Kai-Chi Yuen.",
+   "created_at": "2026-02-21T18:53:19.522270+00:00",
+   "source_url": "https://m.media-amazon.com/images/M/MV5BMTFiODQyODAtMjk1Mi00NDAxLWJiMjItNjFkZTMzYTUzYjA4XkEyXkFqcGc@._V1_.jpg",
+   "techniques": {
+    "lens": "normal to short-telephoto; shallow depth via close foreground",
+    "mood": "mysterious, sacred, tense",
+    "lighting": "warm, candle-lit, low-key; soft shadows",
+    "shot_type": "establishing with ritual emphasis",
+    "composition": "central altar framed by candles; layered offerings create depth",
+    "performance": "n/a",
+    "camera_angle": "eye-level, static framing",
+    "color_palette": "warm reds and ambers; desaturated background",
+    "production_design": "ritual offerings, incense, temple candles, fabric backdrop, period-accurate props"
+   },
+   "description": "The image presents a staged altar with stacked pastries, candles, and ritual incense, bathed in warm orange light. The arrangement resembles an offering table from a temple or shrine, suggesting a ceremonial or supernatural setting consistent with A Chinese Ghost Story\u2019s atmosphere. The candles\u2019 flames and the deliberate stacking of confections indicate sacred or ritual significance, likely within a haunted or temple interior. While the specific characters from the film aren\u2019t visible, the mise-en-sc\u00e8ne aligns with the movie\u2019s iconography of spiritual offerings used to appease or summon spirits. The overall composition evokes a moment of ritual tension, where objects in the foreground and background create a stacked, almost ceremonial tableau. This could plausibly be a still from a scene where the protagonist interacts with or witnesses a supernatural ritual, rather than a publicity image or standalone prop display. The red fabric backdrop reinforces a traditional Chinese temple setting, supporting narrative plausibility as a frame from the film\u2019s plot rather than a generic stock image.",
+   "content_type": "image/jpeg",
+   "local_filename": "image_00199.jpg"
+  },
+  "status": "indexed",
+  "similarity": 0.763556652228399,
+  "reranker_score": 0.9171347618103027,
+  "diversity_score": 0.8621066761016846
+ },
+ {
+  "id": "c91efac7-36e0-4a5c-bdc7-f060a094c201",
+  "film_id": "ccb8cf0c-ebfe-4d21-b370-718eef4db2d5",
+  "type": "scene_still",
+  "media_url": "https://cdn.flick.art/films/tt0093978/images/20260221_185324_ee7a0f08.jpg",
+  "metadata": {
+   "r2_key": "films/tt0093978/images/20260221_185324_ee7a0f08.jpg",
+   "file_size": 437585,
+   "film_info": "A Chinese Ghost Story\n (1987) Directed By: Siu-Tung Ching. Description: A debt collector has no other choice than to spend the night in a haunted temple, where he encounters a female ghost, whom he falls in love with. To save her soul he must work with a monk to defeat the tree demon who owns her spirit.. Stars: Leslie Cheung, Joey Wang, Wu Ma. Writers: Songling Pu, Kai-Chi Yuen.",
+   "created_at": "2026-02-21T18:53:25.102635+00:00",
+   "source_url": "https://m.media-amazon.com/images/M/MV5BODVhNjA0NGEtMTlmNS00NzI1LWIyMWYtODI1MzgyY2JiODM1XkEyXkFqcGc@._V1_.jpg",
+   "techniques": {
+    "lens": "Standard to mid telephoto for compressed depth",
+    "mood": "Mystical, ominous, ceremonial",
+    "lighting": "Low-key night with warm torches; strong side lighting on statues",
+    "shot_type": "Establishing",
+    "composition": "Leading lines toward temple gateway; symmetrical guardian statues frame depth",
+    "performance": "Not applicable (non-human subjects)",
+    "camera_angle": "Low angle looking up toward temple",
+    "color_palette": "Warm orange torches, cool night sky; complementary contrast",
+    "production_design": "Stone guardian statues, traditional temple architecture, ritual torches"
+   },
+   "description": "",
+   "content_type": "image/jpeg",
+   "local_filename": "image_00205.jpg"
+  },
+  "status": "indexed",
+  "similarity": 0.746629221325973,
+  "reranker_score": 0.9106913208961487,
+  "diversity_score": 0.8287291020154953
+ },
+ {
+  "id": "68893c6f-c8bf-466b-921b-4e92acfc8604",
+  "film_id": "ccb8cf0c-ebfe-4d21-b370-718eef4db2d5",
+  "type": "scene_still",
+  "media_url": "https://cdn.flick.art/films/tt0093978/images/20260221_185346_2968978e.jpg",
+  "metadata": {
+   "r2_key": "films/tt0093978/images/20260221_185346_2968978e.jpg",
+   "file_size": 502617,
+   "film_info": "A Chinese Ghost Story\n (1987) Directed By: Siu-Tung Ching. Description: A debt collector has no other choice than to spend the night in a haunted temple, where he encounters a female ghost, whom he falls in love with. To save her soul he must work with a monk to defeat the tree demon who owns her spirit.. Stars: Leslie Cheung, Joey Wang, Wu Ma. Writers: Songling Pu, Kai-Chi Yuen.",
+   "created_at": "2026-02-21T18:53:47.666100+00:00",
+   "source_url": "https://m.media-amazon.com/images/M/MV5BOTQ2YzNiM2MtOTVhOC00ZDAzLWE5NTEtZDRlYTQzZThkNzM5XkEyXkFqcGc@._V1_.jpg",
+   "techniques": {
+    "lens": "Standard to short-telephoto; shallow depth of field",
+    "mood": "Intimacy mixed with tension; ambience of danger",
+    "lighting": "Soft, warm, low-key; ambient spill through fabrics",
+    "shot_type": "Medium shot",
+    "composition": "Centering the couple; flowing fabrics create framing & depth",
+    "performance": "Subtle, restrained; gaze-aligned; tactile proximity",
+    "camera_angle": "Eye-level, intimate near-shot",
+    "color_palette": "Warm amber-pink; desaturated background",
+    "production_design": "Costumes traditional; fabric textures; rope/anklet prop; temple-like drapery"
+   },
+   "description": "Scene still: A man and a woman in traditional robes share an intimate, cautious moment inside a softly lit, fabric-draped space. The woman sits with leg extended toward the man, her ankle shackled with a chain, suggesting captivity or ritual restraint. Their faces are close, conveying tenderness and tension; the background is warm, with parchment-colored fabrics that soften the frame. The image carries a dreamlike, otherworldly atmosphere characteristic of A Chinese Ghost Story, hinting at supernatural stakes while remaining grounded in human emotion. The composition centers the pair, using flowing textiles to frame their connection and imply entanglement. The color palette leans warm amber-pink, enhancing the romantic yet eerie mood. The actors\u2019 expressions imply a fragile trust or a precarious alliance, as if the scene is a moment before revelation or danger. Overall, the frame communicates romance interwoven with peril, a key tonal axis of the film\u2019s nocturnal temple sequences.",
+   "content_type": "image/jpeg",
+   "local_filename": "image_00221.jpg"
+  },
+  "status": "indexed",
+  "similarity": 0.776400872896699,
+  "reranker_score": 0.9066371917724609,
+  "diversity_score": 0.7978407287597656
+ },
+ {
+  "id": "6446f06b-ef95-4885-ba16-c17865f02402",
+  "film_id": "ccb8cf0c-ebfe-4d21-b370-718eef4db2d5",
+  "type": "scene_still",
+  "media_url": "https://cdn.flick.art/films/tt0093978/images/20260221_185303_bb2ca2dc.jpg",
+  "metadata": {
+   "r2_key": "films/tt0093978/images/20260221_185303_bb2ca2dc.jpg",
+   "file_size": 270242,
+   "film_info": "A Chinese Ghost Story\n (1987) Directed By: Siu-Tung Ching. Description: A debt collector has no other choice than to spend the night in a haunted temple, where he encounters a female ghost, whom he falls in love with. To save her soul he must work with a monk to defeat the tree demon who owns her spirit.. Stars: Leslie Cheung, Joey Wang, Wu Ma. Writers: Songling Pu, Kai-Chi Yuen.",
+   "created_at": "2026-02-21T18:53:03.801676+00:00",
+   "source_url": "https://m.media-amazon.com/images/M/MV5BODE3YWFmZTQtNWY5OS00MGZjLTlhOGUtMDgzNDFiZWJjZjQ2XkEyXkFqcGc@._V1_.jpg",
+   "techniques": {
+    "lens": "standard/normal focal length; shallow depth",
+    "mood": "intimacy, restraint, otherworldly calm",
+    "lighting": "soft, diffused; warm color temperature; subtle backlight",
+    "shot_type": "medium",
+    "composition": "soft curtains frame subject; layered foreground/background depth",
+    "performance": "calm, composed; inner resolve; gaze lowered",
+    "camera_angle": "eye-level, centered framing",
+    "color_palette": "warm, desaturated; ivory and pale gold",
+    "production_design": "period costume; ethereal fabrics; temple-like interior; delicate props"
+   },
+   "description": "Scene-still from A Chinese Ghost Story (1987): a female specter sits in a softly lit, ethereal chamber framed by sheer drapes. She wears traditional robes in warm tones and is positioned behind a desk-like surface, suggesting a moment of quiet tension or ritual. The hazy, romantic atmosphere and restrained composition imply emotional distance and a pivotal, intimate exchange within a haunted setting. The image captures the film\u2019s blend of wuxia romance and supernatural intrigue, foregrounding mood over kinetic action. The translucent curtains create layered depth and a dreamlike privacy around the ghostly figure, signaling a moment of revelation or connection with the living protagonist. The color palette leans warm with pale yellows and creams, enhancing the otherworldly yet approachable feel of the scene. This frame likely occurs in a temple or sanctified space, emphasizing her grace and peril in the narrative arc of debt, love, and salvation.",
+   "content_type": "image/jpeg",
+   "local_filename": "image_00187.jpg"
+  },
+  "status": "indexed",
+  "similarity": 0.77272123964544,
+  "reranker_score": 0.9024149775505066,
+  "diversity_score": 0.7670527309179306
+ },
+ {
+  "id": "e3406ddf-d20a-4365-91ee-a4db8105f8cc",
+  "film_id": "ccb8cf0c-ebfe-4d21-b370-718eef4db2d5",
+  "type": "scene_still",
+  "media_url": "https://cdn.flick.art/films/tt0093978/images/20260221_185312_ad00da65.jpg",
+  "metadata": {
+   "r2_key": "films/tt0093978/images/20260221_185312_ad00da65.jpg",
+   "file_size": 436867,
+   "film_info": "A Chinese Ghost Story\n (1987) Directed By: Siu-Tung Ching. Description: A debt collector has no other choice than to spend the night in a haunted temple, where he encounters a female ghost, whom he falls in love with. To save her soul he must work with a monk to defeat the tree demon who owns her spirit.. Stars: Leslie Cheung, Joey Wang, Wu Ma. Writers: Songling Pu, Kai-Chi Yuen.",
+   "created_at": "2026-02-21T18:53:12.426597+00:00",
+   "source_url": "https://m.media-amazon.com/images/M/MV5BMDFlZDQxOGYtM2Y1ZS00YjI0LWJmOTUtYWYwNDYzMmJmYjhhXkEyXkFqcGc@._V1_.jpg",
+   "techniques": {
+    "lens": "Portrait-friendly moderate focal length; shallow depth of field",
+    "mood": "Intimacy, tension, melancholy",
+    "lighting": "Low-key, warm tungsten; soft fill to preserve contours",
+    "shot_type": "Close-up",
+    "composition": "Rule of thirds with facial emphasis; shallow depth foregrounds emotion",
+    "performance": "Subtle, restrained expression; restrained yet piercing gaze",
+    "camera_angle": "Eye-level with slight oblique tilt to intensify focus",
+    "color_palette": "Warm amber tones with muted neutrals",
+    "production_design": "Traditional clothing; off-screen setting implied as interior temple/house; jewelry suggests status"
+   },
+   "description": "The image depicts a close, intimate frame of a woman with traditional attire and solemn expression, likely a moment of emotional or narrative tension. Lighting is warm and directional, highlighting her face while the background remains softly lit, suggesting an interior, possibly sacred or ceremonial space. The styling and composition imply a dramatic pause in a supernatural-romantic sequence, consistent with a scene where danger or revelation is imminent. The actor\u2019s gaze is slightly off-camera, conveying internal conflict or connection to unseen forces, typical of a Hong Kong fantasy romance. The image plausibly belongs to a narrative still from A Chinese Ghost Story (1987), capturing the film\u2019s blend of mythic atmosphere and human emotion, and illustrating the film\u2019s themes of love, sacrifice, and peril within a haunted setting.",
+   "content_type": "image/jpeg",
+   "local_filename": "image_00193.jpg"
+  },
+  "status": "indexed",
+  "similarity": 0.772740895035251,
+  "reranker_score": 0.8995993137359619,
+  "diversity_score": 0.7376714372634888
+ },
+ {
+  "id": "0f871cd9-45a0-49d1-b801-93a057b6ac2c",
+  "film_id": "ccb8cf0c-ebfe-4d21-b370-718eef4db2d5",
+  "type": "scene_still",
+  "media_url": "https://cdn.flick.art/films/tt0093978/images/20260221_185325_1dc660fc.jpg",
+  "metadata": {
+   "r2_key": "films/tt0093978/images/20260221_185325_1dc660fc.jpg",
+   "file_size": 1693724,
+   "film_info": "A Chinese Ghost Story\n (1987) Directed By: Siu-Tung Ching. Description: A debt collector has no other choice than to spend the night in a haunted temple, where he encounters a female ghost, whom he falls in love with. To save her soul he must work with a monk to defeat the tree demon who owns her spirit.. Stars: Leslie Cheung, Joey Wang, Wu Ma. Writers: Songling Pu, Kai-Chi Yuen.",
+   "created_at": "2026-02-21T18:53:25.361674+00:00",
+   "source_url": "https://m.media-amazon.com/images/M/MV5BMTNlNTZlMGMtNjgyZi00NGExLTgwNDYtNjVmODM2MzNlNmYzXkEyXkFqcGc@._V1_.jpg",
+   "techniques": {
+    "lens": "Standard lens, shallow depth of field with gentle bokeh",
+    "mood": "Intimacy and vulnerability; unease beneath calm exterior",
+    "lighting": "Soft, diffuse lighting; low contrast to flatter faces, subtle rim on hair",
+    "shot_type": "Close-up to medium close-up",
+    "composition": "Close framing; pair occupies foreground, intimate embrace creates axis of tension",
+    "performance": "Gentle, restrained embrace; eyes downcast, convey longing and worry",
+    "camera_angle": "Eye-level, slightly above for tenderness, limited depth",
+    "color_palette": "Muted cool tones with hints of blue and lavender",
+    "production_design": "Costumes suggest period martial-arts fantasy; layered fabrics; subtle decor in background"
+   },
+   "description": "scene_still",
+   "content_type": "image/jpeg",
+   "local_filename": "image_00203.jpg"
+  },
+  "status": "indexed",
+  "similarity": 0.764819017663127,
+  "reranker_score": 0.8991575837135315,
+  "diversity_score": 0.71033449113369
+ },
+ {
+  "id": "7664aa0c-8177-4bbc-9eb3-6633d6f48744",
+  "film_id": "ccb8cf0c-ebfe-4d21-b370-718eef4db2d5",
+  "type": "scene_still",
+  "media_url": "https://cdn.flick.art/films/tt0093978/images/20260221_185312_a90e7629.jpg",
+  "metadata": {
+   "r2_key": "films/tt0093978/images/20260221_185312_a90e7629.jpg",
+   "file_size": 513112,
+   "film_info": "A Chinese Ghost Story\n (1987) Directed By: Siu-Tung Ching. Description: A debt collector has no other choice than to spend the night in a haunted temple, where he encounters a female ghost, whom he falls in love with. To save her soul he must work with a monk to defeat the tree demon who owns her spirit.. Stars: Leslie Cheung, Joey Wang, Wu Ma. Writers: Songling Pu, Kai-Chi Yuen.",
+   "created_at": "2026-02-21T18:53:12.864766+00:00",
+   "source_url": "https://m.media-amazon.com/images/M/MV5BYjJkMmJjYmQtZTY2My00ZWYxLTlhYzQtYmViMThkMTUyMTI0XkEyXkFqcGc@._V1_.jpg",
+   "techniques": {
+    "lens": "standard lens, shallow depth of field",
+    "mood": "intimacy, serenity, subtle tension",
+    "lighting": "warm, soft, practical glow; low-key with gentle fill",
+    "shot_type": "close-up to medium; interior, intimate",
+    "composition": "close-framed, foreground/ background layers; rule of thirds with subject off-center",
+    "performance": "calm, contemplative posture; restrained gesture",
+    "camera_angle": "eye-level, intimate framing",
+    "color_palette": "warm pinks, amber wood, desaturated skin tones",
+    "production_design": "period-costume pink robe; wooden floor; ceramic basin; petals; ambient curtains"
+   },
+   "description": "Scene still: A seated female ghostly figure in a flowing pink robe sits on a wooden floor beside a shallow basin with flower petals, bathed in warm, intimate light. The frame centers her contemplative gesture, suggesting inner conflict and a quiet, intimate moment within the haunted temple milieu. The soft fabric, bamboo-like lighting, and petal-strewn water imply a ritual or delicate mortal-ghost interaction, consistent with the film\u2019s tone of romantic tragedy and supernatural restraint. This image captures a moment of stillness amid danger, emphasizing character mood and the tentative bond between the human debt-collector and the spectral presence. The composition leans toward a close, interior portrait that foregrounds costume and props (bath basin, petals), reinforcing the film\u2019s blend of wuxia atmosphere with melodramatic tenderness. The color palette is dominated by warm pinks and amber wood, enhancing the dream-like quality and otherworldliness of the sequence.",
+   "content_type": "image/jpeg",
+   "local_filename": "image_00194.jpg"
+  },
+  "status": "indexed",
+  "similarity": 0.766235901447345,
+  "reranker_score": 0.8972179293632507,
+  "diversity_score": 0.6818856263160705
+ },
+ {
+  "id": "36f034a5-a50d-44e1-8e7d-4f4e7de6d345",
+  "film_id": "ccb8cf0c-ebfe-4d21-b370-718eef4db2d5",
+  "type": "scene_still",
+  "media_url": "https://cdn.flick.art/films/tt0093978/images/20260221_185356_2ebd3ae4.jpg",
+  "metadata": {
+   "r2_key": "films/tt0093978/images/20260221_185356_2ebd3ae4.jpg",
+   "file_size": 495474,
+   "film_info": "A Chinese Ghost Story\n (1987) Directed By: Siu-Tung Ching. Description: A debt collector has no other choice than to spend the night in a haunted temple, where he encounters a female ghost, whom he falls in love with. To save her soul he must work with a monk to defeat the tree demon who owns her spirit.. Stars: Leslie Cheung, Joey Wang, Wu Ma. Writers: Songling Pu, Kai-Chi Yuen.",
+   "created_at": "2026-02-21T18:53:56.774297+00:00",
+   "source_url": "https://m.media-amazon.com/images/M/MV5BZjQ3ZmRmMTYtZDFmZS00ZTA0LTk5MDUtOGY2ZDMwMDVkMzkxXkEyXkFqcGc@._V1_.jpg",
+   "techniques": {
+    "lens": "Standard to short-telephoto; shallow depth of field to isolate foreground",
+    "mood": "Intimacy and tension; enchantment edging toward danger",
+    "lighting": "Warm key on faces; cool backlight; practical glow from side lanterns",
+    "shot_type": "Medium shot",
+    "composition": "Rule of thirds; foreground characters balanced with background figure; depth via overlapping figures",
+    "performance": "Subtle, restrained emotions; distributed blocking to emphasize power dynamics",
+    "camera_angle": "Eye-level, slight dolly push to emphasize interaction",
+    "color_palette": "Warm amber skin tones; cool blue background; desaturated overall with pinks",
+    "production_design": "Traditional Hanfu costumes; temple-set with lattice windows; soft theatrical makeup"
+   },
+   "description": "Scene still from A Chinese Ghost Story (1987): A debt collector in ceremonial robes stands to the left, with a composed, wary expression. A female ghost in pale pink flowing robes extends her arm toward him, mid-gesture, as if guiding or restraining him. In the background, another similarly dressed figure gazes outward with quiet resolve. The shot reads as a dramatic, intimate moment within a haunted, temple-like setting, hinting at tension between danger and longing. The image captures a blend of romance and supernatural danger, characteristic of the film\u2019s blend of wuxia spectacle and ghostly melodrama. The lighting bathes the characters in warm amber while a cool blue grid-like backdrop provides contrast, suggesting a liminal space between safety and peril.",
+   "content_type": "image/jpeg",
+   "local_filename": "image_00231.jpg"
+  },
+  "status": "indexed",
+  "similarity": 0.774787079628274,
+  "reranker_score": 0.8966549634933472,
+  "diversity_score": 0.6545581233501434
+ },
+ {
+  "id": "bb9d1682-ec04-4b4e-85f7-3e574c14bea1",
+  "film_id": "ccb8cf0c-ebfe-4d21-b370-718eef4db2d5",
+  "type": "scene_still",
+  "media_url": "https://cdn.flick.art/films/tt0093978/images/20260221_185356_b80798ee.jpg",
+  "metadata": {
+   "r2_key": "films/tt0093978/images/20260221_185356_b80798ee.jpg",
+   "file_size": 372728,
+   "film_info": "A Chinese Ghost Story\n (1987) Directed By: Siu-Tung Ching. Description: A debt collector has no other choice than to spend the night in a haunted temple, where he encounters a female ghost, whom he falls in love with. To save her soul he must work with a monk to defeat the tree demon who owns her spirit.. Stars: Leslie Cheung, Joey Wang, Wu Ma. Writers: Songling Pu, Kai-Chi Yuen.",
+   "created_at": "2026-02-21T18:53:56.552891+00:00",
+   "source_url": "https://m.media-amazon.com/images/M/MV5BNTljYTE4ZDItZmNlYS00YjY4LTkwYTItY2NkODY2YTkyM2IzXkEyXkFqcGc@._V1_.jpg",
+   "techniques": {
+    "lens": "Medium telephoto; shallow depth of field",
+    "mood": "Intense, ominous, confrontational",
+    "lighting": "Practical firelight; low-key with high contrast; amber/orange hue",
+    "shot_type": "Close-up",
+    "composition": "Close-quarters framing; foreground hand and face anchor the shot; warm backlight silhouettes edges",
+    "performance": "Controlled menace; focused gaze; physical discomfort implied through blood and posture",
+    "camera_angle": "Eye-level to slightly angled; intimate, claustrophobic",
+    "color_palette": "Warm, saturated oranges and browns; high contrast",
+    "production_design": "Traditional Han/Ching-style costume; exposed ritual elements; real flame cues; authentic texture"
+   },
+   "description": "This image appears to be a true scene still from a narrative sequence in A Chinese Ghost Story (1987). It shows a focused moment: a male protagonist wearing a dark traditional hat/robe, with blood at the mouth and a hand raised near his face, set against firelight in a dark outdoor/temple environment. The composition centers the actor\u2019s intense expression, with warm flame illumination creating strong shadows and a sense of danger. The moment implies peril, ritual intensity, and a supernatural undertone, consistent with the film\u2019s blend of martial-arts drama and ghostly folklore. The visual texture suggests practical effects and period-appropriate costume details, reinforcing the film\u2019s atmospheric tone. Overall, the frame captures a pivotal, emotionally charged beat likely during a confrontation or ritual scene within the haunted setting.",
+   "content_type": "image/jpeg",
+   "local_filename": "image_00230.jpg"
+  },
+  "status": "indexed",
+  "similarity": 0.757319668895233,
+  "reranker_score": 0.8964707255363464,
+  "diversity_score": 0.6275295078754425
+ },
+ {
+  "id": "52c42a8a-0e91-42b6-b569-99e43e2a8037",
+  "film_id": "ccb8cf0c-ebfe-4d21-b370-718eef4db2d5",
+  "type": "scene_still",
+  "media_url": "https://cdn.flick.art/films/tt0093978/images/20260221_185350_f1be12a7.jpg",
+  "metadata": {
+   "r2_key": "films/tt0093978/images/20260221_185350_f1be12a7.jpg",
+   "file_size": 423326,
+   "film_info": "A Chinese Ghost Story\n (1987) Directed By: Siu-Tung Ching. Description: A debt collector has no other choice than to spend the night in a haunted temple, where he encounters a female ghost, whom he falls in love with. To save her soul he must work with a monk to defeat the tree demon who owns her spirit.. Stars: Leslie Cheung, Joey Wang, Wu Ma. Writers: Songling Pu, Kai-Chi Yuen.",
+   "created_at": "2026-02-21T18:53:50.301334+00:00",
+   "source_url": "https://m.media-amazon.com/images/M/MV5BMjRjZDEyZDYtMjQ0OC00NWE1LTlkNDctYzc2ZDhlN2U5NGZhXkEyXkFqcGc@._V1_.jpg",
+   "techniques": {
+    "lens": "mid focal length, natural perspective",
+    "mood": "tension, foreboding, isolation",
+    "lighting": "low-key, blue cool tones, practical ambient spill",
+    "shot_type": "medium shot",
+    "composition": "central figure, shallow depth, implied depth with foreground blur",
+    "performance": "contained, wary posture, cautious gaze",
+    "camera_angle": "eye-level, slight off-center",
+    "color_palette": "cool desaturated, blue-violet",
+    "production_design": "period costume, travel-wabric robes, temple corridor textures"
+   },
+   "description": "The image shows a young woman in traditional Chinese attire standing in a dim, narrow corridor with bluish lighting. Her expression is wary and focused, suggesting a tense moment in a haunted or mysterious setting. The composition places her near the center with a slight off-axis viewer, hinting at a confrontation or discovery. The mood is somber and introspective, with controlled movement implied by the framing. The costume reads as period design, with layered robes and hair pinned up, consistent with a supernatural romance sequence. The lighting emphasizes cool tones and shadows, reinforcing a nocturnal, claustrophobic atmosphere. This appears to be a deliberate frame from a narrative scene rather than a posed portrait or behind-the-scenes shot. The presence of another figure blurred in the foreground suggests a dialog or encounter imminent, common in ghost-story climaxes. Overall, it conveys a moment of emotional or supernatural tension within the film\u2019s temple setting.",
+   "content_type": "image/jpeg",
+   "local_filename": "image_00224.jpg"
+  },
+  "status": "indexed",
+  "similarity": 0.746465514570682,
+  "reranker_score": 0.8937252759933472,
+  "diversity_score": 0.6256076931953429
+ }
+]

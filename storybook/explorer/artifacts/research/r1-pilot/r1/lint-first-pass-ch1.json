@@ -1,0 +1,13 @@
+{
+ "ok": true,
+ "fails": 0,
+ "reports": 1,
+ "issues": [
+  {
+   "level": "REPORT",
+   "code": "LOSS_REPORT",
+   "where": "c1p15",
+   "detail": "ack lost ≠ none: 奶奶早逝这一家庭背景信息未上屏"
+  }
+ ]
+}

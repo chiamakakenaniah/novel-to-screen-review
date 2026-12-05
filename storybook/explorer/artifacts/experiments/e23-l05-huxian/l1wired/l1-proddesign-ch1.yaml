@@ -1,0 +1,242 @@
+meta:
+  chapter: 1
+  dialogue_budget: 60
+  kind: production-design-sidecar
+  split:
+    tool: scripts/l1_split_reader_proddesign.py (R9a, deterministic)
+    source: l1-output-ch1.yaml
+scenes:
+- setting_slug: 吴家宅院-夜
+  source_fragments:
+  - 1
+  wardrobe_note: '雷雨夜冷开场，本场无个体角色上场——吴家众人皆在屋内待产，只在窗纸暖光后现人影；时代底色为九十年代初北方农村夏夜：堂屋油灯、檐下挂着备用的蓑衣斗笠。
+
+    '
+  narrative_focus: 这场冷开场把全剧命题钉进观众心里——孩子未生、天雷先至，十九道围而不伤的雷宣告这个出生本身就是一桩天谴，被劈焦的老榆树则成为贯穿全剧的宿命锚点。
+  dressing_intent: '墨黑夜幕为底，惨白电光一道道把天幕撕出口子，是全场压倒性的光源；暴雨如注，檐水成瀑，青砖院墙与青瓦正房的轮廓在电光里忽明忽没；院心那棵两人合抱的老榆树撑起纵深，树影在雷光里张牙舞爪；第十九道雷落后，树冠腾起滚滚黑烟、橙红火光冲天，映红半村雨幕，水汽蒸腾，末世般的雷火与人间宅院对冲。
+
+    '
+  override_note: null
+  beats:
+  - id: B1
+    visual_text: []
+    filler: false
+  - id: B2
+    visual_text: []
+    filler: false
+- setting_slug: 九山村-夜
+  source_fragments:
+  - 1
+  wardrobe_note: '村民群像（无名、不立个体名，承rule 4群像惯例）：夏夜仓皇出屋——青壮披蓑衣斗笠、敞怀粗布褂子、赤脚趿布鞋，老汉佝偻裹旧棉袄，女人搂着孩子缩在门洞布衫里；九十年代初北方农村底色。
+
+    '
+  narrative_focus: 借全村冒雨围观把吴家的异变变成公共事件——从出生第一夜起，九山村的众口就开始把这家人的灾祸嚼成谈资，吴劫的丧门星污名与人言可畏的世界在这里一并立起。
+  dressing_intent: '雨夜村巷泥泞泛光，家家门口一两点昏黄灯影在雨里晕开；远处吴家方向的黑烟与火色把半边雨幕染成暗红，是全村视线唯一的汇聚处；九山村村民披蓑衣、敞着怀立在自家屋檐下，指点的手势、凑近交头的人影在灯影里层层叠叠，惊惧的嗡嗡议论压过雷声又混进雷声。
+
+    '
+  override_note: null
+  beats:
+  - id: B1
+    visual_text: []
+    filler: false
+  - id: B2
+    visual_text: []
+    filler: false
+- setting_slug: 后山山洞-夜
+  source_fragments:
+  - 2
+  wardrobe_note: '老猎户：五十多岁，鬓发花白，面皮黝黑粗糙，披蓑衣、戴斗笠，背一杆旧猎枪，蓑衣雨水成线滴落。八尾妖狐（八尾美女之身）：二十多岁绝色白衣女子，美若仙女，脸色苍白如纸、奄奄一息，乌发披散，身后垂八条雪白蓬松的狐狸尾巴。
+
+    '
+  narrative_focus: 全书宿债的种子场——垂死妖狐与新生儿隔着一场雷雨同刻相接，她一句前世欠下的点出吴家与妖狐的旧债，她无声倒地与女尸无踪的谜把夺舍悬念留给观众、瞒住所有角色。
+  dressing_intent: '山洞幽深潮湿，洞口藤蔓垂挂、被暴雨打得贴壁乱颤；洞外雨幕白茫茫罩住后山，洞内近乎全黑，唯有洞口天光勾出老猎户蓑衣滴水的轮廓；洞深处岩壁渗着水光，白衣胜雪的绝色女子横卧其间，八条雪白蓬松的狐尾铺开如一摊月光——苍白的仙气与湿黑的岩壁对冲；雷声炸响时整洞嗡嗡微颤，寒意贴地漫开。
+
+    '
+  override_note:
+    changes:
+    - field: 全章角色命名（beats[].cast与dialogue[].speaker）
+      from: 八尾美女、妖胎男婴、吴母、吴父、我爸、黄皮子狐狸群
+      to: 八尾妖狐、吴劫、小娟、父亲、父亲、妖狐眷属
+      grounding: 台账为命名权威——名单名为台账别名或阶段稿派生名，别名命中台账即用台账名；本章无台账与取舍表之外的命名实体上场，九山村村民为无名群像，cast留空、仅在action以群体名描述
+      provenance: 同一指代归一
+  beats:
+  - id: B1
+    visual_text: []
+    filler: false
+  - id: B2
+    visual_text: []
+    filler: false
+  - id: B3
+    visual_text: []
+    filler: false
+  - id: B4
+    visual_text: []
+    filler: false
+  - id: B5
+    visual_text: []
+    filler: false
+- setting_slug: 吴家堂屋-夜
+  source_fragments:
+  - 3
+  wardrobe_note: '小娟：二十多岁年轻农妇，乌发挽髻、汗湿散乱，面色苍白憔悴，素色粗布斜襟褂，刚经历分娩。接生婆：六十多岁，头发花白绾髻，靛蓝粗布斜襟褂，挎接生用的旧布包袱。父亲：三十多岁壮实青年农民，短黑发、浓眉方脸，深蓝色粗布对襟褂、黑布鞋。吴劫（妖胎男婴）：下巴尖尖，脑袋形似狐狸，口生细密尖牙，周身覆一层细细的白毛，不哭不闹、眼神饥饿，裹旧棉襁褓。
+
+    '
+  narrative_focus: 妖胎降生的第一恐怖与第一道伦理裂缝——咬血的新生儿把母亲吓退到炕角，接生婆劝弃、父亲下不去手，留还是弃的家庭抉择从此成为悬在吴家头顶的刀。
+  dressing_intent: '夜雨敲得麻纸窗发闷作响，堂屋里油灯昏黄如豆，是全场唯一暖光源；方桌、条凳与土炕撑起北方农家的日常质感，接生婆摊开的旧布包袱还搁在炕沿；灯苗晃动，襁褓里那层细细的白毛与细密的尖牙在灯下泛着微光，与产妇的冷汗、湿冷的炕席同屋相贴——人间的暖与异常的冷一灯之隔。
+
+    '
+  override_note: null
+  beats:
+  - id: B1
+    visual_text: []
+    filler: false
+  - id: B2
+    visual_text: []
+    filler: false
+  - id: B3
+    visual_text: []
+    filler: false
+  - id: B4
+    visual_text: []
+    filler: false
+  - id: B5
+    visual_text: []
+    filler: false
+- setting_slug: 吴家堂屋-夜
+  source_fragments:
+  - 4
+  wardrobe_note: '与C1S4同一夜直接衔接、无人换装：父亲仍着深蓝粗布对襟褂，鞋底裤脚沾了泥水；爷爷六十多岁，清瘦，灰白短发、皱纹深刻，深灰色对襟布褂、黑布鞋，由厢房闻讯过来；小娟虚脱靠在炕头，襁褓静卧其侧。
+
+    '
+  narrative_focus: 这场戏立起爷爷当家人的分量——他吓得连呼造孽却断然不肯弃孙，一拍大腿把解谜的钩子抛向八里洼，吴家此后每一个生死决定都由他拍板的格局从今夜写定。
+  dressing_intent: '同一夜的堂屋，油灯已挑暗半分，屋外雷雨转小、檐水滴答；土炕上的襁褓与虚脱的产妇是画面静的一极，堂中来回踱步的父亲与凑近油灯的爷爷是动的一极；灯苗把人影投在斑驳土墙上忽长忽短，一屋三重心事的压抑静场感。
+
+    '
+  override_note: null
+  beats:
+  - id: B1
+    visual_text: []
+    filler: false
+  - id: B2
+    visual_text: []
+    filler: false
+  - id: B3
+    visual_text: []
+    filler: false
+- setting_slug: 八里洼山路-夜转晨
+  source_fragments:
+  - 4
+  wardrobe_note: '父亲仍是C1S5那身深蓝粗布对襟褂，顶夜冒雨出门，一路泥点溅到裤脚衣摆。吴半仙：五十多岁乡村阴阳先生，花白山羊胡，头戴瓜皮小帽，灰蓝色旧长袍做旧而体面，肩挎褪色布褡裢（内装卦签卦帖等营生家什）。
+
+    '
+  narrative_focus: 以父亲连夜徒步几十公里的身体极限写吴家为这个孩子肯付出什么，并在晨光尽头把落魄却体面的老派术士吴半仙带上场——救命的答案与新的祸根同一个人一起来。
+  dressing_intent: '乡间土路的夜转晨长卷：前半夜墨黑，雷雨初歇的泥泞路面泛着水光，两侧荒草坡田黑影幢幢向后退去；天际由墨黑透出鱼肚白，再泛起清晨的冷白；路尽头八里洼村口，一座做旧的卦摊（褪色幌子、卦签筒、小马扎）立在晨雾里，人间烟火气与术士的神秘感在此相撞。
+
+    '
+  override_note: null
+  beats:
+  - id: B1
+    visual_text: []
+    filler: false
+  - id: B2
+    visual_text: []
+    filler: false
+  - id: B3
+    visual_text: []
+    filler: false
+- setting_slug: 后山山洞-日
+  source_fragments:
+  - 2
+  wardrobe_note: '老猎户仍披蓑衣、戴斗笠、背旧猎枪（昨夜逃回村未及卸装，天亮即领人再上山）；九山村村民为无名群像，粗布短褂、扛锄扛杠，仅以群体呈现。
+
+    '
+  narrative_focus: 白日寻尸扑空是给观众的定锤音——尸体连同一根白毛都没剩下，坐实洞中所见绝非活人之事，妖狐到底是死是遁成为悬在全剧头顶的第一个不解释的空洞。
+  dressing_intent: '雨霁的后山天光惨白，洞口藤蔓还在滴水，洞内幽深处的石壁湿亮、水珠顺岩壁滑落，水声在洞里格外清晰；原本躺着白衣女子的那片岩地空空荡荡，只余一小圈干燥的浅色印痕，证明曾有物长卧于此；洞外冷白天光与洞内湿黑空寂相接，众人立在洞口的迟疑身影被钉在光暗交界上。
+
+    '
+  override_note: null
+  beats:
+  - id: B1
+    visual_text: []
+    filler: false
+  - id: B2
+    visual_text: []
+    filler: false
+- setting_slug: 吴家宅院-日
+  source_fragments:
+  - 5
+  wardrobe_note: '与C1S6同日直接衔接：父亲一夜未眠、泥点仍沾衣摆，吴半仙同一身灰蓝旧长袍、瓜皮小帽、挎褪色布褡裢。妖狐眷属：数百只黄褐色黄皮子与各色狐狸聚合的兽群，黄鼬体态、贴地匍行，夜里才发亮的眼睛白日里黑豆似的；九山村村民为无名群像，粗布衣衫。
+
+    '
+  narrative_focus: 百兽围宅跪拜是妖狐眷属的集体亮相奇观——它们对吴家的臣服把孩子的来历之谜推到顶点，而村民远远的咒骂又预演了吴家即将被全村孤立的后路，两个方向一起压向这个家。
+  dressing_intent: '雨后晌午，湿漉漉的青砖院地泛着水光，被天雷劈焦的老榆树半边焦黑、残烟将尽，是全场最重的一笔；数百只黄皮子与狐狸密密匝匝围满院墙内外，橙黄的兽群色块与湿冷的灰墙对撞；院门外远处聚着粗布衣衫的村民，不敢靠近的人墙与满院兽群隔街对峙，日光惨白、空气僵冷。
+
+    '
+  override_note: null
+  beats:
+  - id: B1
+    visual_text: []
+    filler: false
+  - id: B2
+    visual_text: []
+    filler: false
+  - id: B3
+    visual_text: []
+    filler: false
+  - id: B4
+    visual_text: []
+    filler: false
+  - id: B5
+    visual_text: []
+    filler: false
+- setting_slug: 吴家堂屋-日
+  source_fragments:
+  - 6
+  wardrobe_note: '与C1S8同日同时段直接衔接、无人换装：爷爷深灰色对襟布褂、黑布鞋、灰白短发；父亲深蓝粗布对襟褂，泥点未干；吴半仙灰蓝旧长袍、瓜皮小帽、花白山羊胡、挎褪色布褡裢；吴劫仍是妖胎男婴之身，裹旧棉襁褓，由爷爷自里间抱出。
+
+    '
+  narrative_focus: 全章题眼——吴半仙道破夺舍真相、十八劫命相与拜师保命的唯一活路，留下养不活、拜师永难相见的两难把吴家撕开，收在含泪应下与暴毙预告的悬崖上。
+  dressing_intent: '白日堂屋，麻纸窗透进惨白天光，桌上油灯已熄、灯芯尚温；方桌条凳归置齐整，爷爷怀中的襁褓是全场最重的一笔，老榆树的焦黑残影隐约投在窗纸上；吴半仙踱步掐算时，屋里静得只剩檐水声——道破天机的阴森与白日的冷光对冲，寻常农家的陈设反衬命运的不可转圜。
+
+    '
+  override_note:
+    changes:
+    - field: beats[B3].dialogue
+      from: 那妖物不想被天雷打的灰飞烟灭，把将自己的神魂落在了孩子身上
+      to: 那妖物不想被天雷打的灰飞烟灭，将自己的神魂落在了孩子身上
+      grounding: 把将连用为源文笔误，片段转述亦作才把神魂落在刚出生的孩子身上，语义同为将神魂落于孩子
+      provenance: 源文笔误订正
+    - field: beats[B5].dialogue
+      from: 火泽聧，火雷噬啃
+      to: 火泽睽，火雷噬嗑
+      grounding: 六爻卦名并列清单——火泽睽、火雷噬嗑为正卦名，聧、啃为形近讹字（corpus ch1:81同误）
+      provenance: OCR订正
+  beats:
+  - id: B1
+    visual_text: []
+    filler: false
+  - id: B2
+    visual_text: []
+    filler: false
+  - id: B3
+    visual_text: []
+    filler: false
+  - id: B4
+    visual_text: []
+    filler: false
+  - id: B5
+    visual_text: []
+    filler: false
+  - id: B6
+    visual_text: []
+    filler: false
+  - id: B7
+    visual_text: []
+    filler: false
+  - id: B8
+    visual_text: []
+    filler: false
+  - id: B9
+    visual_text: []
+    filler: false
+beat_ledger: []

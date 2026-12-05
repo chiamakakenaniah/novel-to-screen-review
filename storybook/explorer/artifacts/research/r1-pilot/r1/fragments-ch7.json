@@ -1,0 +1,481 @@
+{
+ "fragments": [
+  {
+   "fid": "f1",
+   "chapter": 7,
+   "scene": "S1 日·问渊源（堂屋，问答回忆）",
+   "source_chunks": [
+    "c7p2",
+    "c7p3",
+    "c7p4"
+   ],
+   "covered_chunks": [
+    "c7p2",
+    "c7p3",
+    "c7p4"
+   ],
+   "beats": [
+    {
+     "text": "旁白：且说刘婆子决定留下来帮我之后，便问清楚了“我”跟马老三媳妇之间的渊源——她因为小胖喝血的事打了“我”一顿、还站在家门口破口大骂，第二天一早人就死在后山。",
+     "source": "c7p3.1",
+     "role": "spine",
+     "merge_group": "g1",
+     "est_sec": 3.25
+    },
+    {
+     "text": "旁白：黄皮子和狐狸都知道那仙家的强大神魂在“我”身上——欺负“我”就是欺负仙家，兽群才报复了马老三媳妇。",
+     "source": "c7p4.1",
+     "role": "spine",
+     "punctuates": "因果揭底",
+     "est_sec": 3.25
+    }
+   ],
+   "dialogue": [],
+   "sound": [],
+   "inventions": [],
+   "est_sec": 6.5
+  },
+  {
+   "fid": "f2",
+   "chapter": 7,
+   "scene": "S1 日·尸鬼之说（问答回忆，转述台词化）",
+   "source_chunks": [
+    "c7p5",
+    "c7p6",
+    "c7p7",
+    "c7p8",
+    "c7p9",
+    "c7p10"
+   ],
+   "covered_chunks": [
+    "c7p5",
+    "c7p6",
+    "c7p7",
+    "c7p8",
+    "c7p9",
+    "c7p10"
+   ],
+   "beats": [
+    {
+     "text": "旁白：尸不是被人盗走的，而是她自己破棺而出——这会儿不知道藏在哪个阴暗的角落。",
+     "source": "c7p8.1",
+     "role": "spine",
+     "punctuates": "盗尸误判纠错",
+     "est_sec": 3.25
+    }
+   ],
+   "dialogue": [
+    {
+     "speaker": "爸",
+     "addressee": "刘婆子",
+     "line": "那马老三媳妇为什么大半夜跑到我们家敲窗户，每天只说一句话就走，还不断地冷笑？",
+     "source": "c7p5.1"
+    },
+    {
+     "speaker": "刘婆子",
+     "addressee": "爸/爷爷",
+     "line": "那是因为马老三媳妇是刚死的新鬼，道行不高，一定要到了头七之后才会变得十分厉害——那时候，她就有能力把你们一家老小全都杀了。",
+     "source": "c7p6.1"
+    },
+    {
+     "speaker": "刘婆子",
+     "addressee": "爸/爷爷",
+     "line": "而且马老三媳妇怨气很大，一口怨气堵在心口，又是被黄大仙和狐仙咬的——这种尸体最容易发生尸变，变成一种十分可怕的东西，叫作尸鬼，半尸半鬼，十分可怕。头七之后，她的魂魄会跟尸体合二为一，化作尸鬼前来报仇。",
+     "source": "c7p7.1",
+     "delivery": "层层加重"
+    }
+   ],
+   "sound": [],
+   "inventions": [
+    {
+     "kind": "reported_speech_to_dialogue",
+     "support": "c7p5/c7p6/c7p7/c7p9 皆为“我爸问”“刘婆婆说”式转述，拆为直接对白（内容依源；问句人称依源位移）；c7p10 全家吓坏问对策并入画面反应",
+     "plot_relevant": false
+    }
+   ],
+   "est_sec": 53.0
+  },
+  {
+   "fid": "f3",
+   "chapter": 7,
+   "scene": "S1 日·灭鬼方案与守夜之策",
+   "source_chunks": [
+    "c7p11",
+    "c7p12",
+    "c7p14"
+   ],
+   "covered_chunks": [
+    "c7p11",
+    "c7p12",
+    "c7p13",
+    "c7p14"
+   ],
+   "beats": [
+    {
+     "text": "旁白：对付尸鬼之前，刘婆子还让爸找了几样东西——一是成年的大黑狗，身上不能有一丝杂毛；二是养了至少三年的大公鸡三只，必须毛色鲜亮；三是给“我”做一件寿衣，在马老三媳妇出现的时候穿上能保命。",
+     "source": "c7p14.1",
+     "role": "spine",
+     "punctuates": "备器清单",
+     "est_sec": 3.25
+    }
+   ],
+   "dialogue": [
+    {
+     "speaker": "刘婆子",
+     "addressee": "爸/爷爷",
+     "line": "解决这件事情最简单的办法，就是在马老三媳妇没到头七的那一天，直接将她给灭了——无论是找到她的尸体，还是打散了她的魂魄，她就不会化作尸鬼。",
+     "source": "c7p11.1"
+    },
+    {
+     "speaker": "爷爷",
+     "addressee": "刘婆子",
+     "line": "这还不简单，每天晚上马老三媳妇都会过来敲窗户，刘婆婆您在家里先住下，等她晚上来了，直接收拾了，以绝后患。",
+     "source": "c7p12.1"
+    }
+   ],
+   "sound": [],
+   "inventions": [
+    {
+     "kind": "reported_speech_to_dialogue",
+     "support": "c7p11“刘婆婆说，解决这件事情最简单的办法就是……”转述拆出刘婆子对白，内容依源",
+     "plot_relevant": false
+    }
+   ],
+   "est_sec": 33.25
+  },
+  {
+   "fid": "f4",
+   "chapter": 7,
+   "scene": "S2 日→夜·寿衣空窗（订衣与宽慰）",
+   "source_chunks": [
+    "c7p15",
+    "c7p16",
+    "c7p17",
+    "c7p18"
+   ],
+   "covered_chunks": [
+    "c7p15",
+    "c7p16",
+    "c7p17",
+    "c7p18"
+   ],
+   "beats": [
+    {
+     "text": "前两样都好办——村子里基本上家家养狗养鸡。可一听说要给三岁的“我”穿寿衣，这事儿就有些难办了：哪里会有卖三岁小孩寿衣的，肯定要订做。没得办法，爸只好跑了一趟寿衣店，专门订做了一身——最快也要明天才能赶制出来。",
+     "source": "c7p15.1",
+     "role": "story",
+     "merge_group": "g2",
+     "punctuates": "寿衣店订衣",
+     "est_sec": 3.25
+    },
+    {
+     "text": "如此，一切准备妥当，就等着马老三媳妇半夜找过来了。",
+     "source": "c7p18.1",
+     "role": "connective",
+     "punctuates": "守夜幕启",
+     "est_sec": 3.25
+    }
+   ],
+   "dialogue": [
+    {
+     "speaker": "刘婆子",
+     "addressee": "爸/爷爷",
+     "line": "没关系，这寿衣是到了迫不得已的时候保命用的——如果只是那马老三媳妇的鬼魂出现，我自己应该能搞定。",
+     "source": "c7p17.1"
+    }
+   ],
+   "sound": [],
+   "inventions": [
+    {
+     "kind": "reported_speech_to_dialogue",
+     "support": "c7p17“不过刘婆婆说没关系……”转述拆出刘婆子宽慰对白，内容依源（人称依源位移：她自己→我自己）",
+     "plot_relevant": false
+    }
+   ],
+   "est_sec": 18.5
+  },
+  {
+   "fid": "f5",
+   "chapter": 7,
+   "scene": "S3 守夜一·落空（夜→晨）",
+   "source_chunks": [
+    "c7p19",
+    "c7p20",
+    "c7p21",
+    "c7p22",
+    "c7p23",
+    "c7p24"
+   ],
+   "covered_chunks": [
+    "c7p19",
+    "c7p20",
+    "c7p21",
+    "c7p22",
+    "c7p23",
+    "c7p24"
+   ],
+   "beats": [
+    {
+     "text": "但是让所有人都觉得意外的是——一家子人加上刘婆子等了一整晚，都熬出了熊猫眼，那马老三媳妇竟然没有来，这一晚上算是白等了。",
+     "source": "c7p19.1",
+     "role": "spine",
+     "punctuates": "空守一夜",
+     "est_sec": 3.25
+    },
+    {
+     "text": "公鸡叫了几声，天亮了，老爸找来的大黑狗也趴了窝。",
+     "source": "c7p20.1",
+     "role": "connective",
+     "merge_group": "g3",
+     "punctuates": "鸡鸣天亮",
+     "est_sec": 3.25
+    }
+   ],
+   "dialogue": [
+    {
+     "speaker": "爷爷",
+     "addressee": "刘婆子",
+     "line": "我说，这马老三媳妇怎么没来？",
+     "source": "c7p21.1",
+     "delivery": "顶着黑眼圈"
+    },
+    {
+     "speaker": "刘婆子",
+     "addressee": "爷爷",
+     "line": "可能是那马老三媳妇的鬼魂感应到了什么，知道老婆子我是出马弟子，所以不敢来了；也或许她昨天晚上就不打算来。看来咱们只能等到后天，等她变成尸鬼才能见到她了。",
+     "source": "c7p22.1",
+     "delivery": "纳闷，思量再三"
+    },
+    {
+     "speaker": "爸",
+     "addressee": "刘婆子",
+     "line": "变成尸鬼的马老三媳妇那么厉害，咱们能对付得了吗？",
+     "source": "c7p23.1"
+    },
+    {
+     "speaker": "刘婆子",
+     "addressee": "爸/爷爷",
+     "line": "这也没办法。不过你们放心，就算老婆子我拼出这条老命出去，也一定要保住孩子的安全。",
+     "source": "c7p24.1",
+     "delivery": "叹息一声"
+    }
+   ],
+   "sound": [
+    "公鸡啼鸣"
+   ],
+   "inventions": [],
+   "est_sec": 45.0
+  },
+  {
+   "fid": "f6",
+   "chapter": 7,
+   "scene": "S4 头七前日·磨刀与晚饭",
+   "source_chunks": [
+    "c7p26",
+    "c7p28",
+    "c7p30",
+    "c7p31",
+    "c7p32"
+   ],
+   "covered_chunks": [
+    "c7p25",
+    "c7p26",
+    "c7p28",
+    "c7p30",
+    "c7p31",
+    "c7p32"
+   ],
+   "beats": [
+    {
+     "text": "又熬了一晚上，马老三媳妇还是没有出现——明天，就是马老三媳妇的头七了。",
+     "source": "c7p26.1",
+     "role": "spine",
+     "punctuates": "头七倒计时",
+     "est_sec": 3.25
+    },
+    {
+     "text": "头七这一天，刘婆子一整天看上去都有些心神不安，明显有些紧张。",
+     "source": "c7p28.1",
+     "role": "reaction",
+     "est_sec": 3.25
+    },
+    {
+     "text": "爷爷还将他打鬼子时用的那把大砍刀拿了出来，用磨刀石磨得雪亮。",
+     "source": "c7p30.1",
+     "role": "spine",
+     "punctuates": "霍霍磨刀",
+     "est_sec": 3.25
+    },
+    {
+     "text": "不知不觉中，天黑了下来，一家人聚在一起吃了一顿饭——这顿饭，也有可能是大家伙最后一顿晚餐。",
+     "source": "c7p31.1",
+     "role": "emotion",
+     "merge_group": "g4",
+     "punctuates": "最后的晚餐",
+     "est_sec": 3.25
+    }
+   ],
+   "dialogue": [],
+   "sound": [
+    "磨刀石蹭响",
+    "碗筷轻碰"
+   ],
+   "inventions": [],
+   "est_sec": 13.0
+  },
+  {
+   "fid": "f7",
+   "chapter": 7,
+   "scene": "S5 头七夜·布阵（院中）",
+   "source_chunks": [
+    "c7p33",
+    "c7p34",
+    "c7p35",
+    "c7p37",
+    "c7p38",
+    "c7p39",
+    "c7p40",
+    "c7p41",
+    "c7p42"
+   ],
+   "covered_chunks": [
+    "c7p33",
+    "c7p34",
+    "c7p35",
+    "c7p37",
+    "c7p38",
+    "c7p39",
+    "c7p40",
+    "c7p41",
+    "c7p42"
+   ],
+   "beats": [
+    {
+     "text": "天黑之后，刘婆子先是吩咐爸带着那只大黑狗先出去，等过了午夜再将大黑狗牵到门口。虽然不知道为什么要这样，爸还是照做了。",
+     "source": "c7p33.1",
+     "role": "story",
+     "merge_group": "g5",
+     "est_sec": 3.25
+    },
+    {
+     "text": "农村人都睡得早，那个年月村子里都没有通电——基本上九点钟左右，村子就没动静了，静得有些可怕。",
+     "source": "c7p35.1",
+     "role": "texture",
+     "punctuates": "全村入夜空镜",
+     "est_sec": 3.25
+    },
+    {
+     "text": "转眼间就到了夜里的十一点。母亲虽然害怕，但也抱着“我”早早地睡下了——这件事情她帮不上什么忙。爷爷搬了一个长凳，摆放在院子中间，手里提着那把大刀，大刀上绑着一个红布条，红得像血。",
+     "source": "c7p39.1",
+     "role": "spine",
+     "merge_group": "g6",
+     "punctuates": "院中长凳提刀红布",
+     "est_sec": 3.25
+    },
+    {
+     "text": "刘婆子站在院子中间，手里拿着大烟袋，吧嗒吧嗒抽个没完——院子里烟雾缭绕，一双眼睛却死死地盯着门口的方向。",
+     "source": "c7p42.1",
+     "role": "spine",
+     "punctuates": "烟雾缭绕死盯门口",
+     "est_sec": 3.25
+    }
+   ],
+   "dialogue": [
+    {
+     "speaker": "刘婆子",
+     "addressee": "爷爷",
+     "line": "您那把刀可以对付尸鬼——那是一把杀过人的刀，而且还杀过不少小日本子，是一把杀生刃，妖魔鬼怪都怕这样的刀。",
+     "source": "c7p40.1",
+     "delivery": "守夜中低声"
+    }
+   ],
+   "sound": [
+    "烟袋吧嗒声"
+   ],
+   "inventions": [
+    {
+     "kind": "reported_speech_to_dialogue",
+     "support": "c7p40“刘婆婆说爷爷那把刀可以对付尸鬼……”转述拆出刘婆子对白（人称位移：爷爷那把刀→您那把刀），内容依源",
+     "plot_relevant": false
+    }
+   ],
+   "est_sec": 26.0
+  },
+  {
+   "fid": "f8",
+   "chapter": 7,
+   "scene": "S5 头七夜·异象降临（院中，章末）",
+   "source_chunks": [
+    "c7p43",
+    "c7p44",
+    "c7p45",
+    "c7p46",
+    "c7p47",
+    "c7p48",
+    "c7p49"
+   ],
+   "covered_chunks": [
+    "c7p43",
+    "c7p44",
+    "c7p45",
+    "c7p46",
+    "c7p47",
+    "c7p48",
+    "c7p49"
+   ],
+   "beats": [
+    {
+     "text": "十一点过后，又过了一段时间——诡异的事情发生了：先是院子里起了风，是那种黑色的旋风，在院子里不停地打转。",
+     "source": "c7p44.1",
+     "role": "spine",
+     "punctuates": "黑色旋风",
+     "est_sec": 3.25
+    },
+    {
+     "text": "同一时间，整个村子都沸腾了起来——所有的狗都跟着一起狂吠不止。但只是持续了几分钟，很快便安静下来，鸦雀无声。",
+     "source": "c7p45.1",
+     "role": "spine",
+     "merge_group": "g7",
+     "punctuates": "全村狗吠骤静",
+     "est_sec": 3.25
+    },
+    {
+     "text": "四周突然变得阴冷无比，坐在院子中间的爷爷顿时感觉汗毛直立了起来。这时候，院子外面突然传来了一阵儿脚步声，“咚咚”作响，听起来异常沉重，同时伴随着一股浓郁的腐臭味儿飘散了过来。",
+     "source": "c7p48.1",
+     "role": "spine",
+     "punctuates": "沉重脚步+腐臭",
+     "est_sec": 3.25
+    }
+   ],
+   "dialogue": [
+    {
+     "speaker": "刘婆子",
+     "addressee": "爷爷（院中众人）",
+     "line": "她来了！",
+     "source": "c7p49.1",
+     "delivery": "顿时紧张"
+    }
+   ],
+   "sound": [
+    "旋风卷院声",
+    "全村狗吠大作",
+    "骤静鸦雀无声",
+    "咚咚沉重脚步",
+    "腐臭（音效示意）"
+   ],
+   "inventions": [],
+   "est_sec": 10.75
+  }
+ ],
+ "meta": {
+  "reader": "r1",
+  "chapter": 7,
+  "scene_count": 5,
+  "conventions": {
+   "dialogue_verbatim": true,
+   "quotes": "full-width “” only",
+   "notes": "c7p1 skip（后话式预告，作者自掐信息，risk_ack 记 lost）；c7p13/c7p25/c7p27/c7p29/c7p36 skip（同拍已含/过渡）；c7p3+4、c7p9+10、c7p20+21、c7p31+32 compress；c7p5/6/7/9/11/17/40/41-42 转述拆台词（reported_speech_to_dialogue 登记于对应行）；c7p41 决意以神态拍载不落词"
+  }
+ },
+ "chapter_est_sec": 206.0
+}

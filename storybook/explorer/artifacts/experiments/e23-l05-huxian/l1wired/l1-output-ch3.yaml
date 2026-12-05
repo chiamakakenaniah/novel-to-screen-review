@@ -1,0 +1,499 @@
+meta:
+  chapter: 3
+  dialogue_budget: 60
+scenes:
+  - scene_id: C3S1
+    location: 吴家宅院
+    time_of_day: 日
+    setting_slug: 吴家宅院-日
+    interior: false
+    chapter: 3
+    source_fragments: [13]
+    wardrobe_note: |
+      大旱酷暑的单日场，无人换装。吴劫（首次出场）：三岁男童，白毛褪尽、狐相尽转、眉眼越长越秀气，着不合身的旧白布小褂、开裆裤，被毒日头晒得小脸通红；本场景仅他一人在场。
+    narrative_focus: 这场戏用空院与门缝把吴劫三年的孤立具象化——对玩伴的渴望被顶到极限，他下一场推门越界才有了必然性。
+    dressing_intent: |
+      白晃晃的日头当院直晒，四野无风，青砖院墙与院心地面晒得发白起碱；前景是墙根一团黑乎乎的蚂蚁窝与被冲出的小泥痕；院心那棵遭天雷劈过的焦黑老榆树枝干皴裂、雷痕犹在，撑起纵深骨架，正房门虚掩，堂屋深处的方桌上留着一碗野鸡血——他一天的口粮；色彩是晒褪了色的土黄与灰白，热浪里死寂得只剩蝉燥与孩子细碎的动静，氛围是酷暑空院的孤零零。
+    override_note:
+      changes:
+        - field: wardrobe_note
+          from: 男童吴劫穿小红花棉袄、开裆棉裤与虎头棉鞋
+          to: 吴劫着不合身的旧白布小褂、开裆裤——满村衣色灰黑、独他一身白
+          grounding: 视觉参考方向冲突规则——参考方向优先于阶段稿造型：吴劫专有一件不合身的旧白布小褂，众人灰黑、他独白；且本章大旱酷暑、日头毒辣、玩沙满头大汗，棉袄棉鞋与季节相悖；台账对其着装无约束
+          provenance: 场景库覆盖
+        - field: 全场角色命名（beats[].cast与dialogue[].speaker）
+          from: 男童吴劫、吴父、吴母、黄皮子狐狸群
+          to: 吴劫、父亲、小娟、妖狐眷属
+          grounding: 台账为命名权威——男童吴劫、吴父、吴母为阶段稿名，黄皮子狐狸群为阶段稿群体名，别名命中台账即用台账名
+          provenance: 同一指代归一
+        - field: beats[C3S2.B2].dialogue[].speaker
+          from: 年龄大点儿的小孩（无名个体）
+          to: 沙丘孩童
+          grounding: 无名群像中的个体以名单群体名承载（硬性规则4：单个人物属于名单里的群体时，用群体名表达），不另立个体名；该喊话逐字引自原文直接引语；台账缺口另记beat_ledger
+          provenance: 同一指代归一
+      note: null
+    beats:
+      - id: B1
+        cast: [吴劫]
+        action: |
+          大旱天日头毒辣，四野无风，浇地的大人全下了地，偌大的院子空落落的；三岁的吴劫乖巧得很，独自蹲在墙根对着蚂蚁窝撒尿取乐，看蚂蚁被冲散又聚拢，咧着嘴直乐。
+        dialogue: []
+        vo:
+          - line: 这几年来我一直独来独往，很少离开这个院子——大人不许自家孩子跟我玩，都说我是个天生的怪胎；村人也都知道我从不吃饭、只喝血，夜夜还有黄皮子和狐狸登门送礼，人人避我如蛇蝎。
+            kind: 旁白
+        visual_text: []
+        filler: false
+      - id: B2
+        cast: [吴劫]
+        action: |
+          院墙外忽然传来小孩嬉闹的说笑声，他玩兴一顿，小耳朵支棱起来，撒腿跑到院门口，扒着门缝往外瞧，鼻尖抵着门板。
+        dialogue: []
+        vo: []
+        visual_text: []
+        filler: false
+      - id: B3
+        cast: [吴劫]
+        action: |
+          门缝外，隔壁备来盖房的小沙丘上，四五个粗布衣衫的小孩正有说有笑地玩沙子；吴劫扒着门缝看得眼睛发亮，喉咙一动一动，手指抠着门板。
+        dialogue: []
+        vo:
+          - line: 我太想有个玩伴了，哪怕有个小孩跟我说句话也好。
+            kind: 内心独白
+        visual_text: []
+        filler: false
+  - scene_id: C3S2
+    location: 院门外沙丘
+    time_of_day: 日
+    setting_slug: 院门外沙丘-日
+    interior: false
+    chapter: 3
+    source_fragments: [14, 15]
+    wardrobe_note: |
+      承上场同日同时。吴劫：不合身的旧白布小褂、开裆裤。小胖子（首次出场）：三岁胖乎乎男孩，鼻下挂着两串大鼻涕，穿戴倒是干净齐整。沙丘孩童：四五个三五岁村童，粗布衣衫，无名群像、不立个体名。
+    narrative_focus: 吴劫头一回主动走出孤岛：群童以怪胎之名把他惊散，小胖子一个留下、一块糖，让他尝到生平第一份善意，也埋下以血回赠的祸根。
+    dressing_intent: |
+      新地点。日头把沙丘晒得白亮刺眼，沙粒干得发烫；前景是沙丘上散落的玩沙家什——小铲、小桶与半成的沙堆，孩童的脚印与跪痕密布；沙丘边缘贴着大片枯黄草丛，纵深尽头是吴家青砖院墙与黑木门，门缝一线阴影；色彩是燥白、土黄与院墙的青灰，热浪蒸腾；氛围是村童嬉闹的鲜活，衬出吴劫插不进去的孤单。
+    override_note: null
+    beats:
+      - id: B1
+        cast: [吴劫]
+        action: |
+          吴劫推开院门跑了过去，想跟那几个孩子一起玩；沙丘上的小孩回头看见他，霎时僵在原地，一个个露出惊恐的表情。
+        dialogue: []
+        vo: []
+        visual_text: []
+        filler: false
+      - id: B2
+        cast: [吴劫]
+        action: |
+          一个年龄大点儿的小孩指着吴劫放声大喊，几个孩子吓得丢下玩沙的家什，四散跑得没了踪影，只留一溜黄尘。
+        dialogue:
+          - speaker: 沙丘孩童
+            line: 怪胎来了，喝血的怪胎来了，谁跟他说话谁就要倒霉。
+        vo: []
+        visual_text: []
+        filler: false
+      - id: B3
+        cast: [吴劫]
+        action: |
+          沙丘上空落落只剩他一个，孤零零站在原地；他垂着小手瘪了瘪嘴，半晌，蹲下去捡起孩童们丢下的玩沙家什，自己玩了起来。
+        dialogue: []
+        vo: []
+        visual_text: []
+        filler: false
+      - id: B4
+        cast: [吴劫, 小胖子]
+        action: |
+          沙丘另一侧突然传来一个声音；他抬头一看——一个胖乎乎的小孩儿探出头来，跟他年纪差不多大，鼻下挂着两串大鼻涕，穿戴倒干净。
+        dialogue:
+          - speaker: 小胖子
+            line: 我们一起玩沙子吧？
+        vo: []
+        visual_text: []
+        filler: false
+      - id: B5
+        cast: [吴劫, 小胖子]
+        action: |
+          吴劫冲他咧嘴一笑，眼睛弯成月牙，拍了拍身边的沙地，往旁边挪了挪屁股。
+        dialogue:
+          - speaker: 吴劫
+            line: 好啊，一起玩，我们一起堆个大房子。
+        vo: []
+        visual_text: []
+        filler: false
+      - id: B6
+        cast: [吴劫, 小胖子]
+        action: |
+          两个孩子并排蹲在沙丘上撅着开裆裤玩沙子，小手翻飞，堆起半人高的大房子，玩得满头大汗，笑声不断。
+        dialogue: []
+        vo:
+          - line: 别人都跑了，就剩下这个小胖子——他跟我年纪相仿，都是不知道害怕的年纪。
+            kind: 旁白
+        visual_text: []
+        filler: false
+      - id: B7
+        cast: [吴劫, 小胖子]
+        action: |
+          玩了一会儿，小胖子忽然从身上掏出一块糖，献宝似的递过来，鼻涕泡一鼓一鼓。
+        dialogue:
+          - speaker: 小胖子
+            line: 糖，甜……
+        vo: []
+        visual_text: []
+        filler: false
+      - id: B8
+        cast: [吴劫, 小胖子]
+        action: |
+          吴劫愣了愣，接过来放进嘴里含着，腮帮子鼓鼓的，小脸上没什么表情，也没吐出来。
+        dialogue: []
+        vo:
+          - line: 除了血，我什么都没吃过——这糖含在嘴里，也没尝出什么滋味来。
+            kind: 旁白
+        visual_text: []
+        filler: false
+      - id: B9
+        cast: [吴劫, 小胖子]
+        action: |
+          他忽然凑到小胖子跟前，一边嚼着糖一边拍拍小胸脯，郑重其事地保证。
+        dialogue:
+          - speaker: 吴劫
+            line: 我也有好吃的，我给你拿，你等着。
+        vo:
+          - line: 他对我好，我也该对他好。
+            kind: 内心独白
+        visual_text: []
+        filler: false
+      - id: B10
+        cast: [吴劫, 小胖子]
+        action: |
+          说罢他撒腿跑向院门，一眨眼又屁颠屁颠跑回来，双手捧着一只粗瓷大碗，碗里小半碗暗红的野鸡血，捧得小心翼翼。
+        dialogue: []
+        vo: []
+        visual_text: []
+        filler: false
+      - id: B11
+        cast: [吴劫, 小胖子]
+        action: |
+          小胖子好奇地凑过来，不知道碗里是什么；吴劫仰头示范，咕咚喝了一大口，嘴上沾得红彤彤，冲他咧嘴一笑。
+        dialogue: []
+        vo: []
+        visual_text: []
+        filler: false
+      - id: B12
+        cast: [吴劫, 小胖子]
+        action: |
+          小胖子咯咯直笑，有样学样地端起碗，才喝了一口就没了手劲，一碗野鸡血哗啦全洒在自己身上，血糊糊一片。
+        dialogue: []
+        vo: []
+        visual_text: []
+        filler: false
+      - id: B13
+        cast: [吴劫, 小胖子]
+        action: |
+          吴劫僵在原地，看看空了的碗，又看看血糊糊的小胖子，小脸一皱，一时不知如何是好。
+        dialogue: []
+        vo:
+          - line: 那是我一天的口粮，全洒了……
+            kind: 内心独白
+        visual_text: []
+        filler: false
+  - scene_id: C3S3
+    location: 院门外沙丘
+    time_of_day: 日
+    setting_slug: 院门外沙丘-日
+    interior: false
+    chapter: 3
+    source_fragments: [16, 17]
+    wardrobe_note: |
+      承上场同一时地：吴劫旧白布小褂前襟溅了血点；小胖子前襟血糊糊。老三媳妇（首次出场）：不到三十岁的悍蛮村妇，体格粗壮，头发胡乱挽髻，穿深色粗布衣裤。爷爷（本章首次出场）：六十多岁清瘦老农，灰白短发、皱纹深刻，深灰色对襟布褂、黑布鞋，扛一把旧锄头进场（撂在沙地后未再拿起）。
+    narrative_focus: 恶妇把三岁孩子的善意定成罪状当众毒打，草丛里的绿眼冷冷记下这笔账——爷爷赶到护住的只是当下，护不住已经在转的因果。
+    dressing_intent: |
+      承上场同地：白亮沙丘、枯黄草丛、青灰院墙；前景兴趣点移到沙地上翻倒的粗瓷空碗与滩开的暗红血渍；草丛在侧后铺开，绿油油的眼睛自草缝间次第亮起，成为燥白天地里唯一冷色的光；色彩是黄土、血污的黑与那一点幽绿；氛围从孩童的鲜活陡转为暴戾，与被无声注视的阴冷。
+    override_note: null
+    beats:
+      - id: B1
+        cast: [老三媳妇, 吴劫, 小胖子]
+        action: |
+          身后陡然爆出一声歇斯底里的哀嚎——小胖子的娘老三媳妇快步冲了过来，脸色铁青，二话不说，一把提溜起吴劫的衣领。
+        dialogue:
+          - speaker: 老三媳妇
+            line: 你个怪胎，天杀的！竟然敢害我儿子！
+        vo: []
+        visual_text: []
+        filler: false
+      - id: B2
+        cast: [老三媳妇, 吴劫]
+        action: |
+          她手臂一抡，把吴劫狠狠甩出去老远，孩子重重砸在沙地上，摔得生疼，趴在地上哇哇大哭起来。
+        dialogue: []
+        vo: []
+        visual_text: []
+        filler: false
+      - id: B3
+        cast: [吴劫, 老三媳妇, 妖狐眷属]
+        action: |
+          哭的空当，吴劫泪眼朦胧，忽然瞧见不远的草丛里，几双绿油油的眼睛一眨不眨——盯着他，也在盯着老三媳妇。
+        dialogue: []
+        vo: []
+        visual_text: []
+        filler: false
+      - id: B4
+        cast: [老三媳妇, 小胖子]
+        action: |
+          老三媳妇一把抱起小胖子，心疼地上下查看，见他并没受伤、只是血洒了一身，悬着的心才略略落地，脸上却仍不见缓。
+        dialogue: []
+        vo: []
+        visual_text: []
+        filler: false
+      - id: B5
+        cast: [老三媳妇, 吴劫, 小胖子]
+        action: |
+          她仍不解气，抱着儿子冲到哇哇大哭的吴劫身旁，抬脚狠狠踢了两下；三岁的孩子一脚就被踢出去老远。
+        dialogue:
+          - speaker: 老三媳妇
+            line: 你个天杀的小畜生，竟然敢喂我儿子喝血，看我不打死你。
+        vo: []
+        visual_text: []
+        filler: false
+      - id: B6
+        cast: [吴劫]
+        action: |
+          吴劫蜷在沙地上，疼得小脸煞白，一抽一抽地倒着气，连哭都哭不出来了。
+        dialogue: []
+        vo: []
+        visual_text: []
+        filler: false
+      - id: B7
+        cast: [爷爷, 老三媳妇, 吴劫]
+        action: |
+          千钧一发，爷爷扛着锄头从地里赶了回来，一眼看见老三媳妇还在打孙子，把锄头往地上一撂，冲过去一把将她推开。
+        dialogue:
+          - speaker: 爷爷
+            line: 老三他媳妇，你打我孙子干啥？
+        vo: []
+        visual_text: []
+        filler: false
+      - id: B8
+        cast: [老三媳妇, 爷爷, 小胖子]
+        action: |
+          老三媳妇抱着孩子叉腰站定，怒不可遏，指着爷爷叫嚷，唾沫星子直飞。
+        dialogue:
+          - speaker: 老三媳妇
+            line: 你还好意思问，你问问这个怪胎都干了啥，他竟然喂我儿子喝血，万一吃出个好歹来，我让你们老吴家抵命！
+        vo: []
+        visual_text: []
+        filler: false
+      - id: B9
+        cast: [爷爷, 吴劫]
+        action: |
+          爷爷顾不得理论，把吴劫从地上抱起来；孩子哭成了泪人，他心里一阵心疼，粗糙的大手轻轻拍着孙子的背。
+        dialogue: []
+        vo: []
+        visual_text: []
+        filler: false
+      - id: B10
+        cast: [爷爷, 小胖子, 老三媳妇]
+        action: |
+          他再去看那小胖子，当即吓了一跳——一碗血全撒在孩子身上，血糊糊的，看着十分吓人。
+        dialogue: []
+        vo: []
+        visual_text: []
+        filler: false
+      - id: B11
+        cast: [爷爷, 吴劫, 老三媳妇, 小胖子]
+        action: |
+          爷爷看看孙子嘴上的血渍，又看看小胖子，脸色变了几变，终究把火气咽了下去，抱着吴劫连声赔罪。
+        dialogue: []
+        vo:
+          - line: 这血我喝了没事儿，可一般的小孩儿沾了口肯定要出问题——爷爷自知理亏，说不得什么。
+            kind: 旁白
+        visual_text: []
+        filler: false
+      - id: B12
+        cast: [爷爷, 吴劫, 老三媳妇, 小胖子]
+        action: |
+          赔完罪，爷爷抱着吴劫往家走；老三媳妇抱着血糊糊的小胖子，在后头不依不饶地跟了上来。
+        dialogue: []
+        vo: []
+        visual_text: []
+        filler: false
+  - scene_id: C3S4
+    location: 吴家宅院
+    time_of_day: 日
+    setting_slug: 吴家宅院-日
+    interior: false
+    chapter: 3
+    source_fragments: [17]
+    wardrobe_note: |
+      承上场同时——爷爷抱着前襟溅血点的吴劫跨进院门，老三媳妇抱着血糊糊的小胖子追至门口堵骂；围观邻居为无名村人群像，不立名。
+    narrative_focus: 恶妇堵门叫骂、邻人围观，把吴家理亏示众的处境钉在大门口——人间的骂声与草丛里的注视叠在一处，为次日血案上闩。
+    dressing_intent: |
+      场景移到吴家宅院院门一带：黑木门板与青砖门垛立在前，门环被撞得微微晃动；门内一线是院心焦黑老榆树与白亮亮的日头；门外黄土道上人影越攒越多，围拢的村人远远站着看；色彩是青灰门墙、深色人群与沙尘的黄；氛围是当众受辱的燥热，与侧后草丛那一点不动声色的绿。
+    override_note: null
+    beats:
+      - id: B1
+        cast: [老三媳妇, 小胖子]
+        action: |
+          老三媳妇抱着血糊糊的小胖子追到吴家大门口，堵着门跳脚破口大骂，指名道姓，一句比一句难听。
+        dialogue: []
+        vo: []
+        visual_text: []
+        filler: false
+      - id: B2
+        cast: [爷爷, 吴劫]
+        action: |
+          爷爷抱着吴劫跨进院门往屋里去，铁青着脸不还嘴；骂声传出老远，左邻右舍闻声赶出门来，远远围在门口看热闹。
+        dialogue: []
+        vo: []
+        visual_text: []
+        filler: false
+      - id: B3
+        cast: [吴劫, 老三媳妇, 妖狐眷属]
+        action: |
+          吴劫趴在爷爷肩头回望——门口的人越围越多，那恶婆娘还在骂；而草丛里几双绿油油的眼睛一眨不眨，仍旧盯着她。
+        dialogue: []
+        vo: []
+        visual_text: []
+        filler: false
+  - scene_id: C3S5
+    location: 吴家堂屋
+    time_of_day: 日
+    setting_slug: 吴家堂屋-日
+    interior: true
+    chapter: 3
+    source_fragments: [18]
+    wardrobe_note: |
+      承上场同日，无人换装：吴劫泪脸未干、前襟血点、膝头沙土；爷爷深灰色对襟布褂沾着地里的尘土汗碱，锄头撂在门外沙丘边，未随人进屋。
+    narrative_focus: 祖孙对答把白天的事故还原成一颗好心——吴劫名字里十八道劫数的来历重被点起，为这个不设防的孩子往后每一次越界定调。
+    dressing_intent: |
+      堂屋光线昏暗，方桌条凳与土炕沉在半明半暗里，麻纸窗滤进一方白亮亮的日光，照见浮尘缓缓浮动；门外的白光与屋里的阴凉对出内外两重天地；色彩是老木头的暗褐与土墙的灰黄；氛围是酷暑午后一场骂不出口的心疼。
+    override_note: null
+    beats:
+      - id: B1
+        cast: [爷爷, 吴劫]
+        action: |
+          回到堂屋，爷爷把孙子从肩上放下来，沉着脸盯了他半晌，才压着嗓子开口问。
+        dialogue:
+          - speaker: 爷爷
+            line: 小劫，不是让你好好的在家里呆着么，你跑出去干什么？
+        vo:
+          - line: 小劫是我的小名，大名叫吴劫——吴半仙说我是应劫之人，一辈子有十八劫，所以爷爷就给我取了这个名字。
+            kind: 旁白
+        visual_text: []
+        filler: false
+      - id: B2
+        cast: [吴劫]
+        action: |
+          吴劫垂着小脑袋，抽抽噎噎，一边抹泪一边小声答，声音断断续续。
+        dialogue:
+          - speaker: 吴劫
+            line: 玩……我想跟他们玩，他给我糖吃，我给他好吃的……
+        vo: []
+        visual_text: []
+        filler: false
+      - id: B3
+        cast: [爷爷, 吴劫]
+        action: |
+          爷爷听罢不由得一声长叹，无可奈何，伸出粗糙的大手，把抽噎的孙子揽过来拍了拍背。
+        dialogue: []
+        vo:
+          - line: 孩子心性，只觉得把自己最珍贵的东西送给小朋友便是好，哪里有什么坏心眼。
+            kind: 旁白
+        visual_text: []
+        filler: false
+  - scene_id: C3S6
+    location: 吴家堂屋
+    time_of_day: 傍晚
+    setting_slug: 吴家堂屋-傍晚
+    interior: true
+    chapter: 3
+    source_fragments: [18]
+    wardrobe_note: |
+      同日入暮，承上场。父亲（本章首次出场）：三十多岁壮实青年农民，短黑发、浓眉方脸，深蓝色粗布对襟褂、黑布鞋，浇地归来一身泥汗。小娟（本章首次出场）：二十多岁年轻农妇，乌发挽髻，枣红色粗布斜襟褂，裤脚沾泥。吴劫泪痕未干、前襟血点。
+    narrative_focus: 父母的二次训诫落下禁足令，全家都当风波已过——这场戏以一句旁白戳破这份侥幸，收住全弧的同时把真正的劫数推到门外。
+    dressing_intent: |
+      傍晚的堂屋，麻纸窗透进最后一层橘红暮光，屋里一层层暗下去；方桌条凳的轮廓渐渐发沉，院外蝉声歇了；色彩从土黄沉入青灰，一屋子人影昏昏；氛围是劳作归家的疲乏、余怒未消，与山雨欲来前的安静。
+    override_note: null
+    beats:
+      - id: B1
+        cast: [父亲, 小娟, 吴劫]
+        action: |
+          天色擦黑，浇了一天地的父亲和小娟一进堂屋就听说了这事，两口子的脸当场沉了下来；吴劫缩在条凳上，头垂得更低。
+        dialogue: []
+        vo: []
+        visual_text: []
+        filler: false
+      - id: B2
+        cast: [父亲, 小娟, 吴劫]
+        action: |
+          父亲沉着脸把吴劫狠狠教训了一顿，小娟红着眼圈在旁数落，末了撂下话——往后再也不许他出门。
+        dialogue: []
+        vo: []
+        visual_text: []
+        filler: false
+      - id: B3
+        cast: [父亲, 小娟, 爷爷, 吴劫]
+        action: |
+          骂声歇了，堂屋静下来，一家人各自安顿，谁也没再提这事；吴劫蔫蔫地缩在炕角，攥着小衣角睡着了。
+        dialogue: []
+        vo:
+          - line: 家里人都以为这件事情就这样过去了，其实才只是刚刚开始。
+            kind: 旁白
+        visual_text: []
+        filler: false
+  - scene_id: C3S7
+    location: 后山
+    time_of_day: 晨
+    setting_slug: 后山-晨
+    interior: false
+    chapter: 3
+    source_fragments: [18]
+    wardrobe_note: |
+      次日清晨。老三媳妇（尸体）：仍是那身深色粗布衣裤、头发散乱——死状惨烈，尸身千疮百孔、没有一块好肉，一只脚被啃得只剩白骨；发现尸体的村人为无名群像，不立个体名。
+    narrative_focus: 全弧收口的一记闷雷——老三媳妇横尸后山、那只踢过孩子的脚被啃到见骨，把第二劫从村人传言变成眼前的报应实景，嫌疑也随之钉回吴家。
+    dressing_intent: |
+      次日清晨的后山：低斜的晨光贴着荒山扫过来，草叶上没有露水，只有干尘；前景是乱石间那具被野兽啃烂的女尸——成片咬痕、暗干发黑的血污，一只脚只剩森森白骨；四周枯黄乱草被踩踏出一片狼藉，纵深是层叠灰黄的山脊与铅白的天；色彩是枯黄、灰褐与血污的黑；氛围是大旱荒山死寂的晨，惨烈得无处躲藏。
+    override_note: null
+    beats:
+      - id: B1
+        cast: []
+        action: |
+          次日清晨，上山的村人拨开齐腰的枯草，脚步猛地钉住，一声变了调的惊叫撕开荒山的死寂。
+        dialogue: []
+        vo: []
+        visual_text: []
+        filler: false
+      - id: B2
+        cast: [老三媳妇]
+        action: |
+          乱石间躺着老三媳妇的尸身——千疮百孔、伤痕累累，浑身上下没有一块好肉，不知被什么野兽咬过，血污干结发黑。
+        dialogue: []
+        vo: []
+        visual_text: []
+        filler: false
+      - id: B3
+        cast: [老三媳妇]
+        action: |
+          她一只脚被啃得只剩下了骨头，森森白骨戳出裤脚；闻声赶来的村人围在几步开外，捂着嘴连连后退，没人敢近前。
+        dialogue: []
+        vo:
+          - line: 而那只被啃得只剩骨头的脚，正是头一天踢过我的那只。
+            kind: 旁白
+        visual_text: []
+        filler: false
+beat_ledger:
+  - id: BL1
+    scene_ref: C3S2
+    novel_beat: 沙丘上惊散的四五个村中小孩（三五岁不等、粗布衣衫）——台账之外的无名群像：C3S1门缝所见、C3S2之B1惊恐僵住与B2闻声四散皆为此群；B2那句怪胎喝血的指认喊话出自其中年龄大点儿的小孩，以名单群体名沙丘孩童作speaker承载，逐字引自原文直接引语，未立个体名。
+    status: new-entity-gap
+    proposal: 建议L0.5台账增补无名群像实体沙丘孩童（四五个村童、见吴劫即惊叫四散）；若增补，B2之speaker可径用台账名，C3S1之override_note留痕随之并档。
+  - id: BL2
+    scene_ref: C3S4
+    novel_beat: 门口叫骂引来的围观邻居——原文只言引来不少邻居围观，台账之外的无名村人群像：B2中远远围拢看热闹，未立名、未赋个体形象、未发明对白。
+    status: new-entity-gap
+    proposal: 无名群像处理即可；若下游需要正面戏份，建议L0.5台账增补九山村村人群体实体（与台账九山村世界观挂钩，供村中公论场面复用）。
+  - id: BL3
+    scene_ref: C3S7
+    novel_beat: 次日清晨在后山发现老三媳妇尸体的村人——原文仅言有人在后山发现了尸体，台账之外的无名群像：B1惊叫、B3围拢后退不敢近前，均为场面调度，未立名、未发明对白。
+    status: new-entity-gap
+    proposal: 无名群像处理即可；若下游要将发现过程正面展开，建议与BL2同法增补村人群像实体后回补。

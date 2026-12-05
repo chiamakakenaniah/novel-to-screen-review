@@ -1,0 +1,51 @@
+{
+  "success": true,
+  "query": "中国传统寿衣 图片",
+  "count": 6,
+  "ranked": true,
+  "captioned_count": 6,
+  "results": [
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/5acd35b90466.jpg",
+      "caption": "八款中式唐装展示图，包含文字：八·款·可·选、万福团 蓝色、万福团 赭红、福禄寿 蓝色、福禄寿 棕色、龙腾盛世 蓝色、龙腾盛世 赭红、鹤翔 蓝色、鹤翔 棕色。",
+      "source": "淘宝百科- Taobao",
+      "original_width": "1440px",
+      "original_height": "1440px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/c7e675f3dad0.jpg",
+      "caption": "红色福寿团纹中式寿衣，含文字：天福系列-福寿团、天顺祥。",
+      "source": "北京公墓网",
+      "original_width": "790px",
+      "original_height": "1425px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/eaf871e2e44b.jpg",
+      "caption": "蓝色龙纹刺绣唐装，含品牌水印及多处文字说明。",
+      "source": "淘宝好物网- Taobao",
+      "original_width": "1814px",
+      "original_height": "1814px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/676a7df95420.jpg",
+      "caption": "红色中式花纹服装，图中包含大量文字信息。",
+      "source": "天顺祥殡葬官网",
+      "original_width": "1500px",
+      "original_height": "2260px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/c943a520ec56.jpg",
+      "caption": "紫金丝缎寿衣旗袍，紫底金竹叶纹，文字：壽衣-旗袍、絲緞-紫金、萬萬發、ESTABLISHED IN 1984（有logo印章）。",
+      "source": "萬萬發企業有限公司",
+      "original_width": "988px",
+      "original_height": "988px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/4202942d454c.jpg",
+      "caption": "图中包含大量文字信息，有深泽县万顺纸制品加工厂水印。",
+      "source": "淘集运",
+      "original_width": "1280px",
+      "original_height": "1280px"
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "success": true,
+  "query": "旱烟袋烟袋锅子老人抽烟特写",
+  "count": 6,
+  "ranked": true,
+  "captioned_count": 6,
+  "results": [
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/fa46c3914e7d.jpeg",
+      "caption": "男子用打火机点燃嘴叼的香烟，烟雾缭绕。",
+      "source": "health.baidu.com",
+      "original_width": "1242px",
+      "original_height": "828px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/408e0b31d04f.jpeg",
+      "caption": "竹筐装满干枯茶叶，上放白色纸卷和纸巾，背景有茶壶。",
+      "source": "health.baidu.com",
+      "original_width": "1086px",
+      "original_height": "798px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/61e1fb4c5b77.jpeg",
+      "caption": "黑色背景中一支燃烧的香烟，烟雾缭绕形态优美。",
+      "source": "health.baidu.com",
+      "original_width": "1242px",
+      "original_height": "978px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/2765fa89f397.jpeg",
+      "caption": "黑色背景下点燃的香烟，烟雾形成骷髅形状，寓意吸烟有害健康。",
+      "source": "health.baidu.com",
+      "original_width": "1200px",
+      "original_height": "960px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/63a6ce26c8de.jpg",
+      "caption": "图片包含大量文字信息，为孔庆东《口号万岁》序言“答客十六问”，无需完整输出。",
+      "source": "Scribd",
+      "original_width": "768px",
+      "original_height": "1024px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/b418e491d63a.jpg",
+      "caption": "图片显示大量乱码方块字符（豆腐块），无法识别具体文字内容，疑似字体缺失或文字渲染错误。",
+      "source": "Scribd",
+      "original_width": "768px",
+      "original_height": "1024px"
+    }
+  ]
+}

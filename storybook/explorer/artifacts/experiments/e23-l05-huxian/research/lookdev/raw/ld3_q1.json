@@ -1,0 +1,374 @@
+[
+ {
+  "id": "2927ad68-01be-4dca-8bf4-f441c19ed6e2",
+  "film_id": "9cbca325-ea26-4e03-adba-95417bb8e25f",
+  "type": "scene_still",
+  "media_url": "https://pub-af51a02c20b54138b1fc89c4dac0950b.r2.dev/films/tt0102587/images/20251002_010319_ea753c00.jpg",
+  "metadata": {
+   "r2_key": "films/tt0102587/images/20251002_010319_ea753c00.jpg",
+   "file_size": 295098,
+   "film_info": "Only Yesterday\n (1991) Directed By: Isao Takahata. Description: A twenty-seven-year-old office worker travels to the countryside while reminiscing about her childhood in Tokyo.. Stars: Miki Imai, Toshir\u00f4 Yanagiba, Yoko Honna. Writers: Hotaru Okamoto, Yuuko Tone, Isao Takahata.",
+   "created_at": "2025-10-02T01:03:19.555673+00:00",
+   "source_url": "https://m.media-amazon.com/images/M/MV5BOGYzOTg0NDYtN2Q5ZC00ZDcyLTkxYzAtZmYwNzc4NTlmZjZhXkEyXkFqcGc@._V1_.jpg",
+   "techniques": {
+    "lens": "standard/normal lens; shallow depth of field to keep foreground clear",
+    "mood": "serenity; nostalgia; domestic tranquility",
+    "lighting": "soft, ambient dusk light; muted shadows; warm interior glow",
+    "shot_type": "establishing",
+    "composition": "foreground action; three characters form depth; table as anchor; background landscape creates horizon line",
+    "performance": "subtle, naturalistic; gentle smiles; relaxed posture; domestic choreography",
+    "camera_angle": "eye-level; wide shot capturing multiple figures and setting",
+    "color_palette": "desaturated pastels; cool twilight with warm skin tones",
+    "production_design": "period-appropriate, modest furnishings; ceramic teaware; milk carton; apron; hat; fan; outdoor kitchen setting"
+   },
+   "description": "Scene still from Only Yesterday (1991): a family moment at dusk in a rustic outdoor area. A young woman is washing dishes at a table laden with a milk carton, teapots, bowls, and condiments while an older woman or man sits nearby with a gentle smile. A fan and a wooden building backdrop, hills in the distance, and a woman in a hat and apron occupy the background, hinting at daily domestic life and memory. The color palette uses soft, warm tones with cool blue evening sky, conveying a calm, reflective mood. The composition places the table in the foreground as the human center of activity, with characters arranged in a vertical line and interest spread across the scene. This frame captures ordinary chores as a psychological moment, blending past and present through domestic ritual and subtle expressions.",
+   "content_type": "image/jpeg",
+   "local_filename": "image_01750.jpg"
+  },
+  "status": "indexed",
+  "similarity": 0.375899428980019,
+  "reranker_score": 0.7098233103752136,
+  "diversity_score": 0.7098233103752136
+ },
+ {
+  "id": "77a63655-3854-4af5-816f-8a740f66cd95",
+  "film_id": "9cbca325-ea26-4e03-adba-95417bb8e25f",
+  "type": "scene_still",
+  "media_url": "https://pub-af51a02c20b54138b1fc89c4dac0950b.r2.dev/films/tt0102587/images/20251002_010416_6e8915ff.jpg",
+  "metadata": {
+   "r2_key": "films/tt0102587/images/20251002_010416_6e8915ff.jpg",
+   "file_size": 405801,
+   "film_info": "Only Yesterday\n (1991) Directed By: Isao Takahata. Description: A twenty-seven-year-old office worker travels to the countryside while reminiscing about her childhood in Tokyo.. Stars: Miki Imai, Toshir\u00f4 Yanagiba, Yoko Honna. Writers: Hotaru Okamoto, Yuuko Tone, Isao Takahata.",
+   "created_at": "2025-10-02T01:04:16.841247+00:00",
+   "source_url": "https://m.media-amazon.com/images/M/MV5BZjFiZmU2MTMtYzk0OS00ZDVlLWJmNTQtMTYzN2E3MmEwMTc2XkEyXkFqcGc@._V1_.jpg",
+   "techniques": {
+    "lens": "standard, medium focal length",
+    "mood": "serenity with quiet tension",
+    "lighting": "naturalistic, soft, even daylight",
+    "shot_type": "medium",
+    "composition": "rule of thirds, foreground characters, depth from background",
+    "performance": "subdued, attentive facial expressions, restrained gestures",
+    "camera_angle": "eye-level, medium shot",
+    "color_palette": "desaturated yet warm, pastel tones",
+    "production_design": "period-appropriate rural attire, baskets, village backdrop"
+   },
+   "description": "The image presents an illustrated, still frame from the film, showing two young women in a village setting with baskets, suggesting a moment of dialogue or action3 about daily life. The style and color palette hint at the film's introspective mood as the character in the foreground contemplates or reacts to her surroundings. It reads as a narrative capture rather than a posed portrait or outside promotional material, aligning with a moment of memory or everyday activity central to the character\u2019s reminiscence. The composition centers the two figures, with one facing the other, creating a subtle tension between memory and present skip. The background features a rural landscape, adding depth and context to the scene. Overall, the frame functions as a scene still, conveying character dynamics and thematic tone rather than a generic poster or non-narrative image.",
+   "content_type": "image/jpeg",
+   "local_filename": "image_01820.jpg"
+  },
+  "status": "indexed",
+  "similarity": 0.39062502045773,
+  "reranker_score": 0.7053576707839966,
+  "diversity_score": 0.6841969406604766
+ },
+ {
+  "id": "87609406-c087-4852-9323-ba6c3c7c3655",
+  "film_id": "eecc8939-523d-4d75-8432-5733dc1629f7",
+  "type": "scene_still",
+  "media_url": "https://cdn.flick.art/films/tt8185182/images/20260221_055456_5318ff9d.jpg",
+  "metadata": {
+   "r2_key": "films/tt8185182/images/20260221_055456_5318ff9d.jpg",
+   "file_size": 68962,
+   "film_info": "Long Day's Journey Into Night\n (2018) Directed By: Bi Gan. Description: A man went back to Guizhou, found the tracks of a mysterious woman. He recalls the summer he spent with her twenty years ago.. Stars: Tang Wei, Jue Huang, Sylvia Chang. Writers: Bi Gan.",
+   "created_at": "2026-02-21T05:54:56.642060+00:00",
+   "source_url": "https://m.media-amazon.com/images/M/MV5BZjMyMGNhZjItMmNkNy00MDUzLTk1YTAtMWZmZWNlODM4YjFjXkEyXkFqcGc@._V1_.jpg",
+   "techniques": {
+    "lens": "Normal to shallow depth of field; subtle separation from background.",
+    "mood": "Intimate, contemplative, somber.",
+    "lighting": "Low-key, natural ambient; blue-green color temperature for evening mood.",
+    "shot_type": "Medium shot, head-and-shoulders, slight downward tilt.",
+    "composition": "Rule of thirds; subject off-center; foreground object creates visual tension.",
+    "performance": "Calm, closed eyes; restrained movement; ritual-like posture.",
+    "camera_angle": "Eye-level to slightly below, intimate framing.",
+    "color_palette": "Cool desaturated tones with hints of warm skin tones.",
+    "production_design": "Modest rural attire; large head-drying device; weathered, domestic environment."
+   },
+   "description": "The image shows a woman outdoors at dusk, with a large round object (a hair dryer?) balanced on her head like a protective contraption. Subtitles read, \u201calways hanging out with Wildcat.\u201d The scene feels framed as a quiet, intimate moment, suggesting memory or ritual. The lighting is cool and dim, the background softly blurred, emphasizing the subject\u2019s closed eyes and stillness. The composition centers the woman in the lower left, creating negative space that implies an unseen interior or memory. Costuming appears modest, with patterned blouse and a wrapped head covering, hinting at rural life and daily ritual. The object on her head adds a surreal, almost ceremonial element, implying superstition or cultural habit. The mood is contemplative, with a hint of melancholy or ritual reverence. The shot reads as a real moment within the narrative rather than a promotional image, anchored by naturalistic performance and environmental texture. The presence of subtitles indicates dialogue in the scene, reinforcing its role as a narrative beat rather than a still from outside the story. Overall, it functions as a true scene still: a captured, meaningful moment within the character\u2019s inner world. ",
+   "content_type": "image/jpeg",
+   "local_filename": "image_00603.jpg"
+  },
+  "status": "indexed",
+  "similarity": 0.518822206012238,
+  "reranker_score": 0.6755680441856384,
+  "diversity_score": 0.6755680441856384
+ },
+ {
+  "id": "a2fd295a-4298-41c0-98df-4fd3771bc0c4",
+  "film_id": "9cbca325-ea26-4e03-adba-95417bb8e25f",
+  "type": "scene_still",
+  "media_url": "https://pub-af51a02c20b54138b1fc89c4dac0950b.r2.dev/films/tt0102587/images/20251002_010333_156397ff.jpg",
+  "metadata": {
+   "r2_key": "films/tt0102587/images/20251002_010333_156397ff.jpg",
+   "file_size": 266471,
+   "film_info": "Only Yesterday\n (1991) Directed By: Isao Takahata. Description: A twenty-seven-year-old office worker travels to the countryside while reminiscing about her childhood in Tokyo.. Stars: Miki Imai, Toshir\u00f4 Yanagiba, Yoko Honna. Writers: Hotaru Okamoto, Yuuko Tone, Isao Takahata.",
+   "created_at": "2025-10-02T01:03:34.094052+00:00",
+   "source_url": "https://m.media-amazon.com/images/M/MV5BYmM5OGJkMWUtMTJiNC00MzgxLTgyMzItZGFkZTI5Yzg5MmRhXkEyXkFqcGc@._V1_.jpg",
+   "techniques": {
+    "lens": "standard, slightly flattened perspective",
+    "mood": "intimate, understated nostalgia",
+    "lighting": "soft, naturalistic; warm key with cool ambient shadows",
+    "shot_type": "medium",
+    "composition": "framing centers two characters; doorway acts as a natural border",
+    "performance": "subtle, surprised expression; calm, attentive posture",
+    "camera_angle": "eye-level, two-shot composition",
+    "color_palette": "desaturated warm tones with cool blues",
+    "production_design": "period-appropriate clothing; rural interior; period-accurate props"
+   },
+   "description": "The image shows a framed moment inside a rural dwelling at dusk, with a man in a wide-brimmed hat facing a woman whose back is to the camera. The animation style is soft and painterly, with muted earthy tones and gentle lighting suggesting late afternoon transitioning to evening. The man\u2019s surprised expression and the woman\u2019s calm posture imply a personal, intimate exchange pivotal to the narrative. There is a sense of memory-recollection through the domestic setting, hinting at a retrospective mood rather than a high-tension scene. The composition centers the two figures in close physical proximity, framed by doorway elements and a visible exterior landscape that hints at a broader countryside memory. The color palette leans warm with cool shadows, reinforcing a reflective tone. The image is a scene still, likely a moment of character interaction that conveys thematic nostalgia and ordinary life as the protagonist recalls childhood. The linework and color grading are consistent with the film\u2019s hand-drawn animation aesthetic, emphasizing everyday honesty over cinematic spectacle.",
+   "content_type": "image/jpeg",
+   "local_filename": "image_01768.jpg"
+  },
+  "status": "indexed",
+  "similarity": 0.365425359617482,
+  "reranker_score": 0.6412264704704285,
+  "diversity_score": 0.6027528822422027
+ },
+ {
+  "id": "701546d5-3cbb-43bf-985f-73d275bb696b",
+  "film_id": "9cbca325-ea26-4e03-adba-95417bb8e25f",
+  "type": "scene_still",
+  "media_url": "https://pub-af51a02c20b54138b1fc89c4dac0950b.r2.dev/films/tt0102587/images/20251002_010233_f7ca0789.jpg",
+  "metadata": {
+   "r2_key": "films/tt0102587/images/20251002_010233_f7ca0789.jpg",
+   "file_size": 359283,
+   "film_info": "Only Yesterday\n (1991) Directed By: Isao Takahata. Description: A twenty-seven-year-old office worker travels to the countryside while reminiscing about her childhood in Tokyo.. Stars: Miki Imai, Toshir\u00f4 Yanagiba, Yoko Honna. Writers: Hotaru Okamoto, Yuuko Tone, Isao Takahata.",
+   "created_at": "2025-10-02T01:02:33.416744+00:00",
+   "source_url": "https://m.media-amazon.com/images/M/MV5BNzc0NWIxNmItYzg3Yi00MWRkLWI4ZWItYzUzNjJiNjk0NTFjXkEyXkFqcGc@._V1_.jpg",
+   "techniques": {
+    "lens": "n/A (animation: cel shading rather than real lens)",
+    "mood": "nostalgic, intimate, domestic",
+    "lighting": "warm practical light; low-key ambient glow",
+    "shot_type": "medium; three characters centered",
+    "composition": "rule of thirds; foreground tools, mid-ground figures, background textures",
+    "performance": "calm, focused; gentle gestures, quiet work",
+    "camera_angle": "eye-level; static, as if framed like a painting",
+    "color_palette": "desaturated warm tones; muted reds and creams",
+    "production_design": "period-evocative kitchen; aprons, scale, bowls, baskets, wooden floor"
+   },
+   "description": "Scene_still? The image appears to be a still from a film, but it resembles a stylized, possibly translated or promotional animation sequence rather than a live-action frame. The composition shows three figures kneeling on a striped mat, sorting red circular objects on a wooden floor, with kitchen-like elements (scales, bowls) and a single hanging light. The lighting is warm and soft, suggesting an intimate, domestic moment. The characters wear simple 1950s-60s attire (aprons), and the setting has worn, homely textures, implying a period-piece kitchen scene. The image\u2019s flat, cel-shaded look and bold color blocks suggest animation rather than a photographic frame, which complicates direct attribution to a live-action Still from Only Yesterday (1991). If this is a still, it likely functions as a montage or memory sequence emphasizing domestic labor and family routine rather than a single, concrete shot. Overall, the image reads as a narrative moment focused on everyday labor, memory, and familial warmth, with a design that leans toward animated interpretation more than a literal frame from the live-action film.",
+   "content_type": "image/jpeg",
+   "local_filename": "image_01691.jpg"
+  },
+  "status": "indexed",
+  "similarity": 0.364323522388786,
+  "reranker_score": 0.6261911392211914,
+  "diversity_score": 0.5698339366912842
+ },
+ {
+  "id": "a7e4f2dd-0af8-4ec3-b6c6-1ee878e1cc05",
+  "film_id": "eecc8939-523d-4d75-8432-5733dc1629f7",
+  "type": "scene_still",
+  "media_url": "https://cdn.flick.art/films/tt8185182/images/20260221_054930_4182d834.jpg",
+  "metadata": {
+   "r2_key": "films/tt8185182/images/20260221_054930_4182d834.jpg",
+   "file_size": 973376,
+   "film_info": "Long Day's Journey Into Night\n (2018) Directed By: Bi Gan. Description: A man went back to Guizhou, found the tracks of a mysterious woman. He recalls the summer he spent with her twenty years ago.. Stars: Tang Wei, Jue Huang, Sylvia Chang. Writers: Bi Gan.",
+   "created_at": "2026-02-21T05:49:30.180908+00:00",
+   "source_url": "https://m.media-amazon.com/images/M/MV5BZGI1NTE3MTAtMzkxYS00MGEwLTliODAtZjkwYTg1NDY4ODhhXkEyXkFqcGc@._V1_.jpg",
+   "techniques": {
+    "lens": "Standard lens; moderate depth of field",
+    "mood": "Intimacy and quiet tension; domestic nostalgia",
+    "lighting": "Natural window light; cool color temperature with warm interior accents",
+    "shot_type": "Medium shot",
+    "composition": "Leading lines from staircase and beams; foreground column frames seated figure",
+    "performance": "Contained, subdued blocking; restrained gaze suggests memory recall",
+    "camera_angle": "Eye-level; stable framing, minimal movement",
+    "color_palette": "Desaturated cool tones with warm highlights",
+    "production_design": "Aging kitchen set; period-accurate appliances; worn wooden structures"
+   },
+   "description": "Scene still: A pair of men in a dim, retro kitchen with exposed wooden beams and a wooden staircase dominates the frame. One man sits in a metal chair near a table, the other stands by the refrigerator, both absorbed in a quiet, domestic moment. Light seeps through a window, casting cool hues across tiled floor and chipped green appliances, suggesting memory and distance between characters. The composition centers the seated figure with a strong vertical column and the staircase creating a manual line through the scene, while background clutter grounds the everyday life motif. The palette blends blues and muted oranges, enhancing a mood of nostalgia and latent tension as a moment between past and present unfolds.",
+   "content_type": "image/jpeg",
+   "local_filename": "image_00352.jpg"
+  },
+  "status": "indexed",
+  "similarity": 0.532179740121256,
+  "reranker_score": 0.5690445899963379,
+  "diversity_score": 0.5519732522964478
+ },
+ {
+  "id": "ab1555f9-db2f-4f9c-baa1-913f3375ac8f",
+  "film_id": "9cbca325-ea26-4e03-adba-95417bb8e25f",
+  "type": "scene_still",
+  "media_url": "https://pub-af51a02c20b54138b1fc89c4dac0950b.r2.dev/films/tt0102587/images/20251002_010234_34e12e64.jpg",
+  "metadata": {
+   "r2_key": "films/tt0102587/images/20251002_010234_34e12e64.jpg",
+   "file_size": 332595,
+   "film_info": "Only Yesterday\n (1991) Directed By: Isao Takahata. Description: A twenty-seven-year-old office worker travels to the countryside while reminiscing about her childhood in Tokyo.. Stars: Miki Imai, Toshir\u00f4 Yanagiba, Yoko Honna. Writers: Hotaru Okamoto, Yuuko Tone, Isao Takahata.",
+   "created_at": "2025-10-02T01:02:34.738478+00:00",
+   "source_url": "https://m.media-amazon.com/images/M/MV5BODkxZjFjNTUtYTUwNS00MjEyLTlhNWUtYWY2NzkxMzU2NmM0XkEyXkFqcGc@._V1_.jpg",
+   "techniques": {
+    "lens": "standard; shallow depth implied by simple background",
+    "mood": "serenity; nostalgia; intimate domestic calm",
+    "lighting": "soft, warm, diffuse; pastel palette; minimal shadows",
+    "shot_type": "medium; full-body figures within domestic space",
+    "composition": "rule of thirds; table as anchor; foreground figures; depth via cabinet shelves",
+    "performance": "calm, seated; restrained facial expressions; gentle gesture",
+    "camera_angle": "eye-level; static framing",
+    "color_palette": "warm, desaturated pastels; pinks and beiges",
+    "production_design": "mid-century kitchen; wooden furniture; simple dresses; period-appropriate but timeless"
+   },
+   "description": "The image shows two young girls kneeling beside a low table in a domestic kitchen, with wooden cabinetry and a glass-front cabinet in the background. One girl faces forward with a pink sweater, the other sits in profile with eyes closed as if listening or meditating. The lighting is soft and pastel, giving a warm, nostalgic feel. The scene appears to be a tranquil, intimate moment likely drawn from the film\u2019s childhood memory sequence, capturing everyday routine as a moment of quiet connection. The composition centers the table as a horizontal anchor, with the girls occupying opposite sides and the cabinet providing depth behind. The framing suggests a still moment of domestic ritual, possibly a shared activity or lesson, conveyed through gentle color and restrained body language. The overall tone emphasizes memory, innocence, and a sense of careful, calm domestic life that mirrors the protagonist\u2019s reminiscence of Tokyo childhood. \n",
+   "content_type": "image/jpeg",
+   "local_filename": "image_01693.jpg"
+  },
+  "status": "indexed",
+  "similarity": 0.36343487417328,
+  "reranker_score": 0.6157218217849731,
+  "diversity_score": 0.5418352031707764
+ },
+ {
+  "id": "0b5fb646-97f7-481f-8313-e53b0af6cb05",
+  "film_id": "eecc8939-523d-4d75-8432-5733dc1629f7",
+  "type": "scene_still",
+  "media_url": "https://cdn.flick.art/films/tt8185182/images/20260221_054834_aac57209.jpg",
+  "metadata": {
+   "r2_key": "films/tt8185182/images/20260221_054834_aac57209.jpg",
+   "file_size": 1991382,
+   "film_info": "Long Day's Journey Into Night\n (2018) Directed By: Bi Gan. Description: A man went back to Guizhou, found the tracks of a mysterious woman. He recalls the summer he spent with her twenty years ago.. Stars: Tang Wei, Jue Huang, Sylvia Chang. Writers: Bi Gan.",
+   "created_at": "2026-02-21T05:48:34.459404+00:00",
+   "source_url": "https://m.media-amazon.com/images/M/MV5BNGY3NzgxOWMtYTRmNy00ZDk2LTkxMTUtNDYxYzc1MDFmZjViXkEyXkFqcGc@._V1_.jpg",
+   "techniques": {
+    "lens": "Standard to mild telephoto; shallow depth of field",
+    "mood": "Intimacy within desolation; memory-tinged",
+    "lighting": "Low-key grayscale; natural ambient light; contrast to outline figures",
+    "shot_type": "Medium shot",
+    "composition": "Rule of thirds; central trio; foreground layer; architectural grid as background lines",
+    "performance": "Quiet, warm interaction; restrained smiles; natural blocking",
+    "camera_angle": "Eye-level; static framing; balanced within space",
+    "color_palette": "Monochromatic black-and-white",
+    "production_design": "Rundown courtyard; aged brick; weathered doors; utilitarian clothing"
+   },
+   "description": "A black-and-white street dialogue frame: three figures in heavy coats stand in front of a dilapidated brick building with broken windows and hanging wires. The central woman smiles, engaging with an older man on the left while a younger man leans in from the right, all in subdued winter attire. The setting feels open yet intimate, with rough textures of brick, weathered doors, and the surrounding urban decay suggesting a memory triggered by place. The image captures a moment of restrained warmth amid bleak surroundings, implying a narrative pivot or reunion. The composition centers the trio, balancing between foreground figures and the decaying fa\u00e7ade, with shallow depth to keep focus on interpersonal exchange within a harsh environment. The monochrome tonality heightens the sense of memory and reconstruction, aligning with the film\u2019s theme of recollection and longing. The posture and smiles convey a tentative connection, while the space behind hints at history lingering in the background.",
+   "content_type": "image/jpeg",
+   "local_filename": "image_00306.jpg"
+  },
+  "status": "indexed",
+  "similarity": 0.525125680596572,
+  "reranker_score": 0.5684484243392944,
+  "diversity_score": 0.5343415188789368
+ },
+ {
+  "id": "f7043cfe-721f-467a-a2a8-467dc2dcf282",
+  "film_id": "9cbca325-ea26-4e03-adba-95417bb8e25f",
+  "type": "scene_still",
+  "media_url": "https://pub-af51a02c20b54138b1fc89c4dac0950b.r2.dev/films/tt0102587/images/20251002_010348_2b188e2c.jpg",
+  "metadata": {
+   "r2_key": "films/tt0102587/images/20251002_010348_2b188e2c.jpg",
+   "file_size": 314248,
+   "film_info": "Only Yesterday\n (1991) Directed By: Isao Takahata. Description: A twenty-seven-year-old office worker travels to the countryside while reminiscing about her childhood in Tokyo.. Stars: Miki Imai, Toshir\u00f4 Yanagiba, Yoko Honna. Writers: Hotaru Okamoto, Yuuko Tone, Isao Takahata.",
+   "created_at": "2025-10-02T01:03:48.307660+00:00",
+   "source_url": "https://m.media-amazon.com/images/M/MV5BNTAzZjM2NzQtYTM3YS00YWJhLWE0OTctNjg0ODg2NTM0YjQ0XkEyXkFqcGc@._V1_.jpg",
+   "techniques": {
+    "lens": "standard/normal lens; shallow depth of field not emphasized",
+    "mood": "serenity; domestic intimacy; nostalgia",
+    "lighting": "soft, natural daylight; high-key feel; pastel wash",
+    "shot_type": "medium",
+    "composition": "rule of thirds; central interaction; foreground table; background windows create depth",
+    "performance": "calm, restrained; subtle gaze exchange; gentle handoff gesture",
+    "camera_angle": "eye-level; medium shot",
+    "color_palette": "desaturated pastels; warm pinks and creams",
+    "production_design": "period-accurate kitchen; simple wooden chairs; pastel fridge; minimal clutter; retro schoolgirl uniform"
+   },
+   "description": "The frame depicts a tender domestic moment between a mother and daughter in a sunlit kitchen. The elder figure sits at a dining table with a pale pink handbag in hand, while the younger girl, wearing a red pinafore and white blouse, hands her something or retrieves an item from the table. Their faces are rendered in a simple, gentle anime style, with soft pastel colors and a clean, uncluttered background. Light floods from large windows behind them, casting a calm, domestic atmosphere. The scene emphasizes quiet intimacy and routine, capturing a slice of everyday life with a sense of nostalgia. The composition centers the two characters at the table, with the handbag acting as a visual link between them. The overall tone is warm and orderly, suggesting a moment of care, memory, or exchange within a domestic rhythm.",
+   "content_type": "image/jpeg",
+   "local_filename": "image_01785.jpg"
+  },
+  "status": "indexed",
+  "similarity": 0.361701129419834,
+  "reranker_score": 0.609921932220459,
+  "diversity_score": 0.5184336423873901
+ },
+ {
+  "id": "86f9b717-2766-4356-b852-ed837c30be2e",
+  "film_id": "eecc8939-523d-4d75-8432-5733dc1629f7",
+  "type": "scene_still",
+  "media_url": "https://cdn.flick.art/films/tt8185182/images/20260221_055014_d25e35bf.jpg",
+  "metadata": {
+   "r2_key": "films/tt8185182/images/20260221_055014_d25e35bf.jpg",
+   "file_size": 112451,
+   "film_info": "Long Day's Journey Into Night\n (2018) Directed By: Bi Gan. Description: A man went back to Guizhou, found the tracks of a mysterious woman. He recalls the summer he spent with her twenty years ago.. Stars: Tang Wei, Jue Huang, Sylvia Chang. Writers: Bi Gan.",
+   "created_at": "2026-02-21T05:50:14.446647+00:00",
+   "source_url": "https://m.media-amazon.com/images/M/MV5BMmQ3OWE3N2UtNWY5My00OWQzLWJkMDEtYmRjMzIyZmE4MDA4XkEyXkFqcGc@._V1_.jpg",
+   "techniques": {
+    "lens": "Standard lens; shallow depth of field keeps subject in focus.",
+    "mood": "Intimacy with unease; expectancy and memory clash.",
+    "lighting": "Low-key interior with warm sidelighting; soft natural exterior light.",
+    "shot_type": "Medium shot; full torso visible, context in doorway.",
+    "composition": "Left-third subject; doorway as main frame; depth via opening to exterior.",
+    "performance": "Calm, restrained posture; a tremor of hesitation through half-posed stance.",
+    "camera_angle": "Eye-level; static framing emphasizing stillness.",
+    "color_palette": "Warm, desaturated with earthy reds and greens; subtle cinematic glow.",
+    "production_design": "Aged walls, Chinese signage; period-appropriate dress; weathered wood."
+   },
+   "description": "The frame shows a woman standing in a dimly lit doorway of a weathered building, the door open to a sunlit exterior. She wears a dark, modest dress and simple shoes, with a calm, wary expression. The composition centers her in the left third, with the doorway forming a portal to the luminous courtyard beyond. Dust motes float in the air, suggesting humidity and quiet tension. The color palette leans warm amber and muted reds, hinting at a Chinese setting. The scene reads as a moment of return or awaiting confrontation, with the interior\u2019s shadow contrasting the bright exterior, and the doorway acting as a threshold between memory and reality.",
+   "content_type": "image/jpeg",
+   "local_filename": "image_00385.jpg"
+  },
+  "status": "indexed",
+  "similarity": 0.515468326979864,
+  "reranker_score": 0.5662384629249573,
+  "diversity_score": 0.5152770012617112
+ },
+ {
+  "id": "89c5a999-8967-454c-8b37-79ac36099ee0",
+  "film_id": "9cbca325-ea26-4e03-adba-95417bb8e25f",
+  "type": "scene_still",
+  "media_url": "https://pub-af51a02c20b54138b1fc89c4dac0950b.r2.dev/films/tt0102587/images/20251002_010202_4d9f5211.jpg",
+  "metadata": {
+   "r2_key": "films/tt0102587/images/20251002_010202_4d9f5211.jpg",
+   "file_size": 308103,
+   "film_info": "Only Yesterday\n (1991) Directed By: Isao Takahata. Description: A twenty-seven-year-old office worker travels to the countryside while reminiscing about her childhood in Tokyo.. Stars: Miki Imai, Toshir\u00f4 Yanagiba, Yoko Honna. Writers: Hotaru Okamoto, Yuuko Tone, Isao Takahata.",
+   "created_at": "2025-10-02T01:02:02.443567+00:00",
+   "source_url": "https://m.media-amazon.com/images/M/MV5BMzlhODg4N2MtZmFlNi00ZTRlLWIyMTAtYzI0NjEyM2FhODhjXkEyXkFqcGc@._V1_.jpg",
+   "techniques": {
+    "lens": "standard 50mm or equivalent; normal perspective; shallow depth of field",
+    "mood": "serene, intimate, contemplative",
+    "lighting": "soft, diffused naturalistic light; low contrast; even fill",
+    "shot_type": "medium; two-person dialogue/interaction scene",
+    "composition": "balanced two-shot; symmetrical framing; foreground bowls; depth via kitchen shelves",
+    "performance": "subtle, restrained; naturalistic; minimal facial expression; composed body language",
+    "camera_angle": "eye-level; steady; static framing",
+    "color_palette": "desaturated pastels; cool whites; warm reds accents",
+    "production_design": "period-appropriate kitchen; simple modernist d\u00e9cor; modest dishware; everyday attire"
+   },
+   "description": "The image depicts two women seated at a kitchen/dining table, each holding a pair of chopsticks and a small red bowl. One woman on the left wears a light pink sweater and has short brown hair; the other on the right has long dark hair and wears a black top, reading a newspaper. A cupboard with dishes and kitchenware is visible in the background, with soft, diffuse lighting creating a calm domestic ambience. The color palette is pastel and muted, contributing to a serene, intimate mood as they share a quiet moment over a meal. The framing is level, capturing both characters in a medium shot that emphasizes their seated posture and interaction with their meals, suggesting a slice-of-life, contemplative moment typical of everyday domestic life.",
+   "content_type": "image/jpeg",
+   "local_filename": "image_01652.jpg"
+  },
+  "status": "indexed",
+  "similarity": 0.372344566060594,
+  "reranker_score": 0.6067507266998291,
+  "diversity_score": 0.4975355958938599
+ },
+ {
+  "id": "4927b2e6-1b78-41a3-acce-aa9a8e5fe4e7",
+  "film_id": "74ffcae3-4ce3-4c1a-ab3a-2737b8988a21",
+  "type": "scene_still",
+  "media_url": "https://cdn.flick.art/films/tt0102719/images/20260222_153913_f1dbbbff.jpg",
+  "metadata": {
+   "r2_key": "films/tt0102719/images/20260222_153913_f1dbbbff.jpg",
+   "file_size": 225443,
+   "film_info": "Problem Child 2\n (1991) Directed By: Brian Levant. Description: The worst child in the world makes an unthinkable discovery: there is another child even worse than he is--and it's a girl.. Stars: John Ritter, Michael Oliver, Jack Warden. Writers: Scott Alexander, Larry Karaszewski.",
+   "created_at": "2026-02-22T15:39:14.752859+00:00",
+   "source_url": "https://m.media-amazon.com/images/M/MV5BN2UyNjJiYzUtZDMyNi00YzFkLWI4ODYtMmVhZmM4ODYxYTQyXkEyXkFqcGc@._V1_.jpg",
+   "techniques": {
+    "lens": "normal focal length, shallow depth implied by foreground clutter",
+    "mood": "uncertainty, domestic tension, unease",
+    "lighting": "soft indoor practical light, warm color temperature, subtle shadows",
+    "shot_type": "medium",
+    "composition": "foreground toys, mid-ground bed, background dresser; layered depth with center focus on bed edge",
+    "performance": "not applicable (still image); implied character presence through clutter and arrangement",
+    "camera_angle": "eye-level, static framing",
+    "color_palette": "warm, desaturated neutrals with pops of red and yellow",
+    "production_design": "period-accurate 1990s kid\u2019s room; wallpaper, toys, dresser, bed, and clutter establish setting"
+   },
+   "description": "The image depicts a messy child\u2019s bedroom with a white bedspread, scattered toys, vintage wallpaper, and a wooden dresser. The frame feels staged as a film still: warm practical lighting, cluttered foreground toys, and a sense of domestic chaos that anchors a possible narrative beat\u2014likely from a scene where a fragile domestic space is being subverted or observed. The composition draws the eye to the bed and the dresser, suggesting a focus on a child\u2019s world and potential intrusion or discovery. The overall texture and color palette imply a lived-in, early-90s set design with a slightly desaturated, nostalgic look, suitable for a family comedy-horror crossover tone. The image\u2019s framing and depth convey a sense of scale, with mid-ground objects hinting at character daily life and a potential contrast between innocence and threat. This aligns with the film\u2019s premise of a dangerous child in a domestic environment, potentially emphasizing the contrast between ordinary playthings and underlying danger.",
+   "content_type": "image/jpeg",
+   "local_filename": "image_00033.jpg"
+  },
+  "status": "indexed",
+  "similarity": 0.392355050829657,
+  "reranker_score": 0.49266859889030457,
+  "diversity_score": 0.49266859889030457
+ }
+]

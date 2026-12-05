@@ -1,0 +1,51 @@
+{
+  "success": true,
+  "query": "传统中式寿衣老照片",
+  "count": 6,
+  "ranked": true,
+  "captioned_count": 6,
+  "results": [
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/e7d51e57032f.jpg",
+      "caption": "白色中式服装特写，四个盘扣，配文提示“新中式避雷”，扣子应为单数。图中包含文字：！！新中式避雷！！买之前没做功课，买到了4个扣子的，然后才知道是大忌！活人的扣子要是单数！双数是寿衣！！买家我找不到了（买太久了，想穿才发现）以后一定要做功课#新中式穿搭 #新中式 #穿搭。",
+      "source": "上观新闻",
+      "original_width": "900px",
+      "original_height": "1412px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/5f351fe7e571.jpg",
+      "caption": "黑色底红色团寿纹中式长袍平铺展示，内衬蓝色。",
+      "source": "抖音百科- 互动百科",
+      "original_width": "750px",
+      "original_height": "1315px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/8b692f468bea.jpg",
+      "caption": "深色花卉图案中式寿衣，包含文字：TIAN SHUN XIANG、天福系列-福菊、遵循传统习俗：衣服5件 配件24个、SINCE 1908。",
+      "source": "北京陵园网",
+      "original_width": "790px",
+      "original_height": "1418px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/325642d2d55e.jpg",
+      "caption": "红色暗纹寿衣长袍广告，文字：TIAN SHUN XIANG、天寿系列-凤羽、遵循传统习俗：衣服5件 配件27个、TIAN SHUN XIANG SINCE 1908。",
+      "source": "北京陵园网",
+      "original_width": "790px",
+      "original_height": "1511px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/980e64c9eefb.jpg",
+      "caption": "身穿刺绣古装的男孩躺在红色棺材道具中，上方自拍杆架着手机拍摄。",
+      "source": "QQ News - 腾讯",
+      "original_width": "865px",
+      "original_height": "1211px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/2f023c2925ab.jpg",
+      "caption": "红衣女子坐亭中持护衣，文字：“守护衣 乃是取五常之灵”“五常之灵”。",
+      "source": "YouTube",
+      "original_width": "1280px",
+      "original_height": "720px"
+    }
+  ]
+}

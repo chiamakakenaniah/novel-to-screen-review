@@ -1,0 +1,51 @@
+{
+  "success": true,
+  "query": "中国工笔国画里的九尾狐狐仙，白狐与古典仕女",
+  "count": 6,
+  "ranked": true,
+  "captioned_count": 4,
+  "results": [
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/bb5f5914c447.jpg",
+      "caption": "",
+      "source": "Scribd",
+      "original_width": "768px",
+      "original_height": "1024px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/27b4150d2642.jpg",
+      "caption": "图中包含大量文字信息。",
+      "source": "Scribd",
+      "original_width": "768px",
+      "original_height": "1024px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/eb83299df314.jpg",
+      "caption": "",
+      "source": "Scribd",
+      "original_width": "768px",
+      "original_height": "1024px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/75bbf59f4293.jpg",
+      "caption": "图片包含大量文字信息，多为无法显示的乱码方框，含标题“title”及数字1984、64、28、70、2、21、1953-1956、2014、2016等。",
+      "source": "Scribd",
+      "original_width": "768px",
+      "original_height": "1024px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/79d974173091.jpg",
+      "caption": "《谁在收藏中国》书籍封面，含英文书名、作者及彩色佛像木雕。文字包括：THE CHINA COLLECTORS、AMERICA'S CENTURY-LONG HUNT FOR ASIAN ART TREASURES、Karl Meyer & Shareen Blair Brysac、[美]卡尔·梅耶 [美]谢林·布莱尔·布里萨克 著、张建新 张紫薇 译 王莉娜 校译、谁在收藏中国、美国寻获亚洲艺术珍宝百年记、再现美国收藏中国珍宝的隐秘历史、揭示文物寻获、交易、收藏的幕后网络、《华盛顿邮报》年度非虚构作品、内文全新修订，附美国博物馆藏中国珍宝地图、中信出版集团。",
+      "source": "Scribd",
+      "original_width": "768px",
+      "original_height": "1024px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/75f93b6e137c.jpg",
+      "caption": "图中包含大量文字信息，但大部分文字显示为乱码方块（缺字），仅开头可辨“□1□ □□□(1)”，内容无法完整识别。",
+      "source": "Scribd",
+      "original_width": "768px",
+      "original_height": "1024px"
+    }
+  ]
+}

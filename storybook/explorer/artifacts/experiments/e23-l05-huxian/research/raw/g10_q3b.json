@@ -1,0 +1,51 @@
+{
+  "success": true,
+  "query": "荒山老树林夜晚阴森照片",
+  "count": 6,
+  "ranked": true,
+  "captioned_count": 6,
+  "results": [
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/2a788cf7970c.jpg",
+      "caption": "原神角色胡桃官方立绘，含文字：HUTAO、往生堂第七十七代堂主、璃月港小巷派暗黑诗人、胡桃、miHoYo、原神（图片有logo）",
+      "source": "萌娘百科",
+      "original_width": "1200px",
+      "original_height": "1200px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/0f5592e8829a.jpg",
+      "caption": "左右两张乡村风景照：大树与农田，山间小路与水渠，阴天。",
+      "source": "zzxworld",
+      "original_width": "1024px",
+      "original_height": "768px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/c5c662a497cd.jpg",
+      "caption": "三联拼图，展示了粉色杜鹃花和红色花苞。",
+      "source": "zzxworld",
+      "original_width": "1024px",
+      "original_height": "768px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/04a806444c23.jpg",
+      "caption": "郁达夫《半日的游程》文字摘录，右侧文字略被裁切，底部有“轻书·每日一句”水印。",
+      "source": "轻书散文小站",
+      "original_width": "720px",
+      "original_height": "1280px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/2083f7a54d79.jpg",
+      "caption": "暗黑风格修仙游戏画面，角色位于幽暗峰林，与鹿角女妖对峙。包含文字：幽暗峰林（练气二层）、TAB、世界层级壹、清理魔族、击杀三个魔族、拜访炼丹师（拂晓城）、与炼丹师对话、获得10点技能点、御斧术熟练度等级提升至1级、练气二层、4/14。",
+      "source": "游民星空",
+      "original_width": "1280px",
+      "original_height": "720px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/5db5e737793a.jpeg",
+      "caption": "俯瞰海岛全景，蓝天白云，适合做背景图。",
+      "source": "Reddit",
+      "original_width": "11098px",
+      "original_height": "3646px"
+    }
+  ]
+}

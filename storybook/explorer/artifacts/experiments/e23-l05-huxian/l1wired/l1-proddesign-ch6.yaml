@@ -1,0 +1,195 @@
+meta:
+  chapter: 6
+  dialogue_budget: 60
+  kind: production-design-sidecar
+  split:
+    tool: scripts/l1_split_reader_proddesign.py (R9a, deterministic)
+    source: l1-output-ch6.yaml
+scenes:
+- setting_slug: 吴家堂屋-清晨
+  source_fragments:
+  - 13
+  wardrobe_note: '一宿未眠，众人仍着前夜衣物、无人换装：爷爷深灰色对襟布褂外披一件挡夜的旧夹袄，那把雪亮的大砍刀横在膝手之间；父亲深蓝色粗布对襟褂，黑眼圈乌青；小娟枣红色粗布斜襟褂，发髻松散，眼里熬满血丝。里屋门帘后，吴劫裹在被窝里熟睡（本章造型见C6S4）。
+
+    '
+  narrative_focus: 两夜叩窗把全家熬到惊惶的顶点，这场戏让爷爷完成从死扛到重金求外援的决断——恐惧第一次变成看得见的行动。
+  dressing_intent: '青白的晨光从窗纸渗进来，油灯燃到只剩灯芯上一粒昏黄，两种光在方桌上冷淡地交接；条凳东倒西歪，凉透的茶碗留着熬过长夜的狼藉；前景兴趣点是方桌上摊开的几沓钱和布包好的烟酒礼品；门帘垂在里屋口，帘后透出孩子安稳的鼾息；氛围是劫后未散的惊惶压着一层灰调，唯有那叠钱在晨光里白得刺眼。
+
+    '
+  override_note: null
+  beats:
+  - id: B1
+    visual_text: []
+    filler: false
+  - id: B2
+    visual_text: []
+    filler: false
+  - id: B3
+    visual_text: []
+    filler: false
+  - id: B4
+    visual_text: []
+    filler: false
+- setting_slug: 三十里铺乡路-日
+  source_fragments:
+  - 14
+  wardrobe_note: '刘婆子本章首场：六十多岁，身形干瘦，满头银发挽髻，靛蓝色粗布斜襟褂，黑布鞋裹着一双小脚，手中一杆铜锅头乌木长杆的大烟锅，端坐车板正中，说话仰着头、眼皮都懒得抬。父亲深蓝色粗布对襟褂，黑眼圈未消：去时肩上捆着烟酒礼品，回程礼品已尽数送出，双手空空一路小跑随行。
+
+    '
+  narrative_focus: 一趟三十里乡路立起刘婆子与吴家的身份落差——父亲的小跑陪笑衬出神婆端坐车上的架子，也把她从未失手的名声攒成本章反转的势能。
+  dressing_intent: '黄土乡道向天边收窄，两道车辙压得梆硬，道旁枯草伏地、杨树垂荫；小毛驴蹄声嗒嗒，木轮吱呀，扬起的浮土在日头下泛白；色彩是土黄与枯灰的冷调，刘婆子一身靛蓝稳稳压住整条道；氛围是赶路人的焦灼对着一车纹丝不动的傲慢。
+
+    '
+  override_note: null
+  beats:
+  - id: B1
+    visual_text: []
+    filler: false
+  - id: B2
+    visual_text: []
+    filler: false
+  - id: B3
+    visual_text: []
+    filler: false
+- setting_slug: 吴家宅院-日
+  source_fragments:
+  - 14
+  wardrobe_note: '同日午后，无人换装：刘婆子靛蓝色粗布斜襟褂、黑布鞋、银发挽髻，手持长杆大烟锅；爷爷深灰色对襟布褂、黑布鞋，灰白短发；父亲深蓝色粗布对襟褂，黑眼圈未消。
+
+    '
+  narrative_focus: 爷爷亲自迎出院门，把吴家最高的礼数给足这位老神婆——全家的敬与怕在院门口合为一处，最后的指望押在她身上。
+  dressing_intent: '白日天光下的老宅院：青砖院墙黑木门、院内石磨柴垛压着干燥的凝重；木轮驴车停在院门口，车辙碾过硬实的泥地；堂屋门帘高高挑起，像敞着口等一个说法；色彩是灰黄土色的干燥冷调，刘婆子的靛蓝一进院便是最沉的一块颜色；氛围是客气底下绷紧的指望。
+
+    '
+  override_note: null
+  beats:
+  - id: B1
+    visual_text: []
+    filler: false
+  - id: B2
+    visual_text: []
+    filler: false
+- setting_slug: 吴家堂屋-日
+  source_fragments:
+  - 15
+  - 16
+  - 17
+  wardrobe_note: '同日午后，无人换装：刘婆子靛蓝色粗布斜襟褂、黑布鞋、银发挽髻，上座方桌上首，长杆大烟锅不离手；爷爷深灰色对襟布褂；父亲深蓝色粗布对襟褂、黑眼圈；小娟枣红色粗布斜襟褂、乌发挽髻。吴劫本章首度出镜：单衣单裤外罩一件不合身的旧白布小褂，脚穿布鞋，眉眼秀气，懵懂爱笑。
+
+    '
+  narrative_focus: 这场戏把全片权力关系整个倒转——登门的高人先向三岁娃娃跪拜磕头，全家与观众一起被迫重新掂量这孩子的分量，他就是这堂屋里真正的主家。
+  dressing_intent: '堂屋白天：方桌条凳居中，天光从窗纸透进来，屋里光线沉静；里屋门帘垂着，帘角偶有动静；刘婆子端坐上首，烟袋锅的白烟一缕缕浮在天光里；色彩是土墙灰褐压着一点靛蓝，孩子出场时那身旧白是屋里最扎眼的亮；氛围是客气礼数底下一步一步翻上来的敬畏与荒诞。
+
+    '
+  override_note:
+    changes:
+    - field: wardrobe_note（吴劫造型）
+      from: 小红花棉袄与虎头棉鞋
+      to: 棉衣棉裤外罩不合身的旧白布小褂、虎头棉鞋——满屋衣色灰黑，独他一身白
+      grounding: 视觉参考方向冲突规则——参考方向优先于阶段稿造型：吴劫专有一件不合身的旧白布小褂，与后章素白寿衣同色系暗扣，恐怖藏在过分俊美与一身白的静默反差里；台账对其着装无约束；与ch7章吴劫造型保持一致
+      provenance: 场景库覆盖
+    note: null
+  beats:
+  - id: B1
+    visual_text: []
+    filler: false
+  - id: B2
+    visual_text: []
+    filler: false
+  - id: B3
+    visual_text: []
+    filler: false
+  - id: B4
+    visual_text: []
+    filler: false
+  - id: B5
+    visual_text: []
+    filler: false
+  - id: B6
+    visual_text: []
+    filler: false
+  - id: B7
+    visual_text: []
+    filler: false
+  - id: B8
+    visual_text: []
+    filler: false
+  - id: B9
+    visual_text: []
+    filler: false
+  - id: B10
+    visual_text: []
+    filler: false
+  - id: B11
+    visual_text: []
+    filler: false
+  - id: B12
+    visual_text: []
+    filler: false
+  - id: B13
+    visual_text: []
+    filler: false
+  - id: B14
+    visual_text: []
+    filler: false
+  - id: B15
+    visual_text: []
+    filler: false
+  - id: B16
+    visual_text: []
+    filler: false
+- setting_slug: 吴家卧室-日
+  source_fragments:
+  - 17
+  wardrobe_note: '同日午后，无人换装：刘婆子靛蓝色粗布斜襟褂、黑布鞋，烟袋锅拄手；吴劫白布小褂、布鞋，坐在土炕炕头；小娟枣红色斜襟褂守在孩子身边。
+
+    '
+  narrative_focus: 一只手按上天灵盖，把此前所有跪拜的敬畏坐实成一次亲身的探查——千年仙魂的微弱与孩子的懵懂同处一身，神婆的恐惧也从礼数变成了发自身上的战栗。
+  dressing_intent: '里屋光线昏暗安静，窗纸透进一团柔白天光，土炕暖被，孩子的布鞋摆在炕沿；刘婆子进屋后整个空间显得更矮更沉，靛蓝的背影对着炕上那一点旧白；色彩是暖褐土炕压着青白天光，氛围是一场屏息的诊看，静得能听见烟袋锅里火星的轻响。
+
+    '
+  override_note: null
+  beats:
+  - id: B1
+    visual_text: []
+    filler: false
+  - id: B2
+    visual_text: []
+    filler: false
+  - id: B3
+    visual_text: []
+    filler: false
+  - id: B4
+    visual_text: []
+    filler: false
+- setting_slug: 吴家宅院-日
+  source_fragments:
+  - 18
+  wardrobe_note: '同日午后转晚，众人仍着日间衣裳、无人换装——刘婆子当晚将留宿吴家，衣装延续到下一章夜戏；刘婆子靛蓝色粗布斜襟褂、黑布鞋，手持大烟锅；爷爷深灰色对襟布褂；父亲深蓝色粗布对襟褂、黑眼圈；小娟枣红色斜襟褂，抱着吴劫（白布小褂、布鞋）出屋。
+
+    '
+  narrative_focus: 双倍退钱把这场求助彻底翻面——吴家从雇主变成受仙家护佑的一户，刘婆子以命相保的许诺立起全家的指望，也当场揭开黄皮子狐狸朝吴家磕头的老谜底。
+  dressing_intent: '院里日头偏西，青砖墙根柴垛的影子拉长；石磨旁浮土未动，人影围着两沓钱站成一个紧拢的圈；色彩仍是灰黄冷调，唯有递出去的钱票白亮扎眼；氛围从惊惶翻成一种不敢置信的热络，收束在满院斜光里。
+
+    '
+  override_note: null
+  beats:
+  - id: B1
+    visual_text: []
+    filler: false
+  - id: B2
+    visual_text: []
+    filler: false
+  - id: B3
+    visual_text: []
+    filler: false
+  - id: B4
+    visual_text: []
+    filler: false
+  - id: B5
+    visual_text: []
+    filler: false
+  - id: B6
+    visual_text: []
+    filler: false
+beat_ledger: []

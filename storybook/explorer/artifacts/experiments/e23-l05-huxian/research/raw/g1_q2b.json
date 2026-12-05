@@ -1,0 +1,44 @@
+{
+  "success": true,
+  "query": "恐怖电影里诡异的小孩，眼神阴森惊悚画面",
+  "count": 5,
+  "ranked": true,
+  "captioned_count": 4,
+  "results": [
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/15fa54352076.jpg",
+      "caption": "恐怖电影《鬼囚》海报，倒挂滴血女子，包含文字：泰國票房冠軍、鬼囚、THE DEVIL'S JUSTICE、你可以消滅我的肉體但消滅不了我的怨恨、7.3陰魂不散、M.GROUP、M.STUDIO。",
+      "source": "Dream & Hunter - 獎金獵人",
+      "original_width": "992px",
+      "original_height": "1418px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/d052c5a3d092.jpg",
+      "caption": "带有白眼鬼影的恐怖图片，左下角含骷髅Logo。",
+      "source": "GXGIF动图",
+      "original_width": "1920px",
+      "original_height": "1440px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/7b69fa1734ab.jpg",
+      "caption": "恐怖电影海报，含大量文字信息。",
+      "source": "高清电影电视剧动漫综艺免费在线观看",
+      "original_width": "850px",
+      "original_height": "1189px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/e15653567a43.jpg",
+      "caption": "恐怖电影《在黑暗中讲述的可怕故事》海报，稻草人立于玉米地。包含文字：SCARY STORIES TO TELL IN THE DARK、GUILLERMO DEL TORO、CBS FILMS、AUGUST、LIONSGATE、eOne。",
+      "source": "Reddit",
+      "original_width": "1080px",
+      "original_height": "1601px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/32c906f49c26.jpg",
+      "caption": "",
+      "source": "知乎专栏",
+      "original_width": "1080px",
+      "original_height": "1677px"
+    }
+  ]
+}

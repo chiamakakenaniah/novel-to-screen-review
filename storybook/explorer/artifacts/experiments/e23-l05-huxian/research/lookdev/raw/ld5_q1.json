@@ -1,0 +1,374 @@
+[
+ {
+  "id": "6c61543e-7bef-4ae8-a5b0-915f2f1d757e",
+  "film_id": "da0da375-1330-4e32-911f-c79eaf7b7314",
+  "type": "scene_still",
+  "media_url": "https://cdn.flick.art/films/tt13446168/images/20260222_025308_844b25be.jpg",
+  "metadata": {
+   "r2_key": "films/tt13446168/images/20260222_025308_844b25be.jpg",
+   "file_size": 209088,
+   "film_info": "The Medium\n (2021) Directed By: Banjong Pisanthanakun. Description: A horrifying story of a shaman's inheritance in the Isan region of Thailand. What could be possessing a family member might not be the Goddess they make it out to be.. Stars: Narilya Gulmongkolpech, Sawanee Utoomma, Sirani Yankittikan. Writers: Choi Cha-won, Chantavit Dhanasevi, Na Hong-jin.",
+   "created_at": "2026-02-22T02:53:09.186894+00:00",
+   "source_url": "https://m.media-amazon.com/images/M/MV5BOGE4MTQyYmMtMTBlOS00MGJlLTgzYTAtMzM3M2EwYjRiZWIzXkEyXkFqcGc@._V1_.jpg",
+   "techniques": {
+    "lens": "Standard or short-telephoto; shallow depth of field to separate foreground from black backdrop",
+    "mood": "Ritualistic, contemplative, claustrophobic within open night",
+    "lighting": "Low-key, warm candlelight; minimal practical sources; chiaroscuro shaping faces",
+    "shot_type": "Medium to wide establishing; group vista",
+    "composition": "Radial symmetry with central fire; leading lines from candles draw eye to altar; foreground figures anchor frame",
+    "performance": "Calm, meditative postures; attentive group dynamics; restrained gestures",
+    "camera_angle": "Eye-level, fixed vantage; intimate gathering feel",
+    "color_palette": "Warm amber tones; desaturated darkness; subtle contrast between fire and night",
+    "production_design": "Minimal set; simple ritual altar; candles, ropes, and organic offerings; period-neutral attire"
+   },
+   "description": "A nocturnal ritual in a remote clearing: five figures sit in a rough circle around a small fire, candlelit poles radiating outward. At the center, a ceremonial arrangement with stacked offerings and an altar-like monument anchors the composition. The surrounding darkness isolates the group, underscoring a hush between ritual steps as wires or cords connect the participants to the perimeter candles. Subtle ambient glow from the flames renders warm skin tones and creates soft shadows, suggesting a secretive, otherworldly moment. The scene conveys collective trance, rite, and the weight of tradition in a landscape that seems to hold its breath.",
+   "content_type": "image/jpeg",
+   "local_filename": "image_00561.jpg"
+  },
+  "status": "indexed",
+  "similarity": 0.319918716422343,
+  "reranker_score": 0.6913770437240601,
+  "diversity_score": 0.6913770437240601
+ },
+ {
+  "id": "53f93c9f-9c24-4c9c-9a43-7f2b9f68d09e",
+  "film_id": "edefbf3e-9850-4c43-9dce-fe1479a0b61d",
+  "type": "scene_still",
+  "media_url": "https://cdn.flick.art/films/tt0070917/images/20260222_202906_ca75ef20.jpg",
+  "metadata": {
+   "r2_key": "films/tt0070917/images/20260222_202906_ca75ef20.jpg",
+   "file_size": 1149716,
+   "film_info": "The Wicker Man\n (1973) Directed By: Robin Hardy. Description: A puritan police sergeant arrives in a Scottish island village in search of a missing girl, who the pagan locals claim never existed.. Stars: Edward Woodward, Christopher Lee, Diane Cilento. Writers: Anthony Shaffer, David Pinner.",
+   "created_at": "2026-02-22T20:29:07.013776+00:00",
+   "source_url": "https://m.media-amazon.com/images/M/MV5BMTQ1ODI2Njc4Nl5BMl5BanBnXkFtZTgwMjk4MDg3NTE@._V1_.jpg",
+   "techniques": {
+    "lens": "Standard to short telephoto; shallow depth via distance from crowd",
+    "mood": "Grandeur and menace; ritual solemnity; awe and fear",
+    "lighting": "Practical fire light; strong backlight; high contrast silhouettes",
+    "shot_type": "Wide establishing with foreground crowd",
+    "composition": "Rule of thirds; central effigy on a raised pyre; crowd as foreground framing",
+    "performance": "Stoic, ritualistic posture; anonymous crowd; controlled, ceremonial movement",
+    "camera_angle": "Eye-level; stable framing; slight low angle toward figure",
+    "color_palette": "Warm, saturated oranges and yellows; cool shadows",
+    "production_design": "Period-appropriate quarry/rock setting; crude pyre; ersatz island ritual costumes"
+   },
+   "description": "Scene still. A figure, bound and torched, rises on a pyre as a crowd of villagers stands in silhouette, their backs to the camera. The shot is lit by the flames, casting an orange glow and long shadows across the barren landscape. A jagged rock formation frames the left, foregrounding the eruption of fire and the ritualized ceremony. The image captures the film\u2019s unsettling blend of pagan ceremony and puritanical surveillance, highlighting collective participation and the uncanny spectacle of destruction. The composition centers the effigy against the sky, with the crowd forming a semi-circle that guides the eye toward the figure and the fire\u2019s intensity. The color palette is dominated by warm, saturated oranges and yellows, contrasted by dark silhouettes, creating a primordial, almost ceremonial atmosphere. The moment crystallizes the island\u2019s dangerous fusion of ritual and coercion, inviting reflection on belief, Otherness, and social control.",
+   "content_type": "image/jpeg",
+   "local_filename": "image_00198.jpg"
+  },
+  "status": "indexed",
+  "similarity": 0.415852082166837,
+  "reranker_score": 0.6897310614585876,
+  "diversity_score": 0.6897310614585876
+ },
+ {
+  "id": "637c18ff-686c-4ed6-a9cd-1808dab72af2",
+  "film_id": "83d24701-4329-4220-979f-f45dc31c11ed",
+  "type": "scene_still",
+  "media_url": "https://cdn.flick.art/films/tt18968540/images/20260221_052712_4c501bce.jpg",
+  "metadata": {
+   "r2_key": "films/tt18968540/images/20260221_052712_4c501bce.jpg",
+   "file_size": 251566,
+   "film_info": "Incantation\n (2022) Directed By: Kevin Ko. Description: Six years ago, Li Ronan was cursed after breaking a religious taboo. Now, she must protect her daughter from the consequences of her actions.. Stars: Hsuan-yen Tsai, Sin-Ting Huang, Ying-Hsuan Kao. Writers: Che-Wei Chang, Kevin Ko.",
+   "created_at": "2026-02-21T05:27:12.638067+00:00",
+   "source_url": "https://m.media-amazon.com/images/M/MV5BYTRmYzQyOWMtZjM1OC00MGIxLWIzZjgtMmFhOGVjOTIzMWE5XkEyXkFqcGc@._V1_.jpg",
+   "techniques": {
+    "lens": "normal to short-telephoto; shallow depth of field",
+    "mood": "tension, ritual gravity, foreboding",
+    "lighting": "practical firelight; warm tungsten-like hues; high contrast",
+    "shot_type": "full/medium-wide establishing",
+    "composition": "foreground object; central flame beacon; background reeds create depth",
+    "performance": "n/a (no performers visible)",
+    "camera_angle": "eye-level; static framing",
+    "color_palette": "warm, desaturated with orange/yellow dominance",
+    "production_design": "ritual vessel, bowl with egg, rustic scaffold; utilitarian prop setup; nighttime outdoor locale"
+   },
+   "description": "A single ceremonial ritual scene set outdoors at night. A burning cauldron emits large flames, casting warm light on a small table with a bowl and egg in the foreground. Dense reeds frame the composition, suggesting a secluded, sacred space. The shot emphasizes ritual repetition and foreboding atmosphere, hinting at the curse\u2019s continuation and the protagonist\u2019s protective burden. The image foregrounds a stark, almost meditative stillness against the violent glow of fire, implying danger lurking beyond the frame and the weight of ancestral taboos reasserting themselves in the present.",
+   "content_type": "image/jpeg",
+   "local_filename": "image_00411.jpg"
+  },
+  "status": "indexed",
+  "similarity": 0.402158417822904,
+  "reranker_score": 0.686707079410553,
+  "diversity_score": 0.686707079410553
+ },
+ {
+  "id": "e976d1cd-e572-4552-9a88-7938214454eb",
+  "film_id": "c453be70-86e2-4fed-bd33-8847aa34513d",
+  "type": "scene_still",
+  "media_url": "https://cdn.flick.art/films/tt1731697/images/20260221_154017_745a3a7a.jpg",
+  "metadata": {
+   "r2_key": "films/tt1731697/images/20260221_154017_745a3a7a.jpg",
+   "file_size": 1361114,
+   "film_info": "The Lords of Salem\n (2012) Directed By: Rob Zombie. Description: Radio DJ Heidi is sent a box containing a record--a \"gift from the Lords\". The sounds within the grooves trigger flashbacks of her town's violent past. Is Heidi going mad, or are the Lords back to take revenge on Salem, Massachusetts?. Stars: Sheri Moon Zombie, Meg Foster, Bruce Davison. Writers: Rob Zombie.",
+   "created_at": "2026-02-21T15:40:18.091380+00:00",
+   "source_url": "https://m.media-amazon.com/images/M/MV5BMTU4MTMxNjczMF5BMl5BanBnXkFtZTcwMzkyOTczOQ@@._V1_.jpg",
+   "techniques": {
+    "lens": "wide to standard; deep enough for landscape of ritual",
+    "mood": "tension, ritual gravity, claustrophobic encroaching danger",
+    "lighting": "low-key, warm, practical torches; high contrast shadows",
+    "shot_type": "full shot; medium-wide establishing ritual space",
+    "composition": "central fire and circle of figures; foreground silhouettes; framing through branches",
+    "performance": "stiff, ceremonial posture; collective focus on ritual space",
+    "camera_angle": "eye-level or slightly elevated, steady viewing angle",
+    "color_palette": "desaturated warm oranges and browns; muted overall",
+    "production_design": "primitive pyres, draped robes, makeshift ritual implements, night wilderness"
+   },
+   "description": "Scene still from The Lords of Salem: a nighttime ritual outdoors with hooded figures circling a central fire, torches and makeshift effigies, embers and smoke creating a hazy, orange glow. The composition centers the flame-lit circle, silhouettes framed by gnarled branches, suggesting ancient; ritualistic confrontation or summoning. Heidi\u2019s perspective is implied rather than shown; the frame conveys atmosphere over dialogue. The image reads as a decisive moment in the narrative, with characters performing a ceremonial rite that ties to the town\u2019s curses and the Lords\u2019 return. The lighting is low-key and warm, emphasizing texture and shadows, while the environment feels untouched, raw, and ominous, reinforcing a sense of menace and historical rot. Overall, the image acts as a scene still, capturing mood, setting, and ritual stakes rather than a casual or behind-the-scenes moment.",
+   "content_type": "image/jpeg",
+   "local_filename": "image_00022.jpg"
+  },
+  "status": "indexed",
+  "similarity": 0.455995505223716,
+  "reranker_score": 0.6759816408157349,
+  "diversity_score": 0.6759816408157349
+ },
+ {
+  "id": "58c33074-bd92-4ccb-a4db-f5eaec935eb1",
+  "film_id": "6651a052-c7d4-4598-87f3-4c84784b6c86",
+  "type": "scene_still",
+  "media_url": "https://cdn.flick.art/films/tt15571732/images/20260317_040914_915e4f18.jpg",
+  "metadata": {
+   "r2_key": "films/tt15571732/images/20260317_040914_915e4f18.jpg",
+   "file_size": 2317074,
+   "film_info": "Agatha All Along\n (2024) Description: A spell-bound Agatha Harkness regains freedom thanks to a teen's help. Intrigued by his plea, she embarks on the Witches' Road trials to reclaim her powers and discover the teen's motivations.. Stars: Kathryn Hahn, Joe Locke, Sasheer Zamata.",
+   "created_at": "2026-03-17T04:09:15.046885+00:00",
+   "source_url": "https://m.media-amazon.com/images/M/MV5BODZiOWU2MzktZTc0ZS00MDczLTg0NTctZDRhZGM5ODA4NGNhXkEyXkFqcGc@._V1_.jpg",
+   "techniques": {
+    "lens": "Normal to short-telephoto; shallow depth of field.",
+    "mood": "Intimate, slightly enigmatic, warm yet perilous.",
+    "lighting": "Chiaroscuro with warm fire light; shallow key, low light ambient.",
+    "shot_type": "Medium",
+    "composition": "Rule of thirds; two figures anchored left and center, fire foreground edges.",
+    "performance": "Relaxed, friendly, wary friendship dynamic; subtle smile hints at motive.",
+    "camera_angle": "Eye-level, relaxed framing to emphasize dialogue.",
+    "color_palette": "Warm fire tones; cool forest shadows; complementary contrast.",
+    "production_design": "Natural forest set; period-appropriate costumes; campfire props; earthy textures."
+   },
+   "description": "The image shows two women seated by a campfire in a dark forest, warm light from the flames illuminating their faces. One woman wears a pale, long-sleeved dress with jewelry, the other in darker, layered attire with a red sleeve. They sit close, smiling, suggesting a moment of camaraderie or counsel within a mysterious, spellbound mood. The composition centers them against a shadowy background, with the fire as a natural key light source that creates contrast and depth. The scene exudes a folk-tantamount atmosphere, hinting at magical or forest-bound ritual stakes while keeping the tone intimate and character-driven. The warm orange hues from the fire contrast with the cool surrounding darkness, implying a temporary safe haven within a perilous journey. The image reads as a narrative beat: a pause on the Witches\u2019 Road where trust and motivation are probed between a seasoned magical figure and a hopeful participant.",
+   "content_type": "image/jpeg",
+   "local_filename": "image_00529.jpg"
+  },
+  "status": "indexed",
+  "similarity": 0.397427991245801,
+  "reranker_score": 0.6680445671081543,
+  "diversity_score": 0.6680445671081543
+ },
+ {
+  "id": "b19306b6-ba68-480c-b17c-f956e3db1614",
+  "film_id": "edefbf3e-9850-4c43-9dce-fe1479a0b61d",
+  "type": "scene_still",
+  "media_url": "https://cdn.flick.art/films/tt0070917/images/20260222_203037_bc5a209d.jpg",
+  "metadata": {
+   "r2_key": "films/tt0070917/images/20260222_203037_bc5a209d.jpg",
+   "file_size": 66384,
+   "film_info": "The Wicker Man\n (1973) Directed By: Robin Hardy. Description: A puritan police sergeant arrives in a Scottish island village in search of a missing girl, who the pagan locals claim never existed.. Stars: Edward Woodward, Christopher Lee, Diane Cilento. Writers: Anthony Shaffer, David Pinner.",
+   "created_at": "2026-02-22T20:30:37.956804+00:00",
+   "source_url": "https://m.media-amazon.com/images/M/MV5BZjVkMjVlMGItYWMwZC00MjRhLTgzOTYtZWM2YTliZWMwY2E0XkEyXkFqcGc@._V1_.jpg",
+   "techniques": {
+    "lens": "standard to short telephoto; shallow depth of field emphasizing flame silhouette",
+    "mood": "grandiose, claustrophobic, ominous, ceremonial",
+    "lighting": "practical firelight; natural sunset; warm flame vs cool ambient",
+    "shot_type": "establishing with dynamic mid-shot of ritual",
+    "composition": "rule of thirds; central burning figure; foreground figures anchor; horizon line low",
+    "performance": "non-verbal ritualistic gathering; restrained, tense stance",
+    "camera_angle": "eye-level; slight low-angle emphasis on wicker figure",
+    "color_palette": "warm oranges/yellows from fire; cool blues/greys from sky and sea",
+    "production_design": "period-accurate island setting; handmade wicker effigy; coastal ritual props"
+   },
+   "description": "The image is a staged frame from The Wicker Man (1973). It shows the ceremonial wicker figure burning on a rocky coastline at sunset, with onlookers and a charred remains of a tree near the shore. The composition centers the burning structure against a vast sea horizon, conveying ritual grandeur and foreboding. The warm glow of the flames contrasts with cool, overcast sky, heightening the sense of pagan ceremony encroaching on the puritan investigator\u2019s world. The scene captures the film\u2019s unsettling synthesis of folk ritual and isolated island life, functioning as a turning point in the narrative about sacrifice and belief versus doubt.",
+   "content_type": "image/jpeg",
+   "local_filename": "image_00254.jpg"
+  },
+  "status": "indexed",
+  "similarity": 0.400415038261767,
+  "reranker_score": 0.6611120104789734,
+  "diversity_score": 0.6412786501646042
+ },
+ {
+  "id": "e87caf6e-1730-46af-a5fa-a1aedf2d8670",
+  "film_id": "101c2e1f-c451-4b79-98e6-b383df1f6ab5",
+  "type": "scene_still",
+  "media_url": "https://cdn.flick.art/films/tt8058874/images/20260221_220909_7a23db48.jpg",
+  "metadata": {
+   "r2_key": "films/tt8058874/images/20260221_220909_7a23db48.jpg",
+   "file_size": 43095,
+   "film_info": "We Summon the Darkness\n (2019) Directed By: Marc Meyers. Description: Three best friends embark on a road trip to a heavy-metal show, where they bond with three aspiring musicians and head off to one of the girls' country home for an after-party.. Stars: Alexandra Daddario, Keean Johnson, Maddie Hasson. Writers: Alan Trezza.",
+   "created_at": "2026-02-21T22:09:09.995629+00:00",
+   "source_url": "https://m.media-amazon.com/images/M/MV5BNWRiNjA5ZGYtNGUzMS00NTUxLWIyMWYtMWFmMTkwYjdkNzA4XkEyXkFqcGc@._V1_.jpg",
+   "techniques": {
+    "lens": "Normal to short-telephoto; shallow depth of field to keep participants readable",
+    "mood": "Tension beneath festivity; camaraderie with looming suspense",
+    "lighting": "Low-key, warm firelight; subtle backlighting emphasizes silhouettes",
+    "shot_type": "Medium to full group shot",
+    "composition": "Leading lines from arms and cups converge on fire; group forms a loose arc around center",
+    "performance": "Casual, toasting gestures; relaxed but alert expressions",
+    "camera_angle": "Eye-level, stable",
+    "color_palette": "Warm (orange/yellow) fire vs cool night, desaturated overall",
+    "production_design": "Outdoor fire pit, seating, casual party costumes, rural/suburban backyard ambience"
+   },
+   "description": "Scene still from We Summon the Darkness showing six young adults gathered around a lit fire pit at night. They raise red plastic cups in a celebratory toast, suggesting a party atmosphere. The group forms a loose semicircle around the fire, with the warm glow illuminating faces and casting dynamic shadows on the surrounding yard. In the background, a trailer or mobile home is faintly visible, establishing a suburban outdoor setting. The composition emphasizes social interaction and camaraderie, with low-key lighting that enhances a sense of nocturnal intimacy and potential menace beneath the surface of a casual gathering. The image captures a moment of communal ritual, hinting at the film\u2019s blend of rock culture, youth, and suspense. The color temperature leans warm from the fire, contrasting with the cool, dark night, creating a tactile sense of heat and proximity among characters. The framing places the audience just inside the circle, almost as a participant spectator to the toast.",
+   "content_type": "image/jpeg",
+   "local_filename": "image_00246.jpg"
+  },
+  "status": "indexed",
+  "similarity": 0.394654905617532,
+  "reranker_score": 0.6333639621734619,
+  "diversity_score": 0.6333639621734619
+ },
+ {
+  "id": "e35938ef-874c-4a9a-a181-2283f7e3a57c",
+  "film_id": "369a0707-f0a5-42ae-84c2-6c09c1338885",
+  "type": "scene_still",
+  "media_url": "https://cdn.flick.art/films/tt2330322/images/20260222_094817_e4d235fd.jpg",
+  "metadata": {
+   "r2_key": "films/tt2330322/images/20260222_094817_e4d235fd.jpg",
+   "file_size": 727200,
+   "film_info": "The Conspiracy\n (2012) Directed By: Christopher MacBride. Description: A documentary about conspiracy theories takes a horrific turn after the filmmakers uncover an ancient and dangerous secret society.. Stars: Aaron Poole, James Gilbert, Damon E. White. Writers: Christopher MacBride.",
+   "created_at": "2026-02-22T09:48:17.379148+00:00",
+   "source_url": "https://m.media-amazon.com/images/M/MV5BMjQ4MjAxNDkzMF5BMl5BanBnXkFtZTgwNzY1NzQxMDE@._V1_.jpg",
+   "techniques": {
+    "lens": "Standard to short telephoto, shallow depth of field",
+    "mood": "Tension, ritual solemnity, claustrophobia",
+    "lighting": "Low-key, warm practical firelight; chiaroscuro edges",
+    "shot_type": "Medium to full shot; group portrait plus ritual gesture",
+    "composition": "Leading lines from line of onlookers; foreground subject centered",
+    "performance": "Staged ceremonial posture; restrained, ceremonious bodies",
+    "camera_angle": "Eye-level, slight dolly/tracking feel",
+    "color_palette": "Warm amber/orange with cool background; desaturated sky",
+    "production_design": "Period-ambiguous formal attire; ritual props; night setting"
+   },
+   "description": "scene_still: A night-time ceremonial assembly unfolds with robed, veil-clad figures facing a line of uniformed attendees. A central figure in white lifts a lit vessel, haloed by warm firelight, creating a ritualistic focal point. The composition emphasizes symmetry between the line of observers and the solitary crane-shot of the ritualist, suggesting an occult or secret-society iteration within the film\u2019s documentary framework. Warm, amber tones contrast with the dark background, while shallow depth of field keeps the foreground participants crisp and the background slightly blurred, heightening the sense of ceremony and mystery. The image conveys tension between spectacle and surveillance, hinting at hidden power structures revealed through ritualistic ritual.",
+   "content_type": "image/jpeg",
+   "local_filename": "image_01142.jpg"
+  },
+  "status": "indexed",
+  "similarity": 0.310749950122275,
+  "reranker_score": 0.6306496858596802,
+  "diversity_score": 0.6306496858596802
+ },
+ {
+  "id": "42db3d62-814c-4851-b6c7-275b785655e8",
+  "film_id": "0937d5c4-9d4d-4fe9-ad90-6942c825a5a0",
+  "type": "scene_still",
+  "media_url": "https://cdn.flick.art/films/tt2963254/images/20260318_051248_328b2441.jpg",
+  "metadata": {
+   "r2_key": "films/tt2963254/images/20260318_051248_328b2441.jpg",
+   "file_size": 233483,
+   "film_info": "Salem\n (2014) Description: Supernatural horror loosely based on Salem's 17th century witch trials.. Stars: Janet Montgomery, Shane West, Seth Gabel. Writers: Brannon Braga, Adam Simon.",
+   "created_at": "2026-03-18T05:12:49.923266+00:00",
+   "source_url": "https://m.media-amazon.com/images/M/MV5BMTY5MDc3ODk4NV5BMl5BanBnXkFtZTgwNDYzNDE4MTE@._V1_.jpg",
+   "techniques": {
+    "lens": "normal to short-telephoto; shallow depth of field isolates figures from background",
+    "mood": "tension; ritual; claustrophobic eeriness",
+    "lighting": "practical fire; moonlit ambient; cool color temperature; soft, directional",
+    "shot_type": "medium-wide establishing-like tableau",
+    "composition": "central fire anchor; figures form semicircle; depth via foreground and background layers",
+    "performance": "stylized, ceremonial posture; restrained expressiveness; synchronized movement",
+    "camera_angle": "eye-level; stable framing; static tableau feel",
+    "color_palette": "cool desaturated blues; warm fire contrast",
+    "production_design": "period-accurate white dresses; forest setting; improvised circle of stones; campfire props"
+   },
+   "description": "This image appears to be a genuine scene still from Salem (2014). It shows four women in white dresses kneeling or bending around a small campfire in a moonlit forest, with one figure standing in the distance and another with arms raised. The lighting is practical, coming from the fire and the soft night ambience, creating a moody, spectral atmosphere. The composition centers the fire as a visual anchor, with the figures forming a rough semicircle around it, suggesting ritual or confinement. The costumes are light, flowing, period-appropriate garments that reference colonial-era attire, while the setting\u2014a dense wooded clearing with scattered rocks and a modest fire\u2014reads as an outdoor rite or gathering. The image communicates ritualistic tension; the bodies are arched, heads tilted, and the scene feels ceremonial rather than casual. Overall, the frame functions as a narrative image that advances mystery and foreboding within a supernatural-historic context.",
+   "content_type": "image/jpeg",
+   "local_filename": "image_02585.jpg"
+  },
+  "status": "indexed",
+  "similarity": 0.423309752984557,
+  "reranker_score": 0.6280211806297302,
+  "diversity_score": 0.6280211806297302
+ },
+ {
+  "id": "1a6ffa8c-3e21-46a3-9b43-c8bd96435de6",
+  "film_id": "c48ec733-e769-40de-97dd-340071d42ac1",
+  "type": "scene_still",
+  "media_url": "https://cdn.flick.art/films/tt0416236/images/20260221_145947_bd9e2d66.jpg",
+  "metadata": {
+   "r2_key": "films/tt0416236/images/20260221_145947_bd9e2d66.jpg",
+   "file_size": 167591,
+   "film_info": "De Spiderwick kronieken\n (2008) Directed By: Mark Waters. Description: Upon moving into the run-down Spiderwick Estate with their mother, twin brothers Jared and Simon Grace, along with their sister Mallory, find themselves pulled into an alternate world full of faeries and other creatures.. Stars: Freddie Highmore, Sarah Bolger, David Strathairn. Writers: Karey Kirkpatrick, David Berenbaum, John Sayles.",
+   "created_at": "2026-02-21T14:59:48.526948+00:00",
+   "source_url": "https://m.media-amazon.com/images/M/MV5BZDcwMjkwZGItOGE4Yi00MGUyLTg2OTgtNzNmZDg5Y2Q3NGUxXkEyXkFqcGc@._V1_.jpg",
+   "techniques": {
+    "lens": "Standard focal length; shallow depth of field emphasizes foreground elements.",
+    "mood": "Tension with quiet anticipation; rustic authenticity",
+    "lighting": "Low-key, practical firelight; warm color temperature with soft falloff.",
+    "shot_type": "Medium shot transitioning to wide feel; establishing camp context",
+    "composition": "Foreground fire as central anchor; surrounding props create circular framing.",
+    "performance": "Non-present actors; implied choreography of camp setup; no direct action",
+    "camera_angle": "Eye-level, slightly low to foreground the fire\u2019s prominence.",
+    "color_palette": "Warm browns and oranges; desaturated greens of forest",
+    "production_design": "Authentic camping gear; decrepit forest setting; natural materials"
+   },
+   "description": "A frame from The Spiderwick Chronicles (2008) depicting a campfire setup in an autumnal forest clearing. The ground is littered with leaves and scattered camping gear, with a small fire burning at center-front. Oblique natural light from the fire creates a warm glow on nearby objects, suggesting a moment of gathering or ceremony within a secluded, rustic setting. The composition foregrounds the fire as a focal point, with props arranged around it, implying a transient camp or ritual space. Subtle hints of a larger, hidden world loom in the shadows, aligning with the film\u2019s fantasy premise where mundane environments become thresholds to another realm. The frame reads as a narrative beat\u2014calm before discovery or a tacit moment of preparation before danger or revelation. The texture of the leaves and the weathered gear enhances realism, while the darkness beyond the fire adds tension and mystery, inviting viewers to infer story beats that follow.",
+   "content_type": "image/jpeg",
+   "local_filename": "image_00410.jpg"
+  },
+  "status": "indexed",
+  "similarity": 0.356812148288215,
+  "reranker_score": 0.6175593137741089,
+  "diversity_score": 0.6175593137741089
+ },
+ {
+  "id": "4a6706a6-542d-4a07-af40-f72d7306a2bd",
+  "film_id": "83d24701-4329-4220-979f-f45dc31c11ed",
+  "type": "scene_still",
+  "media_url": "https://cdn.flick.art/films/tt18968540/images/20260221_052629_d603e0ce.jpg",
+  "metadata": {
+   "r2_key": "films/tt18968540/images/20260221_052629_d603e0ce.jpg",
+   "file_size": 281069,
+   "film_info": "Incantation\n (2022) Directed By: Kevin Ko. Description: Six years ago, Li Ronan was cursed after breaking a religious taboo. Now, she must protect her daughter from the consequences of her actions.. Stars: Hsuan-yen Tsai, Sin-Ting Huang, Ying-Hsuan Kao. Writers: Che-Wei Chang, Kevin Ko.",
+   "created_at": "2026-02-21T05:26:30.006869+00:00",
+   "source_url": "https://m.media-amazon.com/images/M/MV5BNDcxZmFiZTgtMDZiMS00MzA4LWI0NDUtOGEzMWMyMThmMzdhXkEyXkFqcGc@._V1_.jpg",
+   "techniques": {
+    "lens": "Medium focal length; shallow depth of field keeps foreground slightly separated.",
+    "mood": "Tense, claustrophobic, ominous; forebodes ritual consequence.",
+    "lighting": "Practical firelight; warm, high-contrast glow against dark night; rim light on foliage.",
+    "shot_type": "Medium shot/scene-wide; establishes location and threat within space.",
+    "composition": "Leading lines from the road frame the fire; foreground vegetation creates depth layers.",
+    "performance": "No visible performers; implied acting through staging and environmental danger.",
+    "camera_angle": "Eye-level, static; naturalistic view of scene in situ.",
+    "color_palette": "Warm amber/orange with cool blacks; desaturated surroundings emphasize flame.",
+    "production_design": "Natural setting with improvised burn; practical effect; minimal props beyond flame"
+   },
+   "description": "This image appears to be a true scene still from Incantation (2022): a nighttime roadside with a contained blaze at the edge of a path, flanked by dense vegetation. The composition centers the fire as a luminous anchor, with dark surroundings and misty smoke that hint at a ritual or danger implied in the narrative. The atmosphere is tense and ceremonial, suggesting the movie\u2019s themes of cursed consequence and protective urgency. The small emblem in the bottom-right foreground reads as branding rather than part of the scene, indicating it may be a released still or poster element rather than a frame from the diegetic space.",
+   "content_type": "image/jpeg",
+   "local_filename": "image_00387.jpg"
+  },
+  "status": "indexed",
+  "similarity": 0.363752807093647,
+  "reranker_score": 0.6243162751197815,
+  "diversity_score": 0.605586786866188
+ },
+ {
+  "id": "a7e5dd11-20ac-4541-845f-5aaaea8a1af0",
+  "film_id": "4c3fd9e3-3050-4837-b699-8e04808340cc",
+  "type": "scene_still",
+  "media_url": "https://cdn.flick.art/films/tt32141377/images/20260222_015014_732285a4.jpg",
+  "metadata": {
+   "r2_key": "films/tt32141377/images/20260222_015014_732285a4.jpg",
+   "file_size": 138706,
+   "film_info": "28 Years Later: The Bone Temple\n (2026) Directed By: Nia DaCosta. Description: As Spike is inducted into Jimmy Crystal's gang on the mainland, Dr. Kelson makes a discovery that could alter the world.. Stars: Jack O&apos;Connell, Alfie Williams, Connor Newall. Writers: Alex Garland.",
+   "created_at": "2026-02-22T01:50:14.700072+00:00",
+   "source_url": "https://m.media-amazon.com/images/M/MV5BYjZjMTA3NzYtNzIxOS00NjcyLTk0OWQtMDRhZGM2ZTQ1MjA2XkEyXkFqcGc@._V1_.jpg",
+   "techniques": {
+    "lens": "Standard to short-telephoto; shallow depth of field keeps focus on faces by fire",
+    "mood": "Tension and camaraderie; precarious calm amid threat",
+    "lighting": "Practical firelight; warm, low-key; high contrast with surrounding darkness",
+    "shot_type": "Medium",
+    "composition": "Leading lines form a semicircle; foreground fire anchors frame; depth via background tent and figures",
+    "performance": "Casual, seated group; attentive but relaxed; body language implies vigilance",
+    "camera_angle": "Eye-level; stable framing to emphasize group dynamics",
+    "color_palette": "Warm amber/orange; cool night tones; slight desaturation for grit",
+    "production_design": "Rough camp setup; tarp, logs, cookware; utilitarian costumes; dirt and wear signaling survival"
+   },
+   "description": "The frame portrays a nighttime campfire gathering on the mainland fringe. Characters sit in a rough semicircle around a bright fire, with a tarp shelter and scattered gear suggesting nomadic or survivalist living. The focal point is the crackling flame, casting warm highlights on faces, while deep shadows around the perimeter create a sense of isolation and tension. One figure reclines near the tarp in the background, giving a subtle sense of hierarchy or awaiting action. The scene communicates camaraderie amid danger, with the glow implying a fragile, self-made refuge within a hostile environment. The palette is dominated by amber/orange warmth from the fire, contrasted with cool, inky night surroundings. This still captures a quiet beat before a possible upheaval, typical of a character-driven ensemble moment within a post-apocalyptic crew dynamic.",
+   "content_type": "image/jpeg",
+   "local_filename": "image_00046.jpg"
+  },
+  "status": "indexed",
+  "similarity": 0.310246364464711,
+  "reranker_score": 0.6024061441421509,
+  "diversity_score": 0.6024061441421509
+ }
+]

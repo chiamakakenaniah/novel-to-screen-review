@@ -1,0 +1,51 @@
+{
+  "success": true,
+  "query": "东北农村老太太叼着大烟袋锅子抽烟袋的老照片",
+  "count": 6,
+  "ranked": true,
+  "captioned_count": 6,
+  "results": [
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/c1b9a116644a.jpg",
+      "caption": "莫言书籍《不被大风吹倒》封面，含文字：莫言著、不被大风吹倒、卷也好，躺也好，不被大风吹倒就好！、北京日报出版社。",
+      "source": "Scribd",
+      "original_width": "768px",
+      "original_height": "1024px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/ff36daf91d88.jpg",
+      "caption": "图片为小说文字页面，包含大量文字，标题“引子”和“第一章 赶冬荒”，讲述摸金校尉与知青春节下乡狩猎故事，无需完整输出。",
+      "source": "Scribd",
+      "original_width": "768px",
+      "original_height": "1024px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/755be91f4b34.jpg",
+      "caption": "书籍《北洋夜行记2》封面，含老虎、哪吒等插画，文字：魔宙夜行者系列小说、旧城案南、金醉·著、中国友谊出版公司。",
+      "source": "Scribd",
+      "original_width": "768px",
+      "original_height": "1024px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/cfc3bf7027f2.jpg",
+      "caption": "旧书封面插画，卷发女子与古建筑，文字：我的妓女生涯",
+      "source": "Scribd",
+      "original_width": "768px",
+      "original_height": "1024px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/cf64c2c38476.jpg",
+      "caption": "《莫言的奇奇怪怪故事集》图书封面，老虎插画。文字包含：莫言的、奇奇怪怪故事集、或许只有莫言这么大的脑洞，才能带你去人性深幽处探险！、莫言著、诺贝尔文学奖授奖词、江苏凤凰文艺出版社、中国首位诺奖得主作品、读客logo。",
+      "source": "Scribd",
+      "original_width": "768px",
+      "original_height": "1024px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/1570bff9e3e8.jpg",
+      "caption": "书籍《黄鸡白酒》封面，迟子建著，湖南文艺出版社出版。包含文字：黄鸡白酒、HUANGJI BAIJIU、MAODUN WENXUEJIANG DEZHU CHIZIJIAN ZUIXIN XIAOSHUOJI、茅盾文学奖得主迟子建最新小说集、迟子建 著、手机阅读、湖南文艺出版社。",
+      "source": "Scribd",
+      "original_width": "768px",
+      "original_height": "1024px"
+    }
+  ]
+}

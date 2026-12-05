@@ -1,0 +1,8 @@
+{
+ "token": "REDACTED_FOR_PUBLIC_HOSTING",
+ "repo": "screenwriter-enterprise/novel-to-screen",
+ "labels": [
+  "annotakit"
+ ],
+ "pollMs": 60000
+}

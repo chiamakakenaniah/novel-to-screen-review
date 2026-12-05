@@ -1,0 +1,374 @@
+[
+ {
+  "id": "b9050dfe-459d-4ede-9a67-841682a46fae",
+  "film_id": "c2fa1560-dfb0-4b7b-ba11-ebbbbe60c7be",
+  "type": "scene_still",
+  "media_url": "https://cdn.flick.art/films/tt6214928/images/20260221_222809_d1de24e4.jpg",
+  "metadata": {
+   "r2_key": "films/tt6214928/images/20260221_222809_d1de24e4.jpg",
+   "file_size": 554696,
+   "film_info": "1922\n (2017) Directed By: Zak Hilditch. Description: In the year 1922, a rancher conspires to murder his wife for financial gain and convinces his teenage son to participate.. Stars: Thomas Jane, Molly Parker, Dylan Schmid. Writers: Stephen King, Zak Hilditch.",
+   "created_at": "2026-02-21T22:28:10.370227+00:00",
+   "source_url": "https://m.media-amazon.com/images/M/MV5BNzAxN2U2YTMtNzM2Ny00ZTkyLTk0ZGItNTk1NDI4OWJlZDg0XkEyXkFqcGc@._V1_.jpg",
+   "techniques": {
+    "lens": "likely standard to short-telephoto; compresses depth and emphasizes foreground",
+    "mood": "tension; claustrophobic ascent; impending discovery",
+    "lighting": "natural daylight; high-contrast; hard shadows under the rock surface",
+    "shot_type": "medium establishing; subject framed within a deep opening",
+    "composition": "leading lines from rock walls direct gaze to gate; low-angle perspective exaggerates scale",
+    "performance": "measured, cautious expression; careful grip on rock; restrained physicality",
+    "camera_angle": "low angle; looking up into opening; sense of vulnerability",
+    "color_palette": "cool blues with warm earth tones; desaturated, period-appropriate",
+    "production_design": "rugged stone, weathered timber gate, period costume; authentic rural setting"
+   },
+   "description": "The image shows a man leaning into a rocky opening from below, peering up at a weathered wooden gate bracketed in the stone. The sun casts harsh shadows, revealing rough textures of the rock and the aged timber. The high-contrast viewpoint implies a moment of tension or discovery as the character investigates a hidden way out or into a confined space. The frame emphasizes the scale of the opening compared to the figure, suggesting vulnerability or danger. The composition leads the eye along the stone walls toward the gate, creating a vertical dynamic that mirrors a descent or ascent. The period costume hints at a rural, historical setting, while the clear sky and natural light establish a stark, unforgiving environment. Overall, the image preserves the film\u2019s grim mood through physical grime, weathered props, and the character\u2019s cautious stance at the edge of a potential revelation.",
+   "content_type": "image/jpeg",
+   "local_filename": "image_01187.jpg"
+  },
+  "status": "indexed",
+  "similarity": 0.45299347456487,
+  "reranker_score": 0.7042430639266968,
+  "diversity_score": 0.7042430639266968
+ },
+ {
+  "id": "358d9619-c503-4c57-b31a-a5cac8397752",
+  "film_id": "a520f8a1-67b5-4df9-9b7c-1bb6c39ef49e",
+  "type": "scene_still",
+  "media_url": "https://cdn.flick.art/films/tt1714208/images/20260221_055820_a4fe0e38.jpg",
+  "metadata": {
+   "r2_key": "films/tt1714208/images/20260221_055820_a4fe0e38.jpg",
+   "file_size": 620584,
+   "film_info": "The Woman\n (2011) Directed By: Lucky McKee. Description: When a successful country lawyer captures and attempts to \"civilize\" the last remaining member of a violent clan that has roamed the Northeast coast for decades, he puts the lives of his family in jeopardy.. Stars: Pollyanna McIntosh, Brandon Gerald Fuller, Lauren Ashley Carter. Writers: Jack Ketchum, Lucky McKee.",
+   "created_at": "2026-02-21T05:58:20.250014+00:00",
+   "source_url": "https://m.media-amazon.com/images/M/MV5BMzAwYTIyNjMtOWUxZC00ZTE3LTliMWQtMTVjMjEwNDJhYzliXkEyXkFqcGc@._V1_.jpg",
+   "techniques": {
+    "lens": "Standard focal length; shallow depth of field",
+    "mood": "Calm yet tense undercurrent; domestic realism",
+    "lighting": "Natural soft daylight; warm color temperature; gentle shadows",
+    "shot_type": "Medium; full-body to waist-up balance",
+    "composition": "Rule of thirds; subject off-center; foreground barn post adds depth",
+    "performance": "Contained, observant body language; wary gaze; restrained gesture",
+    "camera_angle": "Eye-level; neutral perspective",
+    "color_palette": "Warm, desaturated; earthy tones",
+    "production_design": "Weathered wood; dusty barn; rural fencing; casual plaid shirt"
+   },
+   "description": "The image depicts a young boy in a rural, sunlit farmyard holding a cloth, standing near a weathered barn and a fence line. The composition centers the figure in profile, with soft, natural light evoking a quiet, everyday moment. The frame implies a moment of observation or pause within a broader narrative about rural life and the boy\u2019s role in a tense, protective situation. Subtle tension arises from his gaze past the camera, suggesting awareness of a looming conflict or task. The setting conveys authenticity through worn wooden structures, open field, and practical clothing. The image reads as a scene still that could anchor a domestic-or-nature sequence, emphasizing character through environment and restraint. The color palette is warm and desaturated, reinforcing a sense of realism over stylization. Overall, the image functions as a narrative fragment that could sit between more explicit dramatic beats, inviting viewer curiosity about the boy\u2019s responsibilities and the film\u2019s coercive atmosphere.",
+   "content_type": "image/jpeg",
+   "local_filename": "image_00124.jpg"
+  },
+  "status": "indexed",
+  "similarity": 0.460323366007763,
+  "reranker_score": 0.6664754748344421,
+  "diversity_score": 0.6664754748344421
+ },
+ {
+  "id": "510fc4ea-8cee-4ed5-b751-35a2c72dd689",
+  "film_id": "e9ca0872-4b6e-4ae7-b311-8432ce4a09c5",
+  "type": "scene_still",
+  "media_url": "https://pub-af51a02c20b54138b1fc89c4dac0950b.r2.dev/films/tt0414853/images/20251002_024201_fdf33627.jpg",
+  "metadata": {
+   "r2_key": "films/tt0414853/images/20251002_024201_fdf33627.jpg",
+   "file_size": 104205,
+   "film_info": "Barnyard\n (2006) Directed By: Steve Oedekerk. Description: When the farmer's away, all the animals play, and sing, and dance. Eventually, though, someone has to step in and run things, a responsibility that ends up going to Otis, a carefree cow.. Stars: Kevin James, Courteney Cox, Danny Glover. Writers: Steve Oedekerk.",
+   "created_at": "2025-10-02T02:42:01.649727+00:00",
+   "source_url": "https://m.media-amazon.com/images/M/MV5BZGQ1YjEzZDAtNjQ0MC00MmJiLTk2NjQtOTEwNTRiYWVjZWQ4XkEyXkFqcGc@._V1_.jpg",
+   "techniques": {
+    "lens": "standard/neutral focal length for natural perspective",
+    "mood": "tension with playful undertone",
+    "lighting": "soft, cool nighttime with subtle rim light; low-key to emphasize shapes",
+    "shot_type": "full shot",
+    "composition": "central dominance; foreground character occupies right half, leading line from ground toward face",
+    "performance": "calm, protective posture; gaze wired, restrained concern",
+    "camera_angle": "eye-level, slightly low to enhance the cow's imposing presence",
+    "color_palette": "cool desaturated tones with pink accents on noses and udders",
+    "production_design": "stylized farm setting; cartoonish animal design; soft textures and shading"
+   },
+   "description": "The frame shows a large anthropomorphic cow leaning over a prone smaller animal (likely another cow) in a dimly lit, rural night landscape. The mood is tense yet playful, with the dominant character's gaze directed toward the other, suggesting a moment of dominance or concern within a humorous, family-friendly world. The background features rolling hills, sparse trees, and a cloudy sky, establishing a secluded nighttime setting typical of a barnyard comedy. The scene relies on exaggerated cartoon proportions and soft lighting to keep the tension approachable for a young audience while maintaining clear narrative stakes between characters.",
+   "content_type": "image/jpeg",
+   "local_filename": "image_00787.jpg"
+  },
+  "status": "indexed",
+  "similarity": 0.534174553753282,
+  "reranker_score": 0.6373657584190369,
+  "diversity_score": 0.6373657584190369
+ },
+ {
+  "id": "09f1ef1a-f603-4309-bfe3-9dffc3bbc319",
+  "film_id": "e9ca0872-4b6e-4ae7-b311-8432ce4a09c5",
+  "type": "scene_still",
+  "media_url": "https://pub-af51a02c20b54138b1fc89c4dac0950b.r2.dev/films/tt0414853/images/20251002_024134_ea895902.jpg",
+  "metadata": {
+   "r2_key": "films/tt0414853/images/20251002_024134_ea895902.jpg",
+   "file_size": 227552,
+   "film_info": "Barnyard\n (2006) Directed By: Steve Oedekerk. Description: When the farmer's away, all the animals play, and sing, and dance. Eventually, though, someone has to step in and run things, a responsibility that ends up going to Otis, a carefree cow.. Stars: Kevin James, Courteney Cox, Danny Glover. Writers: Steve Oedekerk.",
+   "created_at": "2025-10-02T02:41:35.081742+00:00",
+   "source_url": "https://m.media-amazon.com/images/M/MV5BYWQwNWI3YzAtYmQ0ZC00YWZmLTlhZGUtOGY2ZjJhMGFjZTM2XkEyXkFqcGc@._V1_.jpg",
+   "techniques": {
+    "lens": "standard to short-telephoto; shallow-ish depth for subject separation",
+    "mood": "tension and chaos with comedic undertone",
+    "lighting": "artificial, warm amber; strong directional headlights; back/side fill from truck lights",
+    "shot_type": "establishing / medium-wide; captures action in open space",
+    "composition": "diagonal motion lines; central action framed by vehicles and debris; foreground/background layering",
+    "performance": "Otis mid-leap with exaggerated cartoony pose; other animals implied off-frame",
+    "camera_angle": "high-angle aerial; establishes scale and urgency",
+    "color_palette": "warm, desaturated; earthy browns with blue truck accent",
+    "production_design": "rusty farmyard set; worn tires; dusty ground; makeshift barriers; practical vehicle in chase"
+   },
+   "description": "The image depicts a nighttime farmyard scene from Barnyard, viewed from above. A blue-truck with headlights on charges forward, while Otis (a cow) leaps into the air in the foreground. The ground is muddy and illuminated with warm, directional light, with scattered tires and debris around, suggesting a dramatic chase or escape moment. The overhead perspective captures motion, tension, and the slapstick energy typical of the film, balancing humor with danger as the animals navigate an obstacle-filled environment. The composition centers Otis\u2019s leap and the truck\u2019s headlights, creating a diagonal dynamic that guides the eye from left to right, reinforcing urgency and playful rebellion within a perilous setting.",
+   "content_type": "image/jpeg",
+   "local_filename": "image_00753.jpg"
+  },
+  "status": "indexed",
+  "similarity": 0.541593202504831,
+  "reranker_score": 0.6175108551979065,
+  "diversity_score": 0.5989855295419693
+ },
+ {
+  "id": "aaf00a88-4b92-4389-9030-88984f0b9969",
+  "film_id": "e9ca0872-4b6e-4ae7-b311-8432ce4a09c5",
+  "type": "scene_still",
+  "media_url": "https://pub-af51a02c20b54138b1fc89c4dac0950b.r2.dev/films/tt0414853/images/20251002_024213_98af7209.jpg",
+  "metadata": {
+   "r2_key": "films/tt0414853/images/20251002_024213_98af7209.jpg",
+   "file_size": 173019,
+   "film_info": "Barnyard\n (2006) Directed By: Steve Oedekerk. Description: When the farmer's away, all the animals play, and sing, and dance. Eventually, though, someone has to step in and run things, a responsibility that ends up going to Otis, a carefree cow.. Stars: Kevin James, Courteney Cox, Danny Glover. Writers: Steve Oedekerk.",
+   "created_at": "2025-10-02T02:42:13.761014+00:00",
+   "source_url": "https://m.media-amazon.com/images/M/MV5BMDlhZDE1NDItMzc3Yy00NGYwLThhMDEtNDRjYzgxODViZmUwXkEyXkFqcGc@._V1_.jpg",
+   "techniques": {
+    "lens": "wide-angle for landscape openness",
+    "mood": "serenity with a hint of impending activity",
+    "lighting": "soft moonlight, cool blue shadows, subtle rim on characters",
+    "shot_type": "establishing",
+    "composition": "rule of thirds with barn off-center; foreground flowers frame entrance; depth via layered hills",
+    "performance": "non-dramatic, characters in mid-movement; group dynamics implied",
+    "camera_angle": "eye-level, expansive establishing feel",
+    "color_palette": "cool night tones with warm barn reds and yellows",
+    "production_design": "stylized farm set; barn, bridge, fences, flora, and distant sheep silhouettes"
+   },
+   "description": "Scene shows a tranquil farm at night with a bright full moon, a red barn, rolling hills, and a wooden fence. In the foreground, a few animals cross a small bridge toward a gate, suggesting movement into the rural interior. The composition emphasizes a spacious, moonlit landscape with soft, painterly lighting. The style and color palette lean toward a warm, stylized animation rather than a realistic farm. The setting reads as a calm, earlier-evening moment before a shift in activity, capturing the world of Barnyard through Otis\u2019s animated, anthropomorphic lens. The scene functions as a narrative beat\u2014an arrival or journey sequence\u2014rather than a still image intended solely for mood. The characters are small against the landscape, creating a sense of scale and community beyond the frame.",
+   "content_type": "image/jpeg",
+   "local_filename": "image_00801.jpg"
+  },
+  "status": "indexed",
+  "similarity": 0.564028165086768,
+  "reranker_score": 0.6149539947509766,
+  "diversity_score": 0.5780567550659179
+ },
+ {
+  "id": "fb362234-66cd-4234-bbaa-3961fab41e87",
+  "film_id": "dd48ef04-aeb6-48bc-ae0e-a4ce89fcb6ab",
+  "type": "scene_still",
+  "media_url": "https://cdn.flick.art/films/tt2752772/images/20260221_053347_70214ab4.jpg",
+  "metadata": {
+   "r2_key": "films/tt2752772/images/20260221_053347_70214ab4.jpg",
+   "file_size": 191919,
+   "film_info": "Sinister 2\n (2015) Directed By: Ciar\u00e1n Foy. Description: A young mother and her twin sons move into a rural house that's marked for death.. Stars: James Ransone, Shannyn Sossamon, Robert Daniel Sloan. Writers: Scott Derrickson, C. Robert Cargill.",
+   "created_at": "2026-02-21T05:33:47.901608+00:00",
+   "source_url": "https://m.media-amazon.com/images/M/MV5BNDZjODgyYWMtZjE5MC00NDRiLTlmMGYtYzY3ZTMwODVkMDNiXkEyXkFqcGc@._V1_.jpg",
+   "techniques": {
+    "lens": "Standard lens; shallow depth of field to separate subjects from background.",
+    "mood": "Tension and isolation; quiet, eerie domestic unease.",
+    "lighting": "Natural daylight; warm, soft shadows; practical feel with slight chiaroscuro.",
+    "shot_type": "Medium shot; two characters in frame with environment.",
+    "composition": "Rule of thirds; figures offset, barn recedes left; depth via road and trees.",
+    "performance": "Measured, restrained exchange; cautious posture; implied conflict.",
+    "camera_angle": "Eye-level; steady, static two-shot framing.",
+    "color_palette": "Muted earth tones; warm browns and greens; desaturated slightly.",
+    "production_design": "Weathered barn, rural yard, period-appropriate apparel; suggests poverty and neglect."
+   },
+   "description": "The image shows a rural driveway scene with a man in a jacket facing a woman wearing an apron and plaid shirt, near an old wooden barn. Their body language suggests a tense exchange; the lighting is natural afternoon sun, casting warm tones and soft shadows. The setting communicates isolation and domestic unease, aligning with Sinister 2\u2019s atmosphere of a haunted family moving into a cursed property. The woman\u2019s posture and gesturing imply a confrontation or negotiation, while the man\u2019s stance hints at defensiveness or inquiry. The background features overgrown vegetation and weathered architecture, reinforcing a decayed, rural horror mood. The composition places the figures near the center-left, with the barn receding into depth, creating a sense of space around them. The costume hints at a working-class, modest lifestyle, grounding the supernatural premise in a tangible realism. Overall, the frame functions as a narrative moment: a precarious domestic interaction within a haunted landscape, foreshadowing revelations about the house and its history.",
+   "content_type": "image/jpeg",
+   "local_filename": "image_00598.jpg"
+  },
+  "status": "indexed",
+  "similarity": 0.516568886402155,
+  "reranker_score": 0.555292546749115,
+  "diversity_score": 0.555292546749115
+ },
+ {
+  "id": "cea39031-528c-4f6e-9c4a-477582e0ef70",
+  "film_id": "e9ca0872-4b6e-4ae7-b311-8432ce4a09c5",
+  "type": "scene_still",
+  "media_url": "https://pub-af51a02c20b54138b1fc89c4dac0950b.r2.dev/films/tt0414853/images/20251002_024208_b6f215cb.jpg",
+  "metadata": {
+   "r2_key": "films/tt0414853/images/20251002_024208_b6f215cb.jpg",
+   "file_size": 240287,
+   "film_info": "Barnyard\n (2006) Directed By: Steve Oedekerk. Description: When the farmer's away, all the animals play, and sing, and dance. Eventually, though, someone has to step in and run things, a responsibility that ends up going to Otis, a carefree cow.. Stars: Kevin James, Courteney Cox, Danny Glover. Writers: Steve Oedekerk.",
+   "created_at": "2025-10-02T02:42:08.188636+00:00",
+   "source_url": "https://m.media-amazon.com/images/M/MV5BMGIyNDJjYTktOTU2YS00MjU4LWE0YjctMDJjNTRhM2FmNTViXkEyXkFqcGc@._V1_.jpg",
+   "techniques": {
+    "lens": "Telephoto-like compression; shallow depth of field to separate foreground",
+    "mood": "Tension, foreboding, isolation",
+    "lighting": "Low-key, rainy night; selective illumination on barn; high contrast shadows",
+    "shot_type": "Establishing / wide",
+    "composition": "Foreground grasses create depth; leading line to distant barn; rule of thirds with barn off-center",
+    "performance": "Not applicable (non-human scene); implied narrative movement toward barn",
+    "camera_angle": "Low angle from grass level, slight tilt for dynamism",
+    "color_palette": "Cool blues and greens with warm barn highlight; desaturated overall",
+    "production_design": "Rural farm environment; weathered fence, tall grass, barn with lit windows; stylized rain effects"
+   },
+   "description": "The image presents a stylized, high-contrast rural night scene with tall grass in the foreground, a fence slat on the left, and a distant red barn under rain-lit sky. The composition emphasizes depth with foreground layers leading to the barn, suggesting a cinematic moment rather than a still from a live-action frame. Given its painterly lighting and stylized texture, it reads more as a concept or promotional still rather than a direct film frame. The mood is ominous and atmospheric, hinting at danger or a turning point in the farm\u2019s narrative. It could function as a teaser or atmospheric insert showing isolation and tension in the barnyard setting.",
+   "content_type": "image/jpeg",
+   "local_filename": "image_00794.jpg"
+  },
+  "status": "indexed",
+  "similarity": 0.546869124426175,
+  "reranker_score": 0.605388343334198,
+  "diversity_score": 0.5509033924341202
+ },
+ {
+  "id": "2b900131-83b4-4a6c-9fa0-e8b6fcd37aca",
+  "film_id": "e06ce510-ffd8-414f-8fee-f61c122d0a84",
+  "type": "scene_still",
+  "media_url": "https://cdn.flick.art/films/tt2580382/images/20260221_150849_8360fdc5.jpg",
+  "metadata": {
+   "r2_key": "films/tt2580382/images/20260221_150849_8360fdc5.jpg",
+   "file_size": 155254,
+   "film_info": "The Survivalist\n (2015) Directed By: Stephen Fingleton. Description: In a time of starvation, a survivalist lives off a small plot of land hidden deep in forest. When two women seeking food and shelter discover his farm, he finds his existence threatened.. Stars: Martin McCann, Mia Goth, Olwen Fou\u00e9r\u00e9. Writers: Stephen Fingleton.",
+   "created_at": "2026-02-21T15:08:49.598001+00:00",
+   "source_url": "https://m.media-amazon.com/images/M/MV5BMTc5MzA4ZGUtOThiMi00ZjE1LThjMmEtZmE0NzI1YzQ0OGNiXkEyXkFqcGc@._V1_.jpg",
+   "techniques": {
+    "lens": "Standard to slight telephoto for intimate yet restrained framing",
+    "mood": "Tension and isolation with quiet, cautious atmosphere",
+    "lighting": "Naturalistic, soft key; diffused daylight through dirty windows; warm but muted tones",
+    "shot_type": "Medium shot established within interior",
+    "composition": "Rule of thirds; foreground table and vase anchor left; background figures recede into space",
+    "performance": "Contained, wary gaze; restrained body language; subtle tension in posture",
+    "camera_angle": "Eye-level, slightly off-center to create unease",
+    "color_palette": "Desaturated warm tones; greens and ochres dominate",
+    "production_design": "Rough-hewn wooden interior; simple table props; improvised, lived-in feel; period-ambiguous survival world"
+   },
+   "description": "Scene still from The Survivalist showing an elderly woman with long white hair seated at a wooden table in a dim, rustic interior. She glances over her shoulder toward the camera, establishing a moment of wary attention. A vase of yellow flowers and a glass bottle sit on the table, catching a soft light from a high, dirty window. The frame emphasizes isolation and the weathered, improvised homestead atmosphere: rough wood walls, simple props, and a sense of quiet tension as another figure is faintly visible in the background. The mood suggests a fragile refuge under external threat, with careful blocking that keeps the protagonist emotionally exposed while the setting implies survival hardship. Lighting is naturalistic, with muted greens and yellows casting a somber warmth over the scene, underscoring the film\u2019s austere, survival-focused world.",
+   "content_type": "image/jpeg",
+   "local_filename": "image_00168.jpg"
+  },
+  "status": "indexed",
+  "similarity": 0.445068296049722,
+  "reranker_score": 0.5443050861358643,
+  "diversity_score": 0.5443050861358643
+ },
+ {
+  "id": "e1747dc2-5676-4168-bb4d-fcf8eedf9fb1",
+  "film_id": "42753bea-f73f-4df6-b681-39ae6bc00adf",
+  "type": "scene_still",
+  "media_url": "https://cdn.flick.art/films/tt0999913/images/20260221_060058_52cc5cc4.jpg",
+  "metadata": {
+   "r2_key": "films/tt0999913/images/20260221_060058_52cc5cc4.jpg",
+   "file_size": 479317,
+   "film_info": "Straw Dogs\n (2011) Directed By: Rod Lurie. Description: Los Angeles screenwriter David Sumner relocates with his wife to her hometown in the deep South. There, while tensions build between them, a brewing conflict with locals becomes a threat to them both.. Stars: James Marsden, Kate Bosworth, Alexander Skarsg\u00e5rd. Writers: Rod Lurie, David Zelag Goodman, Sam Peckinpah.",
+   "created_at": "2026-02-21T06:00:59.141107+00:00",
+   "source_url": "https://m.media-amazon.com/images/M/MV5BMTg2NjEyMjIxMV5BMl5BanBnXkFtZTcwNDkyNDIzNg@@._V1_.jpg",
+   "techniques": {
+    "lens": "Medium telephoto; compresses crowding, keeps faces legible, isolates subject from background.",
+    "mood": "Tension, menace, unease; impending conflict suggested.",
+    "lighting": "High-contrast night lighting; practical headlights create rim highlights and spill; warm tones vs shadows.",
+    "shot_type": "Medium shot; group ensemble with central focal point.",
+    "composition": "Rule of thirds; foreground figures create diagonal tension; depth via truck and figures behind; layered foreground/background.",
+    "performance": "Stiff, alert posture; gloved grip; wary gaze; clashing dynamics between leader and followers.",
+    "camera_angle": "Eye-level with slight low-angle lean on central figure; steady framing.",
+    "color_palette": "Desaturated earth tones; warm lamp-like highlights; cool night shadows.",
+    "production_design": "Western rural outpost vibe; denim shirts, hats, weathered truck; practical props (guns) heighten realism."
+   },
+   "description": "Scene still: A tense nighttime confrontation in a rural setting. A young man in a pink shirt brandishes a rifle, flanked by rugged men with guns, spotlighted by truck headlights. The composition places the central figure slightly off-center, with others arranged in a diagonal line to his left and a darker backdrop to the right. The mood is charged, ambiguous about alliance or threat, as they stand on a dusty ground near a pickup, suggesting a brewing local confrontation that underpins the film\u2019s themes of trespass, violence, and moral boundary-crossing.",
+   "content_type": "image/jpeg",
+   "local_filename": "image_00684.jpg"
+  },
+  "status": "indexed",
+  "similarity": 0.444694082848569,
+  "reranker_score": 0.5355846285820007,
+  "diversity_score": 0.5355846285820007
+ },
+ {
+  "id": "d5d8be6c-ce2c-438f-9455-4cfd55e96ee6",
+  "film_id": "b5dc5ac6-3865-45e9-9f26-c89e8bc497f8",
+  "type": "scene_still",
+  "media_url": "https://cdn.flick.art/films/tt2251281/images/20260223_063204_219ac970.jpg",
+  "metadata": {
+   "r2_key": "films/tt2251281/images/20260223_063204_219ac970.jpg",
+   "file_size": 153356,
+   "film_info": "Dark Was the Night\n (2014) Directed By: Jack Heller. Description: An evil is unleashed in a small town when a logging company sets up shop in the neighboring woods.. Stars: Kevin Durand, Lukas Haas, Bianca Kajlich. Writers: Tyler Hisel.",
+   "created_at": "2026-02-23T06:32:04.276043+00:00",
+   "source_url": "https://m.media-amazon.com/images/M/MV5BMTlhNDQzZDYtZGE2Mi00YjM0LWJmOTctZGY0ZTk0ZGM3ZjZkXkEyXkFqcGc@._V1_.jpg",
+   "techniques": {
+    "lens": "Standard zoom; shallow depth of field to separate figures",
+    "mood": "Tension and unease; quiet foreboding",
+    "lighting": "Low-key blue-tinted practicals; cold, desaturated atmosphere",
+    "shot_type": "Medium establishing scene",
+    "composition": "Rule of thirds; foreground officer left, others mid-ground, fence leading depth",
+    "performance": "Controlled, wary stance; restrained dialogue implied by posture",
+    "camera_angle": "Eye-level; medium shot capturing group dynamics",
+    "color_palette": "Cool desaturated blue; minimal warm accents",
+    "production_design": "Rural police wardrobe; rustic fence, bare trees; wintery set dressing"
+   },
+   "description": "Scene still: A rural, frost-lit yard and split-rail fence frame a tense moment as two officers approach an older man in a wide-brimmed hat. The blue-tinted lighting suggests night-for-night or early dawn, with bare trees and a distant log cabin evoking a small-town woodland setting. The officers engage in a restrained, wary exchange, their body language signaling authority and caution. The composition emphasizes distance between characters and the open, encroaching wilderness beyond the fence, underscoring the film\u2019s folklore-horror tension and the intrusion of danger into a quiet community. The shot implies a procedural/police confrontation scene within the town\u2019s edge, foreshadowing supernatural or malevolent force linked to the woods and logging activity.",
+   "content_type": "image/jpeg",
+   "local_filename": "image_00622.jpg"
+  },
+  "status": "indexed",
+  "similarity": 0.556977331551544,
+  "reranker_score": 0.5284109115600586,
+  "diversity_score": 0.5284109115600586
+ },
+ {
+  "id": "2c96795e-a68d-4c0c-bf40-47a4722d289e",
+  "film_id": "1d82b84a-e372-42ae-8a63-fc432fe40e35",
+  "type": "scene_still",
+  "media_url": "https://cdn.flick.art/films/tt0093605/images/20260221_094840_1e1853e4.jpg",
+  "metadata": {
+   "r2_key": "films/tt0093605/images/20260221_094840_1e1853e4.jpg",
+   "file_size": 118937,
+   "film_info": "Near Dark\n (1987) Directed By: Kathryn Bigelow. Description: A small-town farmer's son reluctantly joins a traveling group of vampires after he is bitten by a beautiful drifter.. Stars: Adrian Pasdar, Jenny Wright, Lance Henriksen. Writers: Eric Red, Kathryn Bigelow.",
+   "created_at": "2026-02-21T09:48:40.537495+00:00",
+   "source_url": "https://m.media-amazon.com/images/M/MV5BMTBlNjAwM2UtNDgzOS00YWJjLWIwMjAtYTZhM2E3YjQ2NmM2XkEyXkFqcGc@._V1_.jpg",
+   "techniques": {
+    "lens": "Moderate telephoto feel; shallow focus",
+    "mood": "Intimacy with tension; isolation; latent danger",
+    "lighting": "Harsh, directional key light; high contrast; somber color tilt",
+    "shot_type": "Medium shot; two-person framing",
+    "composition": "Centering of figures; shallow depth; foreground/background separation",
+    "performance": "Tense stance; protective/confrontational posture; wary gaze",
+    "camera_angle": "Eye-level framing; intimate proximity",
+    "color_palette": "Desaturated with warm skin tones; cool shadows",
+    "production_design": "Casual rural attire; practical night-time set; dirt ground; period-ambiguous"
+   },
+   "description": "A night exterior scene shows a woman standing over a kneeling man at close distance. The woman looks toward the camera with a stern, luminous face, while the man, in a light shirt, is seen from behind. Lighting is harsh and directional, creating strong shadows and a moody, intimate tension. The frame centers the two figures with shallow depth of field, two upper-body silhouettes, and a dark blurred background, suggesting a confrontation or rescue moment. The costumes are casual: sleeveless blouse for the woman, light button-down shirt for the man. The practical light sources imply a late-night set with minimal ambient fill, enhancing the dramatic isolation of the pair. The composition emphasizes power dynamics and imminent threat or revelation, characteristic of rural, nocturnal confrontations in Near Dark.",
+   "content_type": "image/jpeg",
+   "local_filename": "image_00064.jpg"
+  },
+  "status": "indexed",
+  "similarity": 0.517814729163051,
+  "reranker_score": 0.5281789898872375,
+  "diversity_score": 0.5281789898872375
+ },
+ {
+  "id": "52efbb0c-e5ac-4d6f-a3c7-97492d54d3f7",
+  "film_id": "e9ca0872-4b6e-4ae7-b311-8432ce4a09c5",
+  "type": "scene_still",
+  "media_url": "https://pub-af51a02c20b54138b1fc89c4dac0950b.r2.dev/films/tt0414853/images/20251002_024148_9c769a90.jpg",
+  "metadata": {
+   "r2_key": "films/tt0414853/images/20251002_024148_9c769a90.jpg",
+   "file_size": 135562,
+   "film_info": "Barnyard\n (2006) Directed By: Steve Oedekerk. Description: When the farmer's away, all the animals play, and sing, and dance. Eventually, though, someone has to step in and run things, a responsibility that ends up going to Otis, a carefree cow.. Stars: Kevin James, Courteney Cox, Danny Glover. Writers: Steve Oedekerk.",
+   "created_at": "2025-10-02T02:41:48.510705+00:00",
+   "source_url": "https://m.media-amazon.com/images/M/MV5BYzRhMTc3ZWEtNWIyZS00YjYyLWE3MDgtYWZjZGVhNWEyNjBjXkEyXkFqcGc@._V1_.jpg",
+   "techniques": {
+    "lens": "standard focal length, shallow depth of field.",
+    "mood": "benign, playful, relaxed",
+    "lighting": "soft moonlit, cool color temperature, subtle rim on edges.",
+    "shot_type": "medium shot",
+    "composition": "leading lines from boards guide gaze toward faces; foreground emphasis with background horizon.",
+    "performance": "casual lounging, amused expressions, easy banter implied",
+    "camera_angle": "eye-level, casual framing.",
+    "color_palette": "cool blues and greens with saturated pinks.",
+    "production_design": "wooden rickety boards, grassy field, night sky, cartoonish farm setting"
+   },
+   "description": "This image appears to be a dynamic, narrative moment from Barnyard (2006): two anthropomorphic farm animals\u2014Otis the cow and a cow character\u2014lie on makeshift wooden boards outdoors at night, engaging in a casual, humorous exchange. The lighting suggests moonlit ambient illumination with soft, cool tones, and the characters\u2019 expressions convey a comedic, relaxed mood typical of the film\u2019s late-evening antics. The composition places the characters in the foreground with a gently rolling landscape and starry sky in the background, creating a sense of openness and nighttime setting. The scene conveys the film\u2019s blend of slapstick humor and lighthearted camaraderie among barnyard friends, while also hinting at the ongoing, playful dynamics that drive the plot when adults are away. The image feels anchored in the movie\u2019s established visual style: smooth, rounded character models, saturated colors, and accessible, family-friendly humor. If this is a still, it functions as a plate of character interaction that supports world-building and comedic timing rather than a pivotal plot beat, aligning with Barnyard\u2019s rhythm of quiet, character-driven vignettes during downtime.",
+   "content_type": "image/jpeg",
+   "local_filename": "image_00770.jpg"
+  },
+  "status": "indexed",
+  "similarity": 0.540655437063019,
+  "reranker_score": 0.5967916250228882,
+  "diversity_score": 0.5251766300201416
+ }
+]

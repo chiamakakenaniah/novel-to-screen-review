@@ -1,0 +1,51 @@
+{
+  "success": true,
+  "query": "黑色中华田园犬看家护院照片",
+  "count": 6,
+  "ranked": true,
+  "captioned_count": 6,
+  "results": [
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/606ddac4a52d.jpg",
+      "caption": "土狗坐在老屋前，身旁贴红春联，背景模糊。",
+      "source": "知乎专栏",
+      "original_width": "1080px",
+      "original_height": "1439px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/9478b00d9750.jpg",
+      "caption": "一只毛茸茸的黑色松狮幼犬站在泥土地上，画面右下角有水印“知乎 @萌宠小手”。",
+      "source": "www.zhihu.com",
+      "original_width": "800px",
+      "original_height": "1180px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/382ff9d5a00a.jpg",
+      "caption": "黑奶狗白爪立于水泥地，右下角有红色时间水印“8 4:52PM”，画面略模糊。",
+      "source": "百度百科",
+      "original_width": "960px",
+      "original_height": "960px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/f8ad87a02064.jpg",
+      "caption": "一只黑棕色小狗吐舌微笑，右下角有水印文字：知乎 @闲说萌宠。",
+      "source": "知乎专栏",
+      "original_width": "1080px",
+      "original_height": "810px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/15d925a0342f.jpg",
+      "caption": "两只黄色小奶狗并排趴在草地上，画面清晰可爱。",
+      "source": "淘宝问答",
+      "original_width": "1173px",
+      "original_height": "1173px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/1272f3a8f002.jpg",
+      "caption": "一只黑棕色小奶狗端坐，含字幕“多两个眼睛”。",
+      "source": "YouTube",
+      "original_width": "1280px",
+      "original_height": "720px"
+    }
+  ]
+}

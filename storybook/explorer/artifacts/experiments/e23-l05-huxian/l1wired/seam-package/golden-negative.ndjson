@@ -1,0 +1,3 @@
+{"meta": true, "note": "golden NEGATIVE — seeded defects; consumer must reject"}
+{"scene_id": "N1", "time_of_day": "DAY", "shots": [{"shot_id": "N1-01", "purpose": "establish", "characters": [], "covers": [], "dp": {"size": "WS"}, "action": "", "dialogue": "string-not-list", "prop_state": null, "filler": false}]}
+{"beat_ledger": []}

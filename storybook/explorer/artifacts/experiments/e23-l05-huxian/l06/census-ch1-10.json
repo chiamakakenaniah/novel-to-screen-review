@@ -1,0 +1,541 @@
+{
+ "range": "1-10",
+ "entities": [
+  {
+   "type": "character",
+   "tier": "card",
+   "name": "八尾妖狐",
+   "chapters": [
+    "ch1"
+   ],
+   "mentions": 6,
+   "first": "ch1",
+   "last": "ch1",
+   "card_updates": [
+    "ch1",
+    "ch2",
+    "ch9",
+    "ch10"
+   ]
+  },
+  {
+   "type": "character",
+   "tier": "card",
+   "name": "爷爷",
+   "chapters": [
+    "ch1",
+    "ch10",
+    "ch2",
+    "ch3",
+    "ch4",
+    "ch5",
+    "ch6",
+    "ch7",
+    "ch8",
+    "ch9"
+   ],
+   "mentions": 103,
+   "first": "ch1",
+   "last": "ch9",
+   "card_updates": [
+    "ch1",
+    "ch2",
+    "ch5",
+    "ch6",
+    "ch7",
+    "ch9",
+    "ch10"
+   ]
+  },
+  {
+   "type": "character",
+   "tier": "card",
+   "name": "父亲",
+   "chapters": [
+    "ch1",
+    "ch10",
+    "ch2",
+    "ch4",
+    "ch5",
+    "ch6",
+    "ch7",
+    "ch8",
+    "ch9"
+   ],
+   "mentions": 73,
+   "first": "ch1",
+   "last": "ch9",
+   "card_updates": [
+    "ch1",
+    "ch9"
+   ]
+  },
+  {
+   "type": "character",
+   "tier": "card",
+   "name": "吴半仙",
+   "chapters": [
+    "ch1",
+    "ch2",
+    "ch3",
+    "ch4"
+   ],
+   "mentions": 29,
+   "first": "ch1",
+   "last": "ch4",
+   "card_updates": [
+    "ch1",
+    "ch2"
+   ]
+  },
+  {
+   "type": "character",
+   "tier": "card",
+   "name": "接生婆",
+   "chapters": [
+    "ch1"
+   ],
+   "mentions": 2,
+   "first": "ch1",
+   "last": "ch1",
+   "card_updates": [
+    "ch1"
+   ]
+  },
+  {
+   "type": "character",
+   "tier": "card",
+   "name": "老猎户",
+   "chapters": [
+    "ch1"
+   ],
+   "mentions": 4,
+   "first": "ch1",
+   "last": "ch1",
+   "card_updates": [
+    "ch1"
+   ]
+  },
+  {
+   "type": "character",
+   "tier": "card",
+   "name": "妖狐眷属",
+   "chapters": [
+    "ch1",
+    "ch10",
+    "ch2",
+    "ch3",
+    "ch4",
+    "ch6",
+    "ch7",
+    "ch8",
+    "ch9"
+   ],
+   "mentions": 66,
+   "first": "ch1",
+   "last": "ch9",
+   "card_updates": [
+    "ch2",
+    "ch3",
+    "ch7",
+    "ch10"
+   ]
+  },
+  {
+   "type": "character",
+   "tier": "card",
+   "name": "师父",
+   "chapters": [
+    "ch2"
+   ],
+   "mentions": 1,
+   "first": "ch2",
+   "last": "ch2",
+   "card_updates": [
+    "ch2"
+   ]
+  },
+  {
+   "type": "character",
+   "tier": "card",
+   "name": "吴劫",
+   "chapters": [
+    "ch1",
+    "ch10",
+    "ch2",
+    "ch3",
+    "ch6",
+    "ch8",
+    "ch9"
+   ],
+   "mentions": 23,
+   "first": "ch1",
+   "last": "ch9",
+   "card_updates": [
+    "ch3",
+    "ch6",
+    "ch9",
+    "ch10"
+   ]
+  },
+  {
+   "type": "character",
+   "tier": "card",
+   "name": "小胖子",
+   "chapters": [
+    "ch3",
+    "ch4"
+   ],
+   "mentions": 10,
+   "first": "ch3",
+   "last": "ch4",
+   "card_updates": [
+    "ch3",
+    "ch4"
+   ]
+  },
+  {
+   "type": "character",
+   "tier": "card",
+   "name": "老三媳妇",
+   "chapters": [
+    "ch10",
+    "ch3",
+    "ch4",
+    "ch5",
+    "ch6",
+    "ch7",
+    "ch8",
+    "ch9"
+   ],
+   "mentions": 161,
+   "first": "ch10",
+   "last": "ch9",
+   "card_updates": [
+    "ch3",
+    "ch4",
+    "ch5",
+    "ch7",
+    "ch8",
+    "ch9",
+    "ch10"
+   ]
+  },
+  {
+   "type": "character",
+   "tier": "card",
+   "name": "马老三",
+   "chapters": [
+    "ch10",
+    "ch3",
+    "ch4",
+    "ch5",
+    "ch6",
+    "ch7",
+    "ch8",
+    "ch9"
+   ],
+   "mentions": 113,
+   "first": "ch10",
+   "last": "ch9",
+   "card_updates": [
+    "ch4",
+    "ch5",
+    "ch10"
+   ]
+  },
+  {
+   "type": "character",
+   "tier": "card",
+   "name": "背有白毛的大黄皮子",
+   "chapters": [
+    "ch10",
+    "ch4",
+    "ch8"
+   ],
+   "mentions": 8,
+   "first": "ch10",
+   "last": "ch8",
+   "card_updates": [
+    "ch4",
+    "ch8",
+    "ch9",
+    "ch10"
+   ]
+  },
+  {
+   "type": "character",
+   "tier": "card",
+   "name": "刘婆子",
+   "chapters": [
+    "ch10",
+    "ch6",
+    "ch7",
+    "ch8",
+    "ch9"
+   ],
+   "mentions": 110,
+   "first": "ch10",
+   "last": "ch9",
+   "card_updates": [
+    "ch6",
+    "ch7",
+    "ch8",
+    "ch9",
+    "ch10"
+   ]
+  },
+  {
+   "type": "character",
+   "tier": "card",
+   "name": "柳仙",
+   "chapters": [
+    "ch8"
+   ],
+   "mentions": 1,
+   "first": "ch8",
+   "last": "ch8",
+   "card_updates": [
+    "ch8"
+   ]
+  },
+  {
+   "type": "character",
+   "tier": "card",
+   "name": "小娟",
+   "chapters": [
+    "ch1",
+    "ch10",
+    "ch2",
+    "ch5",
+    "ch6",
+    "ch7",
+    "ch9"
+   ],
+   "mentions": 31,
+   "first": "ch1",
+   "last": "ch9",
+   "card_updates": [
+    "ch9",
+    "ch10"
+   ]
+  },
+  {
+   "type": "location",
+   "tier": "card",
+   "name": "九山村",
+   "chapters": [
+    "ch1",
+    "ch10",
+    "ch4",
+    "ch5"
+   ],
+   "mentions": 4,
+   "first": "ch1",
+   "last": "ch5",
+   "card_updates": [
+    "ch2",
+    "ch4",
+    "ch5"
+   ]
+  },
+  {
+   "type": "location",
+   "tier": "card",
+   "name": "吴家宅院",
+   "chapters": [
+    "ch1",
+    "ch10",
+    "ch3",
+    "ch4",
+    "ch5",
+    "ch6"
+   ],
+   "mentions": 6,
+   "first": "ch1",
+   "last": "ch6",
+   "card_updates": [
+    "ch2",
+    "ch5",
+    "ch8",
+    "ch9",
+    "ch10"
+   ]
+  },
+  {
+   "type": "location",
+   "tier": "card",
+   "name": "后山",
+   "chapters": [
+    "ch1",
+    "ch10",
+    "ch3",
+    "ch4",
+    "ch7"
+   ],
+   "mentions": 6,
+   "first": "ch1",
+   "last": "ch7",
+   "card_updates": [
+    "ch3",
+    "ch10"
+   ]
+  },
+  {
+   "type": "location",
+   "tier": "card",
+   "name": "三十里铺",
+   "chapters": [
+    "ch6",
+    "ch8"
+   ],
+   "mentions": 6,
+   "first": "ch6",
+   "last": "ch8",
+   "card_updates": [
+    "ch6"
+   ]
+  },
+  {
+   "type": "location",
+   "tier": "card",
+   "name": "马老三家（含新坟）",
+   "chapters": [
+    "ch10",
+    "ch4",
+    "ch5"
+   ],
+   "mentions": 3,
+   "first": "ch10",
+   "last": "ch5",
+   "card_updates": []
+  },
+  {
+   "type": "prop",
+   "tier": "card",
+   "name": "爷爷的大刀",
+   "chapters": [
+    "ch2",
+    "ch5",
+    "ch7",
+    "ch8",
+    "ch9"
+   ],
+   "mentions": 15,
+   "first": "ch2",
+   "last": "ch9",
+   "card_updates": [
+    "ch5",
+    "ch7",
+    "ch8",
+    "ch9"
+   ]
+  },
+  {
+   "type": "prop",
+   "tier": "card",
+   "name": "吴劫的寿衣",
+   "chapters": [
+    "ch7",
+    "ch9"
+   ],
+   "mentions": 12,
+   "first": "ch7",
+   "last": "ch9",
+   "card_updates": [
+    "ch7",
+    "ch9"
+   ]
+  },
+  {
+   "type": "prop",
+   "tier": "card",
+   "name": "刘婆子的大烟锅子",
+   "chapters": [
+    "ch10",
+    "ch6",
+    "ch7",
+    "ch8",
+    "ch9"
+   ],
+   "mentions": 11,
+   "first": "ch10",
+   "last": "ch9",
+   "card_updates": [
+    "ch8",
+    "ch10"
+   ]
+  },
+  {
+   "type": "prop",
+   "tier": "card",
+   "name": "大黑狗",
+   "chapters": [
+    "ch10",
+    "ch7",
+    "ch9"
+   ],
+   "mentions": 14,
+   "first": "ch10",
+   "last": "ch9",
+   "card_updates": [
+    "ch9",
+    "ch10"
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "name": "东西",
+   "mentions": 15,
+   "chapters": 8
+  },
+  {
+   "name": "那马",
+   "mentions": 22,
+   "chapters": 7
+  },
+  {
+   "name": "家里人",
+   "mentions": 14,
+   "chapters": 6
+  },
+  {
+   "name": "孙子",
+   "mentions": 9,
+   "chapters": 6
+  },
+  {
+   "name": "二人",
+   "mentions": 4,
+   "chapters": 3
+  },
+  {
+   "name": "雪亮",
+   "mentions": 4,
+   "chapters": 2
+  },
+  {
+   "name": "白森森",
+   "mentions": 3,
+   "chapters": 2
+  }
+ ],
+ "config": {
+  "collisions": {
+   "黄大仙": {
+    "ch10": "背有白毛的大黄皮子",
+    "default": "妖狐眷属"
+   },
+   "尸鬼": {
+    "default": "老三媳妇"
+   }
+  },
+  "discovery": "jieba-POS proper-noun heuristic (nr/ns/nt/nz + cross-chapter recurrence; proposal list, review required)"
+ },
+ "totals": {
+  "entities_counted": 25,
+  "entities_zero_in_range": 0,
+  "candidates": 7
+ }
+}
